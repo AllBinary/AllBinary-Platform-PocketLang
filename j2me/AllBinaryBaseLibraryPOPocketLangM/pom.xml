@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMPocketLang</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMPocketLang</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryPocketLangM</module>
+        <module>../TempBaseJavaLibraryPocketLangM</module>
+        
+        <module>../../allbinary_src/LogPocketLangM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcPocketLangM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryPocketLangM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryPocketLangM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryPocketLangM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryPocketLangM</module>
+
+        <module>../ExceptionHTMLJavaLibraryPocketLangM</module>
+        <module>../J2MEExceptionLibraryPocketLangM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryPocketLangM</module>
+        <module>../J2MEUtilJavaLibraryPocketLangM</module>
+        <module>../J2MEColorJavaLibraryPocketLangM</module>
+        <module>../EventJ2MELibraryPocketLangM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryPocketLangM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryPocketLangM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryPocketLangM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryPocketLangM</module>-->
+        <module>../logging/LoggingNonePocketLangM</module>
+        <module>../logging/LoggingJ2MEAllPocketLangM</module>
+        <module>../logging/LoggingJ2MEExceptionPocketLangM</module>
+        <!--<module>../logging/LoggingAndroidAllPocketLangM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionPocketLangM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryPocketLangM</module>
+        
+        <module>../lib/BaseMathLibraryPocketLangM</module>
+        <module>../lib/BasicMathLibraryPocketLangM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryPocketLangM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryPocketLangM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryPocketLangM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryPocketLangM</module>
+        <module>../time/TimeJavaLibraryPocketLangM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryPocketLangM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryPocketLangM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryPocketLangM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryPocketLangM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryPocketLangM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOPocketLangM</module>
+
+        <module>../lib/TrigBaseLibraryPocketLangM</module>
+
+    </modules>
+
+</project>
+

@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPPocketLang</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPPocketLang</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryPocketLangP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryPocketLangM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryPocketLangM</module>        
+
+        <module>../data/DataTableInterfacesPocketLangM</module>
+        
+        <module>../QueueJavaLibraryPocketLangM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryPocketLangM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryPocketLangM</module>
+
+        <module>../JavaUtilLibraryPocketLangM</module>
+        <module>../NullInitInfoJavaLibraryPocketLangM</module>        
+        <module>../InitInfoJavaLibraryPocketLangM</module>
+        <module>../PreLoaderHttpJavaLibraryPocketLangM</module>
+        
+        <module>../TagsBaseJavaLibraryPocketLangM</module>
+        <module>../CustomLoaderJavaLibraryPocketLangM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryPocketLangM</module>
+        <module>../logic/data/file/FileJavaLibraryPocketLangM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryPocketLangM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryPocketLangM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryPocketLangM</module>
+
+        <module>../VisualStyleJavaLibraryPocketLangM</module>
+
+        <module>../ConfigurationJavaLibraryPocketLangM</module>
+
+        <module>../VisualTransformBaseJavaLibraryPocketLangM</module>
+
+        <module>../CategoryBaseJavaLibraryPocketLangM</module>
+        <module>../CategoryJavaLibraryPocketLangM</module>
+
+        <module>../UserJavaLibraryPocketLangM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryPocketLangM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryPocketLangM</module>
+        <module>../PaymentGatewayJavaLibraryPocketLangM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryPocketLangM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryPocketLangM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryPocketLangM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryPocketLangM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryPocketLangM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryPocketLangM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryPocketLangM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryPocketLangM</module>
+        <module>../data/EntityVisualTransformJavaLibraryPocketLangM</module>
+        <module>../data/EntityUserJavaLibraryPocketLangM</module>
+        <module>../data/EntityWorkflowJavaLibraryPocketLangM</module>
+
+        <module>../SMTPConfigurationJavaLibraryPocketLangM</module>
+        <module>../SMTPBaseJavaLibraryPocketLangM</module>
+
+        <module>../VisualTransformJavaLibraryPocketLangM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryPocketLangM</module>
+        <module>../GatewayJavaLibraryPocketLangM</module>
+        
+        <module>../WorkflowBaseJavaLibraryPocketLangM</module>
+        <module>../WorkflowJavaLibraryPocketLangM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryPocketLangM</module>
+        <module>../BlisketPreVOJavaLibraryPocketLangM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryPocketLangM</module>
+
+        <module>../UserCommerceJavaLibraryPocketLangM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryPocketLangM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryPocketLangM</module>
+        <module>../BlisketBaseJavaLibraryPocketLangM</module>
+
+        <module>../logging/LoggingGAEAllPocketLangM</module>
+        <module>../BlisketJavaLibraryPocketLangM</module>
+        
+    </modules>
+
+</project>
+

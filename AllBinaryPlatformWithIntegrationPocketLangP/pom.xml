@@ -1,0 +1,73 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPlatformWithIntegrationPOMPocketLang</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPlatformWithIntegrationPOMPocketLang</name>
+    <url>http://www.allbinary.com/</url>
+    
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+        -->
+        <module>../../AllBinary-Platform-Integration</module>
+        
+<!--        <module>../j2me/games/platform/j2se/AllBinaryOnJ2SEBasePlatformJavaLibraryPocketLangM</module>-->
+        <module>../j2me/games/platform/j2se/AllBinaryOnJ2SEPlatformJavaLibraryPocketLangM</module>
+        
+        <module>../j2me/FullScreenJavaLibraryPocketLangM</module>
+
+        <module>../j2me/SWTToJ2MELibraryPocketLangM</module>
+        
+        <module>../j2me/media/graphics/ImageCacheOpenGLESJavaLibraryPocketLangM</module>
+        <module>../graphics/opengl/Min3dForNullJavaLibraryPocketLangM</module>
+        <module>../graphics/opengl/OpenGLESFileConfigurationJavaLibraryPocketLangM</module>
+        <module>../graphics/opengl/OpenGLESJavaLibraryPocketLangM</module>
+        <module>../j2me/media/graphics/animation/vector/SVGToAllBinaryJavaLibraryPocketLangM</module>
+        <module>../j2me/media/graphics/animation/image/ImageSwtJ2SEJavaLibraryPocketLangM</module>
+
+        <module>../j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibraryPocketLangM</module>        
+        <module>../j2me/media/graphics/geography/map/GeographicMapLibraryPocketLangM</module>
+        <module>../j2me/media/graphics/geography/GeographicPathFindingLibraryPocketLangM</module>
+        <module>../j2me/media/graphics/geography/map/RaceTrackGeographicMapLibraryPocketLangM</module>
+        <module>../j2me/media/graphics/geography/map/BasicTopViewGeographicMapJavaLibraryPocketLangM</module>
+        <module>../j2me/games/arcade/platformer/TopViewGameBehaviorJavaLibraryPocketLangM</module>
+
+        <module>../j2me/games/GameJ2MEOptionalLibraryPOPocketLangM</module>
+
+        <module>../j2me/media/graphics/geography/map/GraphPocketLangP</module>
+        <module>../j2me/games/strategy/rts/RTSGameJavaLibraryPocketLangP</module>
+        
+        <!--<module>../j2me/android/AllBinaryPlatformAndroidLibraryPOPocketLangM</module>-->
+
+    </modules>
+
+    <dependencies>
+        
+    </dependencies>
+
+</project>
+

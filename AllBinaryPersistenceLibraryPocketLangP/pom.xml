@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPPocketLang</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPPocketLang</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryPocketLangM</module>
+        <module>../allbinary_src/PermutationsJavaLibraryPocketLangM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryPocketLangM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryPocketLangM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryPocketLangM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryPocketLangM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryPocketLangM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryPocketLangM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryPocketLangM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryPocketLangM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryPocketLangM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryPocketLangM</module>-->
+        <module>../j2me/PCResourceLibraryPocketLangM</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryPocketLangM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryPocketLangM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryPocketLangM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryPocketLangM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryPocketLangM</module>
+        -->
+    </modules>
+
+</project>
+

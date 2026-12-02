@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMPocketLang</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMPocketLang</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryPocketLangM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryPocketLangM</module>
+        <!--
+        <module>../../../../working_thirdpartypocketlang/security/BouncyCastleDESJavaLibraryPocketLangM</module>
+        <module>../../../../working_thirdpartypocketlang/communication/XmlRpc/XmlRpcJavaLibraryPocketLangM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryPocketLangM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryPocketLangM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryPocketLangM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryPocketLangM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryPocketLangM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryPocketLangM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryPocketLangM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryPocketLangM</module>
+
+        <module>../../DebugJavaLibraryPocketLangM</module>             
+        <module>../../ResourceLibraryPocketLangM</module>
+        <module>../../ResourceJ2MEJavaLibraryPocketLangM</module>
+        <!--<module>../../AndroidResourceLibraryPocketLangM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryPocketLangM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryPocketLangM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryPocketLangM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryPocketLangM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryPocketLangM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryPocketLangM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryPocketLangM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryPocketLangM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryPocketLangM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryPocketLangM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryPocketLangM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryPocketLangM</module>
+
+        <module>../../games/GameInputLibraryPocketLangM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryPocketLangM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryPocketLangM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryPocketLangM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryPocketLangM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryPocketLangM</module>   
+        <module>../../games/GameConfigurationJavaLibraryPocketLangM</module>
+
+        <module>../../games/GameIntermissionLibraryPocketLangM</module>
+
+        <module>../../GroupLibraryPocketLangM</module>
+
+        <module>../../input/NoSensorJavaLibraryPocketLangM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryPocketLangM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryPocketLangM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryPocketLangM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryPocketLangM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryPocketLangM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryPocketLangM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryPocketLangM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryPocketLangM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryPocketLangM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryPocketLangM</module>
+        <module>../../input/MotionGestureJavaLibraryPocketLangM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryPocketLangM</module>
+
+        <module>../../games/GameInputPersistanceLibraryPocketLangM</module>
+        <module>../../games/GameInputNoPersistanceLibraryPocketLangM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryPocketLangM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryPocketLangM</module>
+        <module>../../input/NoGyroSensorJavaLibraryPocketLangM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryPocketLangM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryPocketLangM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryPocketLangM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryPocketLangM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryPocketLangM</module>
+        <module>../../media/sound/SoundJ2MELibraryPocketLangM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryPocketLangM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryPocketLangM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryPocketLangM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryPocketLangM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryPocketLangM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryPocketLangM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryPocketLangM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryPocketLangM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryPocketLangM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryPocketLangM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryPocketLangM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryPocketLangM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryPocketLangM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryPocketLangM</module>
+        <module>../../games/GameResourceJavaLibraryPocketLangM</module>
+        <module>../../games/GameSoundsJavaLibraryPocketLangM</module>
+
+        <module>../../input/TouchInputLibraryPocketLangP</module>
+
+        <module>../../media/MediaDataPocketLangM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryPocketLangM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryPocketLangM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryPocketLangM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryPocketLangM</module>
+
+        <module>../../FullScreenNoneJavaLibraryPocketLangM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryPocketLangM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryPocketLangM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryPocketLangM</module>
+
+        <module>../../lib/TrigJ2MELibraryPocketLangM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryPocketLangM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryPocketLangM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryPocketLangM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryPocketLangM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryPocketLangM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryPocketLangM</module>
+
+        <module>../GameNotificationJavaLibraryPocketLangM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryPocketLangM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryPocketLangM</module>
+        <module>../SWTJavaLibraryPocketLangM</module>
+        <module>../GameJ2MELibraryPocketLangM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOPocketLangM</module>
+        -->
+    
+    </modules>
+
+</project>
+
