@@ -21,10 +21,10 @@ def EGLConfig__init_0(this)
         return 0
     end
     EGLConfig__initFields(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

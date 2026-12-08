@@ -64,7 +64,7 @@ def ProcessPaintableSingletonFactory__new_0()
 end
 def ProcessPaintableSingletonFactory__s_getInstance_0()
     ProcessPaintableSingletonFactory__clinit()
-    return ProcessPaintableSingletonFactory__sget_SINGLETON()
+        return ProcessPaintableSingletonFactory__sget_SINGLETON()
     return 0
     return 0
 end

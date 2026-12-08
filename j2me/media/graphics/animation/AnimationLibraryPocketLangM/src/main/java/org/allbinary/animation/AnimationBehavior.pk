@@ -63,7 +63,7 @@ def AnimationBehavior__new_0()
 end
 def AnimationBehavior__s_getInstance_0()
     AnimationBehavior__clinit()
-    return AnimationBehavior__sget_instance()
+        return AnimationBehavior__sget_instance()
     return 0
     return 0
 end

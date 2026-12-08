@@ -63,7 +63,7 @@ def Processor__new_0()
 end
 def Processor__s_getInstance_0()
     Processor__clinit()
-    return Processor__sget_SINGLETON()
+        return Processor__sget_SINGLETON()
     return 0
     return 0
 end

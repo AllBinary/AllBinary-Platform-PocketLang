@@ -68,7 +68,7 @@ def LicenseStrings__new_0()
 end
 def LicenseStrings__s_getInstance_0()
     LicenseStrings__clinit()
-    return LicenseStrings__sget_instance()
+        return LicenseStrings__sget_instance()
     return 0
     return 0
 end

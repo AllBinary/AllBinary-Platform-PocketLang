@@ -42,7 +42,7 @@ def GameCanvasPauseRunnable__init_1(this, p_allBinaryGameCanvas)
         return 0
     end
     GameCanvasPauseRunnable__initFields(this)
-    GameCanvasPauseRunnable__uset_allBinaryGameCanvas(this, l_allBinaryGameCanvas)
+        GameCanvasPauseRunnable__uset_allBinaryGameCanvas(this, l_allBinaryGameCanvas)
     return 0
     return 0
 end
@@ -66,38 +66,38 @@ def GameCanvasPauseRunnable__m_processLoopSleep_0(this)
     l_isOpenGL = 0
     l_e = 0
     l_commonStrings = 0
-    while true do
-        l_features = Features__s_getInstance_0()
-        if (jexc != 0) then
-            break
-        end
-        l_isOpenGL = jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))
-        if (jexc != 0) then
-            break
-        end
-        if (l_isOpenGL != 0) then
-            jm_processSleep_0(GameCanvasPauseRunnable__uget_allBinaryGameCanvas(this))
+        while true do
+            l_features = Features__s_getInstance_0()
             if (jexc != 0) then
                 break
             end
+            l_isOpenGL = jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))
+            if (jexc != 0) then
+                break
+            end
+            if (l_isOpenGL != 0) then
+                jm_processSleep_0(GameCanvasPauseRunnable__uget_allBinaryGameCanvas(this))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            break
         end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0) then
+                return 0
+            end
+            jm_put_4__hSOSU(GameCanvasPauseRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+        end
         if (jexc != 0) then
             return 0
         end
-        jm_put_4__hSOSU(GameCanvasPauseRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e)
-        if (jexc != 0) then
-            return 0
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

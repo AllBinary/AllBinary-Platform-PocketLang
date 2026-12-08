@@ -160,13 +160,13 @@ def GameKeyFactory__new_0()
 end
 def GameKeyFactory__s_getInstance_0()
     GameKeyFactory__clinit()
-    if (GameKeyFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
-        GameKeyFactory__sset_instance(GameKeyFactory__new_0())
-        if (jexc != 0) then
-            return 0
+        if (GameKeyFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
+            GameKeyFactory__sset_instance(GameKeyFactory__new_0())
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    return GameKeyFactory__sget_instance()
+        return GameKeyFactory__sget_instance()
     return 0
     return 0
 end

@@ -63,7 +63,7 @@ def DamageFloaters__new_0()
 end
 def DamageFloaters__s_getInstance_0()
     DamageFloaters__clinit()
-    return DamageFloaters__sget_SINGLETON()
+        return DamageFloaters__sget_SINGLETON()
     return 0
     return 0
 end

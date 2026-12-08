@@ -72,7 +72,7 @@ def ScaleFactorFactory__new_0()
 end
 def ScaleFactorFactory__s_getInstance_0()
     ScaleFactorFactory__clinit()
-    return ScaleFactorFactory__sget_instance()
+        return ScaleFactorFactory__sget_instance()
     return 0
     return 0
 end

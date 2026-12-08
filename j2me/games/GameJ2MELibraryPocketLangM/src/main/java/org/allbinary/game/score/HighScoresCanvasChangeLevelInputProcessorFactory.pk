@@ -51,7 +51,7 @@ end
 def HighScoresCanvasChangeLevelInputProcessorFactory__m_getInstance_1__pO(this, p_highScoresCanvas)
     l_highScoresCanvas = 0
     l_highScoresCanvas = p_highScoresCanvas
-    return HighScoresCanvasLevelChangeInputProcessor__new_1(l_highScoresCanvas)
+        return HighScoresCanvasLevelChangeInputProcessor__new_1(l_highScoresCanvas)
     return 0
     return 0
 end

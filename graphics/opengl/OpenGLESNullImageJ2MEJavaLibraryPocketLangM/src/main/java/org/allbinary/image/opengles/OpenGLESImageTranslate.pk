@@ -63,7 +63,7 @@ def OpenGLESImageTranslate__new_0()
 end
 def OpenGLESImageTranslate__s_getInstance_0()
     OpenGLESImageTranslate__clinit()
-    return OpenGLESImageTranslate__sget_instance()
+        return OpenGLESImageTranslate__sget_instance()
     return 0
     return 0
 end

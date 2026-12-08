@@ -57,7 +57,7 @@ def ResourceUtil__initFields(this)
 end
 def ResourceUtil__s_getInstance_0()
     ResourceUtil__clinit()
-    return ResourceUtil__sget_instance()
+        return ResourceUtil__sget_instance()
     return 0
     return 0
 end
@@ -86,8 +86,8 @@ def ResourceUtil__m_setLoadingPaths_2__pSS(this, p_path, p_ext)
     l_ext = 0
     l_path = p_path
     l_ext = p_ext
-    ResourceUtil__uset_path(this, l_path)
-    ResourceUtil__uset_ext(this, l_ext)
+        ResourceUtil__uset_path(this, l_path)
+        ResourceUtil__uset_ext(this, l_ext)
     return 0
     return 0
 end
@@ -101,23 +101,23 @@ def ResourceUtil__m_getResourceAsStream_1__pS(this, p_resource)
     l_resource = 0
     l_inputStream = 0
     l_resource = p_resource
-    l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 2)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_inputStream == 0) then
-        l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 1)
+        l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 2)
         if (jexc != 0) then
             return 0
         end
         if (l_inputStream == 0) then
-            jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_b667dc9f8bec306d"))), l_resource))))
+            l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 1)
             if (jexc != 0) then
                 return 0
             end
+            if (l_inputStream == 0) then
+                jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_b667dc9f8bec306d"))), l_resource))))
+                if (jexc != 0) then
+                    return 0
+                end
+            end
         end
-    end
-    return l_inputStream
+        return l_inputStream
     return 0
     return 0
 end
@@ -128,22 +128,22 @@ def ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this, p_resource, p_startI
     l_byteArray = 0
     l_resource = p_resource
     l_startIndex = p_startIndex
-    l_inputStream = FileInputStream__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), ResourceUtil__uget_path(this)), l_resource), ResourceUtil__uget_ext(this))))
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_inputStream != 0) then
-        l_byteArray = jr_newArray(jm_available_0(l_inputStream))
+        l_inputStream = FileInputStream__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), ResourceUtil__uget_path(this)), l_resource), ResourceUtil__uget_ext(this))))
         if (jexc != 0) then
             return 0
         end
-        jm_getByteArray_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray)
-        if (jexc != 0) then
-            return 0
+        if (l_inputStream != 0) then
+            l_byteArray = jr_newArray(jm_available_0(l_inputStream))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_getByteArray_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, ByteArrayOutputStream__new_0(), l_byteArray)
+            if (jexc != 0) then
+                return 0
+            end
+            return ByteArrayInputStream__new_1(l_byteArray)
         end
-        return ByteArrayInputStream__new_1(l_byteArray)
-    end
-    return l_inputStream
+        return l_inputStream
     return 0
     return 0
 end

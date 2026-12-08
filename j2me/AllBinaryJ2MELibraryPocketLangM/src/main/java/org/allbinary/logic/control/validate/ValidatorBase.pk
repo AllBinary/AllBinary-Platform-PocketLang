@@ -44,7 +44,7 @@ def ValidatorBase__initFields(this)
 end
 def ValidatorBase__s_getInstance_0()
     ValidatorBase__clinit()
-    return ValidatorBase__sget_instance()
+        return ValidatorBase__sget_instance()
     return 0
     return 0
 end
@@ -69,22 +69,22 @@ def ValidatorBase__new_0()
     return 0
 end
 def ValidatorBase__m_isValid_0(this)
-    return jgetf_TRUE(BooleanFactory__s_getInstance_0())
+        return jgetf_TRUE(BooleanFactory__s_getInstance_0())
     return 0
     return 0
 end
 def ValidatorBase__m_validationInfo_0(this)
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end
 def ValidatorBase__m_toHashtable_0(this)
-    return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
+        return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
     return 0
     return 0
 end
 def ValidatorBase__m_toList_0(this)
-    return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())
+        return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())
     return 0
     return 0
 end

@@ -40,17 +40,17 @@ def OrientationToGameKeyEvent__init_0(this)
         return 0
     end
     OrientationToGameKeyEvent__initFields(this)
-    if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_NO_ORIENTATION(SensorFeatureFactory__s_getInstance_0())) != 0) then
-        OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this, NoGyroSensor__new_0())
-        if (jexc != 0) then
-            return 0
+        if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_NO_ORIENTATION(SensorFeatureFactory__s_getInstance_0())) != 0) then
+            OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this, NoGyroSensor__new_0())
+            if (jexc != 0) then
+                return 0
+            end
+        else
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_5a3b4f6f2f7e289a"))))
+            if (jexc != 0) then
+                return 0
+            end
         end
-    else
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_5a3b4f6f2f7e289a"))))
-        if (jexc != 0) then
-            return 0
-        end
-    end
     return 0
     return 0
 end
@@ -68,12 +68,12 @@ end
 def OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO(this, p_allBinaryGyroSensor)
     l_allBinaryGyroSensor = 0
     l_allBinaryGyroSensor = p_allBinaryGyroSensor
-    OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this, l_allBinaryGyroSensor)
+        OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this, l_allBinaryGyroSensor)
     return 0
     return 0
 end
 def OrientationToGameKeyEvent__m_getAllBinaryGyroSensor_0(this)
-    return OrientationToGameKeyEvent__uget_allBinaryGyroSensor(this)
+        return OrientationToGameKeyEvent__uget_allBinaryGyroSensor(this)
     return 0
     return 0
 end

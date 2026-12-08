@@ -72,7 +72,7 @@ def GravityUtil__new_0()
 end
 def GravityUtil__s_getInstance_0()
     GravityUtil__clinit()
-    return GravityUtil__sget_instance()
+        return GravityUtil__sget_instance()
     return 0
     return 0
 end
@@ -81,10 +81,10 @@ def GravityUtil__m_process_2__pOI(this, p_velocityProperties, p_customGravity)
     l_customGravity = 0
     l_velocityProperties = p_velocityProperties
     l_customGravity = p_customGravity
-    jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_customGravity)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_customGravity)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -77,7 +77,7 @@ def SensorFeatureFactory__initFields(this)
 end
 def SensorFeatureFactory__s_getInstance_0()
     SensorFeatureFactory__clinit()
-    return SensorFeatureFactory__sget_instance()
+        return SensorFeatureFactory__sget_instance()
     return 0
     return 0
 end

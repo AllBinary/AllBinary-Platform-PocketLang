@@ -76,7 +76,7 @@ def ThirdPartyMessageFactory__new_0()
 end
 def ThirdPartyMessageFactory__s_getInstance_0()
     ThirdPartyMessageFactory__clinit()
-    return ThirdPartyMessageFactory__sget_instance()
+        return ThirdPartyMessageFactory__sget_instance()
     return 0
     return 0
 end

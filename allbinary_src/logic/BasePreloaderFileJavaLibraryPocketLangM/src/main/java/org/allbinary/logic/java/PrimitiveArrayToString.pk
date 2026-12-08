@@ -55,29 +55,29 @@ def PrimitiveArrayToString__s_toString_1__pA(p_floats)
     jfirst_N66068 = 0
     PrimitiveArrayToString__clinit()
     l_floats = p_floats
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N66068 = 1
-    while true do
-        if (not (jfirst_N66068 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N66068 = 0
-        if (not (l_index < jr_alen(l_floats))) then
-            break
-        end
-        jm_appendfloat_1__hD(l_stringBuffer, jr_aget(l_floats, l_index))
+        l_stringBuffer = StringMaker__new_0()
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_toString_0(l_stringBuffer)
+        l_index = 0
+        jfirst_N66068 = 1
+        while true do
+            if (not (jfirst_N66068 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N66068 = 0
+            if (not (l_index < jr_alen(l_floats))) then
+                break
+            end
+            jm_appendfloat_1__hD(l_stringBuffer, jr_aget(l_floats, l_index))
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 end

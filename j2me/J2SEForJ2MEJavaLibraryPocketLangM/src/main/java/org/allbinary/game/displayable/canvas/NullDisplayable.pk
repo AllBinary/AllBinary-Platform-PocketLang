@@ -35,7 +35,7 @@ def NullDisplayable__initFields(this)
 end
 def NullDisplayable__s_getInstance_0()
     NullDisplayable__clinit()
-    return NullDisplayable__sget_SINGLETON()
+        return NullDisplayable__sget_SINGLETON()
     return 0
     return 0
 end
@@ -62,10 +62,10 @@ end
 def NullDisplayable__m_paint_1__pO(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
-    jm_nextRefresh_0(NullDisplayable__uget_baseGameStatistics(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_nextRefresh_0(NullDisplayable__uget_baseGameStatistics(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

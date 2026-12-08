@@ -30,7 +30,7 @@ def MultiPlayerGameFeatureFactory__initFields(this)
 end
 def MultiPlayerGameFeatureFactory__s_getInstance_0()
     MultiPlayerGameFeatureFactory__clinit()
-    return MultiPlayerGameFeatureFactory__sget_instance()
+        return MultiPlayerGameFeatureFactory__sget_instance()
     return 0
     return 0
 end

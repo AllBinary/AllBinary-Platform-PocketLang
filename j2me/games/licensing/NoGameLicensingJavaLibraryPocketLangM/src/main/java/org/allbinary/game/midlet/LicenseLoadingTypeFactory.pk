@@ -80,7 +80,7 @@ def LicenseLoadingTypeFactory__new_0()
 end
 def LicenseLoadingTypeFactory__s_getIntance_0()
     LicenseLoadingTypeFactory__clinit()
-    return LicenseLoadingTypeFactory__sget_instance()
+        return LicenseLoadingTypeFactory__sget_instance()
     return 0
     return 0
 end

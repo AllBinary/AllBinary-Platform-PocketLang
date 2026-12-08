@@ -68,19 +68,19 @@ def InitEmulatorFactory__new_0()
 end
 def InitEmulatorFactory__s_getInstance_0()
     InitEmulatorFactory__clinit()
-    return InitEmulatorFactory__sget_instance()
+        return InitEmulatorFactory__sget_instance()
     return 0
     return 0
 end
 def InitEmulatorFactory__m_setInitEmulator_1__pZ(this, p_initEmulator)
     l_initEmulator = 0
     l_initEmulator = p_initEmulator
-    InitEmulatorFactory__uset_initEmulator(this, l_initEmulator)
+        InitEmulatorFactory__uset_initEmulator(this, l_initEmulator)
     return 0
     return 0
 end
 def InitEmulatorFactory__m_isInitEmulator_0(this)
-    return InitEmulatorFactory__uget_initEmulator(this)
+        return InitEmulatorFactory__uget_initEmulator(this)
     return 0
     return 0
 end

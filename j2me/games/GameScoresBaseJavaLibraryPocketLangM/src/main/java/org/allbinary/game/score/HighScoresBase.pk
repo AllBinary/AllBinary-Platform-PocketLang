@@ -59,10 +59,10 @@ def HighScoresBase__m_fetchHighScores_2__pOO(this, p_gameInfo, p_highScoresResul
     l_highScoresResultsListener = 0
     l_gameInfo = p_gameInfo
     l_highScoresResultsListener = p_highScoresResultsListener
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -73,18 +73,18 @@ def HighScoresBase__m_fetchHighScoresPreload_3__pOOZ(this, p_gameInfo, p_highSco
     l_gameInfo = p_gameInfo
     l_highScoresResultsListener = p_highScoresResultsListener
     l_preload = p_preload
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def HighScoresBase__m_createHighScoresHelper_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

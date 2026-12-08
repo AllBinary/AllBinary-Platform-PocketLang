@@ -47,42 +47,42 @@ def GenericOperatingSystem__init_0(this)
         return 0
     end
     GenericOperatingSystem__initFields(this)
-    l_systemProperties = SystemProperties__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_stringValidationUtil = StringValidationUtil__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_EMPTY_STRING = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_isEmpty_1__hS(l_stringValidationUtil, jm_getName_0(l_systemProperties)) != 0) then
-        GenericOperatingSystem__uset_osName(this, l_EMPTY_STRING)
-    else
-        GenericOperatingSystem__uset_osName(this, jm_getName_0(l_systemProperties))
+        l_systemProperties = SystemProperties__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getArch_0(l_systemProperties)) != 0) then
-        GenericOperatingSystem__uset_osArch(this, l_EMPTY_STRING)
-    else
-        GenericOperatingSystem__uset_osArch(this, jm_getArch_0(l_systemProperties))
+        l_stringValidationUtil = StringValidationUtil__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getVersion_0(l_systemProperties)) != 0) then
-        GenericOperatingSystem__uset_osVersion(this, l_EMPTY_STRING)
-    else
-        GenericOperatingSystem__uset_osVersion(this, jm_getVersion_0(l_systemProperties))
+        l_EMPTY_STRING = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
         if (jexc != 0) then
             return 0
         end
-    end
+        if (jm_isEmpty_1__hS(l_stringValidationUtil, jm_getName_0(l_systemProperties)) != 0) then
+            GenericOperatingSystem__uset_osName(this, l_EMPTY_STRING)
+        else
+            GenericOperatingSystem__uset_osName(this, jm_getName_0(l_systemProperties))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getArch_0(l_systemProperties)) != 0) then
+            GenericOperatingSystem__uset_osArch(this, l_EMPTY_STRING)
+        else
+            GenericOperatingSystem__uset_osArch(this, jm_getArch_0(l_systemProperties))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getVersion_0(l_systemProperties)) != 0) then
+            GenericOperatingSystem__uset_osVersion(this, l_EMPTY_STRING)
+        else
+            GenericOperatingSystem__uset_osVersion(this, jm_getVersion_0(l_systemProperties))
+            if (jexc != 0) then
+                return 0
+            end
+        end
     return 0
     return 0
 end
@@ -98,98 +98,98 @@ def GenericOperatingSystem__new_0()
     return 0
 end
 def GenericOperatingSystem__m_getName_0(this)
-    return GenericOperatingSystem__uget_osName(this)
+        return GenericOperatingSystem__uget_osName(this)
     return 0
     return 0
 end
 def GenericOperatingSystem__m_getVersion_0(this)
-    return GenericOperatingSystem__uget_osVersion(this)
+        return GenericOperatingSystem__uget_osVersion(this)
     return 0
     return 0
 end
 def GenericOperatingSystem__m_getArch_0(this)
-    return GenericOperatingSystem__uget_osArch(this)
+        return GenericOperatingSystem__uget_osArch(this)
     return 0
     return 0
 end
 def GenericOperatingSystem__m_getCharacterSet_0(this)
-    return GenericOperatingSystem__uget_characterSet(this)
+        return GenericOperatingSystem__uget_characterSet(this)
     return 0
     return 0
 end
 def GenericOperatingSystem__m_isOverScan_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def GenericOperatingSystem__m_getOverScanXPercent_0(this)
-    return 100
+        return 100
     return 0
     return 0
 end
 def GenericOperatingSystem__m_getOverScanYPercent_0(this)
-    return 100
+        return 100
     return 0
     return 0
 end
 def GenericOperatingSystem__m_isScalable_0(this)
-    return GenericOperatingSystem__uget_scalable(this)
+        return GenericOperatingSystem__uget_scalable(this)
     return 0
     return 0
 end
 def GenericOperatingSystem__m_isAutoHide_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def GenericOperatingSystem__m_toString_0(this)
     l_NEW_LINE = 0
     l_osBuffer = 0
-    l_NEW_LINE = jgetf_NEW_LINE(CommonSeps__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    l_osBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_osBuffer, jr_str(jr_lit("jls_2c59ebf6311acac3")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_osBuffer, jm_getName_0(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_osBuffer, l_NEW_LINE)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1(l_osBuffer, jr_strOf(jm_getArch_0(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_osBuffer, l_NEW_LINE)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1(l_osBuffer, jr_strOf(jm_getVersion_0(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_osBuffer, l_NEW_LINE)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_osBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getCharacterSet_0(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_osBuffer, l_NEW_LINE)
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_toString_0(l_osBuffer)
+        l_NEW_LINE = jgetf_NEW_LINE(CommonSeps__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
+        l_osBuffer = StringMaker__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_osBuffer, jr_str(jr_lit("jls_2c59ebf6311acac3")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_osBuffer, jm_getName_0(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_osBuffer, l_NEW_LINE)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1(l_osBuffer, jr_strOf(jm_getArch_0(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_osBuffer, l_NEW_LINE)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1(l_osBuffer, jr_strOf(jm_getVersion_0(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_osBuffer, l_NEW_LINE)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_osBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getCharacterSet_0(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_osBuffer, l_NEW_LINE)
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_toString_0(l_osBuffer)
     return 0
     return 0
 end

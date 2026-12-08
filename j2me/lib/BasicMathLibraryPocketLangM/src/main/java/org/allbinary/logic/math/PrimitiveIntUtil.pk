@@ -51,13 +51,13 @@ def PrimitiveIntUtil__new_0()
 end
 def PrimitiveIntUtil__s_getArrayInstance_0()
     PrimitiveIntUtil__clinit()
-    return jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0())
+        return jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0())
     return 0
     return 0
 end
 def PrimitiveIntUtil__s_getTwoDimensionalArrayInstance_0()
     PrimitiveIntUtil__clinit()
-    return jgetf_NULL_INT_ARRAY_ARRAY(NullUtil__s_getInstance_0())
+        return jgetf_NULL_INT_ARRAY_ARRAY(NullUtil__s_getInstance_0())
     return 0
     return 0
 end

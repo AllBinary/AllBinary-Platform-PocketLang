@@ -63,12 +63,12 @@ def NullABRunnable__new_0()
 end
 def NullABRunnable__s_getInstance_0()
     NullABRunnable__clinit()
-    return NullABRunnable__sget_instance()
+        return NullABRunnable__sget_instance()
     return 0
     return 0
 end
 def NullABRunnable__m_isRunning_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end

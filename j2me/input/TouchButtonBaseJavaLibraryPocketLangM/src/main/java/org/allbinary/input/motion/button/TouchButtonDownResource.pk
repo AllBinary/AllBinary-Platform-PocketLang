@@ -44,16 +44,16 @@ def TouchButtonDownResource__initFields(this)
 end
 def TouchButtonDownResource__s_getInstance_0()
     TouchButtonDownResource__clinit()
-    return TouchButtonDownResource__sget_instance()
+        return TouchButtonDownResource__sget_instance()
     return 0
     return 0
 end
 def TouchButtonDownResource__init_0(this)
-    TouchButtonResource__init_2(this, jr_str(jr_lit("jls_8dd6f4f89a6afefd")), jr_str(jr_lit("jls_f8aca134de99d619")))
-    if (jexc != 0) then
-        return 0
-    end
-    TouchButtonDownResource__initFields(this)
+        TouchButtonResource__init_2(this, jr_str(jr_lit("jls_8dd6f4f89a6afefd")), jr_str(jr_lit("jls_f8aca134de99d619")))
+        if (jexc != 0) then
+            return 0
+        end
+        TouchButtonDownResource__initFields(this)
     return 0
     return 0
 end

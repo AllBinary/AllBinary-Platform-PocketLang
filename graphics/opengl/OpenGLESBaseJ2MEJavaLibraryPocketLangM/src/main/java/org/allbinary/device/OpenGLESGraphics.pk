@@ -73,7 +73,7 @@ def OpenGLESGraphics__m_setCameraMode_0(this)
     return 0
 end
 def OpenGLESGraphics__m_getGlP_0(this)
-    return OpenGLESGraphics__uget_gl(this)
+        return OpenGLESGraphics__uget_gl(this)
     return 0
     return 0
 end
@@ -82,10 +82,10 @@ def OpenGLESGraphics__m_setFontDebug_2__pOO(this, p_font, p_fontDebug)
     l_fontDebug = 0
     l_font = p_font
     l_fontDebug = p_fontDebug
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

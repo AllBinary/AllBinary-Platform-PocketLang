@@ -63,33 +63,33 @@ def NoHardware__new_0()
 end
 def NoHardware__s_getInstance_0()
     NoHardware__clinit()
-    return NoHardware__sget_instance()
+        return NoHardware__sget_instance()
     return 0
     return 0
 end
 def NoHardware__m_getComponent_1__pI(this, p_index)
     l_index = 0
     l_index = p_index
-    return NoHardwareComponent__s_getInstance_0()
+        return NoHardwareComponent__s_getInstance_0()
     return 0
     return 0
 end
 def NoHardware__m_toString_0(this)
-    return jr_str(jr_lit("jls_fec765d995532428"))
+        return jr_str(jr_lit("jls_fec765d995532428"))
     return 0
     return 0
 end
 def NoHardware__m_compareTo_1__pO(this, p_hardwareInterface)
     l_hardwareInterface = 0
     l_hardwareInterface = p_hardwareInterface
-    return 1
+        return 1
     return 0
     return 0
 end
 def NoHardware__m_difference_1__pO(this, p_hardwareInterface)
     l_hardwareInterface = 0
     l_hardwareInterface = p_hardwareInterface
-    return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
+        return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
     return 0
     return 0
 end

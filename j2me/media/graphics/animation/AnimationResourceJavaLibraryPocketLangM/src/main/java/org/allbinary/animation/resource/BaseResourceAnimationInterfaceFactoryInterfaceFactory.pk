@@ -52,10 +52,10 @@ def BaseResourceAnimationInterfaceFactoryInterfaceFactory__init_4(this, p_name, 
         return 0
     end
     BaseResourceAnimationInterfaceFactoryInterfaceFactory__initFields(this)
-    BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_hashtable(this, l_hashtable)
-    BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_rectangleHashtable(this, l_rectangleHashtable)
-    BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_rectangleArrayOfArraysHashtable(this, l_rectangleArrayHashtable)
-    BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_name(this, l_name)
+        BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_hashtable(this, l_hashtable)
+        BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_rectangleHashtable(this, l_rectangleHashtable)
+        BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_rectangleArrayOfArraysHashtable(this, l_rectangleArrayHashtable)
+        BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_name(this, l_name)
     return 0
     return 0
 end
@@ -71,7 +71,7 @@ def BaseResourceAnimationInterfaceFactoryInterfaceFactory__new_4(p_name, p_hasht
     return 0
 end
 def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getName_0(this)
-    return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)
+        return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)
     return 0
     return 0
 end
@@ -79,18 +79,18 @@ def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(this, p_
     l_level = 0
     l_commonStrings = 0
     l_level = p_level
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_putF_3__hSOS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_a85e17dc4b2aa7b7"))), jm_toString_0(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this)))), this, jgetf_INIT(l_commonStrings))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setInitialized_1__hZ(this, 1)
-    if (jexc != 0) then
-        return 0
-    end
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_putF_3__hSOS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_a85e17dc4b2aa7b7"))), jm_toString_0(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this)))), this, jgetf_INIT(l_commonStrings))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setInitialized_1__hZ(this, 1)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -107,16 +107,16 @@ def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO(this, p_
     l_animationInterfaceFactoryInterface = 0
     l_resource = p_resource
     l_animationInterfaceFactoryInterface = p_animationInterfaceFactoryInterface
-    if (jm_containsKey_1__hO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource) != 0) then
-        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_6b489aa3cb1cbc56"))), l_resource))))
+        if (jm_containsKey_1__hO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource) != 0) then
+            jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_6b489aa3cb1cbc56"))), l_resource))))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource, l_animationInterfaceFactoryInterface)
         if (jexc != 0) then
             return 0
         end
-    end
-    jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource, l_animationInterfaceFactoryInterface)
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -124,14 +124,14 @@ def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationIn
     l_resource = 0
     l_basicAnimationInterfaceFactoryInterfaceCanBeNull = 0
     l_resource = p_resource
-    l_basicAnimationInterfaceFactoryInterfaceCanBeNull = jm_get_1__hS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_basicAnimationInterfaceFactoryInterfaceCanBeNull == 0) then
-        return NullAnimationFactory__sget_NULL_NOT_FOR_USE_ANIMATION_FACTORY()
-    end
-    return l_basicAnimationInterfaceFactoryInterfaceCanBeNull
+        l_basicAnimationInterfaceFactoryInterfaceCanBeNull = jm_get_1__hS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource)
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_basicAnimationInterfaceFactoryInterfaceCanBeNull == 0) then
+            return NullAnimationFactory__sget_NULL_NOT_FOR_USE_ANIMATION_FACTORY()
+        end
+        return l_basicAnimationInterfaceFactoryInterfaceCanBeNull
     return 0
     return 0
 end
@@ -139,14 +139,14 @@ def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS(
     l_resource = 0
     l_rectangleCanBeNull = 0
     l_resource = p_resource
-    l_rectangleCanBeNull = jm_get_1__hS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_rectangleCanBeNull == 0) then
-        return RectangleFactory__sget_SINGLETON()
-    end
-    return l_rectangleCanBeNull
+        l_rectangleCanBeNull = jm_get_1__hS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource)
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_rectangleCanBeNull == 0) then
+            return RectangleFactory__sget_SINGLETON()
+        end
+        return l_rectangleCanBeNull
     return 0
     return 0
 end
@@ -155,10 +155,10 @@ def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO
     l_rectangle = 0
     l_resource = p_resource
     l_rectangle = p_rectangle
-    jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource, l_rectangle)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource, l_rectangle)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -167,16 +167,16 @@ def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOf
     l_valueCanBeNull = 0
     l_rectangleArrayOfArrays = 0
     l_resource = p_resource
-    l_valueCanBeNull = jm_get_1__hS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_valueCanBeNull != 0) then
-        l_rectangleArrayOfArrays = l_valueCanBeNull
-        return l_rectangleArrayOfArrays
-    else
-        return RectangleFactory__sget_ARRAY_OF_ARRAYS()
-    end
+        l_valueCanBeNull = jm_get_1__hS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource)
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_valueCanBeNull != 0) then
+            l_rectangleArrayOfArrays = l_valueCanBeNull
+            return l_rectangleArrayOfArrays
+        else
+            return RectangleFactory__sget_ARRAY_OF_ARRAYS()
+        end
     return 0
     return 0
 end
@@ -185,15 +185,15 @@ def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOf
     l_rectangleArrayOfArrays = 0
     l_resource = p_resource
     l_rectangleArrayOfArrays = p_rectangleArrayOfArrays
-    jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isFeature_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -201,47 +201,47 @@ def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__p
     l_level = 0
     l_resourceLoadingLevelFactory = 0
     l_level = p_level
-    l_resourceLoadingLevelFactory = ResourceLoadingLevelFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))) then
-        return 1
-    else
-        return 0
-    end
+        l_resourceLoadingLevelFactory = ResourceLoadingLevelFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))) then
+            return 1
+        else
+            return 0
+        end
     return 0
     return 0
 end
 def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0(this)
-    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(this)), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)))
+        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(this)), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)))
     return 0
     return 0
 end
 def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getHashtable_0(this)
-    return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this)
+        return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this)
     return 0
     return 0
 end
 def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleHashtable_0(this)
-    return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this)
+        return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this)
     return 0
     return 0
 end
 def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfArraysHashtable_0(this)
-    return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this)
+        return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this)
     return 0
     return 0
 end
 def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_setInitialized_1__pZ(this, p_initialized)
     l_initialized = 0
     l_initialized = p_initialized
-    BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_initialized(this, l_initialized)
+        BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_initialized(this, l_initialized)
     return 0
     return 0
 end
 def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isInitialized_0(this)
-    return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_initialized(this)
+        return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_initialized(this)
     return 0
     return 0
 end

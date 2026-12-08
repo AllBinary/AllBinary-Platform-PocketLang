@@ -42,7 +42,7 @@ def Sound__init_1(this, p_resource)
         return 0
     end
     Sound__initFields(this)
-    Sound__uset_resource(this, l_resource)
+        Sound__uset_resource(this, l_resource)
     return 0
     return 0
 end
@@ -58,19 +58,19 @@ def Sound__new_1(p_resource)
     return 0
 end
 def Sound__m_getResource_0(this)
-    return Sound__uget_resource(this)
+        return Sound__uget_resource(this)
     return 0
     return 0
 end
 def Sound__m_getPlayerP_0(this)
-    return Sound__uget_player(this)
+        return Sound__uget_player(this)
     return 0
     return 0
 end
 def Sound__m_setPlayerP_1__pO(this, p_player)
     l_player = 0
     l_player = p_player
-    Sound__uset_player(this, l_player)
+        Sound__uset_player(this, l_player)
     return 0
     return 0
 end
@@ -79,35 +79,35 @@ def Sound__m_init_0(this)
     return 0
 end
 def Sound__m_getDuration_0(this)
-    return ((-1))
+        return ((-1))
     return 0
     return 0
 end
 def Sound__m_run_0(this)
     l_e = 0
     l_commonStrings = 0
-    while true do
-        jm_start_0(Sound__uget_player(this))
-        if (jexc != 0) then
+        while true do
+            jm_start_0(Sound__uget_player(this))
+            if (jexc != 0) then
+                break
+            end
             break
         end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0) then
+                return 0
+            end
+            PreLogUtil__s_put_3__hSOS(jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings))
+            if (jexc != 0) then
+                return 0
+            end
+        end
         if (jexc != 0) then
             return 0
         end
-        PreLogUtil__s_put_3__hSOS(jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings))
-        if (jexc != 0) then
-            return 0
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

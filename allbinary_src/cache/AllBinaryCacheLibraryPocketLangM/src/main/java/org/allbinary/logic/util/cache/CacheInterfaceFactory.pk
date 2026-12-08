@@ -55,10 +55,10 @@ def CacheInterfaceFactory__s_getInstance_2__pOO(p_cacheType, p_cachePolicy)
     CacheInterfaceFactory__clinit()
     l_cacheType = p_cacheType
     l_cachePolicy = p_cachePolicy
-    jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_e6bc6fd8a34a16ae")), jm_toString_0(l_cacheType))))
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_e6bc6fd8a34a16ae")), jm_toString_0(l_cacheType))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

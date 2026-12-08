@@ -51,7 +51,7 @@ end
 def PlatformImage__m_getImage_1__pO(this, p_graphicsSurface2)
     l_graphicsSurface2 = 0
     l_graphicsSurface2 = p_graphicsSurface2
-    return NullImage__sget_NULL_IMAGE()
+        return NullImage__sget_NULL_IMAGE()
     return 0
     return 0
 end
@@ -60,7 +60,7 @@ def PlatformImage__m_getSurfaceWidth_2__pOI(this, p_graphicsSurface2, p_width)
     l_width = 0
     l_graphicsSurface2 = p_graphicsSurface2
     l_width = p_width
-    return l_width
+        return l_width
     return 0
     return 0
 end
@@ -69,7 +69,7 @@ def PlatformImage__m_getSurfaceHeight_2__pOI(this, p_graphicsSurface2, p_height)
     l_height = 0
     l_graphicsSurface2 = p_graphicsSurface2
     l_height = p_height
-    return l_height
+        return l_height
     return 0
     return 0
 end
@@ -78,7 +78,7 @@ def PlatformImage__m_getWidth_2__pOI(this, p_image, p_width)
     l_width = 0
     l_image = p_image
     l_width = p_width
-    return l_width
+        return l_width
     return 0
     return 0
 end
@@ -87,7 +87,7 @@ def PlatformImage__m_getHeight_2__pOI(this, p_image, p_height)
     l_height = 0
     l_image = p_image
     l_height = p_height
-    return l_height
+        return l_height
     return 0
     return 0
 end
@@ -100,10 +100,10 @@ def PlatformImage__m_getGraphics_4__pOIIO(this, p_graphicsSurface, p_width, p_he
     l_width = p_width
     l_height = p_height
     l_image = p_image
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -190,7 +190,7 @@ end
 def PlatformImage__m_getData_1__pO(this, p_image)
     l_image = 0
     l_image = p_image
-    return jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0())
+        return jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0())
     return 0
     return 0
 end

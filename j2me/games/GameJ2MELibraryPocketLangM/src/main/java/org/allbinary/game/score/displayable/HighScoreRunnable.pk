@@ -38,7 +38,7 @@ def HighScoreRunnable__init_1(this, p_highScoresCanvas)
         return 0
     end
     HighScoreRunnable__initFields(this)
-    HighScoreRunnable__uset_highScoresCanvas(this, l_highScoresCanvas)
+        HighScoreRunnable__uset_highScoresCanvas(this, l_highScoresCanvas)
     return 0
     return 0
 end
@@ -62,74 +62,74 @@ def HighScoreRunnable__m_run_0(this)
     l_systemWrapper = 0
     l_currentTimeMillis = 0
     l_e = 0
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_logUtil = LogUtil__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_highScoresCanvas = HighScoreRunnable__uget_highScoresCanvas(this)
-    while true do
-        l_isHTML = J2MEUtil__s_isHTML_0()
-        if (jexc != 0) then
-            break
-        end
-        if (not (l_isHTML != 0)) then
-            while (not (jgetf_hasPainted(l_highScoresCanvas) != 0)) do
-            end
-            jsetf_hasPainted(l_highScoresCanvas, 0)
-        end
-        l_stringMaker = StringMaker__new_0()
-        if (jexc != 0) then
-            break
-        end
-        l_systemWrapper = ABSystemWrapper__s_getInstance_0()
-        if (jexc != 0) then
-            break
-        end
-        l_currentTimeMillis = jm_currentTimeMillis_0(l_systemWrapper)
-        if (jexc != 0) then
-            break
-        end
-        jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str(jr_lit("jls_46e8dd1b201593cc"))), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings))
-        if (jexc != 0) then
-            break
-        end
-        jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas)
-        if (jexc != 0) then
-            break
-        end
-        if (not (l_isHTML != 0)) then
-            while (not (jgetf_hasPainted(l_highScoresCanvas) != 0)) do
-            end
-        end
-        jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
-        if (jexc != 0) then
-            break
-        end
-        jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str(jr_lit("jls_6e3bd667c95fcf33"))), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings))
-        if (jexc != 0) then
-            break
-        end
-        jm_executeUpdate_0(l_highScoresCanvas)
-        if (jexc != 0) then
-            break
-        end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e)
+        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        l_logUtil = LogUtil__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_highScoresCanvas = HighScoreRunnable__uget_highScoresCanvas(this)
+        while true do
+            l_isHTML = J2MEUtil__s_isHTML_0()
+            if (jexc != 0) then
+                break
+            end
+            if (not (l_isHTML != 0)) then
+                while (not (jgetf_hasPainted(l_highScoresCanvas) != 0)) do
+                end
+                jsetf_hasPainted(l_highScoresCanvas, 0)
+            end
+            l_stringMaker = StringMaker__new_0()
+            if (jexc != 0) then
+                break
+            end
+            l_systemWrapper = ABSystemWrapper__s_getInstance_0()
+            if (jexc != 0) then
+                break
+            end
+            l_currentTimeMillis = jm_currentTimeMillis_0(l_systemWrapper)
+            if (jexc != 0) then
+                break
+            end
+            jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str(jr_lit("jls_46e8dd1b201593cc"))), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings))
+            if (jexc != 0) then
+                break
+            end
+            jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas)
+            if (jexc != 0) then
+                break
+            end
+            if (not (l_isHTML != 0)) then
+                while (not (jgetf_hasPainted(l_highScoresCanvas) != 0)) do
+                end
+            end
+            jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
+            if (jexc != 0) then
+                break
+            end
+            jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str(jr_lit("jls_6e3bd667c95fcf33"))), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings))
+            if (jexc != 0) then
+                break
+            end
+            jm_executeUpdate_0(l_highScoresCanvas)
+            if (jexc != 0) then
+                break
+            end
+            break
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

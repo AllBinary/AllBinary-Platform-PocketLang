@@ -68,37 +68,37 @@ def LockedFeatureNotificationUtil__new_0()
 end
 def LockedFeatureNotificationUtil__s_getInstance_0()
     LockedFeatureNotificationUtil__clinit()
-    return LockedFeatureNotificationUtil__sget_instance()
+        return LockedFeatureNotificationUtil__sget_instance()
     return 0
     return 0
 end
 def LockedFeatureNotificationUtil__m_fire_0(this)
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), LockedFeatureNotificationUtil__uget_gameNotificationEvent(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), LockedFeatureNotificationUtil__uget_gameNotificationEvent(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def LockedFeatureNotificationUtil__m_fireWithColor_1__pO(this, p_basicColor)
     l_basicColor = 0
     l_basicColor = p_basicColor
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setBasicColorP_1__hO(LockedFeatureNotificationUtil__uget_gameNotificationEvent(this), l_basicColor)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), LockedFeatureNotificationUtil__uget_gameNotificationEvent(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setBasicColorP_1__hO(LockedFeatureNotificationUtil__uget_gameNotificationEvent(this), l_basicColor)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), LockedFeatureNotificationUtil__uget_gameNotificationEvent(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -97,19 +97,19 @@ def BasePatrolAI__init_3(this, p_hashtable, p_ownerLayerInterface, p_gameInput)
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    BasicAI__init_2(this, l_ownerLayerInterface, l_gameInput)
-    if (jexc != 0) then
-        return 0
-    end
-    BasePatrolAI__initFields(this)
-    BasePatrolAI__uset_maxDistance(this, jm_get_1__hO(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE()))
-    if (jexc != 0) then
-        return 0
-    end
-    BasePatrolAI__uset_currentDistance(this, jm_intValue_0(BasePatrolAI__uget_maxDistance(this)))
-    if (jexc != 0) then
-        return 0
-    end
+        BasicAI__init_2(this, l_ownerLayerInterface, l_gameInput)
+        if (jexc != 0) then
+            return 0
+        end
+        BasePatrolAI__initFields(this)
+        BasePatrolAI__uset_maxDistance(this, jm_get_1__hO(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE()))
+        if (jexc != 0) then
+            return 0
+        end
+        BasePatrolAI__uset_currentDistance(this, jm_intValue_0(BasePatrolAI__uget_maxDistance(this)))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -125,65 +125,65 @@ def BasePatrolAI__new_3(p_hashtable, p_ownerLayerInterface, p_gameInput)
     return 0
 end
 def BasePatrolAI__m_update_0(this)
-    jm_updateTotalDistance_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_changeDirectionIfReachedPacingAreaMax_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_updateTotalDistance_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_changeDirectionIfReachedPacingAreaMax_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def BasePatrolAI__m_updateTotalDistance_0(this)
     l_velocityInterfaceCompositeInterface = 0
     l_velocityProperties = 0
-    l_velocityInterfaceCompositeInterface = jm_getOwnerLayerInterface_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    l_velocityProperties = jm_getVelocityProperties_0(l_velocityInterfaceCompositeInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    BasePatrolAI__uset_xTotalDistance(this, ji((BasePatrolAI__uget_xTotalDistance(this) + jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(l_velocityProperties)))))
-    if (jexc != 0) then
-        return 0
-    end
+        l_velocityInterfaceCompositeInterface = jm_getOwnerLayerInterface_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        l_velocityProperties = jm_getVelocityProperties_0(l_velocityInterfaceCompositeInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        BasePatrolAI__uset_xTotalDistance(this, ji((BasePatrolAI__uget_xTotalDistance(this) + jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(l_velocityProperties)))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def BasePatrolAI__m_changeDirectionIfReachedPacingAreaMax_0(this)
     l_mathUtil = 0
     l_totalDistance = 0
-    l_mathUtil = MathUtil__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_totalDistance = jm_abs_1__hI(l_mathUtil, BasePatrolAI__uget_xTotalDistance(this))
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_totalDistance > BasePatrolAI__uget_currentDistance(this)) then
-        jm_nextDirection_0(this)
+        l_mathUtil = MathUtil__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-    end
+        l_totalDistance = jm_abs_1__hI(l_mathUtil, BasePatrolAI__uget_xTotalDistance(this))
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_totalDistance > BasePatrolAI__uget_currentDistance(this)) then
+            jm_nextDirection_0(this)
+            if (jexc != 0) then
+                return 0
+            end
+        end
     return 0
     return 0
 end
 def BasePatrolAI__m_nextDirection_0(this)
-    if (BasePatrolAI__uget_lastKeyDirection(this) == Canvas__sget_LEFT()) then
-        BasePatrolAI__uset_keyDirection(this, Canvas__sget_RIGHT())
-        BasePatrolAI__uset_lastKeyDirection(this, BasePatrolAI__uget_keyDirection(this))
-        BasePatrolAI__uset_xTotalDistance(this, 0)
-    elif (BasePatrolAI__uget_lastKeyDirection(this) == Canvas__sget_RIGHT()) then
-        BasePatrolAI__uset_keyDirection(this, Canvas__sget_LEFT())
-        BasePatrolAI__uset_lastKeyDirection(this, BasePatrolAI__uget_keyDirection(this))
-        BasePatrolAI__uset_xTotalDistance(this, 0)
-    end
+        if (BasePatrolAI__uget_lastKeyDirection(this) == Canvas__sget_LEFT()) then
+            BasePatrolAI__uset_keyDirection(this, Canvas__sget_RIGHT())
+            BasePatrolAI__uset_lastKeyDirection(this, BasePatrolAI__uget_keyDirection(this))
+            BasePatrolAI__uset_xTotalDistance(this, 0)
+        elif (BasePatrolAI__uget_lastKeyDirection(this) == Canvas__sget_RIGHT()) then
+            BasePatrolAI__uset_keyDirection(this, Canvas__sget_LEFT())
+            BasePatrolAI__uset_lastKeyDirection(this, BasePatrolAI__uget_keyDirection(this))
+            BasePatrolAI__uset_xTotalDistance(this, 0)
+        end
     return 0
     return 0
 end

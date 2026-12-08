@@ -58,28 +58,28 @@ def GameAdStateFactory__new_0()
 end
 def GameAdStateFactory__s_getInstance_0()
     GameAdStateFactory__clinit()
-    return GameAdStateFactory__sget_instance()
+        return GameAdStateFactory__sget_instance()
     return 0
     return 0
 end
 def GameAdStateFactory__m_getCurrentInstance_0(this)
-    return GameAdStateFactory__uget_gameAdState(this)
+        return GameAdStateFactory__uget_gameAdState(this)
     return 0
     return 0
 end
 def GameAdStateFactory__m_getInstanceForApp_1__pO(this, p_softwareInformation)
     l_softwareInformation = 0
     l_softwareInformation = p_softwareInformation
-    GameAdStateFactory__uset_gameAdState(this, jr_aget(GameAdStateFactory__uget_gameAdStateArray(this), 0))
-    if (jexc != 0) then
-        return 0
-    end
-    return jr_aget(GameAdStateFactory__uget_gameAdStateArray(this), 0)
+        GameAdStateFactory__uset_gameAdState(this, jr_aget(GameAdStateFactory__uget_gameAdStateArray(this), 0))
+        if (jexc != 0) then
+            return 0
+        end
+        return jr_aget(GameAdStateFactory__uget_gameAdStateArray(this), 0)
     return 0
     return 0
 end
 def GameAdStateFactory__m_isEnabled_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end

@@ -48,11 +48,11 @@ def LayerManager__init_1(this, p_layerManagerLogging)
         return 0
     end
     LayerManager__initFields(this)
-    jm_putF_3__hSOS(LayerManager__uget_logUtil(this), jgetf_START(LayerManager__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(LayerManager__uget_commonStrings(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    LayerManager__uset_layerManagerLogging(this, l_layerManagerLogging)
+        jm_putF_3__hSOS(LayerManager__uget_logUtil(this), jgetf_START(LayerManager__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(LayerManager__uget_commonStrings(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        LayerManager__uset_layerManagerLogging(this, l_layerManagerLogging)
     return 0
     return 0
 end
@@ -70,7 +70,7 @@ end
 def LayerManager__m_contains_1__pO(this, p_layerInterface)
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
-    return jm_contains_1__hO(LayerManager__uget_list(this), l_layerInterface)
+        return jm_contains_1__hO(LayerManager__uget_list(this), l_layerInterface)
     return 0
     return 0
 end
@@ -82,46 +82,46 @@ def LayerManager__m_update_1__pO(this, p_layerInterface)
     l_index = 0
     jfirst_N71513 = 0
     l_layerInterface = p_layerInterface
-    l_had = jm_remove_1__hO(LayerManager__uget_list(this), l_layerInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_had != 0) then
-        l_nextLayerInterface = 0
-        l_size = jm_size_0(LayerManager__uget_list(this))
+        l_had = jm_remove_1__hO(LayerManager__uget_list(this), l_layerInterface)
         if (jexc != 0) then
             return 0
         end
-        l_index = 0
-        jfirst_N71513 = 1
-        while true do
-            if (not (jfirst_N71513 != 0)) then
-                l_index = ji((l_index + 1))
-            end
-            jfirst_N71513 = 0
-            if (not (l_index < l_size)) then
-                break
-            end
-            l_nextLayerInterface = jm_get_1__hI(LayerManager__uget_list(this), l_index)
+        if (l_had != 0) then
+            l_nextLayerInterface = 0
+            l_size = jm_size_0(LayerManager__uget_list(this))
             if (jexc != 0) then
-                break
+                return 0
             end
-            if (jm_getZP_0(l_layerInterface) > jm_getZP_0(l_nextLayerInterface)) then
-                jm_addAt_2__hIO(LayerManager__uget_list(this), l_index, l_layerInterface)
+            l_index = 0
+            jfirst_N71513 = 1
+            while true do
+                if (not (jfirst_N71513 != 0)) then
+                    l_index = ji((l_index + 1))
+                end
+                jfirst_N71513 = 0
+                if (not (l_index < l_size)) then
+                    break
+                end
+                l_nextLayerInterface = jm_get_1__hI(LayerManager__uget_list(this), l_index)
                 if (jexc != 0) then
                     break
                 end
+                if (jm_getZP_0(l_layerInterface) > jm_getZP_0(l_nextLayerInterface)) then
+                    jm_addAt_2__hIO(LayerManager__uget_list(this), l_index, l_layerInterface)
+                    if (jexc != 0) then
+                        break
+                    end
+                    return 0
+                end
+            end
+            if (jexc != 0) then
+                return 0
+            end
+            jm_add_1__hO(LayerManager__uget_list(this), l_layerInterface)
+            if (jexc != 0) then
                 return 0
             end
         end
-        if (jexc != 0) then
-            return 0
-        end
-        jm_add_1__hO(LayerManager__uget_list(this), l_layerInterface)
-        if (jexc != 0) then
-            return 0
-        end
-    end
     return 0
     return 0
 end
@@ -132,54 +132,54 @@ def LayerManager__m_insert_1__pO(this, p_layerInterface)
     l_index = 0
     jfirst_N71915 = 0
     l_layerInterface = p_layerInterface
-    l_nextLayerInterface = 0
-    l_size = jm_size_0(LayerManager__uget_list(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N71915 = 1
-    while true do
-        if (not (jfirst_N71915 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N71915 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        l_nextLayerInterface = jm_get_1__hI(LayerManager__uget_list(this), l_index)
+        l_nextLayerInterface = 0
+        l_size = jm_size_0(LayerManager__uget_list(this))
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (jm_getZP_0(l_layerInterface) > jm_getZP_0(l_nextLayerInterface)) then
-            jm_appendAt_2__hOI(this, l_layerInterface, l_index)
+        l_index = 0
+        jfirst_N71915 = 1
+        while true do
+            if (not (jfirst_N71915 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N71915 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            l_nextLayerInterface = jm_get_1__hI(LayerManager__uget_list(this), l_index)
             if (jexc != 0) then
                 break
             end
+            if (jm_getZP_0(l_layerInterface) > jm_getZP_0(l_nextLayerInterface)) then
+                jm_appendAt_2__hOI(this, l_layerInterface, l_index)
+                if (jexc != 0) then
+                    break
+                end
+                return 0
+            end
+        end
+        if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hO(this, l_layerInterface)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_append_1__hO(this, l_layerInterface)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def LayerManager__m_append_1__pO(this, p_layerInterface)
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
-    jm_append_1__hO(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(LayerManager__uget_list(this), l_layerInterface)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_append_1__hO(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(LayerManager__uget_list(this), l_layerInterface)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -188,14 +188,14 @@ def LayerManager__m_appendAt_2__pOI(this, p_layerInterface, p_index)
     l_index = 0
     l_layerInterface = p_layerInterface
     l_index = p_index
-    jm_appendAt_2__hOI(LayerManager__uget_layerManagerLogging(this), l_layerInterface, l_index)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addAt_2__hIO(LayerManager__uget_list(this), l_index, l_layerInterface)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_appendAt_2__hOI(LayerManager__uget_layerManagerLogging(this), l_layerInterface, l_index)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addAt_2__hIO(LayerManager__uget_list(this), l_index, l_layerInterface)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -203,50 +203,52 @@ def LayerManager__m_remove_1__pO(this, p_layerInterface)
     l_layerInterface = 0
     l_result = 0
     l_layerInterface = p_layerInterface
-    jm_remove_1__hO(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    l_result = jm_remove_1__hO(LayerManager__uget_list(this), l_layerInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_removeResult_3__hOOZ(LayerManager__uget_layerManagerLogging(this), this, l_layerInterface, l_result)
-    if (jexc != 0) then
-        return 0
-    end
+        
+            jm_remove_1__hO(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
+            if (jexc != 0) then
+                return 0
+            end
+            l_result = jm_remove_1__hO(LayerManager__uget_list(this), l_layerInterface)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_removeResult_3__hOOZ(LayerManager__uget_layerManagerLogging(this), this, l_layerInterface, l_result)
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
 def LayerManager__m_getLayerAt_1__pI(this, p_index)
     l_index = 0
     l_index = p_index
-    return jr_aget(jgetf_objectArray(LayerManager__uget_list(this)), l_index)
+        return jr_aget(jgetf_objectArray(LayerManager__uget_list(this)), l_index)
     return 0
     return 0
 end
 def LayerManager__m_getSize_0(this)
-    return jm_size_0(LayerManager__uget_list(this))
+        return jm_size_0(LayerManager__uget_list(this))
     return 0
     return 0
 end
 def LayerManager__m_cleanup_0(this)
-    jm_clear_0(LayerManager__uget_list(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_clear_0(LayerManager__uget_layerManagerLogging(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_gc_0(LayerManager__uget_tsUtil(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_gc_0(LayerManager__uget_tsUtil(this))
-    if (jexc != 0) then
-        return 0
-    end
+        
+            jm_clear_0(LayerManager__uget_list(this))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_clear_0(LayerManager__uget_layerManagerLogging(this))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_gc_0(LayerManager__uget_tsUtil(this))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_gc_0(LayerManager__uget_tsUtil(this))
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
@@ -260,29 +262,30 @@ def LayerManager__m_paint_3__pOII(this, p_g, p_x, p_y)
     l_g = p_g
     l_x = p_x
     l_y = p_y
-    l_comp = 0
-    l_index = jm_size_0(LayerManager__uget_list(this))
-    jfirst_N73086 = 1
-    while true do
-        jfirst_N73086 = 0
-        l_index = ji(l_index - 1)
-        if (not (l_index >= 0)) then
-            break
-        end
-        l_comp = jr_aget(jgetf_objectArray(LayerManager__uget_list(this)), l_index)
-        if (jexc != 0) then
-            break
-        end
-        if ((l_comp != 0) and (jm_isVisible_0(l_comp) != 0)) then
-            jm_paint_1__hO(l_comp, l_g)
-            if (jexc != 0) then
-                break
+        
+            l_comp = 0
+            l_index = jm_size_0(LayerManager__uget_list(this))
+            jfirst_N73086 = 1
+            while true do
+                jfirst_N73086 = 0
+                l_index = ji(l_index - 1)
+                if (not (l_index >= 0)) then
+                    break
+                end
+                l_comp = jr_aget(jgetf_objectArray(LayerManager__uget_list(this)), l_index)
+                if (jexc != 0) then
+                    break
+                end
+                if ((l_comp != 0) and (jm_isVisible_0(l_comp) != 0)) then
+                    jm_paint_1__hO(l_comp, l_g)
+                    if (jexc != 0) then
+                        break
+                    end
+                end
             end
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end

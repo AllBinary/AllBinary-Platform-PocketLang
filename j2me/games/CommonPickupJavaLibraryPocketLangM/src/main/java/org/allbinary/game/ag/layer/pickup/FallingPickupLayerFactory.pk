@@ -49,7 +49,7 @@ def FallingPickupLayerFactory__new_0()
     return 0
 end
 def FallingPickupLayerFactory__m_getInstance_0(this)
-    return FallingPickupLayer__new_1(RemoteInfo__sget_REMOTE_INFO())
+        return FallingPickupLayer__new_1(RemoteInfo__sget_REMOTE_INFO())
     return 0
     return 0
 end

@@ -44,7 +44,7 @@ def GameTickTimeDelayHelperFactory__initFields(this)
 end
 def GameTickTimeDelayHelperFactory__s_getInstance_0()
     GameTickTimeDelayHelperFactory__clinit()
-    return GameTickTimeDelayHelperFactory__sget_instance()
+        return GameTickTimeDelayHelperFactory__sget_instance()
     return 0
     return 0
 end

@@ -32,15 +32,15 @@ end
 def GameAdState__init_1(this, p_adConfiguration)
     l_adConfiguration = 0
     l_adConfiguration = p_adConfiguration
-    GameAdStateBase__init_1(this, l_adConfiguration)
-    if (jexc != 0) then
-        return 0
-    end
-    GameAdState__initFields(this)
-    jm_addListenerInterface_1__hO(VirtualKeyboardEventHandler__s_getInstance_0(), this)
-    if (jexc != 0) then
-        return 0
-    end
+        GameAdStateBase__init_1(this, l_adConfiguration)
+        if (jexc != 0) then
+            return 0
+        end
+        GameAdState__initFields(this)
+        jm_addListenerInterface_1__hO(VirtualKeyboardEventHandler__s_getInstance_0(), this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -64,10 +64,10 @@ end
 def GameAdState__m_onEvent_1__pO(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
-    GameAdStateBase__m_onEvent_1__hO(this, l_eventObject)
-    if (jexc != 0) then
-        return 0
-    end
+        GameAdStateBase__m_onEvent_1__hO(this, l_eventObject)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

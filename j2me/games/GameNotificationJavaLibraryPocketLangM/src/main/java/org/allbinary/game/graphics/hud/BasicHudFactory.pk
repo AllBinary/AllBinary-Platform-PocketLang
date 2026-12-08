@@ -85,7 +85,7 @@ def BasicHudFactory__initFields(this)
 end
 def BasicHudFactory__s_getInstance_0()
     BasicHudFactory__clinit()
-    return BasicHudFactory__sget_instance()
+        return BasicHudFactory__sget_instance()
     return 0
     return 0
 end

@@ -33,12 +33,12 @@ end
 def HighScoresCanvasInputProcessor__init_1(this, p_highScoresCanvas)
     l_highScoresCanvas = 0
     l_highScoresCanvas = p_highScoresCanvas
-    PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)))
-    if (jexc != 0) then
-        return 0
-    end
-    HighScoresCanvasInputProcessor__initFields(this)
-    HighScoresCanvasInputProcessor__uset_highScoresCanvas(this, l_highScoresCanvas)
+        PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)))
+        if (jexc != 0) then
+            return 0
+        end
+        HighScoresCanvasInputProcessor__initFields(this)
+        HighScoresCanvasInputProcessor__uset_highScoresCanvas(this, l_highScoresCanvas)
     return 0
     return 0
 end
@@ -64,42 +64,42 @@ end
 def HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO(this, p_gameKeyEvent)
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
-    PlayerGameInput__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_update_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        PlayerGameInput__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_update_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO(this, p_gameKeyEvent)
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
-    PlayerGameInput__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_update_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        PlayerGameInput__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_update_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO(this, p_gameKeyEvent)
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
-    PlayerGameInput__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_update_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        PlayerGameInput__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_update_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -110,7 +110,7 @@ def HighScoresCanvasInputProcessor__m_paint_1__pO(this, p_graphics)
     return 0
 end
 def HighScoresCanvasInputProcessor__m_getHighScoresCanvas_0(this)
-    return HighScoresCanvasInputProcessor__uget_highScoresCanvas(this)
+        return HighScoresCanvasInputProcessor__uget_highScoresCanvas(this)
     return 0
     return 0
 end

@@ -49,7 +49,7 @@ def ImageRotationUtil__initFields(this)
 end
 def ImageRotationUtil__s_getInstance_0()
     ImageRotationUtil__clinit()
-    return ImageRotationUtil__sget_instance()
+        return ImageRotationUtil__sget_instance()
     return 0
     return 0
 end
@@ -78,7 +78,7 @@ def ImageRotationUtil__m_createRotatedImage_2__pOI(this, p_originalImage, p_rota
     l_rotationInDegrees = 0
     l_originalImage = p_originalImage
     l_rotationInDegrees = p_rotationInDegrees
-    return l_originalImage
+        return l_originalImage
     return 0
     return 0
 end

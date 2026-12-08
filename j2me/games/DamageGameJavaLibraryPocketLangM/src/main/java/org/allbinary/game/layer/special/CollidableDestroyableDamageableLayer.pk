@@ -78,13 +78,13 @@ def CollidableDestroyableDamageableLayer__initFields(this)
 end
 def CollidableDestroyableDamageableLayer__s_getNullInstance_0()
     CollidableDestroyableDamageableLayer__clinit()
-    if (CollidableDestroyableDamageableLayer__sget_NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
-        CollidableDestroyableDamageableLayer__sset_NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER(CollidableDestroyableDamageableLayer__new_4(jgetf_NONE_ARRAY(BasicGroupFactory__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RectangleFactory__sget_SINGLETON(), ViewPositionBase__sget_NULL_VIEW_POSITION()))
-        if (jexc != 0) then
-            return 0
+        if (CollidableDestroyableDamageableLayer__sget_NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
+            CollidableDestroyableDamageableLayer__sset_NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER(CollidableDestroyableDamageableLayer__new_4(jgetf_NONE_ARRAY(BasicGroupFactory__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RectangleFactory__sget_SINGLETON(), ViewPositionBase__sget_NULL_VIEW_POSITION()))
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    return CollidableDestroyableDamageableLayer__sget_NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER()
+        return CollidableDestroyableDamageableLayer__sget_NULL_COLLIDABLE_DESTROYABLE_DAMAGE_LAYER()
     return 0
     return 0
 end
@@ -97,24 +97,24 @@ def CollidableDestroyableDamageableLayer__init_4(this, p_groupInterface, p_name,
     l_name = p_name
     l_layerInfo = p_layerInfo
     l_viewPosition = p_viewPosition
-    CollidableCompositeLayer__init_4(this, l_name, l_layerInfo, l_viewPosition, CollidableNeverCollideBehaviorFactory__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    CollidableDestroyableDamageableLayer__initFields(this)
-    CollidableDestroyableDamageableLayer__uset_initWidth(this, jm_getWidth_0(l_layerInfo))
-    if (jexc != 0) then
-        return 0
-    end
-    CollidableDestroyableDamageableLayer__uset_initHeight(this, jm_getHeight_0(l_layerInfo))
-    if (jexc != 0) then
-        return 0
-    end
-    CollidableDestroyableDamageableLayer__uset_groupInterface(this, l_groupInterface)
-    CollidableDestroyableDamageableLayer__uset_pickupBehavior(this, PickupBehavior__s_getNullInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
+        CollidableCompositeLayer__init_4(this, l_name, l_layerInfo, l_viewPosition, CollidableNeverCollideBehaviorFactory__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
+        CollidableDestroyableDamageableLayer__initFields(this)
+        CollidableDestroyableDamageableLayer__uset_initWidth(this, jm_getWidth_0(l_layerInfo))
+        if (jexc != 0) then
+            return 0
+        end
+        CollidableDestroyableDamageableLayer__uset_initHeight(this, jm_getHeight_0(l_layerInfo))
+        if (jexc != 0) then
+            return 0
+        end
+        CollidableDestroyableDamageableLayer__uset_groupInterface(this, l_groupInterface)
+        CollidableDestroyableDamageableLayer__uset_pickupBehavior(this, PickupBehavior__s_getNullInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -130,10 +130,10 @@ def CollidableDestroyableDamageableLayer__new_4(p_groupInterface, p_name, p_laye
     return 0
 end
 def CollidableDestroyableDamageableLayer__m_initPosition_0(this)
-    jm_setPosition_3__hIII(this, CollidableDestroyableDamageableLayer__uget_initX(this), CollidableDestroyableDamageableLayer__uget_initY(this), CollidableDestroyableDamageableLayer__uget_initZ(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setPosition_3__hIII(this, CollidableDestroyableDamageableLayer__uget_initX(this), CollidableDestroyableDamageableLayer__uget_initY(this), CollidableDestroyableDamageableLayer__uget_initZ(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -144,19 +144,19 @@ def CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII(this, p_x, p
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    CollidableDestroyableDamageableLayer__uset_initX(this, l_x)
-    CollidableDestroyableDamageableLayer__uset_initY(this, l_y)
-    CollidableDestroyableDamageableLayer__uset_initZ(this, l_z)
+        CollidableDestroyableDamageableLayer__uset_initX(this, l_x)
+        CollidableDestroyableDamageableLayer__uset_initY(this, l_y)
+        CollidableDestroyableDamageableLayer__uset_initZ(this, l_z)
     return 0
     return 0
 end
 def CollidableDestroyableDamageableLayer__m_paint_1__pO(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
-    CollidableCompositeLayer__m_paint_1__hO(this, l_graphics)
-    if (jexc != 0) then
-        return 0
-    end
+        CollidableCompositeLayer__m_paint_1__hO(this, l_graphics)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -165,85 +165,85 @@ def CollidableDestroyableDamageableLayer__m_damage_2__pII(this, p_damage, p_dama
     l_damageType = 0
     l_damage = p_damage
     l_damageType = p_damageType
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CollidableDestroyableDamageableLayer__uget_commonStrings(this))))
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CollidableDestroyableDamageableLayer__uget_commonStrings(this))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def CollidableDestroyableDamageableLayer__m_getDamage_1__pI(this, p_damageType)
     l_damageType = 0
     l_damageType = p_damageType
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CollidableDestroyableDamageableLayer__uget_commonStrings(this))))
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CollidableDestroyableDamageableLayer__uget_commonStrings(this))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def CollidableDestroyableDamageableLayer__m_isDestroyed_0(this)
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CollidableDestroyableDamageableLayer__uget_commonStrings(this))))
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CollidableDestroyableDamageableLayer__uget_commonStrings(this))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def CollidableDestroyableDamageableLayer__m_getGroupInterface_0(this)
-    return CollidableDestroyableDamageableLayer__uget_groupInterface(this)
+        return CollidableDestroyableDamageableLayer__uget_groupInterface(this)
     return 0
     return 0
 end
 def CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA(this, p_teamInterface)
     l_teamInterface = 0
     l_teamInterface = p_teamInterface
-    CollidableDestroyableDamageableLayer__uset_groupInterface(this, l_teamInterface)
+        CollidableDestroyableDamageableLayer__uset_groupInterface(this, l_teamInterface)
     return 0
     return 0
 end
 def CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGameLayerManager)
     l_allBinaryGameLayerManager = 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
-    CollidableDestroyableDamageableLayer__uset_allBinaryGameLayerManagerP(this, l_allBinaryGameLayerManager)
-    if (CollidableDestroyableDamageableLayer__uget_allBinaryGameLayerManagerP(this) == 0) then
-        jthrow(RuntimeException__new_0())
-        if (jexc != 0) then
-            return 0
+        CollidableDestroyableDamageableLayer__uset_allBinaryGameLayerManagerP(this, l_allBinaryGameLayerManager)
+        if (CollidableDestroyableDamageableLayer__uget_allBinaryGameLayerManagerP(this) == 0) then
+            jthrow(RuntimeException__new_0())
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end
 def CollidableDestroyableDamageableLayer__m_isReadyForExplosion_0(this)
-    return CollidableDestroyableDamageableLayer__uget_readyForExplosion(this)
+        return CollidableDestroyableDamageableLayer__uget_readyForExplosion(this)
     return 0
     return 0
 end
 def CollidableDestroyableDamageableLayer__m_setReadyForExplosion_1__pZ(this, p_isReadyForExplosion)
     l_isReadyForExplosion = 0
     l_isReadyForExplosion = p_isReadyForExplosion
-    CollidableDestroyableDamageableLayer__uset_readyForExplosion(this, l_isReadyForExplosion)
+        CollidableDestroyableDamageableLayer__uset_readyForExplosion(this, l_isReadyForExplosion)
     return 0
     return 0
 end
 def CollidableDestroyableDamageableLayer__m_getInitWidth_0(this)
-    return CollidableDestroyableDamageableLayer__uget_initWidth(this)
+        return CollidableDestroyableDamageableLayer__uget_initWidth(this)
     return 0
     return 0
 end
 def CollidableDestroyableDamageableLayer__m_getInitHeight_0(this)
-    return CollidableDestroyableDamageableLayer__uget_initHeight(this)
+        return CollidableDestroyableDamageableLayer__uget_initHeight(this)
     return 0
     return 0
 end
 def CollidableDestroyableDamageableLayer__m_getInitX_0(this)
-    return CollidableDestroyableDamageableLayer__uget_initX(this)
+        return CollidableDestroyableDamageableLayer__uget_initX(this)
     return 0
     return 0
 end
 def CollidableDestroyableDamageableLayer__m_getInitY_0(this)
-    return CollidableDestroyableDamageableLayer__uget_initY(this)
+        return CollidableDestroyableDamageableLayer__uget_initY(this)
     return 0
     return 0
 end
@@ -370,14 +370,14 @@ def CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO(this, p_destroyedE
     return 0
 end
 def CollidableDestroyableDamageableLayer__m_getPickupBehavior_0(this)
-    return CollidableDestroyableDamageableLayer__uget_pickupBehavior(this)
+        return CollidableDestroyableDamageableLayer__uget_pickupBehavior(this)
     return 0
     return 0
 end
 def CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO(this, p_pickupBehavior)
     l_pickupBehavior = 0
     l_pickupBehavior = p_pickupBehavior
-    CollidableDestroyableDamageableLayer__uset_pickupBehavior(this, l_pickupBehavior)
+        CollidableDestroyableDamageableLayer__uset_pickupBehavior(this, l_pickupBehavior)
     return 0
     return 0
 end
@@ -390,12 +390,12 @@ end
 def CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA(this, p_partInterfaceArray)
     l_partInterfaceArray = 0
     l_partInterfaceArray = p_partInterfaceArray
-    CollidableDestroyableDamageableLayer__uset_partInterfaceArrayP(this, l_partInterfaceArray)
+        CollidableDestroyableDamageableLayer__uset_partInterfaceArrayP(this, l_partInterfaceArray)
     return 0
     return 0
 end
 def CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0(this)
-    return CollidableDestroyableDamageableLayer__uget_partInterfaceArrayP(this)
+        return CollidableDestroyableDamageableLayer__uget_partInterfaceArrayP(this)
     return 0
     return 0
 end
@@ -409,125 +409,125 @@ def CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO(this, p_stringB
     jfirst_N81261 = 0
     l_pickupBehavior = 0
     l_stringBuffer = p_stringBuffer
-    l_commonSeps = CommonSeps__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_positionStrings = PositionStrings__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    CollidableCompositeLayer__m_toStringAppend_1__hO(this, l_stringBuffer)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
-    if (jexc != 0) then
-        return 0
-    end
-    l_groupInterfaceArray = jm_getGroupInterface_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jr_alen(l_groupInterfaceArray)
-    l_index = 0
-    jfirst_N81261 = 1
-    while true do
-        if (not (jfirst_N81261 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N81261 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        jm_append_1__hS(l_stringBuffer, jm_toString_0(jr_aget(l_groupInterfaceArray, l_index)))
+        l_commonSeps = CommonSeps__s_getInstance_0()
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_append_1__hS(l_stringBuffer, jgetf_COMMA(l_commonSeps))
+        l_positionStrings = PositionStrings__s_getInstance_0()
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    l_pickupBehavior = jm_getPickupBehavior_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_pickupBehavior != 0) then
+        CollidableCompositeLayer__m_toStringAppend_1__hO(this, l_stringBuffer)
+        if (jexc != 0) then
+            return 0
+        end
         jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hS(l_stringBuffer, jm_toString_0(l_pickupBehavior))
+        l_groupInterfaceArray = jm_getGroupInterface_0(this)
         if (jexc != 0) then
             return 0
         end
-    end
-    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, CollidableDestroyableDamageableLayer__sget_READYFOREXPLOSION())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendboolean_1__hZ(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_readyForExplosion(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jgetf_INIT(CollidableDestroyableDamageableLayer__uget_commonStrings(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jgetf_X_LABEL(l_positionStrings))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendint_1__hI(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_initX(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendint_1__hI(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_initX(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendint_1__hI(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_initZ(this))
-    if (jexc != 0) then
-        return 0
-    end
+        l_size = jr_alen(l_groupInterfaceArray)
+        l_index = 0
+        jfirst_N81261 = 1
+        while true do
+            if (not (jfirst_N81261 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N81261 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(jr_aget(l_groupInterfaceArray, l_index)))
+            if (jexc != 0) then
+                break
+            end
+            jm_append_1__hS(l_stringBuffer, jgetf_COMMA(l_commonSeps))
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        l_pickupBehavior = jm_getPickupBehavior_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_pickupBehavior != 0) then
+            jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_pickupBehavior))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, CollidableDestroyableDamageableLayer__sget_READYFOREXPLOSION())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_appendboolean_1__hZ(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_readyForExplosion(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jgetf_INIT(CollidableDestroyableDamageableLayer__uget_commonStrings(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jgetf_X_LABEL(l_positionStrings))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_appendint_1__hI(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_initX(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_appendint_1__hI(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_initX(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_appendint_1__hI(l_stringBuffer, CollidableDestroyableDamageableLayer__uget_initZ(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def CollidableDestroyableDamageableLayer__m_toString_0(this)
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_toStringAppend_1__hO(this, l_stringBuffer)
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_toStringAppend_1__hO(this, l_stringBuffer)
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 end

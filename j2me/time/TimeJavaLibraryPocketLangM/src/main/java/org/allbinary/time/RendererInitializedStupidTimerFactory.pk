@@ -63,7 +63,7 @@ def RendererInitializedStupidTimerFactory__new_0()
 end
 def RendererInitializedStupidTimerFactory__s_getInstance_0()
     RendererInitializedStupidTimerFactory__clinit()
-    return RendererInitializedStupidTimerFactory__sget_instance()
+        return RendererInitializedStupidTimerFactory__sget_instance()
     return 0
     return 0
 end

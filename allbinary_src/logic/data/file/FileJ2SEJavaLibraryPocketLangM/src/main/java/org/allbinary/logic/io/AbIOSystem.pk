@@ -68,23 +68,23 @@ def AbIOSystem__new_0()
 end
 def AbIOSystem__s_getInstance_0()
     AbIOSystem__clinit()
-    return AbIOSystem__sget_instance()
+        return AbIOSystem__sget_instance()
     return 0
     return 0
 end
 def AbIOSystem__m_getType_0(this)
-    return AbIOSystem__uget_type(this)
+        return AbIOSystem__uget_type(this)
     return 0
     return 0
 end
 def AbIOSystem__m_isType_1__pS(this, p_type)
     l_type = 0
     l_type = p_type
-    if (jm_compareTo_1__hS(AbIOSystem__uget_type(this), l_type) == 0) then
-        return 1
-    else
-        return 0
-    end
+        if (jm_compareTo_1__hS(AbIOSystem__uget_type(this), l_type) == 0) then
+            return 1
+        else
+            return 0
+        end
     return 0
     return 0
 end

@@ -65,7 +65,7 @@ def MyCommandsFactory__initFields(this)
 end
 def MyCommandsFactory__s_getInstance_0()
     MyCommandsFactory__clinit()
-    return MyCommandsFactory__sget_instance()
+        return MyCommandsFactory__sget_instance()
     return 0
     return 0
 end

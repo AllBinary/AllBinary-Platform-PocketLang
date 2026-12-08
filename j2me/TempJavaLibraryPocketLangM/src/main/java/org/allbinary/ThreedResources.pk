@@ -63,7 +63,7 @@ def ThreedResources__new_0()
 end
 def ThreedResources__s_getThreedResources_0()
     ThreedResources__clinit()
-    return ThreedResources__sget_threedResources()
+        return ThreedResources__sget_threedResources()
     return 0
     return 0
 end

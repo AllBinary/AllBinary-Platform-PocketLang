@@ -63,7 +63,7 @@ def ColorFillPaintableFactory__new_0()
 end
 def ColorFillPaintableFactory__s_getInstance_0()
     ColorFillPaintableFactory__clinit()
-    return ColorFillPaintableFactory__sget_instance()
+        return ColorFillPaintableFactory__sget_instance()
     return 0
     return 0
 end
@@ -73,15 +73,15 @@ def ColorFillPaintableFactory__m_getInstance_2__pOZ(this, p_basicColor, p_forThr
     l_operatingSystem = 0
     l_basicColor = p_basicColor
     l_forThreedCanvas = p_forThreedCanvas
-    l_operatingSystem = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_isOverScan_0(l_operatingSystem) != 0) then
-        return OverScanColorFillPaintable__new_1(l_basicColor)
-    else
-        return ColorFillPaintable__new_1(l_basicColor)
-    end
+        l_operatingSystem = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
+        if (jm_isOverScan_0(l_operatingSystem) != 0) then
+            return OverScanColorFillPaintable__new_1(l_basicColor)
+        else
+            return ColorFillPaintable__new_1(l_basicColor)
+        end
     return 0
     return 0
 end

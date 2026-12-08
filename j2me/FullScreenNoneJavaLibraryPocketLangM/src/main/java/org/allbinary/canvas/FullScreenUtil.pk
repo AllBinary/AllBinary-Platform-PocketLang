@@ -63,7 +63,7 @@ def FullScreenUtil__new_0()
 end
 def FullScreenUtil__s_getInstance_0()
     FullScreenUtil__clinit()
-    return FullScreenUtil__sget_instance()
+        return FullScreenUtil__sget_instance()
     return 0
     return 0
 end
@@ -72,12 +72,12 @@ def FullScreenUtil__m_initOnRun_2__pOO(this, p_fullScreenInterface, p_commandLis
     l_commandListener = 0
     l_fullScreenInterface = p_fullScreenInterface
     l_commandListener = p_commandListener
-    if (l_commandListener != 0) then
-        jm_init_1__hO(this, l_fullScreenInterface)
-        if (jexc != 0) then
-            return 0
+        if (l_commandListener != 0) then
+            jm_init_1__hO(this, l_fullScreenInterface)
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end
@@ -92,25 +92,25 @@ def FullScreenUtil__m_isScreenChange_1__pZ(this, p_isFullScreen)
     l_mainFeatureFactory = 0
     l_features = 0
     l_isFullScreen = p_isFullScreen
-    l_mainFeatureFactory = MainFeatureFactory__s_getInstance_0()
-    if (jexc != 0) then
+        l_mainFeatureFactory = MainFeatureFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_features = Features__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        if (jm_isFeature_1__hU(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory)) != l_isFullScreen) then
+            return 1
+        end
         return 0
-    end
-    l_features = Features__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_isFeature_1__hU(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory)) != l_isFullScreen) then
-        return 1
-    end
-    return 0
     return 0
     return 0
 end
 def FullScreenUtil__m_isScreenChangeCanvas_1__pO(this, p_fullScreenInterface)
     l_fullScreenInterface = 0
     l_fullScreenInterface = p_fullScreenInterface
-    return jm_isScreenChange_1__hZ(this, 0)
+        return jm_isScreenChange_1__hZ(this, 0)
     return 0
     return 0
 end

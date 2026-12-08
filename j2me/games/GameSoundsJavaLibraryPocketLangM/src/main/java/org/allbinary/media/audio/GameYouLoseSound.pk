@@ -43,11 +43,11 @@ def GameYouLoseSound__initFields(this)
     return 0
 end
 def GameYouLoseSound__init_0(this)
-    CompositeSound__init_1(this, jr_str(jr_lit("jls_c67e953b951445c0")))
-    if (jexc != 0) then
-        return 0
-    end
-    GameYouLoseSound__initFields(this)
+        CompositeSound__init_1(this, jr_str(jr_lit("jls_c67e953b951445c0")))
+        if (jexc != 0) then
+            return 0
+        end
+        GameYouLoseSound__initFields(this)
     return 0
     return 0
 end
@@ -64,7 +64,7 @@ def GameYouLoseSound__new_0()
 end
 def GameYouLoseSound__s_getInstance_0()
     GameYouLoseSound__clinit()
-    return GameYouLoseSound__sget_soundInterface()
+        return GameYouLoseSound__sget_soundInterface()
     return 0
     return 0
 end

@@ -63,12 +63,12 @@ def DamageableBaseBehavior__new_0()
 end
 def DamageableBaseBehavior__s_getInstance_0()
     DamageableBaseBehavior__clinit()
-    return DamageableBaseBehavior__sget_instance()
+        return DamageableBaseBehavior__sget_instance()
     return 0
     return 0
 end
 def DamageableBaseBehavior__m_getName_0(this)
-    return jr_classNameOf(this)
+        return jr_classNameOf(this)
     return 0
     return 0
 end
@@ -83,7 +83,7 @@ end
 def DamageableBaseBehavior__m_getDamage_1__pI(this, p_damageType)
     l_damageType = 0
     l_damageType = p_damageType
-    return 6000
+        return 6000
     return 0
     return 0
 end

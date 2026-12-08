@@ -88,18 +88,18 @@ def BooleanFactory__new_0()
 end
 def BooleanFactory__s_getInstance_0()
     BooleanFactory__clinit()
-    return BooleanFactory__sget_instance()
+        return BooleanFactory__sget_instance()
     return 0
     return 0
 end
 def BooleanFactory__m_toStringb_1__pZ(this, p_bool)
     l_bool = 0
     l_bool = p_bool
-    if (l_bool != 0) then
-        return BooleanFactory__uget_TRUE_STRING(this)
-    else
-        return BooleanFactory__uget_FALSE_STRING(this)
-    end
+        if (l_bool != 0) then
+            return BooleanFactory__uget_TRUE_STRING(this)
+        else
+            return BooleanFactory__uget_FALSE_STRING(this)
+        end
     return 0
     return 0
 end

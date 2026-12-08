@@ -32,11 +32,11 @@ end
 def SourceCollisionHelper__init_1(this, p_layerInterface)
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
-    CollisionHelper__init_1(this, l_layerInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    SourceCollisionHelper__initFields(this)
+        CollisionHelper__init_1(this, l_layerInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        SourceCollisionHelper__initFields(this)
     return 0
     return 0
 end
@@ -54,10 +54,10 @@ end
 def SourceCollisionHelper__m_isCollidable_1__pO(this, p_layerInterface)
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
-    if (SourceCollisionHelper__uget_sourceLayerInterface(this) != l_layerInterface) then
-        return 1
-    end
-    return 0
+        if (SourceCollisionHelper__uget_sourceLayerInterface(this) != l_layerInterface) then
+            return 1
+        end
+        return 0
     return 0
     return 0
 end

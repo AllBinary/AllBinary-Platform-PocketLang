@@ -68,7 +68,7 @@ def CommandUriAction__new_0()
 end
 def CommandUriAction__s_getInstance_0()
     CommandUriAction__clinit()
-    return CommandUriAction__sget_instance()
+        return CommandUriAction__sget_instance()
     return 0
     return 0
 end

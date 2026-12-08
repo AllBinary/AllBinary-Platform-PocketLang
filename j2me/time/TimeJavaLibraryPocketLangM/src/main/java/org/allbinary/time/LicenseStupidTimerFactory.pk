@@ -63,7 +63,7 @@ def LicenseStupidTimerFactory__new_0()
 end
 def LicenseStupidTimerFactory__s_getInstance_0()
     LicenseStupidTimerFactory__clinit()
-    return LicenseStupidTimerFactory__sget_instance()
+        return LicenseStupidTimerFactory__sget_instance()
     return 0
     return 0
 end

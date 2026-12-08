@@ -42,9 +42,9 @@ def PickedUpLayerInterfaceFactory__init_3(this, p_pickeUpLayerType, p_iconLayer,
         return 0
     end
     PickedUpLayerInterfaceFactory__initFields(this)
-    PickedUpLayerInterfaceFactory__uset_pickedUpLayerType(this, l_pickeUpLayerType)
-    PickedUpLayerInterfaceFactory__uset_animationInterface(this, l_animationInterface)
-    PickedUpLayerInterfaceFactory__uset_iconLayer(this, l_iconLayer)
+        PickedUpLayerInterfaceFactory__uset_pickedUpLayerType(this, l_pickeUpLayerType)
+        PickedUpLayerInterfaceFactory__uset_animationInterface(this, l_animationInterface)
+        PickedUpLayerInterfaceFactory__uset_iconLayer(this, l_iconLayer)
     return 0
     return 0
 end
@@ -60,17 +60,17 @@ def PickedUpLayerInterfaceFactory__new_3(p_pickeUpLayerType, p_iconLayer, p_anim
     return 0
 end
 def PickedUpLayerInterfaceFactory__m_getIconLayer_0(this)
-    return PickedUpLayerInterfaceFactory__uget_iconLayer(this)
+        return PickedUpLayerInterfaceFactory__uget_iconLayer(this)
     return 0
     return 0
 end
 def PickedUpLayerInterfaceFactory__m_getAnimationInterface_0(this)
-    return PickedUpLayerInterfaceFactory__uget_animationInterface(this)
+        return PickedUpLayerInterfaceFactory__uget_animationInterface(this)
     return 0
     return 0
 end
 def PickedUpLayerInterfaceFactory__m_getPickedUpLayerType_0(this)
-    return PickedUpLayerInterfaceFactory__uget_pickedUpLayerType(this)
+        return PickedUpLayerInterfaceFactory__uget_pickedUpLayerType(this)
     return 0
     return 0
 end

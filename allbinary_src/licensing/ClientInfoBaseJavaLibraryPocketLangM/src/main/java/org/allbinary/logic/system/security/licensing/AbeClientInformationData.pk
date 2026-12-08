@@ -109,7 +109,7 @@ def AbeClientInformationData__initFields(this)
 end
 def AbeClientInformationData__s_getInstance_0()
     AbeClientInformationData__clinit()
-    return AbeClientInformationData__sget_instance()
+        return AbeClientInformationData__sget_instance()
     return 0
     return 0
 end

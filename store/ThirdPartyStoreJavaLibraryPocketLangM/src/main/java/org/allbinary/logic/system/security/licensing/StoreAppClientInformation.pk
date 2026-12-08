@@ -41,12 +41,12 @@ def StoreAppClientInformation__init_5(this, p_name, p_version, p_specialName, p_
     l_specialName = p_specialName
     l_shortName = p_shortName
     l_longArrayIdentifier = p_longArrayIdentifier
-    AbeClientInformation__init_4(this, l_name, l_version, l_specialName, l_shortName)
-    if (jexc != 0) then
-        return 0
-    end
-    StoreAppClientInformation__initFields(this)
-    StoreAppClientInformation__uset_longArrayIdentifier(this, l_longArrayIdentifier)
+        AbeClientInformation__init_4(this, l_name, l_version, l_specialName, l_shortName)
+        if (jexc != 0) then
+            return 0
+        end
+        StoreAppClientInformation__initFields(this)
+        StoreAppClientInformation__uset_longArrayIdentifier(this, l_longArrayIdentifier)
     return 0
     return 0
 end
@@ -62,7 +62,7 @@ def StoreAppClientInformation__new_5(p_name, p_version, p_specialName, p_shortNa
     return 0
 end
 def StoreAppClientInformation__m_getLongArrayIdentifier_0(this)
-    return StoreAppClientInformation__uget_longArrayIdentifier(this)
+        return StoreAppClientInformation__uget_longArrayIdentifier(this)
     return 0
     return 0
 end

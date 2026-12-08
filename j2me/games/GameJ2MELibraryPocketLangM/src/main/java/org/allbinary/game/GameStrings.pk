@@ -104,7 +104,7 @@ def GameStrings__new_0()
 end
 def GameStrings__s_getInstance_0()
     GameStrings__clinit()
-    return GameStrings__sget_instance()
+        return GameStrings__sget_instance()
     return 0
     return 0
 end

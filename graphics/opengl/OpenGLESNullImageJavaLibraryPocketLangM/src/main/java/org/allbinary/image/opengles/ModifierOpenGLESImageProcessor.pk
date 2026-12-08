@@ -63,7 +63,7 @@ def ModifierOpenGLESImageProcessor__new_0()
 end
 def ModifierOpenGLESImageProcessor__s_getInstance_0()
     ModifierOpenGLESImageProcessor__clinit()
-    return ModifierOpenGLESImageProcessor__sget_instanceC()
+        return ModifierOpenGLESImageProcessor__sget_instanceC()
     return 0
     return 0
 end

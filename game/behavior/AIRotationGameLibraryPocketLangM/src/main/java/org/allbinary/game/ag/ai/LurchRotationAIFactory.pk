@@ -55,7 +55,7 @@ def LurchRotationAIFactory__m_getInstance_3__pOOO(this, p_hashtable, p_ownerLaye
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    return LurchRotationAI__new_2(l_ownerLayerInterface, l_gameInput)
+        return LurchRotationAI__new_2(l_ownerLayerInterface, l_gameInput)
     return 0
     return 0
 end

@@ -61,7 +61,7 @@ def ExplosionResources__initFields(this)
 end
 def ExplosionResources__s_getInstance_0()
     ExplosionResources__clinit()
-    return ExplosionResources__sget_instance()
+        return ExplosionResources__sget_instance()
     return 0
     return 0
 end

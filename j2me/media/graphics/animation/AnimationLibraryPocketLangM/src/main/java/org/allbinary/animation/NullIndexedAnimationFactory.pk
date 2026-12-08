@@ -82,21 +82,21 @@ def NullIndexedAnimationFactory__new_0()
 end
 def NullIndexedAnimationFactory__s_getFactoryInstance_0()
     NullIndexedAnimationFactory__clinit()
-    return NullIndexedAnimationFactory__sget_NULL_INDEXED_ANIMATION_FACTORY()
+        return NullIndexedAnimationFactory__sget_NULL_INDEXED_ANIMATION_FACTORY()
     return 0
     return 0
 end
 def NullIndexedAnimationFactory__m_getInstance_1__pI(this, p_instanceId)
     l_instanceId = 0
     l_instanceId = p_instanceId
-    return NullIndexedAnimationFactory__uget_NULL_ANIMATION(this)
+        return NullIndexedAnimationFactory__uget_NULL_ANIMATION(this)
     return 0
     return 0
 end
 def NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO(this, p_animationInterface)
     l_animationInterface = 0
     l_animationInterface = p_animationInterface
-    return NullIndexedAnimationFactory__uget_NULL_ANIMATION(this)
+        return NullIndexedAnimationFactory__uget_NULL_ANIMATION(this)
     return 0
     return 0
 end

@@ -55,7 +55,7 @@ def DemoGameStartupRunnable__init_1(this, p_demoCanvas)
         return 0
     end
     DemoGameStartupRunnable__initFields(this)
-    DemoGameStartupRunnable__uset_demoCanvas(this, l_demoCanvas)
+        DemoGameStartupRunnable__uset_demoCanvas(this, l_demoCanvas)
     return 0
     return 0
 end
@@ -73,53 +73,53 @@ end
 def DemoGameStartupRunnable__m_run_0(this)
     l_e = 0
     l_commonStrings = 0
-    while true do
-        jm_setRunning_1__hZ(this, 1)
-        if (jexc != 0) then
+        while true do
+            jm_setRunning_1__hZ(this, 1)
+            if (jexc != 0) then
+                break
+            end
+            jm_stopGameDemo_0(DemoGameStartupRunnable__uget_demoCanvas(this))
+            if (jexc != 0) then
+                break
+            end
+            jm_create_0(DemoGameStartupRunnable__uget_demoCanvas(this))
+            if (jexc != 0) then
+                break
+            end
+            jm_start_0(DemoGameStartupRunnable__uget_demoCanvas(this))
+            if (jexc != 0) then
+                break
+            end
+            jm_setRunning_1__hZ(this, 0)
+            if (jexc != 0) then
+                break
+            end
             break
         end
-        jm_stopGameDemo_0(DemoGameStartupRunnable__uget_demoCanvas(this))
-        if (jexc != 0) then
-            break
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_setRunning_1__hZ(this, 0)
+            if (jexc != 0) then
+                return 0
+            end
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0) then
+                return 0
+            end
+            jm_put_4__hSOSU(DemoGameStartupRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e)
+            if (jexc != 0) then
+                return 0
+            end
         end
-        jm_create_0(DemoGameStartupRunnable__uget_demoCanvas(this))
-        if (jexc != 0) then
-            break
-        end
-        jm_start_0(DemoGameStartupRunnable__uget_demoCanvas(this))
-        if (jexc != 0) then
-            break
-        end
-        jm_setRunning_1__hZ(this, 0)
-        if (jexc != 0) then
-            break
-        end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_setRunning_1__hZ(this, 0)
         if (jexc != 0) then
             return 0
         end
-        l_commonStrings = CommonStrings__s_getInstance_0()
-        if (jexc != 0) then
-            return 0
-        end
-        jm_put_4__hSOSU(DemoGameStartupRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e)
-        if (jexc != 0) then
-            return 0
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
 def DemoGameStartupRunnable__m_getType_0(this)
-    return DemoGameStartupRunnable__sget_TYPE()
+        return DemoGameStartupRunnable__sget_TYPE()
     return 0
     return 0
 end

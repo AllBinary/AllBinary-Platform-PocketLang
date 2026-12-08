@@ -42,7 +42,7 @@ def GameAdStateBase__init_1(this, p_adConfiguration)
         return 0
     end
     GameAdStateBase__initFields(this)
-    GameAdStateBase__uset_adConfigurationP(this, l_adConfiguration)
+        GameAdStateBase__uset_adConfigurationP(this, l_adConfiguration)
     return 0
     return 0
 end
@@ -66,10 +66,10 @@ end
 def GameAdStateBase__m_onStart_1__pO(this, p_anyType)
     l_anyType = 0
     l_anyType = p_anyType
-    jm_init_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_init_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -80,12 +80,12 @@ end
 def GameAdStateBase__m_isShowingAtLocation_1__pI(this, p_location)
     l_location = 0
     l_location = p_location
-    return 0
+        return 0
     return 0
     return 0
 end
 def GameAdStateBase__m_isShowingAt_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -100,10 +100,10 @@ end
 def GameAdStateBase__m_onEvent_1__pO(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
-    if (jexc != 0) then
-        return 0
-    end
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -142,39 +142,39 @@ def GameAdStateBase__m_setGameIsReady_1__pZ(this, p_gameIsReady)
     return 0
 end
 def GameAdStateBase__m_isGameIsReady_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def GameAdStateBase__m_getAdvertisements_0(this)
-    return GameAdStateBase__uget_advertisementsP(this)
+        return GameAdStateBase__uget_advertisementsP(this)
     return 0
     return 0
 end
 def GameAdStateBase__m_getAdConfiguration_0(this)
-    return GameAdStateBase__uget_adConfigurationP(this)
+        return GameAdStateBase__uget_adConfigurationP(this)
     return 0
     return 0
 end
 def GameAdStateBase__m_isOkayToShowPageAd_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def GameAdStateBase__m_setOkayToShowAds_1__pZ(this, p_okayToShowAds)
     l_okayToShowAds = 0
     l_okayToShowAds = p_okayToShowAds
-    GameAdStateBase__uset_okayToShowAdsP(this, l_okayToShowAds)
+        GameAdStateBase__uset_okayToShowAdsP(this, l_okayToShowAds)
     return 0
     return 0
 end
 def GameAdStateBase__m_isOkayToShowAds_0(this)
-    return GameAdStateBase__uget_okayToShowAdsP(this)
+        return GameAdStateBase__uget_okayToShowAdsP(this)
     return 0
     return 0
 end
 def GameAdStateBase__m_isEnabled_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end

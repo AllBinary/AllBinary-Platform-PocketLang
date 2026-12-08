@@ -61,34 +61,34 @@ end
 def Intermission__m_setListener_1__pO(this, p_enableListener)
     l_enableListener = 0
     l_enableListener = p_enableListener
-    Intermission__uset_intermissionEnableListener(this, l_enableListener)
+        Intermission__uset_intermissionEnableListener(this, l_enableListener)
     return 0
     return 0
 end
 def Intermission__m_getTimeDelayHelper_0(this)
-    return Intermission__uget_timeElapsedHelper(this)
+        return Intermission__uget_timeElapsedHelper(this)
     return 0
     return 0
 end
 def Intermission__m_setEnabled_1__pZ(this, p_enabled)
     l_enabled = 0
     l_enabled = p_enabled
-    Intermission__uset_enabled(this, l_enabled)
-    if (jm_isEnabled_0(this) != 0) then
-        jm_setStartTimeTNT_0(jm_getTimeDelayHelper_0(this))
+        Intermission__uset_enabled(this, l_enabled)
+        if (jm_isEnabled_0(this) != 0) then
+            jm_setStartTimeTNT_0(jm_getTimeDelayHelper_0(this))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        jm_notifyIntermission_1__hZ(Intermission__uget_intermissionEnableListener(this), l_enabled)
         if (jexc != 0) then
             return 0
         end
-    end
-    jm_notifyIntermission_1__hZ(Intermission__uget_intermissionEnableListener(this), l_enabled)
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
 def Intermission__m_isEnabled_0(this)
-    return Intermission__uget_enabled(this)
+        return Intermission__uget_enabled(this)
     return 0
     return 0
 end

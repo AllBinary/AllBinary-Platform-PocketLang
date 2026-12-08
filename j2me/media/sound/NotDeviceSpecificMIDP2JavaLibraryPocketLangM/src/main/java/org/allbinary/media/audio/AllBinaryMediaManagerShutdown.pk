@@ -67,22 +67,22 @@ def AllBinaryMediaManagerShutdown__s_shutdown_1__pO(p_soundsFactoryInterface)
     l_commonStrings = 0
     AllBinaryMediaManagerShutdown__clinit()
     l_soundsFactoryInterface = p_soundsFactoryInterface
-    l_logUtil = LogUtil__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0), jr_str(jr_lit("jls_aa08f4c243a0cad2")))
-    if (jexc != 0) then
-        return 0
-    end
-    AllBinaryMediaManager__s_shutdown_1__hO(l_soundsFactoryInterface)
-    if (jexc != 0) then
-        return 0
-    end
+        l_logUtil = LogUtil__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0), jr_str(jr_lit("jls_aa08f4c243a0cad2")))
+        if (jexc != 0) then
+            return 0
+        end
+        AllBinaryMediaManager__s_shutdown_1__hO(l_soundsFactoryInterface)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

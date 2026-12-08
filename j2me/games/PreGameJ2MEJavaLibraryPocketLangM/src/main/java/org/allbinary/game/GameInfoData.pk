@@ -69,7 +69,7 @@ def GameInfoData__initFields(this)
 end
 def GameInfoData__s_getInstance_0()
     GameInfoData__clinit()
-    return GameInfoData__sget_instance()
+        return GameInfoData__sget_instance()
     return 0
     return 0
 end

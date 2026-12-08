@@ -120,50 +120,50 @@ def ChoiceGroupImageFactory__new_0()
 end
 def ChoiceGroupImageFactory__s_getInstance_0()
     ChoiceGroupImageFactory__clinit()
-    return ChoiceGroupImageFactory__sget_instance()
+        return ChoiceGroupImageFactory__sget_instance()
     return 0
     return 0
 end
 def ChoiceGroupImageFactory__m_getImageArray_0(this)
-    return ChoiceGroupImageFactory__uget_imageArray(this)
+        return ChoiceGroupImageFactory__uget_imageArray(this)
     return 0
     return 0
 end
 def ChoiceGroupImageFactory__m_init_1__pA(this, p_imageArray)
     l_imageArray = 0
     l_imageArray = p_imageArray
-    ChoiceGroupImageFactory__uset_imgMultiOff(this, jr_aget(l_imageArray, 0))
-    if (jexc != 0) then
-        return 0
-    end
-    jr_aset(ChoiceGroupImageFactory__uget_imageArray(this), 0, ChoiceGroupImageFactory__uget_imgMultiOff(this))
-    if (jexc != 0) then
-        return 0
-    end
-    ChoiceGroupImageFactory__uset_imgMultiOn(this, jr_aget(l_imageArray, 1))
-    if (jexc != 0) then
-        return 0
-    end
-    jr_aset(ChoiceGroupImageFactory__uget_imageArray(this), 1, ChoiceGroupImageFactory__uget_imgMultiOn(this))
-    if (jexc != 0) then
-        return 0
-    end
-    ChoiceGroupImageFactory__uset_imgRadioOff(this, jr_aget(l_imageArray, 2))
-    if (jexc != 0) then
-        return 0
-    end
-    jr_aset(ChoiceGroupImageFactory__uget_imageArray(this), 2, ChoiceGroupImageFactory__uget_imgRadioOff(this))
-    if (jexc != 0) then
-        return 0
-    end
-    ChoiceGroupImageFactory__uset_imgRadioOn(this, jr_aget(l_imageArray, 3))
-    if (jexc != 0) then
-        return 0
-    end
-    jr_aset(ChoiceGroupImageFactory__uget_imageArray(this), 3, ChoiceGroupImageFactory__uget_imgRadioOn(this))
-    if (jexc != 0) then
-        return 0
-    end
+        ChoiceGroupImageFactory__uset_imgMultiOff(this, jr_aget(l_imageArray, 0))
+        if (jexc != 0) then
+            return 0
+        end
+        jr_aset(ChoiceGroupImageFactory__uget_imageArray(this), 0, ChoiceGroupImageFactory__uget_imgMultiOff(this))
+        if (jexc != 0) then
+            return 0
+        end
+        ChoiceGroupImageFactory__uset_imgMultiOn(this, jr_aget(l_imageArray, 1))
+        if (jexc != 0) then
+            return 0
+        end
+        jr_aset(ChoiceGroupImageFactory__uget_imageArray(this), 1, ChoiceGroupImageFactory__uget_imgMultiOn(this))
+        if (jexc != 0) then
+            return 0
+        end
+        ChoiceGroupImageFactory__uset_imgRadioOff(this, jr_aget(l_imageArray, 2))
+        if (jexc != 0) then
+            return 0
+        end
+        jr_aset(ChoiceGroupImageFactory__uget_imageArray(this), 2, ChoiceGroupImageFactory__uget_imgRadioOff(this))
+        if (jexc != 0) then
+            return 0
+        end
+        ChoiceGroupImageFactory__uset_imgRadioOn(this, jr_aget(l_imageArray, 3))
+        if (jexc != 0) then
+            return 0
+        end
+        jr_aset(ChoiceGroupImageFactory__uget_imageArray(this), 3, ChoiceGroupImageFactory__uget_imgRadioOn(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

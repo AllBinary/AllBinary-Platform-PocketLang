@@ -68,12 +68,12 @@ def CharArrayFactory__new_0()
 end
 def CharArrayFactory__s_getInstance_0()
     CharArrayFactory__clinit()
-    return CharArrayFactory__sget_instance()
+        return CharArrayFactory__sget_instance()
     return 0
     return 0
 end
 def CharArrayFactory__m_getZeroCharArray_0(this)
-    return CharArrayFactory__uget_zeroCharArray(this)
+        return CharArrayFactory__uget_zeroCharArray(this)
     return 0
     return 0
 end

@@ -44,7 +44,7 @@ def TimeStampUtil__initFields(this)
 end
 def TimeStampUtil__s_getInstance_0()
     TimeStampUtil__clinit()
-    return TimeStampUtil__sget_instance()
+        return TimeStampUtil__sget_instance()
     return 0
     return 0
 end
@@ -69,10 +69,10 @@ def TimeStampUtil__new_0()
     return 0
 end
 def TimeStampUtil__m_getAsString_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

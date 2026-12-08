@@ -37,14 +37,14 @@ def AllBinaryEventCircularPool__init_1(this, p_max)
         return 0
     end
     AllBinaryEventCircularPool__initFields(this)
-    AllBinaryEventCircularPool__uset_OBJECT_ARRAY(this, jr_newArray(l_max))
-    if (jexc != 0) then
-        return 0
-    end
-    AllBinaryEventCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(l_max))
-    if (jexc != 0) then
-        return 0
-    end
+        AllBinaryEventCircularPool__uset_OBJECT_ARRAY(this, jr_newArray(l_max))
+        if (jexc != 0) then
+            return 0
+        end
+        AllBinaryEventCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(l_max))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -65,32 +65,32 @@ def AllBinaryEventCircularPool__m_initAllBinaryEventCircularPool_1__pO(this, p_a
     l_index = 0
     jfirst_N66453 = 0
     l_allBinaryEventObjectFactoryInterface = p_allBinaryEventObjectFactoryInterface
-    jm_setIndex_1__hI(AllBinaryEventCircularPool__uget_circularIndexUtil(this), 0)
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jm_getSize_0(AllBinaryEventCircularPool__uget_circularIndexUtil(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N66453 = 1
-    while true do
-        if (not (jfirst_N66453 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N66453 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        jr_aset(AllBinaryEventCircularPool__uget_OBJECT_ARRAY(this), l_index, jm_getInstance_0(l_allBinaryEventObjectFactoryInterface))
+        jm_setIndex_1__hI(AllBinaryEventCircularPool__uget_circularIndexUtil(this), 0)
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        l_size = jm_getSize_0(AllBinaryEventCircularPool__uget_circularIndexUtil(this))
+        if (jexc != 0) then
+            return 0
+        end
+        l_index = 0
+        jfirst_N66453 = 1
+        while true do
+            if (not (jfirst_N66453 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N66453 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            jr_aset(AllBinaryEventCircularPool__uget_OBJECT_ARRAY(this), l_index, jm_getInstance_0(l_allBinaryEventObjectFactoryInterface))
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

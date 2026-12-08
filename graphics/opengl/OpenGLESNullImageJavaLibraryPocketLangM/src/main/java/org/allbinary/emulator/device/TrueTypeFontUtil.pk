@@ -49,16 +49,16 @@ def TrueTypeFontUtil__initFields(this)
 end
 def TrueTypeFontUtil__s_getInstance_0()
     TrueTypeFontUtil__clinit()
-    return TrueTypeFontUtil__sget_instance()
+        return TrueTypeFontUtil__sget_instance()
     return 0
     return 0
 end
 def TrueTypeFontUtil__init_0(this)
-    TrueTypeFontUtilBase__init_1(this, 1)
-    if (jexc != 0) then
-        return 0
-    end
-    TrueTypeFontUtil__initFields(this)
+        TrueTypeFontUtilBase__init_1(this, 1)
+        if (jexc != 0) then
+            return 0
+        end
+        TrueTypeFontUtil__initFields(this)
     return 0
     return 0
 end
@@ -76,20 +76,20 @@ end
 def TrueTypeFontUtil__m_getAsTextureSize_1__pI(this, p_textureSize)
     l_textureSize = 0
     l_textureSize = p_textureSize
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def TrueTypeFontUtil__m_getCellSize_1__pI(this, p_cellSize)
     l_cellSize = 0
     l_cellSize = p_cellSize
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -102,10 +102,10 @@ def TrueTypeFontUtil__m_getFontBitmap_4__pSIIO(this, p_filename, p_fontSize, p_c
     l_fontSize = p_fontSize
     l_cellSize = p_cellSize
     l_basicColor = p_basicColor
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -122,10 +122,10 @@ def TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this, p_gl, p_filename, p_cellS
     l_filename = p_filename
     l_cellSize = p_cellSize
     l_basicColor = p_basicColor
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -134,10 +134,10 @@ def TrueTypeFontUtil__m_getFontWidths_2__pSI(this, p_filename, p_fontSize)
     l_fontSize = 0
     l_filename = p_filename
     l_fontSize = p_fontSize
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

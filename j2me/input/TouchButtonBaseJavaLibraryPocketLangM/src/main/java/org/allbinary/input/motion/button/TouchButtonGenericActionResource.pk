@@ -44,16 +44,16 @@ def TouchButtonGenericActionResource__initFields(this)
 end
 def TouchButtonGenericActionResource__s_getInstance_0()
     TouchButtonGenericActionResource__clinit()
-    return TouchButtonGenericActionResource__sget_instance()
+        return TouchButtonGenericActionResource__sget_instance()
     return 0
     return 0
 end
 def TouchButtonGenericActionResource__init_0(this)
-    TouchButtonResource__init_2(this, jr_str(jr_lit("jls_97757acf074350cb")), jr_str(jr_lit("jls_b63d96513ac67b94")))
-    if (jexc != 0) then
-        return 0
-    end
-    TouchButtonGenericActionResource__initFields(this)
+        TouchButtonResource__init_2(this, jr_str(jr_lit("jls_97757acf074350cb")), jr_str(jr_lit("jls_b63d96513ac67b94")))
+        if (jexc != 0) then
+            return 0
+        end
+        TouchButtonGenericActionResource__initFields(this)
     return 0
     return 0
 end

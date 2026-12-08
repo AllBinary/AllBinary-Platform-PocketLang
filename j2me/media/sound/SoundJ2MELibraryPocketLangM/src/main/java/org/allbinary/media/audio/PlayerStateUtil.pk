@@ -88,25 +88,25 @@ def PlayerStateUtil__new_0()
 end
 def PlayerStateUtil__s_getInstance_0()
     PlayerStateUtil__clinit()
-    return PlayerStateUtil__sget_instance()
+        return PlayerStateUtil__sget_instance()
     return 0
     return 0
 end
 def PlayerStateUtil__m_convert_1__pI(this, p_state)
     l_state = 0
     l_state = p_state
-    if (l_state == Player__sget_UNREALIZED()) then
-        return PlayerStateUtil__uget_UNREALIZED(this)
-    elif (l_state == Player__sget_REALIZED()) then
-        return PlayerStateUtil__uget_REALIZED(this)
-    elif (l_state == Player__sget_PREFETCHED()) then
-        return PlayerStateUtil__uget_PREFETCHED(this)
-    elif (l_state == Player__sget_STARTED()) then
-        return PlayerStateUtil__uget_STARTED(this)
-    elif (l_state == Player__sget_CLOSED()) then
-        return PlayerStateUtil__uget_CLOSED(this)
-    end
-    return jgetf_UNKNOWN(PlayerStateUtil__uget_commonStrings(this))
+        if (l_state == Player__sget_UNREALIZED()) then
+            return PlayerStateUtil__uget_UNREALIZED(this)
+        elif (l_state == Player__sget_REALIZED()) then
+            return PlayerStateUtil__uget_REALIZED(this)
+        elif (l_state == Player__sget_PREFETCHED()) then
+            return PlayerStateUtil__uget_PREFETCHED(this)
+        elif (l_state == Player__sget_STARTED()) then
+            return PlayerStateUtil__uget_STARTED(this)
+        elif (l_state == Player__sget_CLOSED()) then
+            return PlayerStateUtil__uget_CLOSED(this)
+        end
+        return jgetf_UNKNOWN(PlayerStateUtil__uget_commonStrings(this))
     return 0
     return 0
 end

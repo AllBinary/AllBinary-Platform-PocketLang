@@ -44,7 +44,7 @@ def PathFindingThreadPool__initFields(this)
 end
 def PathFindingThreadPool__s_getInstance_0()
     PathFindingThreadPool__clinit()
-    return PathFindingThreadPool__sget_instance()
+        return PathFindingThreadPool__sget_instance()
     return 0
     return 0
 end
@@ -55,11 +55,11 @@ def PathFindingThreadPool__init_3(this, p_poolName, p_numThreads, p_priority)
     l_poolName = p_poolName
     l_numThreads = p_numThreads
     l_priority = p_priority
-    ThreadPool__init_3(this, l_poolName, l_numThreads, ThreadPool__sget_NORMAL_PRIORITY())
-    if (jexc != 0) then
-        return 0
-    end
-    PathFindingThreadPool__initFields(this)
+        ThreadPool__init_3(this, l_poolName, l_numThreads, ThreadPool__sget_NORMAL_PRIORITY())
+        if (jexc != 0) then
+            return 0
+        end
+        PathFindingThreadPool__initFields(this)
     return 0
     return 0
 end
@@ -77,20 +77,20 @@ end
 def PathFindingThreadPool__m_runTaskWithPriority_1__pO(this, p_task)
     l_task = 0
     l_task = p_task
-    ThreadPool__m_runTaskWithPriority_1__hO(this, l_task)
-    if (jexc != 0) then
-        return 0
-    end
+        ThreadPool__m_runTaskWithPriority_1__hO(this, l_task)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def PathFindingThreadPool__m_runTask_1__pO(this, p_task)
     l_task = 0
     l_task = p_task
-    ThreadPool__m_runTask_1__hO(this, l_task)
-    if (jexc != 0) then
-        return 0
-    end
+        ThreadPool__m_runTask_1__hO(this, l_task)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -45,7 +45,7 @@ def BottomLimiter__initFields(this)
 end
 def BottomLimiter__s_getInstance_0()
     BottomLimiter__clinit()
-    return BottomLimiter__sget_instance()
+        return BottomLimiter__sget_instance()
     return 0
     return 0
 end
@@ -74,41 +74,41 @@ def BottomLimiter__m_init_2__pII(this, p_lower, p_higher)
     l_higher = 0
     l_lower = p_lower
     l_higher = p_higher
-    BottomLimiter__uset_lower(this, l_lower)
-    BottomLimiter__uset_higher(this, l_higher)
+        BottomLimiter__uset_lower(this, l_lower)
+        BottomLimiter__uset_higher(this, l_higher)
     return 0
     return 0
 end
 def BottomLimiter__m_update_0(this)
     l_displayInfo = 0
     l_gameAdState = 0
-    l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_gameAdState = jm_getCurrentInstance_0(GameAdStateFactory__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_isShowingAt_0(l_gameAdState) != 0) then
-        BottomLimiter__uset_deltaY(this, BottomLimiter__uget_higher(this))
-    else
-        BottomLimiter__uset_deltaY(this, BottomLimiter__uget_lower(this))
-    end
-    BottomLimiter__uset_bottom(this, ji((jm_getLastHeight_0(l_displayInfo) - BottomLimiter__uget_deltaY(this))))
-    if (jexc != 0) then
-        return 0
-    end
+        l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_gameAdState = jm_getCurrentInstance_0(GameAdStateFactory__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
+        if (jm_isShowingAt_0(l_gameAdState) != 0) then
+            BottomLimiter__uset_deltaY(this, BottomLimiter__uget_higher(this))
+        else
+            BottomLimiter__uset_deltaY(this, BottomLimiter__uget_lower(this))
+        end
+        BottomLimiter__uset_bottom(this, ji((jm_getLastHeight_0(l_displayInfo) - BottomLimiter__uget_deltaY(this))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def BottomLimiter__m_getDeltaY_0(this)
-    return BottomLimiter__uget_deltaY(this)
+        return BottomLimiter__uget_deltaY(this)
     return 0
     return 0
 end
 def BottomLimiter__m_getBottom_0(this)
-    return BottomLimiter__uget_bottom(this)
+        return BottomLimiter__uget_bottom(this)
     return 0
     return 0
 end

@@ -38,10 +38,10 @@ def BufferedLineReader__init_1(this, p_file)
         return 0
     end
     BufferedLineReader__initFields(this)
-    BufferedLineReader__uset_tmpIn(this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_file))))
-    if (jexc != 0) then
-        return 0
-    end
+        BufferedLineReader__uset_tmpIn(this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_file))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -63,22 +63,22 @@ def BufferedLineReader__m_readUpToLines_1__pL(this, p_readAheadIndex)
     return 0
 end
 def BufferedLineReader__m_readLine_0(this)
-    return jm_readLine_0(BufferedLineReader__uget_tmpIn(this))
+        return jm_readLine_0(BufferedLineReader__uget_tmpIn(this))
     return 0
     return 0
 end
 def BufferedLineReader__m_ready_0(this)
-    return jm_ready_0(BufferedLineReader__uget_tmpIn(this))
+        return jm_ready_0(BufferedLineReader__uget_tmpIn(this))
     return 0
     return 0
 end
 def BufferedLineReader__m_getSize_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def BufferedLineReader__m_getCurrent_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end

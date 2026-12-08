@@ -82,18 +82,18 @@ def GameFeatureChoiceGroups__new_0()
 end
 def GameFeatureChoiceGroups__s_getExclusiveInstance_0()
     GameFeatureChoiceGroups__clinit()
-    return GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive()
+        return GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive()
     return 0
     return 0
 end
 def GameFeatureChoiceGroups__s_getMultipleInstance_0()
     GameFeatureChoiceGroups__clinit()
-    return GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple()
+        return GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple()
     return 0
     return 0
 end
 def GameFeatureChoiceGroups__m_get_0(this)
-    return GameFeatureChoiceGroups__uget_hashtable(this)
+        return GameFeatureChoiceGroups__uget_hashtable(this)
     return 0
     return 0
 end
@@ -102,10 +102,10 @@ def GameFeatureChoiceGroups__m_add_2__pSO(this, p_name, p_list)
     l_list = 0
     l_name = p_name
     l_list = p_list
-    jm_put_2__hSO(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_put_2__hSO(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

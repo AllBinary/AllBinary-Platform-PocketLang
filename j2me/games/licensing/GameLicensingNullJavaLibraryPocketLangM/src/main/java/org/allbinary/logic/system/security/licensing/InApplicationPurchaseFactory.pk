@@ -44,7 +44,7 @@ def InApplicationPurchaseFactory__initFields(this)
 end
 def InApplicationPurchaseFactory__s_getInstance_0()
     InApplicationPurchaseFactory__clinit()
-    return InApplicationPurchaseFactory__sget_instance()
+        return InApplicationPurchaseFactory__sget_instance()
     return 0
     return 0
 end
@@ -121,7 +121,7 @@ end
 def InApplicationPurchaseFactory__m_isPurchased_1__pO(this, p_lockableFeature)
     l_lockableFeature = 0
     l_lockableFeature = p_lockableFeature
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -132,12 +132,12 @@ def InApplicationPurchaseFactory__m_add_1__pO(this, p_lockableFeature)
     return 0
 end
 def InApplicationPurchaseFactory__m_getUserName_0(this)
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end
 def InApplicationPurchaseFactory__m_isEnabled_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end

@@ -68,7 +68,7 @@ def AxisMathVectorUtil__new_0()
 end
 def AxisMathVectorUtil__s_getInstance_0()
     AxisMathVectorUtil__clinit()
-    return AxisMathVectorUtil__sget_instance()
+        return AxisMathVectorUtil__sget_instance()
     return 0
     return 0
 end
@@ -77,7 +77,7 @@ def AxisMathVectorUtil__m_calculateX_2__pLI(this, p_magnitude, p_angle)
     l_angle = 0
     l_magnitude = p_magnitude
     l_angle = p_angle
-    return jldiv(jlmul(l_magnitude, jm_cos_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_angle)), 10)
+        return jldiv(jlmul(l_magnitude, jm_cos_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_angle)), 10)
     return 0
     return 0
 end
@@ -86,7 +86,7 @@ def AxisMathVectorUtil__m_calculateY_2__pLI(this, p_magnitude, p_angle)
     l_angle = 0
     l_magnitude = p_magnitude
     l_angle = p_angle
-    return jldiv(jlmul(l_magnitude, jm_sin_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_angle)), 10)
+        return jldiv(jlmul(l_magnitude, jm_sin_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_angle)), 10)
     return 0
     return 0
 end
@@ -95,7 +95,7 @@ def AxisMathVectorUtil__m_calculateZ_2__pLI(this, p_magnitude, p_otherAngle)
     l_otherAngle = 0
     l_magnitude = p_magnitude
     l_otherAngle = p_otherAngle
-    return jldiv(jlmul(l_magnitude, jm_sin_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_otherAngle)), 10)
+        return jldiv(jlmul(l_magnitude, jm_sin_1__hI(AxisMathVectorUtil__uget_noDecimalTrigTable(this), l_otherAngle)), 10)
     return 0
     return 0
 end

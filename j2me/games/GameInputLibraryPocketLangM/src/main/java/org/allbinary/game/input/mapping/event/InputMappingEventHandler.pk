@@ -64,7 +64,7 @@ def InputMappingEventHandler__new_0()
 end
 def InputMappingEventHandler__s_getInstance_0()
     InputMappingEventHandler__clinit()
-    return InputMappingEventHandler__sget_gameKeyEventHandler()
+        return InputMappingEventHandler__sget_gameKeyEventHandler()
     return 0
     return 0
 end
@@ -74,11 +74,11 @@ def InputMappingEventHandler__m_process_2__pOO(this, p_eventObject, p_eventListe
     l_inputMappingEventListenerInterface = 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    l_inputMappingEventListenerInterface = l_eventListenerInterface
-    jm_onInputMappingEvent_1__hO(l_inputMappingEventListenerInterface, l_eventObject)
-    if (jexc != 0) then
-        return 0
-    end
+        l_inputMappingEventListenerInterface = l_eventListenerInterface
+        jm_onInputMappingEvent_1__hO(l_inputMappingEventListenerInterface, l_eventObject)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

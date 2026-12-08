@@ -38,7 +38,7 @@ def SpecialGameInputProcessor__init_1(this, p_collidableDestroyableDamageableLay
         return 0
     end
     SpecialGameInputProcessor__initFields(this)
-    SpecialGameInputProcessor__uset_collidableDestroyableDamageableLayer(this, l_collidableDestroyableDamageableLayer)
+        SpecialGameInputProcessor__uset_collidableDestroyableDamageableLayer(this, l_collidableDestroyableDamageableLayer)
     return 0
     return 0
 end

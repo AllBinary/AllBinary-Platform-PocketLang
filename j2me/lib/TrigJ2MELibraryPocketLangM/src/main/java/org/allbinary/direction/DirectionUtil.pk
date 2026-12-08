@@ -53,7 +53,7 @@ def DirectionUtil__initFields(this)
 end
 def DirectionUtil__s_getInstance_0()
     DirectionUtil__clinit()
-    return DirectionUtil__sget_instance()
+        return DirectionUtil__sget_instance()
     return 0
     return 0
 end
@@ -65,46 +65,46 @@ def DirectionUtil__init_0(this)
         return 0
     end
     DirectionUtil__initFields(this)
-    l_angleFactory = AngleFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_directionFactory = DirectionFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jr_aset(DirectionUtil__uget_directionArray(this), jm_getValue_0(jgetf_LEFT(l_directionFactory)), jgetf_LEFT(l_angleFactory))
-    if (jexc != 0) then
-        return 0
-    end
-    jr_aset(DirectionUtil__uget_directionArray(this), jm_getValue_0(jgetf_RIGHT(l_directionFactory)), jgetf_RIGHT(l_angleFactory))
-    if (jexc != 0) then
-        return 0
-    end
-    jr_aset(DirectionUtil__uget_directionArray(this), jm_getValue_0(jgetf_UP(l_directionFactory)), jgetf_UP(l_angleFactory))
-    if (jexc != 0) then
-        return 0
-    end
-    jr_aset(DirectionUtil__uget_directionArray(this), jm_getValue_0(jgetf_DOWN(l_directionFactory)), jgetf_DOWN(l_angleFactory))
-    if (jexc != 0) then
-        return 0
-    end
-    jr_aset(DirectionUtil__uget_directionArray2(this), jm_getValue_0(jgetf_LEFT(l_directionFactory)), jgetf_LEFT(l_angleFactory))
-    if (jexc != 0) then
-        return 0
-    end
-    jr_aset(DirectionUtil__uget_directionArray2(this), jm_getValue_0(jgetf_RIGHT(l_directionFactory)), jgetf_RIGHT(l_angleFactory))
-    if (jexc != 0) then
-        return 0
-    end
-    jr_aset(DirectionUtil__uget_directionArray2(this), jm_getValue_0(jgetf_UP(l_directionFactory)), jgetf_UP(l_angleFactory))
-    if (jexc != 0) then
-        return 0
-    end
-    jr_aset(DirectionUtil__uget_directionArray2(this), jm_getValue_0(jgetf_DOWN(l_directionFactory)), jgetf_DOWN(l_angleFactory))
-    if (jexc != 0) then
-        return 0
-    end
+        l_angleFactory = AngleFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_directionFactory = DirectionFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jr_aset(DirectionUtil__uget_directionArray(this), jm_getValue_0(jgetf_LEFT(l_directionFactory)), jgetf_LEFT(l_angleFactory))
+        if (jexc != 0) then
+            return 0
+        end
+        jr_aset(DirectionUtil__uget_directionArray(this), jm_getValue_0(jgetf_RIGHT(l_directionFactory)), jgetf_RIGHT(l_angleFactory))
+        if (jexc != 0) then
+            return 0
+        end
+        jr_aset(DirectionUtil__uget_directionArray(this), jm_getValue_0(jgetf_UP(l_directionFactory)), jgetf_UP(l_angleFactory))
+        if (jexc != 0) then
+            return 0
+        end
+        jr_aset(DirectionUtil__uget_directionArray(this), jm_getValue_0(jgetf_DOWN(l_directionFactory)), jgetf_DOWN(l_angleFactory))
+        if (jexc != 0) then
+            return 0
+        end
+        jr_aset(DirectionUtil__uget_directionArray2(this), jm_getValue_0(jgetf_LEFT(l_directionFactory)), jgetf_LEFT(l_angleFactory))
+        if (jexc != 0) then
+            return 0
+        end
+        jr_aset(DirectionUtil__uget_directionArray2(this), jm_getValue_0(jgetf_RIGHT(l_directionFactory)), jgetf_RIGHT(l_angleFactory))
+        if (jexc != 0) then
+            return 0
+        end
+        jr_aset(DirectionUtil__uget_directionArray2(this), jm_getValue_0(jgetf_UP(l_directionFactory)), jgetf_UP(l_angleFactory))
+        if (jexc != 0) then
+            return 0
+        end
+        jr_aset(DirectionUtil__uget_directionArray2(this), jm_getValue_0(jgetf_DOWN(l_directionFactory)), jgetf_DOWN(l_angleFactory))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -122,14 +122,14 @@ end
 def DirectionUtil__m_getAngle_1__pO(this, p_direction)
     l_direction = 0
     l_direction = p_direction
-    return jr_aget(DirectionUtil__uget_directionArray2(this), jm_getValue_0(l_direction))
+        return jr_aget(DirectionUtil__uget_directionArray2(this), jm_getValue_0(l_direction))
     return 0
     return 0
 end
 def DirectionUtil__m_getFrameAngle_1__pO(this, p_direction)
     l_direction = 0
     l_direction = p_direction
-    return jr_aget(DirectionUtil__uget_directionArray(this), jm_getValue_0(l_direction))
+        return jr_aget(DirectionUtil__uget_directionArray(this), jm_getValue_0(l_direction))
     return 0
     return 0
 end

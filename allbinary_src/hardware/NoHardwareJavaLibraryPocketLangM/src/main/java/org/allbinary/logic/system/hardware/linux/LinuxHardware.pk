@@ -52,146 +52,146 @@ end
 def LinuxHardware__m_getMultimedia_1__pI(this, p_index)
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def LinuxHardware__m_getBridge_1__pI(this, p_index)
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def LinuxHardware__m_getCpu_1__pI(this, p_index)
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def LinuxHardware__m_getEthernet_1__pI(this, p_index)
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def LinuxHardware__m_getFireWire_1__pI(this, p_index)
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def LinuxHardware__m_getHardDriveController_1__pI(this, p_index)
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def LinuxHardware__m_getHardDrive_1__pI(this, p_index)
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def LinuxHardware__m_getMachineAccessControlAddress_1__pI(this, p_index)
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def LinuxHardware__m_getMonitor_1__pI(this, p_index)
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def LinuxHardware__m_getUsb_1__pI(this, p_index)
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def LinuxHardware__m_getVideo_1__pI(this, p_index)
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def LinuxHardware__m_getComponent_1__pI(this, p_index)
     l_index = 0
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def LinuxHardware__m_toString_0(this)
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end
 def LinuxHardware__m_compareTo_1__pO(this, p_hardwareInterface)
     l_hardwareInterface = 0
     l_hardwareInterface = p_hardwareInterface
-    return 1
+        return 1
     return 0
     return 0
 end
 def LinuxHardware__m_difference_1__pO(this, p_hardwareInterface)
     l_hardwareInterface = 0
     l_hardwareInterface = p_hardwareInterface
-    return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
+        return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
     return 0
     return 0
 end
 def LinuxHardware__m_isNextHardware_1__pS(this, p_nextLine)
     l_nextLine = 0
     l_nextLine = p_nextLine
-    return 0
+        return 0
     return 0
     return 0
 end

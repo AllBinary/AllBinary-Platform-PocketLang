@@ -61,7 +61,7 @@ def LicenseInitInfoUtil__initFields(this)
 end
 def LicenseInitInfoUtil__s_getInstance_0()
     LicenseInitInfoUtil__clinit()
-    return LicenseInitInfoUtil__sget_instance()
+        return LicenseInitInfoUtil__sget_instance()
     return 0
     return 0
 end
@@ -98,7 +98,7 @@ def LicenseInitInfoUtil__m_write_1__pO(this, p_initData)
     return 0
 end
 def LicenseInitInfoUtil__m_read_0(this)
-    return jm_readAgain_1__hI(this, 0)
+        return jm_readAgain_1__hI(this, 0)
     return 0
     return 0
 end
@@ -106,19 +106,19 @@ def LicenseInitInfoUtil__m_readAgain_1__pI(this, p_initializeCounter)
     l_initializeCounter = 0
     l_licenseInitInfo = 0
     l_initializeCounter = p_initializeCounter
-    l_licenseInitInfo = LicenseInitInfo__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_clearServers_0(l_licenseInitInfo)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addServer_1__hS(l_licenseInitInfo, LicenseInitInfoUtil__uget_OFFICIAL_ALLBINARY_SERVICES_SERVER(this))
-    if (jexc != 0) then
-        return 0
-    end
-    return l_licenseInitInfo
+        l_licenseInitInfo = LicenseInitInfo__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_clearServers_0(l_licenseInitInfo)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addServer_1__hS(l_licenseInitInfo, LicenseInitInfoUtil__uget_OFFICIAL_ALLBINARY_SERVICES_SERVER(this))
+        if (jexc != 0) then
+            return 0
+        end
+        return l_licenseInitInfo
     return 0
     return 0
 end

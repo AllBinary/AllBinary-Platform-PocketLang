@@ -32,11 +32,11 @@ end
 def SpecialUpGameInputProcessor__init_1(this, p_collidableDestroyableDamageableLayer)
     l_collidableDestroyableDamageableLayer = 0
     l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer
-    SpecialGameInputProcessor__init_1(this, l_collidableDestroyableDamageableLayer)
-    if (jexc != 0) then
-        return 0
-    end
-    SpecialUpGameInputProcessor__initFields(this)
+        SpecialGameInputProcessor__init_1(this, l_collidableDestroyableDamageableLayer)
+        if (jexc != 0) then
+            return 0
+        end
+        SpecialUpGameInputProcessor__initFields(this)
     return 0
     return 0
 end
@@ -56,10 +56,10 @@ def SpecialUpGameInputProcessor__m_processEvent_2__pOO(this, p_allbinaryLayerMan
     l_gameKeyEvent = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
-    jm_up_0(SpecialUpGameInputProcessor__uget_collidableDestroyableDamageableLayer(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_up_0(SpecialUpGameInputProcessor__uget_collidableDestroyableDamageableLayer(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

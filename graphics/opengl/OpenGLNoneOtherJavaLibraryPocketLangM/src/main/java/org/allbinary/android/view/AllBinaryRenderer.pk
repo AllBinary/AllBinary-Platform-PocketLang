@@ -63,7 +63,7 @@ def AllBinaryRenderer__new_0()
 end
 def AllBinaryRenderer__s_getInstance_0()
     AllBinaryRenderer__clinit()
-    return AllBinaryRenderer__sget_instance()
+        return AllBinaryRenderer__sget_instance()
     return 0
     return 0
 end

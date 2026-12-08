@@ -37,12 +37,12 @@ def ABTextFieldItem__init_10(this, p_canvas, p_visitor, p_label, p_value, p_maxS
     l_font = p_font
     l_backgroundBasicColor = p_backgroundBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
-    ABTextItem__init_5(this, l_label, l_layout, l_altText, l_backgroundBasicColor, l_foregroundBasicColor)
-    if (jexc != 0) then
-        return 0
-    end
-    ABTextFieldItem__initFields(this)
-    ABTextFieldItem__uset_font(this, l_font)
+        ABTextItem__init_5(this, l_label, l_layout, l_altText, l_backgroundBasicColor, l_foregroundBasicColor)
+        if (jexc != 0) then
+            return 0
+        end
+        ABTextFieldItem__initFields(this)
+        ABTextFieldItem__uset_font(this, l_font)
     return 0
     return 0
 end
@@ -58,7 +58,7 @@ def ABTextFieldItem__new_10(p_canvas, p_visitor, p_label, p_value, p_maxSize, p_
     return 0
 end
 def ABTextFieldItem__m_getLabel_0(this)
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end
@@ -69,7 +69,7 @@ def ABTextFieldItem__m_setLabel_1__pS(this, p_label)
     return 0
 end
 def ABTextFieldItem__m_getString_0(this)
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end
@@ -86,7 +86,7 @@ def ABTextFieldItem__m_setFocus_1__pZ(this, p_state)
     return 0
 end
 def ABTextFieldItem__m_getFontHeight_0(this)
-    return jm_getHeight_0(ABTextFieldItem__uget_font(this))
+        return jm_getHeight_0(ABTextFieldItem__uget_font(this))
     return 0
     return 0
 end

@@ -42,7 +42,7 @@ def LockablePaintable__init_1(this, p_lockedIndex)
         return 0
     end
     LockablePaintable__initFields(this)
-    LockablePaintable__uset_lockedIndex(this, l_lockedIndex)
+        LockablePaintable__uset_lockedIndex(this, l_lockedIndex)
     return 0
     return 0
 end
@@ -66,22 +66,22 @@ def LockablePaintable__m_paint_4__pOIII(this, p_graphics, p_currentIndex, p_x, p
     l_currentIndex = p_currentIndex
     l_x = p_x
     l_y = p_y
-    if ((jm_isLocked_0(LockedUtil__s_getInstance_0()) != 0) and (l_currentIndex >= jm_getLockedIndex_0(this))) then
-        jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, l_x, l_y)
-        if (jexc != 0) then
-            return 0
+        if ((jm_isLocked_0(LockedUtil__s_getInstance_0()) != 0) and (l_currentIndex >= jm_getLockedIndex_0(this))) then
+            jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, l_x, l_y)
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end
 def LockablePaintable__m_getLockedIndex_0(this)
-    return LockablePaintable__uget_lockedIndex(this)
+        return LockablePaintable__uget_lockedIndex(this)
     return 0
     return 0
 end
 def LockablePaintable__m_getAnimation_0(this)
-    return LockablePaintable__uget_animation(this)
+        return LockablePaintable__uget_animation(this)
     return 0
     return 0
 end

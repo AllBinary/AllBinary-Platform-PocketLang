@@ -49,7 +49,7 @@ def WindowsOperatingSystemFactory__initFields(this)
 end
 def WindowsOperatingSystemFactory__s_getInstance_0()
     WindowsOperatingSystemFactory__clinit()
-    return WindowsOperatingSystemFactory__sget_instance()
+        return WindowsOperatingSystemFactory__sget_instance()
     return 0
     return 0
 end
@@ -79,80 +79,80 @@ def WindowsOperatingSystemFactory__m_getOperatingSystemInstance_0(this)
     l_operatingSystemInterface = 0
     l_e = 0
     l_commonStrings = 0
-    while true do
-        l_operatingSystems = OperatingSystems__s_getInstance_0()
-        if (jexc != 0) then
-            break
-        end
-        l_osName = jm_getName_0(SystemProperties__s_getInstance_0())
-        if (jexc != 0) then
-            break
-        end
-        l_operatingSystemInterface = 0
-        if (jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_NT(l_operatingSystems)) == 0) then
-            l_operatingSystemInterface = WindowsOS__new_0()
+        while true do
+            l_operatingSystems = OperatingSystems__s_getInstance_0()
             if (jexc != 0) then
                 break
             end
-        elif (jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_10(l_operatingSystems)) == 0) then
-            l_operatingSystemInterface = WindowsOS__new_0()
+            l_osName = jm_getName_0(SystemProperties__s_getInstance_0())
             if (jexc != 0) then
                 break
             end
-        elif (jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_11(l_operatingSystems)) == 0) then
-            l_operatingSystemInterface = WindowsOS__new_0()
-            if (jexc != 0) then
-                break
-            end
-        elif (jm_compareTo_1__hS(l_osName, jgetf_WINDOWS2000(l_operatingSystems)) == 0) then
-            l_operatingSystemInterface = WindowsOS__new_0()
-            if (jexc != 0) then
-                break
-            end
-        elif (jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_XP(l_operatingSystems)) == 0) then
-            l_operatingSystemInterface = WindowsOS__new_0()
-            if (jexc != 0) then
-                break
-            end
-        elif (jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_VISTA(l_operatingSystems)) == 0) then
-            l_operatingSystemInterface = WindowsOS__new_0()
-            if (jexc != 0) then
-                break
-            end
-        else
-            if (jm_isUnknownSpecificOSAllowed_0(l_operatingSystems) != 0) then
+            l_operatingSystemInterface = 0
+            if (jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_NT(l_operatingSystems)) == 0) then
+                l_operatingSystemInterface = WindowsOS__new_0()
+                if (jexc != 0) then
+                    break
+                end
+            elif (jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_10(l_operatingSystems)) == 0) then
+                l_operatingSystemInterface = WindowsOS__new_0()
+                if (jexc != 0) then
+                    break
+                end
+            elif (jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_11(l_operatingSystems)) == 0) then
+                l_operatingSystemInterface = WindowsOS__new_0()
+                if (jexc != 0) then
+                    break
+                end
+            elif (jm_compareTo_1__hS(l_osName, jgetf_WINDOWS2000(l_operatingSystems)) == 0) then
+                l_operatingSystemInterface = WindowsOS__new_0()
+                if (jexc != 0) then
+                    break
+                end
+            elif (jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_XP(l_operatingSystems)) == 0) then
+                l_operatingSystemInterface = WindowsOS__new_0()
+                if (jexc != 0) then
+                    break
+                end
+            elif (jm_compareTo_1__hS(l_osName, jgetf_WINDOWS_VISTA(l_operatingSystems)) == 0) then
                 l_operatingSystemInterface = WindowsOS__new_0()
                 if (jexc != 0) then
                     break
                 end
             else
-                jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_eeabe6f62ef39b9b")), l_osName)))
-                if (jexc != 0) then
-                    break
+                if (jm_isUnknownSpecificOSAllowed_0(l_operatingSystems) != 0) then
+                    l_operatingSystemInterface = WindowsOS__new_0()
+                    if (jexc != 0) then
+                        break
+                    end
+                else
+                    jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_eeabe6f62ef39b9b")), l_osName)))
+                    if (jexc != 0) then
+                        break
+                    end
                 end
             end
+            return l_operatingSystemInterface
+            break
         end
-        return l_operatingSystemInterface
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            l_commonStrings = CommonStrings__s_getInstance_0()
-            if (jexc != 0) then
-                return 0
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                l_commonStrings = CommonStrings__s_getInstance_0()
+                if (jexc != 0) then
+                    return 0
+                end
+                jm_put_4__hSOSU(WindowsOperatingSystemFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
             end
-            jm_put_4__hSOSU(WindowsOperatingSystemFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
-            if (jexc != 0) then
-                return 0
-            end
+            return NoOperatingSystem__sget_NO_OPERATING_SYSTEM()
         end
-        return NoOperatingSystem__sget_NO_OPERATING_SYSTEM()
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

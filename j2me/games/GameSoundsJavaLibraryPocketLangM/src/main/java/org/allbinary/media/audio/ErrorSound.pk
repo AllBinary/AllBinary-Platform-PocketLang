@@ -43,11 +43,11 @@ def ErrorSound__initFields(this)
     return 0
 end
 def ErrorSound__init_0(this)
-    CompositeSound__init_1(this, jr_str(jr_lit("jls_4a45a6180e88a234")))
-    if (jexc != 0) then
-        return 0
-    end
-    ErrorSound__initFields(this)
+        CompositeSound__init_1(this, jr_str(jr_lit("jls_4a45a6180e88a234")))
+        if (jexc != 0) then
+            return 0
+        end
+        ErrorSound__initFields(this)
     return 0
     return 0
 end
@@ -64,7 +64,7 @@ def ErrorSound__new_0()
 end
 def ErrorSound__s_getInstance_0()
     ErrorSound__clinit()
-    return ErrorSound__sget_soundInterface()
+        return ErrorSound__sget_soundInterface()
     return 0
     return 0
 end

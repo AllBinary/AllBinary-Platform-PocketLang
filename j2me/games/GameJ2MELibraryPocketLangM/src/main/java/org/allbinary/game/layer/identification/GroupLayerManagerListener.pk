@@ -53,7 +53,7 @@ def GroupLayerManagerListener__initFields(this)
 end
 def GroupLayerManagerListener__s_getInstance_0()
     GroupLayerManagerListener__clinit()
-    return GroupLayerManagerListener__sget_SINGLETON()
+        return GroupLayerManagerListener__sget_SINGLETON()
     return 0
     return 0
 end
@@ -63,10 +63,10 @@ def GroupLayerManagerListener__init_0(this)
         return 0
     end
     GroupLayerManagerListener__initFields(this)
-    jm_addListener_1__hO(LayerManagerEventHandler__s_getInstance_0(), this)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_addListener_1__hO(LayerManagerEventHandler__s_getInstance_0(), this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -86,33 +86,33 @@ def GroupLayerManagerListener__m_clear_0(this)
     l_size = 0
     l_index = 0
     jfirst_N71357 = 0
-    l_groupList = 0
-    l_size = jm_size_0(GroupLayerManagerListener__uget_list(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = ji((l_size - 1))
-    jfirst_N71357 = 1
-    while true do
-        if (not (jfirst_N71357 != 0)) then
-            l_index = ji((l_index - 1))
-        end
-        jfirst_N71357 = 0
-        if (not (l_index >= 0)) then
-            break
-        end
-        l_groupList = jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_index)
+        l_groupList = 0
+        l_size = jm_size_0(GroupLayerManagerListener__uget_list(this))
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_clear_0(l_groupList)
+        l_index = ji((l_size - 1))
+        jfirst_N71357 = 1
+        while true do
+            if (not (jfirst_N71357 != 0)) then
+                l_index = ji((l_index - 1))
+            end
+            jfirst_N71357 = 0
+            if (not (l_index >= 0)) then
+                break
+            end
+            l_groupList = jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_index)
+            if (jexc != 0) then
+                break
+            end
+            jm_clear_0(l_groupList)
+            if (jexc != 0) then
+                break
+            end
+        end
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -120,11 +120,11 @@ def GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO(this, p_groupIn
     l_groupInterfaceCompositeInterface = 0
     l_groupInterfaceArray = 0
     l_groupInterfaceCompositeInterface = p_groupInterfaceCompositeInterface
-    l_groupInterfaceArray = jm_getGroupInterface_0(l_groupInterfaceCompositeInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_getGroupSize_1__hO(this, jr_aget(l_groupInterfaceArray, 0))
+        l_groupInterfaceArray = jm_getGroupInterface_0(l_groupInterfaceCompositeInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_getGroupSize_1__hO(this, jr_aget(l_groupInterfaceArray, 0))
     return 0
     return 0
 end
@@ -132,11 +132,11 @@ def GroupLayerManagerListener__m_getGroupSize_1__pO(this, p_groupInterface)
     l_groupInterface = 0
     l_id = 0
     l_groupInterface = p_groupInterface
-    l_id = jm_getGroupId_0(l_groupInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_getGroupSizeById_1__hI(this, l_id)
+        l_id = jm_getGroupId_0(l_groupInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_getGroupSizeById_1__hI(this, l_id)
     return 0
     return 0
 end
@@ -144,11 +144,11 @@ def GroupLayerManagerListener__m_getList_1__pO(this, p_groupInterface)
     l_groupInterface = 0
     l_id = 0
     l_groupInterface = p_groupInterface
-    l_id = jm_getGroupId_0(l_groupInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_getListById_1__hI(this, l_id)
+        l_id = jm_getGroupId_0(l_groupInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_getListById_1__hI(this, l_id)
     return 0
     return 0
 end
@@ -156,11 +156,11 @@ def GroupLayerManagerListener__m_getListById_1__pI(this, p_groupId)
     l_groupId = 0
     l_groupList = 0
     l_groupId = p_groupId
-    l_groupList = jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_groupId)
-    if (jexc != 0) then
-        return 0
-    end
-    return l_groupList
+        l_groupList = jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_groupId)
+        if (jexc != 0) then
+            return 0
+        end
+        return l_groupList
     return 0
     return 0
 end
@@ -169,15 +169,15 @@ def GroupLayerManagerListener__m_getGroupSizeById_1__pI(this, p_groupId)
     l_groupList = 0
     l_size = 0
     l_groupId = p_groupId
-    l_groupList = jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_groupId)
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jm_size_0(l_groupList)
-    if (jexc != 0) then
-        return 0
-    end
-    return l_size
+        l_groupList = jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_groupId)
+        if (jexc != 0) then
+            return 0
+        end
+        l_size = jm_size_0(l_groupList)
+        if (jexc != 0) then
+            return 0
+        end
+        return l_size
     return 0
     return 0
 end
@@ -189,42 +189,42 @@ def GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO(this, p_groupInter
     jfirst_N72390 = 0
     l_groupSize = 0
     l_groupInterface = p_groupInterface
-    l_id = jm_getGroupId_0(l_groupInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jm_size_0(GroupLayerManagerListener__uget_list(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = ji((l_size - 1))
-    jfirst_N72390 = 1
-    while true do
-        if (not (jfirst_N72390 != 0)) then
-            l_index = ji((l_index - 1))
+        l_id = jm_getGroupId_0(l_groupInterface)
+        if (jexc != 0) then
+            return 0
         end
-        jfirst_N72390 = 0
-        if (not (l_index >= 0)) then
-            break
+        l_size = jm_size_0(GroupLayerManagerListener__uget_list(this))
+        if (jexc != 0) then
+            return 0
         end
-        if (l_id != l_index) then
-            l_groupSize = jm_getGroupSizeById_1__hI(this, l_index)
-            if (jexc != 0) then
+        l_index = ji((l_size - 1))
+        jfirst_N72390 = 1
+        while true do
+            if (not (jfirst_N72390 != 0)) then
+                l_index = ji((l_index - 1))
+            end
+            jfirst_N72390 = 0
+            if (not (l_index >= 0)) then
                 break
             end
-            if (l_groupSize != 0) then
-                jm_putF_3__hSOS(GroupLayerManagerListener__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_0a5f6128c10755bc"))), l_groupSize)), this, jr_str(jr_lit("jls_58c0e970e3e8fb11")))
+            if (l_id != l_index) then
+                l_groupSize = jm_getGroupSizeById_1__hI(this, l_index)
                 if (jexc != 0) then
                     break
                 end
-                return 0
+                if (l_groupSize != 0) then
+                    jm_putF_3__hSOS(GroupLayerManagerListener__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_0a5f6128c10755bc"))), l_groupSize)), this, jr_str(jr_lit("jls_58c0e970e3e8fb11")))
+                    if (jexc != 0) then
+                        break
+                    end
+                    return 0
+                end
             end
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return 1
+        if (jexc != 0) then
+            return 0
+        end
+        return 1
     return 0
     return 0
 end
@@ -242,58 +242,58 @@ def GroupLayerManagerListener__m_isIdInList_2__pIO(this, p_id, p_excludeGroupLis
     jfirst_N72978 = 0
     l_id = p_id
     l_excludeGroupList = p_excludeGroupList
-    l_size = jm_size_0(l_excludeGroupList)
-    if (jexc != 0) then
-        return 0
-    end
-    l_groupInterfaceArray = 0
-    l_groupInterface = 0
-    l_groupId = 0
-    l_index = ji((l_size - 1))
-    jfirst_N72862 = 1
-    while true do
-        if (not (jfirst_N72862 != 0)) then
-            l_index = ji((l_index - 1))
-        end
-        jfirst_N72862 = 0
-        if (not (l_index >= 0)) then
-            break
-        end
-        l_groupInterfaceArray = jr_aget(jgetf_objectArray(l_excludeGroupList), l_index)
+        l_size = jm_size_0(l_excludeGroupList)
         if (jexc != 0) then
-            break
+            return 0
         end
-        l_size2 = jr_alen(l_groupInterfaceArray)
-        l_index2 = 0
-        jfirst_N72978 = 1
+        l_groupInterfaceArray = 0
+        l_groupInterface = 0
+        l_groupId = 0
+        l_index = ji((l_size - 1))
+        jfirst_N72862 = 1
         while true do
-            if (not (jfirst_N72978 != 0)) then
-                l_index2 = ji((l_index2 + 1))
+            if (not (jfirst_N72862 != 0)) then
+                l_index = ji((l_index - 1))
             end
-            jfirst_N72978 = 0
-            if (not (l_index2 < l_size2)) then
+            jfirst_N72862 = 0
+            if (not (l_index >= 0)) then
                 break
             end
-            l_groupInterface = jr_aget(l_groupInterfaceArray, l_index2)
+            l_groupInterfaceArray = jr_aget(jgetf_objectArray(l_excludeGroupList), l_index)
             if (jexc != 0) then
                 break
             end
-            l_groupId = jm_getGroupId_0(l_groupInterface)
+            l_size2 = jr_alen(l_groupInterfaceArray)
+            l_index2 = 0
+            jfirst_N72978 = 1
+            while true do
+                if (not (jfirst_N72978 != 0)) then
+                    l_index2 = ji((l_index2 + 1))
+                end
+                jfirst_N72978 = 0
+                if (not (l_index2 < l_size2)) then
+                    break
+                end
+                l_groupInterface = jr_aget(l_groupInterfaceArray, l_index2)
+                if (jexc != 0) then
+                    break
+                end
+                l_groupId = jm_getGroupId_0(l_groupInterface)
+                if (jexc != 0) then
+                    break
+                end
+                if (l_groupId == l_id) then
+                    return 1
+                end
+            end
             if (jexc != 0) then
                 break
-            end
-            if (l_groupId == l_id) then
-                return 1
             end
         end
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
         return 0
-    end
-    return 0
     return 0
     return 0
 end
@@ -306,59 +306,59 @@ def GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI(this, p_exclud
     l_groupSize = 0
     l_excludeGroupList = p_excludeGroupList
     l_maxSize = p_maxSize
-    l_size = jm_size_0(GroupLayerManagerListener__uget_list(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = ji((l_size - 1))
-    jfirst_N73379 = 1
-    while true do
-        if (not (jfirst_N73379 != 0)) then
-            l_index = ji((l_index - 1))
+        l_size = jm_size_0(GroupLayerManagerListener__uget_list(this))
+        if (jexc != 0) then
+            return 0
         end
-        jfirst_N73379 = 0
-        if (not (l_index >= 0)) then
-            break
-        end
-        if (not (jm_isIdInList_2__hIO(this, l_index, l_excludeGroupList) != 0)) then
-            l_groupSize = jm_getGroupSizeById_1__hI(this, l_index)
-            if (jexc != 0) then
+        l_index = ji((l_size - 1))
+        jfirst_N73379 = 1
+        while true do
+            if (not (jfirst_N73379 != 0)) then
+                l_index = ji((l_index - 1))
+            end
+            jfirst_N73379 = 0
+            if (not (l_index >= 0)) then
                 break
             end
-            if (l_groupSize >= l_maxSize) then
-                return 0
+            if (not (jm_isIdInList_2__hIO(this, l_index, l_excludeGroupList) != 0)) then
+                l_groupSize = jm_getGroupSizeById_1__hI(this, l_index)
+                if (jexc != 0) then
+                    break
+                end
+                if (l_groupSize >= l_maxSize) then
+                    return 0
+                end
             end
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return 1
+        if (jexc != 0) then
+            return 0
+        end
+        return 1
     return 0
     return 0
 end
 def GroupLayerManagerListener__m_init_1__pI(this, p_total)
     l_total = 0
     l_total = p_total
-    while (jm_size_0(GroupLayerManagerListener__uget_list(this)) <= ji((l_total + 1))) do
-        jm_add_1__hO(GroupLayerManagerListener__uget_list(this), BasicArrayListD__new_0())
-        if (jexc != 0) then
-            break
+        while (jm_size_0(GroupLayerManagerListener__uget_list(this)) <= ji((l_total + 1))) do
+            jm_add_1__hO(GroupLayerManagerListener__uget_list(this), BasicArrayListD__new_0())
+            if (jexc != 0) then
+                break
+            end
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def GroupLayerManagerListener__m_onEvent_1__pO(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
-    if (jexc != 0) then
-        return 0
-    end
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -372,52 +372,52 @@ def GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(this, p_layerMa
     l_index = 0
     jfirst_N74131 = 0
     l_layerManagerEvent = p_layerManagerEvent
-    l_layerInterface = jm_getLayerInterface_0(l_layerManagerEvent)
-    if (jexc != 0) then
-        return 0
-    end
-    l_groupInterfaceArray = jm_getGroupInterface_0(l_layerInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jr_alen(l_groupInterfaceArray)
-    l_id = 0
-    l_groupList = 0
-    l_index = 0
-    jfirst_N74131 = 1
-    while true do
-        if (not (jfirst_N74131 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N74131 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        l_id = jm_getGroupId_0(jr_aget(l_groupInterfaceArray, l_index))
+        l_layerInterface = jm_getLayerInterface_0(l_layerManagerEvent)
         if (jexc != 0) then
-            break
+            return 0
         end
-        l_groupList = jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_id)
+        l_groupInterfaceArray = jm_getGroupInterface_0(l_layerInterface)
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (l_groupList == 0) then
-            jm_putF_3__hSOS(GroupLayerManagerListener__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_a389d084bf2f13ea"))), l_id)), this, jr_str(jr_lit("jls_2ca10d0cf6c0ee0c")))
+        l_size = jr_alen(l_groupInterfaceArray)
+        l_id = 0
+        l_groupList = 0
+        l_index = 0
+        jfirst_N74131 = 1
+        while true do
+            if (not (jfirst_N74131 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N74131 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            l_id = jm_getGroupId_0(jr_aget(l_groupInterfaceArray, l_index))
             if (jexc != 0) then
                 break
             end
-        end
-        if (not (jm_contains_1__hO(l_groupList, l_layerInterface) != 0)) then
-            jm_add_1__hO(l_groupList, l_layerInterface)
+            l_groupList = jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_id)
             if (jexc != 0) then
                 break
             end
-        else
+            if (l_groupList == 0) then
+                jm_putF_3__hSOS(GroupLayerManagerListener__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_a389d084bf2f13ea"))), l_id)), this, jr_str(jr_lit("jls_2ca10d0cf6c0ee0c")))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (not (jm_contains_1__hO(l_groupList, l_layerInterface) != 0)) then
+                jm_add_1__hO(l_groupList, l_layerInterface)
+                if (jexc != 0) then
+                    break
+                end
+            else
+            end
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -431,43 +431,43 @@ def GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(this, p_layerMa
     l_index = 0
     jfirst_N74796 = 0
     l_layerManagerEvent = p_layerManagerEvent
-    l_layerInterface = jm_getLayerInterface_0(l_layerManagerEvent)
-    if (jexc != 0) then
-        return 0
-    end
-    l_groupInterfaceArray = jm_getGroupInterface_0(l_layerInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jr_alen(l_groupInterfaceArray)
-    l_id = 0
-    l_groupList = 0
-    l_index = 0
-    jfirst_N74796 = 1
-    while true do
-        if (not (jfirst_N74796 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N74796 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        l_id = jm_getGroupId_0(jr_aget(l_groupInterfaceArray, l_index))
+        l_layerInterface = jm_getLayerInterface_0(l_layerManagerEvent)
         if (jexc != 0) then
-            break
+            return 0
         end
-        l_groupList = jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_id)
+        l_groupInterfaceArray = jm_getGroupInterface_0(l_layerInterface)
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_remove_1__hO(l_groupList, l_layerInterface)
+        l_size = jr_alen(l_groupInterfaceArray)
+        l_id = 0
+        l_groupList = 0
+        l_index = 0
+        jfirst_N74796 = 1
+        while true do
+            if (not (jfirst_N74796 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N74796 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            l_id = jm_getGroupId_0(jr_aget(l_groupInterfaceArray, l_index))
+            if (jexc != 0) then
+                break
+            end
+            l_groupList = jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_id)
+            if (jexc != 0) then
+                break
+            end
+            jm_remove_1__hO(l_groupList, l_layerInterface)
+            if (jexc != 0) then
+                break
+            end
+        end
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -480,69 +480,69 @@ def GroupLayerManagerListener__m_log_0(this)
     l_index = 0
     jfirst_N75334 = 0
     l_groupList = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_GROUP = jr_str(jr_lit("jls_037b381b2f0a5e0e"))
-    l_SPACE = jgetf_SPACE(CommonSeps__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    l_TOTAL_LABEL = jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jm_size_0(GroupLayerManagerListener__uget_list(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = ji((l_size - 1))
-    jfirst_N75334 = 1
-    while true do
-        if (not (jfirst_N75334 != 0)) then
-            l_index = ji((l_index - 1))
-        end
-        jfirst_N75334 = 0
-        if (not (l_index >= 0)) then
-            break
-        end
-        l_groupList = jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_index)
+        l_stringBuffer = StringMaker__new_0()
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_append_1__hS(l_stringBuffer, l_GROUP)
+        l_GROUP = jr_str(jr_lit("jls_037b381b2f0a5e0e"))
+        l_SPACE = jgetf_SPACE(CommonSeps__s_getInstance_0())
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_appendint_1__hI(l_stringBuffer, l_index)
+        l_TOTAL_LABEL = jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0())
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_append_1__hS(l_stringBuffer, l_SPACE)
+        l_size = jm_size_0(GroupLayerManagerListener__uget_list(this))
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_append_1__hS(l_stringBuffer, l_TOTAL_LABEL)
+        l_index = ji((l_size - 1))
+        jfirst_N75334 = 1
+        while true do
+            if (not (jfirst_N75334 != 0)) then
+                l_index = ji((l_index - 1))
+            end
+            jfirst_N75334 = 0
+            if (not (l_index >= 0)) then
+                break
+            end
+            l_groupList = jr_aget(jgetf_objectArray(GroupLayerManagerListener__uget_list(this)), l_index)
+            if (jexc != 0) then
+                break
+            end
+            jm_append_1__hS(l_stringBuffer, l_GROUP)
+            if (jexc != 0) then
+                break
+            end
+            jm_appendint_1__hI(l_stringBuffer, l_index)
+            if (jexc != 0) then
+                break
+            end
+            jm_append_1__hS(l_stringBuffer, l_SPACE)
+            if (jexc != 0) then
+                break
+            end
+            jm_append_1__hS(l_stringBuffer, l_TOTAL_LABEL)
+            if (jexc != 0) then
+                break
+            end
+            jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_groupList))
+            if (jexc != 0) then
+                break
+            end
+            jm_append_1__hS(l_stringBuffer, l_SPACE)
+            if (jexc != 0) then
+                break
+            end
+        end
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_groupList))
+        jm_putF_3__hSOS(GroupLayerManagerListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit("jls_1e40a02eb4fde725")))
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_append_1__hS(l_stringBuffer, l_SPACE)
-        if (jexc != 0) then
-            break
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    jm_putF_3__hSOS(GroupLayerManagerListener__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit("jls_1e40a02eb4fde725")))
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

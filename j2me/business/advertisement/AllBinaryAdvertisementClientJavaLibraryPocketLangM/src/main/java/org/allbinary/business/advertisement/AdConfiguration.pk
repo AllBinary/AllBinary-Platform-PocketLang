@@ -38,18 +38,18 @@ def AdConfiguration__init_1(this, p_advertIdArray)
         return 0
     end
     AdConfiguration__initFields(this)
-    AdConfiguration__uset_INNERACTIVE(this, jr_aget(l_advertIdArray, 0))
-    if (jexc != 0) then
-        return 0
-    end
-    AdConfiguration__uset_ADMOB(this, jr_aget(l_advertIdArray, 1))
-    if (jexc != 0) then
-        return 0
-    end
-    AdConfiguration__uset_LEADBOLT(this, jr_aget(l_advertIdArray, 2))
-    if (jexc != 0) then
-        return 0
-    end
+        AdConfiguration__uset_INNERACTIVE(this, jr_aget(l_advertIdArray, 0))
+        if (jexc != 0) then
+            return 0
+        end
+        AdConfiguration__uset_ADMOB(this, jr_aget(l_advertIdArray, 1))
+        if (jexc != 0) then
+            return 0
+        end
+        AdConfiguration__uset_LEADBOLT(this, jr_aget(l_advertIdArray, 2))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -65,7 +65,7 @@ def AdConfiguration__new_1(p_advertIdArray)
     return 0
 end
 def AdConfiguration__m_getValidAdSpots_0(this)
-    return jr_newArray(0)
+        return jr_newArray(0)
     return 0
     return 0
 end
@@ -92,7 +92,7 @@ def AdConfiguration__m_setToggleAds_1__pZ(this, p_showAds)
     return 0
 end
 def AdConfiguration__m_isShowAds_0(this)
-    return 1
+        return 1
     return 0
     return 0
 end

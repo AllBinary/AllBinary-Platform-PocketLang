@@ -38,7 +38,7 @@ def LayerPlacementType__init_1(this, p_type)
         return 0
     end
     LayerPlacementType__initFields(this)
-    LayerPlacementType__uset_type(this, l_type)
+        LayerPlacementType__uset_type(this, l_type)
     return 0
     return 0
 end
@@ -54,14 +54,14 @@ def LayerPlacementType__new_1(p_type)
     return 0
 end
 def LayerPlacementType__m_getType_0(this)
-    return LayerPlacementType__uget_type(this)
+        return LayerPlacementType__uget_type(this)
     return 0
     return 0
 end
 def LayerPlacementType__m_setType_1__pI(this, p_type)
     l_type = 0
     l_type = p_type
-    LayerPlacementType__uset_type(this, l_type)
+        LayerPlacementType__uset_type(this, l_type)
     return 0
     return 0
 end

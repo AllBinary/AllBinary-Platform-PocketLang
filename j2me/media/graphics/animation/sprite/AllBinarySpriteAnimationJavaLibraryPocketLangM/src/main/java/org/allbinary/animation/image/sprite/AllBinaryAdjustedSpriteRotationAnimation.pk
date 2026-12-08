@@ -41,13 +41,13 @@ def AllBinaryAdjustedSpriteRotationAnimation__init_5(this, p_sprite, p_image, p_
     l_dx = p_dx
     l_dy = p_dy
     l_animationBehavior = p_animationBehavior
-    AllBinarySpriteRotationAnimation__init_3(this, l_sprite, l_image, l_animationBehavior)
-    if (jexc != 0) then
-        return 0
-    end
-    AllBinaryAdjustedSpriteRotationAnimation__initFields(this)
-    AllBinaryAdjustedSpriteRotationAnimation__uset_dx(this, l_dx)
-    AllBinaryAdjustedSpriteRotationAnimation__uset_dy(this, l_dy)
+        AllBinarySpriteRotationAnimation__init_3(this, l_sprite, l_image, l_animationBehavior)
+        if (jexc != 0) then
+            return 0
+        end
+        AllBinaryAdjustedSpriteRotationAnimation__initFields(this)
+        AllBinaryAdjustedSpriteRotationAnimation__uset_dx(this, l_dx)
+        AllBinaryAdjustedSpriteRotationAnimation__uset_dy(this, l_dy)
     return 0
     return 0
 end
@@ -69,14 +69,14 @@ def AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII(this, p_g, p_x, 
     l_g = p_g
     l_x = p_x
     l_y = p_y
-    jm_setPosition_2__hII(AllBinaryAdjustedSpriteRotationAnimation__uget_sprite(this), ji((l_x + AllBinaryAdjustedSpriteRotationAnimation__uget_dx(this))), ji((l_y + AllBinaryAdjustedSpriteRotationAnimation__uget_dy(this))))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_paint_1__hO(this, l_g)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setPosition_2__hII(AllBinaryAdjustedSpriteRotationAnimation__uget_sprite(this), ji((l_x + AllBinaryAdjustedSpriteRotationAnimation__uget_dx(this))), ji((l_y + AllBinaryAdjustedSpriteRotationAnimation__uget_dy(this))))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_paint_1__hO(this, l_g)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

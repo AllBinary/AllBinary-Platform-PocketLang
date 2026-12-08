@@ -60,44 +60,44 @@ end
 def HighScoresHelper__m_setHighScoresArray_1__pA(this, p_highScoresArrayP)
     l_highScoresArrayP = 0
     l_highScoresArrayP = p_highScoresArrayP
-    HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setSize_1__hI(HighScoresHelper__uget_circularIndexUtil(this), jr_alen(HighScoresHelper__uget_highScoresArrayP(this)))
-    if (jexc != 0) then
-        return 0
-    end
+        HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setSize_1__hI(HighScoresHelper__uget_circularIndexUtil(this), jr_alen(HighScoresHelper__uget_highScoresArrayP(this)))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def HighScoresHelper__m_getNextHighScores_0(this)
     l_highScores = 0
     l_index = 0
-    l_highScores = jr_aget(HighScoresHelper__uget_highScoresArrayP(this), jm_getIndex_0(HighScoresHelper__uget_circularIndexUtil(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    while ((((jm_getTotal_0(l_highScores) < 1) or (HighScoresHelper__uget_lastIndex(this) == jm_getIndex_0(HighScoresHelper__uget_circularIndexUtil(this))))) and (l_index < jr_alen(HighScoresHelper__uget_highScoresArrayP(this)))) do
-        jm_next_0(HighScoresHelper__uget_circularIndexUtil(this))
-        if (jexc != 0) then
-            break
-        end
         l_highScores = jr_aget(HighScoresHelper__uget_highScoresArrayP(this), jm_getIndex_0(HighScoresHelper__uget_circularIndexUtil(this)))
         if (jexc != 0) then
-            break
+            return 0
         end
-        l_index = ji((l_index + 1))
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    HighScoresHelper__uset_lastIndex(this, jm_getIndex_0(HighScoresHelper__uget_circularIndexUtil(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    return l_highScores
+        l_index = 0
+        while ((((jm_getTotal_0(l_highScores) < 1) or (HighScoresHelper__uget_lastIndex(this) == jm_getIndex_0(HighScoresHelper__uget_circularIndexUtil(this))))) and (l_index < jr_alen(HighScoresHelper__uget_highScoresArrayP(this)))) do
+            jm_next_0(HighScoresHelper__uget_circularIndexUtil(this))
+            if (jexc != 0) then
+                break
+            end
+            l_highScores = jr_aget(HighScoresHelper__uget_highScoresArrayP(this), jm_getIndex_0(HighScoresHelper__uget_circularIndexUtil(this)))
+            if (jexc != 0) then
+                break
+            end
+            l_index = ji((l_index + 1))
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        HighScoresHelper__uset_lastIndex(this, jm_getIndex_0(HighScoresHelper__uget_circularIndexUtil(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        return l_highScores
     return 0
     return 0
 end
@@ -106,33 +106,33 @@ def HighScoresHelper__m_isAnyHighScores_0(this)
     l_highScores = 0
     l_index = 0
     jfirst_N67266 = 0
-    if (jr_alen(HighScoresHelper__uget_highScoresArrayP(this)) < 1) then
-        return 0
-    end
-    l_anyScores = 0
-    l_highScores = 0
-    l_index = ji((jr_alen(HighScoresHelper__uget_highScoresArrayP(this)) - 1))
-    jfirst_N67266 = 1
-    while true do
-        if (not (jfirst_N67266 != 0)) then
-            l_index = ji((l_index - 1))
+        if (jr_alen(HighScoresHelper__uget_highScoresArrayP(this)) < 1) then
+            return 0
         end
-        jfirst_N67266 = 0
-        if (not (l_index >= 0)) then
-            break
+        l_anyScores = 0
+        l_highScores = 0
+        l_index = ji((jr_alen(HighScoresHelper__uget_highScoresArrayP(this)) - 1))
+        jfirst_N67266 = 1
+        while true do
+            if (not (jfirst_N67266 != 0)) then
+                l_index = ji((l_index - 1))
+            end
+            jfirst_N67266 = 0
+            if (not (l_index >= 0)) then
+                break
+            end
+            l_highScores = jr_aget(HighScoresHelper__uget_highScoresArrayP(this), l_index)
+            if (jexc != 0) then
+                break
+            end
+            if (jm_getTotal_0(l_highScores) > 0) then
+                l_anyScores = 1
+            end
         end
-        l_highScores = jr_aget(HighScoresHelper__uget_highScoresArrayP(this), l_index)
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (jm_getTotal_0(l_highScores) > 0) then
-            l_anyScores = 1
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return l_anyScores
+        return l_anyScores
     return 0
     return 0
 end

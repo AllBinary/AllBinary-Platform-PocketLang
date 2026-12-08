@@ -63,7 +63,7 @@ def NullHighScoresSingletonFactory__new_0()
 end
 def NullHighScoresSingletonFactory__s_getInstance_0()
     NullHighScoresSingletonFactory__clinit()
-    return NullHighScoresSingletonFactory__sget_SINGLETON()
+        return NullHighScoresSingletonFactory__sget_SINGLETON()
     return 0
     return 0
 end

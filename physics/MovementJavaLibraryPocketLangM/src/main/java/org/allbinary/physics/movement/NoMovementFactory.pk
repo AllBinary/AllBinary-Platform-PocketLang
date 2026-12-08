@@ -68,12 +68,12 @@ def NoMovementFactory__new_0()
 end
 def NoMovementFactory__s_getInstance_0()
     NoMovementFactory__clinit()
-    return NoMovementFactory__sget_instance()
+        return NoMovementFactory__sget_instance()
     return 0
     return 0
 end
 def NoMovementFactory__m_getMovmentInstance_0(this)
-    return NoMovementFactory__uget_movement(this)
+        return NoMovementFactory__uget_movement(this)
     return 0
     return 0
 end

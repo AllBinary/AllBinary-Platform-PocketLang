@@ -31,7 +31,7 @@ def SimpleWeaponLayer__initFields(this)
 end
 def SimpleWeaponLayer__s_createDestroyed_0()
     SimpleWeaponLayer__clinit()
-    return jm_getInstanceAnimation_1__hU(jm_getProcedural_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_THIRD_EXPLOSION_RESOURCE(ExplosionResources__s_getInstance_0())), jm_getInstance_1__hI(NullIndexedAnimationFactory__s_getFactoryInstance_0(), 0))
+        return jm_getInstanceAnimation_1__hU(jm_getProcedural_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_THIRD_EXPLOSION_RESOURCE(ExplosionResources__s_getInstance_0())), jm_getInstance_1__hI(NullIndexedAnimationFactory__s_getFactoryInstance_0(), 0))
     return 0
     return 0
 end
@@ -52,15 +52,15 @@ def SimpleWeaponLayer__init_8(this, p_name, p_remoteInfo, p_multiPlayerType, p_m
     l_destroyedAnimationInterface = p_destroyedAnimationInterface
     l_rectangle = p_rectangle
     l_viewPosition = p_viewPosition
-    WeaponLayer__init_8(this, l_name, l_remoteInfo, l_multiPlayerType, l_movement, l_animationInterface, l_destroyedAnimationInterface, l_rectangle, l_viewPosition)
-    if (jexc != 0) then
-        return 0
-    end
-    SimpleWeaponLayer__initFields(this)
-    jm_setCollidableInferface_1__hO(this, CollidableWeaponBehavior__new_1(1))
-    if (jexc != 0) then
-        return 0
-    end
+        WeaponLayer__init_8(this, l_name, l_remoteInfo, l_multiPlayerType, l_movement, l_animationInterface, l_destroyedAnimationInterface, l_rectangle, l_viewPosition)
+        if (jexc != 0) then
+            return 0
+        end
+        SimpleWeaponLayer__initFields(this)
+        jm_setCollidableInferface_1__hO(this, CollidableWeaponBehavior__new_1(1))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -63,7 +63,7 @@ def ItemIndexDx__new_0()
 end
 def ItemIndexDx__s_getInstance_0()
     ItemIndexDx__clinit()
-    return ItemIndexDx__sget_instance()
+        return ItemIndexDx__sget_instance()
     return 0
     return 0
 end
@@ -76,7 +76,7 @@ def ItemIndexDx__m_getDx_4__pIOII(this, p_index, p_item, p_dx, p_dy)
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-    return 0
+        return 0
     return 0
     return 0
 end

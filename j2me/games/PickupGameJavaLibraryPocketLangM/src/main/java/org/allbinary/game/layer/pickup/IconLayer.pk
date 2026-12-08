@@ -50,12 +50,12 @@ def IconLayer__init_3(this, p_animationInterface, p_width, p_height)
     l_animationInterface = p_animationInterface
     l_width = p_width
     l_height = p_height
-    AllBinaryLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), l_width, l_height), ViewPosition__s_getInstanceD_0())
-    if (jexc != 0) then
-        return 0
-    end
-    IconLayer__initFields(this)
-    IconLayer__uset_animationInterface(this, l_animationInterface)
+        AllBinaryLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), l_width, l_height), ViewPosition__s_getInstanceD_0())
+        if (jexc != 0) then
+            return 0
+        end
+        IconLayer__initFields(this)
+        IconLayer__uset_animationInterface(this, l_animationInterface)
     return 0
     return 0
 end
@@ -73,25 +73,25 @@ end
 def IconLayer__m_paint_1__pO(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paintXY_3__hOUU(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_paintXY_3__hOUU(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def IconLayer__m_paintThreed_1__pO(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paintThreedXYZ_4__hOUUU(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this), IconLayer__uget_z(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_paintThreedXYZ_4__hOUUU(IconLayer__uget_animationInterface(this), l_graphics, IconLayer__uget_x(this), IconLayer__uget_y(this), IconLayer__uget_z(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def IconLayer__m_getAnimationInterface_0(this)
-    return IconLayer__uget_animationInterface(this)
+        return IconLayer__uget_animationInterface(this)
     return 0
     return 0
 end

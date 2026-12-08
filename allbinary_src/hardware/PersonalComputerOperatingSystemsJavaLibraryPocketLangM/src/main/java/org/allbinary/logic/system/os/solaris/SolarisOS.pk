@@ -35,7 +35,7 @@ def SolarisOS__init_0(this)
         return 0
     end
     SolarisOS__initFields(this)
-    SolarisOS__uset_scalable(this, 1)
+        SolarisOS__uset_scalable(this, 1)
     return 0
     return 0
 end
@@ -51,7 +51,7 @@ def SolarisOS__new_0()
     return 0
 end
 def SolarisOS__m_isAutoHide_0(this)
-    return 1
+        return 1
     return 0
     return 0
 end

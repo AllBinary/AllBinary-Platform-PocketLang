@@ -94,14 +94,14 @@ def Health__init_1(this, p_maxHealth)
         return 0
     end
     Health__initFields(this)
-    jm_setMaxHealth_1__hI(this, l_maxHealth)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setHealth_1__hI(this, l_maxHealth)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setMaxHealth_1__hI(this, l_maxHealth)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setHealth_1__hI(this, l_maxHealth)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -120,38 +120,38 @@ def Health__m_heal_1__pI(this, p_ahealth)
     l_ahealth = 0
     l_newHealth = 0
     l_ahealth = p_ahealth
-    l_newHealth = ji((jm_getHealth_0(this) + l_ahealth))
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_newHealth > jm_getMaxHealth_0(this)) then
-        jm_setHealth_1__hI(this, jm_getMaxHealth_0(this))
+        l_newHealth = ji((jm_getHealth_0(this) + l_ahealth))
         if (jexc != 0) then
             return 0
         end
-    else
-        jm_setHealth_1__hI(this, l_newHealth)
-        if (jexc != 0) then
-            return 0
+        if (l_newHealth > jm_getMaxHealth_0(this)) then
+            jm_setHealth_1__hI(this, jm_getMaxHealth_0(this))
+            if (jexc != 0) then
+                return 0
+            end
+        else
+            jm_setHealth_1__hI(this, l_newHealth)
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end
 def Health__m_healMax_0(this)
-    jm_setHealth_1__hI(this, jm_getMaxHealth_0(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setHealth_1__hI(this, jm_getMaxHealth_0(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def Health__m_isDamaged_0(this)
-    if (jm_getHealth_0(this) != jm_getMaxHealth_0(this)) then
-        return 1
-    else
-        return 0
-    end
+        if (jm_getHealth_0(this) != jm_getMaxHealth_0(this)) then
+            return 1
+        else
+            return 0
+        end
     return 0
     return 0
 end
@@ -160,122 +160,122 @@ def Health__m_damage_1__pI(this, p_ahealth)
     l_stringBuffer = 0
     l_health = 0
     l_ahealth = p_ahealth
-    if (l_ahealth < 0) then
-        l_stringBuffer = StringMaker__new_0()
+        if (l_ahealth < 0) then
+            l_stringBuffer = StringMaker__new_0()
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5d1afff1fe521892")))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_appendint_1__hI(l_stringBuffer, l_ahealth)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(this))
+            if (jexc != 0) then
+                return 0
+            end
+            ForcedLogUtil__s_log_2__hSO(jm_toString_0(l_stringBuffer), this)
+            if (jexc != 0) then
+                return 0
+            end
+            return 0
+        end
+        l_health = ji((jm_getHealth_0(this) - l_ahealth))
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5d1afff1fe521892")))
+        jm_setHealth_1__hI(this, l_health)
         if (jexc != 0) then
             return 0
         end
-        jm_appendint_1__hI(l_stringBuffer, l_ahealth)
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hS(l_stringBuffer, jm_toString_0(this))
-        if (jexc != 0) then
-            return 0
-        end
-        ForcedLogUtil__s_log_2__hSO(jm_toString_0(l_stringBuffer), this)
-        if (jexc != 0) then
-            return 0
-        end
-        return 0
-    end
-    l_health = ji((jm_getHealth_0(this) - l_ahealth))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setHealth_1__hI(this, l_health)
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
 def Health__m_isAlive_0(this)
-    if (jm_getHealth_0(this) <= 0) then
-        return 0
-    else
-        return 1
-    end
+        if (jm_getHealth_0(this) <= 0) then
+            return 0
+        else
+            return 1
+        end
     return 0
     return 0
 end
 def Health__m_getMaxHealth_0(this)
-    return Health__uget_maxHealth(this)
+        return Health__uget_maxHealth(this)
     return 0
     return 0
 end
 def Health__m_setMaxHealth_1__pI(this, p_maxHealth)
     l_maxHealth = 0
     l_maxHealth = p_maxHealth
-    Health__uset_maxHealth(this, l_maxHealth)
+        Health__uset_maxHealth(this, l_maxHealth)
     return 0
     return 0
 end
 def Health__m_setHealth_1__pI(this, p_health)
     l_health = 0
     l_health = p_health
-    if (l_health > jm_getMaxHealth_0(this)) then
-        Health__uset_health(this, jm_getMaxHealth_0(this))
-        if (jexc != 0) then
-            return 0
+        if (l_health > jm_getMaxHealth_0(this)) then
+            Health__uset_health(this, jm_getMaxHealth_0(this))
+            if (jexc != 0) then
+                return 0
+            end
+        elif (l_health < 0) then
+            Health__uset_health(this, 0)
+        else
+            Health__uset_health(this, l_health)
         end
-    elif (l_health < 0) then
-        Health__uset_health(this, 0)
-    else
-        Health__uset_health(this, l_health)
-    end
-    if (Health__uget_healthListenerInterface(this) != 0) then
-        jm_onHealthChange_0(Health__uget_healthListenerInterface(this))
-        if (jexc != 0) then
-            return 0
+        if (Health__uget_healthListenerInterface(this) != 0) then
+            jm_onHealthChange_0(Health__uget_healthListenerInterface(this))
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end
 def Health__m_getHealth_0(this)
-    return Health__uget_health(this)
+        return Health__uget_health(this)
     return 0
     return 0
 end
 def Health__m_addListener_1__pO(this, p_healthGraphic)
     l_healthGraphic = 0
     l_healthGraphic = p_healthGraphic
-    Health__uset_healthListenerInterface(this, l_healthGraphic)
+        Health__uset_healthListenerInterface(this, l_healthGraphic)
     return 0
     return 0
 end
 def Health__m_toString_0(this)
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, Health__sget_HEALTH_LABEL())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendint_1__hI(l_stringBuffer, Health__uget_health(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, Health__sget_MAX_HEALTH_LABEL())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendint_1__hI(l_stringBuffer, Health__uget_maxHealth(this))
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, Health__sget_HEALTH_LABEL())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_appendint_1__hI(l_stringBuffer, Health__uget_health(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, Health__sget_MAX_HEALTH_LABEL())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_appendint_1__hI(l_stringBuffer, Health__uget_maxHealth(this))
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 end

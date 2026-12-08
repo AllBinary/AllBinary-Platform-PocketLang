@@ -84,7 +84,7 @@ def MainFeatureFactory__new_0()
 end
 def MainFeatureFactory__s_getInstance_0()
     MainFeatureFactory__clinit()
-    return MainFeatureFactory__sget_instance()
+        return MainFeatureFactory__sget_instance()
     return 0
     return 0
 end

@@ -51,12 +51,12 @@ end
 def ComparableObject__m_compareTo_1__pO(this, p_anyType)
     l_anyType = 0
     l_anyType = p_anyType
-    if (jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)) then
-        return ((-1))
-    elif (jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) > jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)) then
-        return 1
-    end
-    return 0
+        if (jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)) then
+            return ((-1))
+        elif (jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) > jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)) then
+            return 1
+        end
+        return 0
     return 0
     return 0
 end

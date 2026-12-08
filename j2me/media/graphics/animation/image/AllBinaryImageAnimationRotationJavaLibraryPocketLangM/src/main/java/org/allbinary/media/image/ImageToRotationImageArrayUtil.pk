@@ -44,7 +44,7 @@ def ImageToRotationImageArrayUtil__initFields(this)
 end
 def ImageToRotationImageArrayUtil__s_getInstance_0()
     ImageToRotationImageArrayUtil__clinit()
-    return ImageToRotationImageArrayUtil__sget_instance()
+        return ImageToRotationImageArrayUtil__sget_instance()
     return 0
     return 0
 end
@@ -80,38 +80,38 @@ def ImageToRotationImageArrayUtil__m_generate_3__pOII(this, p_image, p_angleIncr
     l_image = p_image
     l_angleIncrement = p_angleIncrement
     l_totalAngle = p_totalAngle
-    l_imageRotationUtil = ImageRotationUtil__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_totalFrames = jidiv(l_totalAngle, l_angleIncrement)
-    l_imageArray = jr_newArray(l_totalFrames)
-    if (jexc != 0) then
-        return 0
-    end
-    jr_aset(l_imageArray, 0, l_image)
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 1
-    jfirst_N70815 = 1
-    while true do
-        if (not (jfirst_N70815 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N70815 = 0
-        if (not (l_index < l_totalFrames)) then
-            break
-        end
-        jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI(l_imageRotationUtil, l_image, ji(jr_imul(l_index, l_angleIncrement))))
+        l_imageRotationUtil = ImageRotationUtil__s_getInstance_0()
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return l_imageArray
+        l_totalFrames = jidiv(l_totalAngle, l_angleIncrement)
+        l_imageArray = jr_newArray(l_totalFrames)
+        if (jexc != 0) then
+            return 0
+        end
+        jr_aset(l_imageArray, 0, l_image)
+        if (jexc != 0) then
+            return 0
+        end
+        l_index = 1
+        jfirst_N70815 = 1
+        while true do
+            if (not (jfirst_N70815 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N70815 = 0
+            if (not (l_index < l_totalFrames)) then
+                break
+            end
+            jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI(l_imageRotationUtil, l_image, ji(jr_imul(l_index, l_angleIncrement))))
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        return l_imageArray
     return 0
     return 0
 end

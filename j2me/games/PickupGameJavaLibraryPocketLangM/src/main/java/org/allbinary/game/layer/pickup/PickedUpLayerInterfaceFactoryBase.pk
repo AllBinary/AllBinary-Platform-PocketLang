@@ -62,26 +62,26 @@ def PickedUpLayerInterfaceFactoryBase__new_0()
     return 0
 end
 def PickedUpLayerInterfaceFactoryBase__m_getIconLayer_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def PickedUpLayerInterfaceFactoryBase__m_getAnimationInterface_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def PickedUpLayerInterfaceFactoryBase__m_getPickedUpLayerType_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

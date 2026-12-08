@@ -35,7 +35,7 @@ def OpenGLESGraphicsFactory__new_0()
     return 0
 end
 def OpenGLESGraphicsFactory__m_getOpenGLESGraphicsInstance_0(this)
-    return OpenGLESNullGraphicsFactory__s_getInstance_0()
+        return OpenGLESNullGraphicsFactory__s_getInstance_0()
     return 0
     return 0
 end

@@ -57,17 +57,17 @@ def SaveGameForm__s_createForm_4__pOSOO(p_commandListener, p_title, p_backgrounB
     l_title = p_title
     l_backgrounBasicColor = p_backgrounBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
-    SaveGameForm__sset_FORM(SaveGameForm__new_4(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor))
-    if (jexc != 0) then
-        return 0
-    end
-    return SaveGameForm__sget_FORM()
+        SaveGameForm__sset_FORM(SaveGameForm__new_4(l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor))
+        if (jexc != 0) then
+            return 0
+        end
+        return SaveGameForm__sget_FORM()
     return 0
     return 0
 end
 def SaveGameForm__s_getInstance_0()
     SaveGameForm__clinit()
-    return SaveGameForm__sget_FORM()
+        return SaveGameForm__sget_FORM()
     return 0
     return 0
 end
@@ -81,27 +81,27 @@ def SaveGameForm__init_4(this, p_commandListener, p_title, p_backgrounBasicColor
     l_title = p_title
     l_backgrounBasicColor = p_backgrounBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
-    CommandForm__init_4(this, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor)
-    if (jexc != 0) then
-        return 0
-    end
-    SaveGameForm__initFields(this)
-    jm_putF_3__hSOS(SaveGameForm__uget_logUtil(this), jgetf_START(SaveGameForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(SaveGameForm__uget_commonStrings(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    l_timeString = jr_strOfLong(jm_currentTimeMillis_0(ABSystemWrapper__s_getInstance_0()))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendItem_2__hOO(SaveGameForm__uget_meUtil(this), this, TextField__new_4(jr_str(jr_lit("jls_5e76f9640107b2bb")), l_timeString, 30, TextField__sget_ANY()))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_initCommands_1__hO(this, l_commandListener)
-    if (jexc != 0) then
-        return 0
-    end
+        CommandForm__init_4(this, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor)
+        if (jexc != 0) then
+            return 0
+        end
+        SaveGameForm__initFields(this)
+        jm_putF_3__hSOS(SaveGameForm__uget_logUtil(this), jgetf_START(SaveGameForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(SaveGameForm__uget_commonStrings(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        l_timeString = jr_strOfLong(jm_currentTimeMillis_0(ABSystemWrapper__s_getInstance_0()))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_appendItem_2__hOO(SaveGameForm__uget_meUtil(this), this, TextField__new_4(jr_str(jr_lit("jls_5e76f9640107b2bb")), l_timeString, 30, TextField__sget_ANY()))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_initCommands_1__hO(this, l_commandListener)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -120,26 +120,26 @@ def SaveGameForm__m_initCommands_1__pO(this, p_cmdListener)
     l_cmdListener = 0
     l_gameCommandsFactory = 0
     l_cmdListener = p_cmdListener
-    l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_removeAllCommands_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addCommand_1__hU(this, jgetf_SAVE(l_gameCommandsFactory))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setCommandListener_1__hO(this, l_cmdListener)
-    if (jexc != 0) then
-        return 0
-    end
+        l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_removeAllCommands_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addCommand_1__hU(this, jgetf_SAVE(l_gameCommandsFactory))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setCommandListener_1__hO(this, l_cmdListener)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

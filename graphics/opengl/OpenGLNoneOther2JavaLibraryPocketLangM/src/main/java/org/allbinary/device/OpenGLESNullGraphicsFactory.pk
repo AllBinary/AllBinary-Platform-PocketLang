@@ -49,7 +49,7 @@ def OpenGLESNullGraphicsFactory__new_0()
 end
 def OpenGLESNullGraphicsFactory__s_getInstance_0()
     OpenGLESNullGraphicsFactory__clinit()
-    return OpenGLESNullGraphicsFactory__sget_instance()
+        return OpenGLESNullGraphicsFactory__sget_instance()
     return 0
     return 0
 end

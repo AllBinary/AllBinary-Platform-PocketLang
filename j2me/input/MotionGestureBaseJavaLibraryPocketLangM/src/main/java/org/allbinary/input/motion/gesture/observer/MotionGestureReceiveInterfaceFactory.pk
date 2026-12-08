@@ -51,15 +51,15 @@ end
 def MotionGestureReceiveInterfaceFactory__s_getInstance_0()
     l_configuration = 0
     MotionGestureReceiveInterfaceFactory__clinit()
-    l_configuration = MotionGestureConfigurationFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    if (not (jm_isExecutingActionsAllowed_0(l_configuration) != 0)) then
-        return NullCompleteMotionGestureReceiver__new_0()
-    else
-        return ResolveCompleteMotionGestureListener__new_0()
-    end
+        l_configuration = MotionGestureConfigurationFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        if (not (jm_isExecutingActionsAllowed_0(l_configuration) != 0)) then
+            return NullCompleteMotionGestureReceiver__new_0()
+        else
+            return ResolveCompleteMotionGestureListener__new_0()
+        end
     return 0
     return 0
 end

@@ -84,7 +84,7 @@ def LayerPlacementTypeFactory__new_0()
 end
 def LayerPlacementTypeFactory__s_getInstance_0()
     LayerPlacementTypeFactory__clinit()
-    return LayerPlacementTypeFactory__sget_instance()
+        return LayerPlacementTypeFactory__sget_instance()
     return 0
     return 0
 end

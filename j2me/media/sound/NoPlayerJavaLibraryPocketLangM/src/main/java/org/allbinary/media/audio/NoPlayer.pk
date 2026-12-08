@@ -67,19 +67,19 @@ def NoPlayer__m_close_0(this)
     return 0
 end
 def NoPlayer__m_getContentType_0(this)
-    return jgetf_NULL_STRING(StringUtil__s_getInstance_0())
+        return jgetf_NULL_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end
 def NoPlayer__m_getControl_1__pS(this, p_controlType)
     l_controlType = 0
     l_controlType = p_controlType
-    return NullControl__new_0()
+        return NullControl__new_0()
     return 0
     return 0
 end
 def NoPlayer__m_getControls_0(this)
-    return jr_newArray(0)
+        return jr_newArray(0)
     return 0
     return 0
 end

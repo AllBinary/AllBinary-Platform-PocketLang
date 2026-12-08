@@ -153,13 +153,13 @@ def GameCommandsFactory__initFields(this)
 end
 def GameCommandsFactory__s_getInstance_0()
     GameCommandsFactory__clinit()
-    if (GameCommandsFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
-        GameCommandsFactory__sset_instance(GameCommandsFactory__new_0())
-        if (jexc != 0) then
-            return 0
+        if (GameCommandsFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
+            GameCommandsFactory__sset_instance(GameCommandsFactory__new_0())
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    return GameCommandsFactory__sget_instance()
+        return GameCommandsFactory__sget_instance()
     return 0
     return 0
 end

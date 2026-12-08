@@ -44,7 +44,7 @@ def LogUtil__initFields(this)
 end
 def LogUtil__s_getInstance_0()
     LogUtil__clinit()
-    return LogUtil__sget_instance()
+        return LogUtil__sget_instance()
     return 0
     return 0
 end

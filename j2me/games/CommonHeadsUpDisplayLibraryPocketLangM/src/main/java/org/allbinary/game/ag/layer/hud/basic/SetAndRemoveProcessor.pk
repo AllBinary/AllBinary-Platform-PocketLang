@@ -38,7 +38,7 @@ def SetAndRemoveProcessor__init_1(this, p_updateMeasurementProcessor)
         return 0
     end
     SetAndRemoveProcessor__initFields(this)
-    SetAndRemoveProcessor__uset_updateMeasurementProcessor(this, l_updateMeasurementProcessor)
+        SetAndRemoveProcessor__uset_updateMeasurementProcessor(this, l_updateMeasurementProcessor)
     return 0
     return 0
 end
@@ -54,10 +54,10 @@ def SetAndRemoveProcessor__new_1(p_updateMeasurementProcessor)
     return 0
 end
 def SetAndRemoveProcessor__m_process_0(this)
-    jm_setAndRemoveProcess_0(SetAndRemoveProcessor__uget_updateMeasurementProcessor(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setAndRemoveProcess_0(SetAndRemoveProcessor__uget_updateMeasurementProcessor(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

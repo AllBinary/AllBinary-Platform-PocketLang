@@ -80,7 +80,7 @@ def TouchScreenTypesFactory__new_0()
 end
 def TouchScreenTypesFactory__s_getInstance_0()
     TouchScreenTypesFactory__clinit()
-    return TouchScreenTypesFactory__sget_instance()
+        return TouchScreenTypesFactory__sget_instance()
     return 0
     return 0
 end

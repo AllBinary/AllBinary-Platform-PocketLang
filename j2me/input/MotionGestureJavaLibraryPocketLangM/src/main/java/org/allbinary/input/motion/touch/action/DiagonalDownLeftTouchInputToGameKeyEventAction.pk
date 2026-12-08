@@ -44,22 +44,22 @@ def DiagonalDownLeftTouchInputToGameKeyEventAction__initFields(this)
 end
 def DiagonalDownLeftTouchInputToGameKeyEventAction__s_getInstance_0()
     DiagonalDownLeftTouchInputToGameKeyEventAction__clinit()
-    if (DiagonalDownLeftTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
-        DiagonalDownLeftTouchInputToGameKeyEventAction__sset_instance(DiagonalDownLeftTouchInputToGameKeyEventAction__new_0())
-        if (jexc != 0) then
-            return 0
+        if (DiagonalDownLeftTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
+            DiagonalDownLeftTouchInputToGameKeyEventAction__sset_instance(DiagonalDownLeftTouchInputToGameKeyEventAction__new_0())
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    return DiagonalDownLeftTouchInputToGameKeyEventAction__sget_instance()
+        return DiagonalDownLeftTouchInputToGameKeyEventAction__sget_instance()
     return 0
     return 0
 end
 def DiagonalDownLeftTouchInputToGameKeyEventAction__init_0(this)
-    GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_str(jr_lit("jls_b001f2e705f85d0f")), jgetf_DIAGONAL_DOWN_LEFT(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
-    if (jexc != 0) then
-        return 0
-    end
-    DiagonalDownLeftTouchInputToGameKeyEventAction__initFields(this)
+        GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_str(jr_lit("jls_b001f2e705f85d0f")), jgetf_DIAGONAL_DOWN_LEFT(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
+        if (jexc != 0) then
+            return 0
+        end
+        DiagonalDownLeftTouchInputToGameKeyEventAction__initFields(this)
     return 0
     return 0
 end

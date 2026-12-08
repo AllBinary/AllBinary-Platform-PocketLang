@@ -46,32 +46,32 @@ def GameDifficultyOptions__init_5(this, p_commandListener, p_title, p_list, p_ba
     l_list = p_list
     l_backgrounBasicColor = p_backgrounBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
-    CommandForm__init_4(this, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor)
-    if (jexc != 0) then
-        return 0
-    end
-    GameDifficultyOptions__initFields(this)
-    jm_putF_3__hSOS(GameDifficultyOptions__uget_logUtil(this), jgetf_START(GameDifficultyOptions__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameDifficultyOptions__uget_commonStrings(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    GameDifficultyOptions__uset_list(this, l_list)
-    jm_update_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_initCommands_1__hO(this, l_commandListener)
-    if (jexc != 0) then
-        return 0
-    end
-    l_gameDifficultyFactory = GameDifficultyFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setSelectedId_1__hI(this, jm_getLevel_0(l_gameDifficultyFactory))
-    if (jexc != 0) then
-        return 0
-    end
+        CommandForm__init_4(this, l_commandListener, l_title, l_backgrounBasicColor, l_foregroundBasicColor)
+        if (jexc != 0) then
+            return 0
+        end
+        GameDifficultyOptions__initFields(this)
+        jm_putF_3__hSOS(GameDifficultyOptions__uget_logUtil(this), jgetf_START(GameDifficultyOptions__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GameDifficultyOptions__uget_commonStrings(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        GameDifficultyOptions__uset_list(this, l_list)
+        jm_update_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_initCommands_1__hO(this, l_commandListener)
+        if (jexc != 0) then
+            return 0
+        end
+        l_gameDifficultyFactory = GameDifficultyFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setSelectedId_1__hI(this, jm_getLevel_0(l_gameDifficultyFactory))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -87,35 +87,35 @@ def GameDifficultyOptions__new_5(p_commandListener, p_title, p_list, p_backgroun
     return 0
 end
 def GameDifficultyOptions__m_open_0(this)
-    CommandForm__m_open_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        CommandForm__m_open_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def GameDifficultyOptions__m_close_0(this)
-    CommandForm__m_close_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_save_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        CommandForm__m_close_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_save_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def GameDifficultyOptions__m_save_0(this)
     l_gameDifficultyFactory = 0
-    l_gameDifficultyFactory = GameDifficultyFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setLevel_1__hI(l_gameDifficultyFactory, jm_getSelectedId_0(this))
-    if (jexc != 0) then
-        return 0
-    end
+        l_gameDifficultyFactory = GameDifficultyFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setLevel_1__hI(l_gameDifficultyFactory, jm_getSelectedId_0(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -123,38 +123,38 @@ def GameDifficultyOptions__m_initCommands_1__pO(this, p_cmdListener)
     l_cmdListener = 0
     l_gameCommandsFactory = 0
     l_cmdListener = p_cmdListener
-    l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_removeAllCommands_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setCommandListener_1__hO(this, l_cmdListener)
-    if (jexc != 0) then
-        return 0
-    end
+        l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_removeAllCommands_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setCommandListener_1__hO(this, l_cmdListener)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def GameDifficultyOptions__m_update_0(this)
-    jm_deleteAll_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_3__hOSI(this, GameDifficultyOptions__uget_list(this), jr_str(jr_lit("jls_a2377820dadfaff2")), Choice__sget_EXCLUSIVE())
-    if (jexc != 0) then
-        return 0
-    end
-    CommandForm__m_update_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_deleteAll_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_3__hOSI(this, GameDifficultyOptions__uget_list(this), jr_str(jr_lit("jls_a2377820dadfaff2")), Choice__sget_EXCLUSIVE())
+        if (jexc != 0) then
+            return 0
+        end
+        CommandForm__m_update_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -166,20 +166,20 @@ def GameDifficultyOptions__m_add_3__pOSI(this, p_list, p_name, p_option)
     l_list = p_list
     l_name = p_name
     l_option = p_option
-    l_choiceGroup = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option)
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_size_0(l_list) > 0) then
-        jm_setSelectedIndex_2__hIZ(l_choiceGroup, 0, 1)
+        l_choiceGroup = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option)
         if (jexc != 0) then
             return 0
         end
-    end
-    jm_appendItem_2__hOO(GameDifficultyOptions__uget_meUtil(this), this, l_choiceGroup)
-    if (jexc != 0) then
-        return 0
-    end
+        if (jm_size_0(l_list) > 0) then
+            jm_setSelectedIndex_2__hIZ(l_choiceGroup, 0, 1)
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        jm_appendItem_2__hOO(GameDifficultyOptions__uget_meUtil(this), this, l_choiceGroup)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -197,44 +197,44 @@ def GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this, p_list, p_name, p_opti
     l_list = p_list
     l_name = p_name
     l_option = p_option
-    l_METHOD_NAME = jr_str(jr_lit("jls_2d3cdf5f2c8f6800"))
-    l_NAME = jr_str(jr_lit("jls_e6285e891209f61d"))
-    l_choiceGroup = ChoiceGroup__new_4(l_name, l_option, jm_getArrayInstance_0(StringUtil__s_getInstance_0()), NullImage__sget_NULL_IMAGE_ARRAY())
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jm_size_0(l_list)
-    if (jexc != 0) then
-        return 0
-    end
-    l_anyType = 0
-    l_index = 0
-    jfirst_N80069 = 1
-    while true do
-        if (not (jfirst_N80069 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N80069 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        l_anyType = jr_aget(jgetf_objectArray(l_list), l_index)
+        l_METHOD_NAME = jr_str(jr_lit("jls_2d3cdf5f2c8f6800"))
+        l_NAME = jr_str(jr_lit("jls_e6285e891209f61d"))
+        l_choiceGroup = ChoiceGroup__new_4(l_name, l_option, jm_getArrayInstance_0(StringUtil__s_getInstance_0()), NullImage__sget_NULL_IMAGE_ARRAY())
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_putF_3__hSOS(GameDifficultyOptions__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_NAME), jm_toString_0(l_anyType))), this, l_METHOD_NAME)
+        l_size = jm_size_0(l_list)
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_append_2__hSU(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE())
+        l_anyType = 0
+        l_index = 0
+        jfirst_N80069 = 1
+        while true do
+            if (not (jfirst_N80069 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N80069 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            l_anyType = jr_aget(jgetf_objectArray(l_list), l_index)
+            if (jexc != 0) then
+                break
+            end
+            jm_putF_3__hSOS(GameDifficultyOptions__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_NAME), jm_toString_0(l_anyType))), this, l_METHOD_NAME)
+            if (jexc != 0) then
+                break
+            end
+            jm_append_2__hSU(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE())
+            if (jexc != 0) then
+                break
+            end
+        end
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return l_choiceGroup
+        return l_choiceGroup
     return 0
     return 0
 end
@@ -242,39 +242,39 @@ def GameDifficultyOptions__m_setSelectedId_1__pI(this, p_id)
     l_id = 0
     l_choiceGroup = 0
     l_id = p_id
-    l_choiceGroup = jm_get_1__hI(this, 0)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setSelectedIndex_2__hIZ(l_choiceGroup, l_id, 1)
-    if (jexc != 0) then
-        return 0
-    end
+        l_choiceGroup = jm_get_1__hI(this, 0)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setSelectedIndex_2__hIZ(l_choiceGroup, l_id, 1)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def GameDifficultyOptions__m_getSelectedId_0(this)
     l_choiceGroup = 0
-    l_choiceGroup = jm_get_1__hI(this, 0)
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_getSelectedIndex_0(l_choiceGroup)
+        l_choiceGroup = jm_get_1__hI(this, 0)
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_getSelectedIndex_0(l_choiceGroup)
     return 0
     return 0
 end
 def GameDifficultyOptions__m_getSelectedText_0(this)
     l_choiceGroup = 0
     l_value = 0
-    l_choiceGroup = jm_get_1__hI(this, 0)
-    if (jexc != 0) then
-        return 0
-    end
-    l_value = jm_intValue_0(Integer__s_valueOfString_1(jm_getString_1__hI(l_choiceGroup, jm_getSelectedIndex_0(l_choiceGroup))))
-    if (jexc != 0) then
-        return 0
-    end
-    return l_value
+        l_choiceGroup = jm_get_1__hI(this, 0)
+        if (jexc != 0) then
+            return 0
+        end
+        l_value = jm_intValue_0(Integer__s_valueOfString_1(jm_getString_1__hI(l_choiceGroup, jm_getSelectedIndex_0(l_choiceGroup))))
+        if (jexc != 0) then
+            return 0
+        end
+        return l_value
     return 0
     return 0
 end

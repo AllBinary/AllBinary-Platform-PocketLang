@@ -57,7 +57,7 @@ def AbPathData__initFields(this)
 end
 def AbPathData__s_getInstance_0()
     AbPathData__clinit()
-    return AbPathData__sget_instance()
+        return AbPathData__sget_instance()
     return 0
     return 0
 end

@@ -44,7 +44,7 @@ def NoAllBinarySensor__initFields(this)
 end
 def NoAllBinarySensor__s_getInstance_0()
     NoAllBinarySensor__clinit()
-    return NoAllBinarySensor__sget_instance()
+        return NoAllBinarySensor__sget_instance()
     return 0
     return 0
 end

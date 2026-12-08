@@ -68,7 +68,7 @@ def DistanceUtil__new_0()
 end
 def DistanceUtil__s_getInstance_0()
     DistanceUtil__clinit()
-    return DistanceUtil__sget_instance()
+        return DistanceUtil__sget_instance()
     return 0
     return 0
 end
@@ -83,9 +83,9 @@ def DistanceUtil__m_getDistance_4__pIIII(this, p_x1, p_y1, p_x2, p_y2)
     l_y1 = p_y1
     l_x2 = p_x2
     l_y2 = p_y2
-    l_dx = ji((l_x1 - l_x2))
-    l_dy = ji((l_y1 - l_y2))
-    return jm_sqrt_1__hI(DistanceUtil__uget_mathUtil(this), ji(((ji(jr_imul(l_dx, l_dx))) + (ji(jr_imul(l_dy, l_dy))))))
+        l_dx = ji((l_x1 - l_x2))
+        l_dy = ji((l_y1 - l_y2))
+        return jm_sqrt_1__hI(DistanceUtil__uget_mathUtil(this), ji(((ji(jr_imul(l_dx, l_dx))) + (ji(jr_imul(l_dy, l_dy))))))
     return 0
     return 0
 end

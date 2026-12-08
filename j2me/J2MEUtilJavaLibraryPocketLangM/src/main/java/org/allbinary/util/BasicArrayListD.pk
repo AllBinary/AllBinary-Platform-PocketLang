@@ -30,11 +30,11 @@ def BasicArrayListD__initFields(this)
     return 0
 end
 def BasicArrayListD__init_0(this)
-    BasicArrayListS__init_1(this, 7)
-    if (jexc != 0) then
-        return 0
-    end
-    BasicArrayListD__initFields(this)
+        BasicArrayListS__init_1(this, 7)
+        if (jexc != 0) then
+            return 0
+        end
+        BasicArrayListD__initFields(this)
     return 0
     return 0
 end

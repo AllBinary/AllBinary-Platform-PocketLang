@@ -44,20 +44,20 @@ def NoSound__initFields(this)
 end
 def NoSound__s_getInstance_0()
     NoSound__clinit()
-    return NoSound__sget_instance()
+        return NoSound__sget_instance()
     return 0
     return 0
 end
 def NoSound__init_0(this)
-    Sound__init_1(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-    if (jexc != 0) then
-        return 0
-    end
-    NoSound__initFields(this)
-    jm_setPlayerP_1__hU(this, NoPlayer__sget_NO_PLAYER())
-    if (jexc != 0) then
-        return 0
-    end
+        Sound__init_1(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+        if (jexc != 0) then
+            return 0
+        end
+        NoSound__initFields(this)
+        jm_setPlayerP_1__hU(this, NoPlayer__sget_NO_PLAYER())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

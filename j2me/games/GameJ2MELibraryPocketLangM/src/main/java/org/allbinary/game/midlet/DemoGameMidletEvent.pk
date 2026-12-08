@@ -35,12 +35,12 @@ def DemoGameMidletEvent__init_2(this, p_anyType, p_demoGameMidletState)
     l_demoGameMidletState = 0
     l_anyType = p_anyType
     l_demoGameMidletState = p_demoGameMidletState
-    AllBinaryEventObject__init_1(this, l_anyType)
-    if (jexc != 0) then
-        return 0
-    end
-    DemoGameMidletEvent__initFields(this)
-    DemoGameMidletEvent__uset_demoGameMidletState(this, l_demoGameMidletState)
+        AllBinaryEventObject__init_1(this, l_anyType)
+        if (jexc != 0) then
+            return 0
+        end
+        DemoGameMidletEvent__initFields(this)
+        DemoGameMidletEvent__uset_demoGameMidletState(this, l_demoGameMidletState)
     return 0
     return 0
 end
@@ -58,22 +58,22 @@ end
 def DemoGameMidletEvent__m_init_1__pO(this, p_anyType)
     l_anyType = 0
     l_anyType = p_anyType
-    jm_setSource_1__hO(this, l_anyType)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setSource_1__hO(this, l_anyType)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def DemoGameMidletEvent__m_setDemoGameMidletState_1__pO(this, p_demoGameMidletState)
     l_demoGameMidletState = 0
     l_demoGameMidletState = p_demoGameMidletState
-    DemoGameMidletEvent__uset_demoGameMidletState(this, l_demoGameMidletState)
+        DemoGameMidletEvent__uset_demoGameMidletState(this, l_demoGameMidletState)
     return 0
     return 0
 end
 def DemoGameMidletEvent__m_getDemoGameMidletState_0(this)
-    return DemoGameMidletEvent__uget_demoGameMidletState(this)
+        return DemoGameMidletEvent__uget_demoGameMidletState(this)
     return 0
     return 0
 end

@@ -84,7 +84,7 @@ def RendererStrings__new_0()
 end
 def RendererStrings__s_getInstance_0()
     RendererStrings__clinit()
-    return RendererStrings__sget_instance()
+        return RendererStrings__sget_instance()
     return 0
     return 0
 end

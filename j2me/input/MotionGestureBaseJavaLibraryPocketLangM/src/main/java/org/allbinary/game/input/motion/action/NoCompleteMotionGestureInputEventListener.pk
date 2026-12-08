@@ -65,10 +65,10 @@ end
 def NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
-    if (jexc != 0) then
-        return 0
-    end
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -80,7 +80,7 @@ def NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEve
 end
 def NoCompleteMotionGestureInputEventListener__s_getInstance_0()
     NoCompleteMotionGestureInputEventListener__clinit()
-    return NoCompleteMotionGestureInputEventListener__sget_instance()
+        return NoCompleteMotionGestureInputEventListener__sget_instance()
     return 0
     return 0
 end

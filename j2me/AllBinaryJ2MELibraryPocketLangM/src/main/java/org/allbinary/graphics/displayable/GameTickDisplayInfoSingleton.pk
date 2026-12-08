@@ -84,47 +84,47 @@ def GameTickDisplayInfoSingleton__new_0()
 end
 def GameTickDisplayInfoSingleton__s_getInstance_0()
     GameTickDisplayInfoSingleton__clinit()
-    return GameTickDisplayInfoSingleton__sget_instance()
+        return GameTickDisplayInfoSingleton__sget_instance()
     return 0
     return 0
 end
 def GameTickDisplayInfoSingleton__m_update_0(this)
-    GameTickDisplayInfoSingleton__uset_lastWidth(this, jm_getLastWidth_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    GameTickDisplayInfoSingleton__uset_lastHeight(this, jm_getLastHeight_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    GameTickDisplayInfoSingleton__uset_lastHalfWidth(this, jm_getLastHalfWidth_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    GameTickDisplayInfoSingleton__uset_lastHalfHeight(this, jm_getLastHalfHeight_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this)))
-    if (jexc != 0) then
-        return 0
-    end
+        GameTickDisplayInfoSingleton__uset_lastWidth(this, jm_getLastWidth_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        GameTickDisplayInfoSingleton__uset_lastHeight(this, jm_getLastHeight_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        GameTickDisplayInfoSingleton__uset_lastHalfWidth(this, jm_getLastHalfWidth_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        GameTickDisplayInfoSingleton__uset_lastHalfHeight(this, jm_getLastHalfHeight_0(GameTickDisplayInfoSingleton__uget_displayInfoSingleton(this)))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def GameTickDisplayInfoSingleton__m_getLastWidth_0(this)
-    return GameTickDisplayInfoSingleton__uget_lastWidth(this)
+        return GameTickDisplayInfoSingleton__uget_lastWidth(this)
     return 0
     return 0
 end
 def GameTickDisplayInfoSingleton__m_getLastHeight_0(this)
-    return GameTickDisplayInfoSingleton__uget_lastHeight(this)
+        return GameTickDisplayInfoSingleton__uget_lastHeight(this)
     return 0
     return 0
 end
 def GameTickDisplayInfoSingleton__m_getLastHalfWidth_0(this)
-    return GameTickDisplayInfoSingleton__uget_lastHalfWidth(this)
+        return GameTickDisplayInfoSingleton__uget_lastHalfWidth(this)
     return 0
     return 0
 end
 def GameTickDisplayInfoSingleton__m_getLastHalfHeight_0(this)
-    return GameTickDisplayInfoSingleton__uget_lastHalfHeight(this)
+        return GameTickDisplayInfoSingleton__uget_lastHalfHeight(this)
     return 0
     return 0
 end

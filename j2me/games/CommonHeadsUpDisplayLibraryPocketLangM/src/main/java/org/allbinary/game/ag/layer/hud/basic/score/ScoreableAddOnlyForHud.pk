@@ -33,16 +33,16 @@ end
 def ScoreableAddOnlyForHud__init_1(this, p_scoreVectorGraphic)
     l_scoreVectorGraphic = 0
     l_scoreVectorGraphic = p_scoreVectorGraphic
-    Scoreable__init_1(this, 0)
-    if (jexc != 0) then
-        return 0
-    end
-    ScoreableAddOnlyForHud__initFields(this)
-    ScoreableAddOnlyForHud__uset_scoreHudWidget(this, l_scoreVectorGraphic)
-    jm_set_1__hI(jm_getScoreHudWidget_0(this), 0)
-    if (jexc != 0) then
-        return 0
-    end
+        Scoreable__init_1(this, 0)
+        if (jexc != 0) then
+            return 0
+        end
+        ScoreableAddOnlyForHud__initFields(this)
+        ScoreableAddOnlyForHud__uset_scoreHudWidget(this, l_scoreVectorGraphic)
+        jm_set_1__hI(jm_getScoreHudWidget_0(this), 0)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -66,19 +66,19 @@ end
 def ScoreableAddOnlyForHud__m_addPoints_1__pI(this, p_points)
     l_points = 0
     l_points = p_points
-    Scoreable__m_addPoints_1__hI(this, l_points)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hI(jm_getScoreHudWidget_0(this), l_points)
-    if (jexc != 0) then
-        return 0
-    end
+        Scoreable__m_addPoints_1__hI(this, l_points)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hI(jm_getScoreHudWidget_0(this), l_points)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def ScoreableAddOnlyForHud__m_getScoreHudWidget_0(this)
-    return ScoreableAddOnlyForHud__uget_scoreHudWidget(this)
+        return ScoreableAddOnlyForHud__uget_scoreHudWidget(this)
     return 0
     return 0
 end

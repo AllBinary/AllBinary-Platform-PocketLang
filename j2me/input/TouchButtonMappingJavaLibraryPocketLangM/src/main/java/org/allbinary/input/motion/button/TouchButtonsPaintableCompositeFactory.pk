@@ -54,7 +54,7 @@ def TouchButtonsPaintableCompositeFactory__s_getInstance_2__pOO(p_inputMappingIn
     TouchButtonsPaintableCompositeFactory__clinit()
     l_inputMappingInterface = p_inputMappingInterface
     l_basicColor = p_basicColor
-    return TouchButtonsPaintableComposite__new_2(l_inputMappingInterface, l_basicColor)
+        return TouchButtonsPaintableComposite__new_2(l_inputMappingInterface, l_basicColor)
     return 0
     return 0
 end

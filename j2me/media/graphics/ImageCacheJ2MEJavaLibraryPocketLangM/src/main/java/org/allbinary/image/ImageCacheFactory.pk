@@ -63,7 +63,7 @@ def ImageCacheFactory__new_0()
 end
 def ImageCacheFactory__s_getInstance_0()
     ImageCacheFactory__clinit()
-    return ImageCacheFactory__sget_IMAGE_CACHE()
+        return ImageCacheFactory__sget_IMAGE_CACHE()
     return 0
     return 0
 end

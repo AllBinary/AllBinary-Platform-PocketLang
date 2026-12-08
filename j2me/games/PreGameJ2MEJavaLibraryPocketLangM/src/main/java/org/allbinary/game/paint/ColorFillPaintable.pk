@@ -37,11 +37,11 @@ end
 def ColorFillPaintable__init_1(this, p_basicColor)
     l_basicColor = 0
     l_basicColor = p_basicColor
-    ColorFillBasePaintable__init_1(this, l_basicColor)
-    if (jexc != 0) then
-        return 0
-    end
-    ColorFillPaintable__initFields(this)
+        ColorFillBasePaintable__init_1(this, l_basicColor)
+        if (jexc != 0) then
+            return 0
+        end
+        ColorFillPaintable__initFields(this)
     return 0
     return 0
 end
@@ -59,14 +59,14 @@ end
 def ColorFillPaintable__m_paint_1__pO(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
-    jm_setColor_1__hU(l_graphics, ColorFillPaintable__uget_colorP(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_fillRect_4__hIIII(l_graphics, 0, 0, jm_getLastWidth_0(ColorFillPaintable__uget_displayInfoSingleton(this)), jm_getLastHeight_0(ColorFillPaintable__uget_displayInfoSingleton(this)))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setColor_1__hU(l_graphics, ColorFillPaintable__uget_colorP(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_fillRect_4__hIIII(l_graphics, 0, 0, jm_getLastWidth_0(ColorFillPaintable__uget_displayInfoSingleton(this)), jm_getLastHeight_0(ColorFillPaintable__uget_displayInfoSingleton(this)))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -104,13 +104,13 @@ def BasicGroupFactory__new_0()
 end
 def BasicGroupFactory__s_getInstance_0()
     BasicGroupFactory__clinit()
-    if (BasicGroupFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
-        BasicGroupFactory__sset_instance(BasicGroupFactory__new_0())
-        if (jexc != 0) then
-            return 0
+        if (BasicGroupFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
+            BasicGroupFactory__sset_instance(BasicGroupFactory__new_0())
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    return BasicGroupFactory__sget_instance()
+        return BasicGroupFactory__sget_instance()
     return 0
     return 0
 end

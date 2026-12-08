@@ -42,29 +42,29 @@ end
 def TerrainEventListener__m_onEvent_1__pO(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
-    if (jexc != 0) then
-        return 0
-    end
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def TerrainEventListener__m_onTerrainEvent_1__pO(this, p_terrainEvent)
     l_terrainEvent = 0
     l_terrainEvent = p_terrainEvent
-    jm_clear_0(TerrainEventListener__uget_list(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(TerrainEventListener__uget_list(this), l_terrainEvent)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_clear_0(TerrainEventListener__uget_list(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(TerrainEventListener__uget_list(this), l_terrainEvent)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def TerrainEventListener__m_getList_0(this)
-    return TerrainEventListener__uget_list(this)
+        return TerrainEventListener__uget_list(this)
     return 0
     return 0
 end

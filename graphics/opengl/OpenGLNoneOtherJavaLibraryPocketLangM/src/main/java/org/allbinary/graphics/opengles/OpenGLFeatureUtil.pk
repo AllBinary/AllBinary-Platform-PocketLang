@@ -44,7 +44,7 @@ def OpenGLFeatureUtil__initFields(this)
 end
 def OpenGLFeatureUtil__s_getInstance_0()
     OpenGLFeatureUtil__clinit()
-    return OpenGLFeatureUtil__sget_instance()
+        return OpenGLFeatureUtil__sget_instance()
     return 0
     return 0
 end
@@ -69,7 +69,7 @@ def OpenGLFeatureUtil__new_0()
     return 0
 end
 def OpenGLFeatureUtil__m_isAnyThreed_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end

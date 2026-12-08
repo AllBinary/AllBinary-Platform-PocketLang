@@ -53,19 +53,19 @@ def RelativeRelationship__init_2(this, p_point, p_typesAllowedList)
         return 0
     end
     RelativeRelationship__initFields(this)
-    RelativeRelationship__uset_x(this, jm_getX_0(l_point))
-    if (jexc != 0) then
-        return 0
-    end
-    RelativeRelationship__uset_y(this, jm_getY_0(l_point))
-    if (jexc != 0) then
-        return 0
-    end
-    RelativeRelationship__uset_z(this, jm_getZ_0(l_point))
-    if (jexc != 0) then
-        return 0
-    end
-    RelativeRelationship__uset_typesAllowedList(this, l_typesAllowedList)
+        RelativeRelationship__uset_x(this, jm_getX_0(l_point))
+        if (jexc != 0) then
+            return 0
+        end
+        RelativeRelationship__uset_y(this, jm_getY_0(l_point))
+        if (jexc != 0) then
+            return 0
+        end
+        RelativeRelationship__uset_z(this, jm_getZ_0(l_point))
+        if (jexc != 0) then
+            return 0
+        end
+        RelativeRelationship__uset_typesAllowedList(this, l_typesAllowedList)
     return 0
     return 0
 end
@@ -81,29 +81,29 @@ def RelativeRelationship__new_2(p_point, p_typesAllowedList)
     return 0
 end
 def RelativeRelationship__m_getX_0(this)
-    return RelativeRelationship__uget_x(this)
+        return RelativeRelationship__uget_x(this)
     return 0
     return 0
 end
 def RelativeRelationship__m_getY_0(this)
-    return RelativeRelationship__uget_y(this)
+        return RelativeRelationship__uget_y(this)
     return 0
     return 0
 end
 def RelativeRelationship__m_getZ_0(this)
-    return RelativeRelationship__uget_z(this)
+        return RelativeRelationship__uget_z(this)
     return 0
     return 0
 end
 def RelativeRelationship__m_getTypesAllowedList_0(this)
-    return RelativeRelationship__uget_typesAllowedList(this)
+        return RelativeRelationship__uget_typesAllowedList(this)
     return 0
     return 0
 end
 def RelativeRelationship__m_setTypesAllowedList_1__pO(this, p_typesAllowedList)
     l_typesAllowedList = 0
     l_typesAllowedList = p_typesAllowedList
-    RelativeRelationship__uset_typesAllowedList(this, l_typesAllowedList)
+        RelativeRelationship__uset_typesAllowedList(this, l_typesAllowedList)
     return 0
     return 0
 end

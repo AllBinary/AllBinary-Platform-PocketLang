@@ -59,55 +59,55 @@ def DatabaseEncoder__s_encode_1__pA(p_value)
     l_commonStrings = 0
     DatabaseEncoder__clinit()
     l_value = p_value
-    while true do
-        l_array = l_value
-        l_stringBuffer = StringMaker__new_0()
-        if (jexc != 0) then
-            break
-        end
-        l_index = 0
-        jfirst_N67942 = 1
         while true do
-            if (not (jfirst_N67942 != 0)) then
-                l_index = ji((l_index + 1))
-            end
-            jfirst_N67942 = 0
-            if (not (l_index < jr_alen(l_array))) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jm_toString_0(Byte__new_1(jr_aget(l_array, l_index))))
+            l_array = l_value
+            l_stringBuffer = StringMaker__new_0()
             if (jexc != 0) then
                 break
             end
-            if (l_index < ji((jr_alen(l_array) - 1))) then
-                jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+            l_index = 0
+            jfirst_N67942 = 1
+            while true do
+                if (not (jfirst_N67942 != 0)) then
+                    l_index = ji((l_index + 1))
+                end
+                jfirst_N67942 = 0
+                if (not (l_index < jr_alen(l_array))) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, jm_toString_0(Byte__new_1(jr_aget(l_array, l_index))))
                 if (jexc != 0) then
                     break
                 end
+                if (l_index < ji((jr_alen(l_array) - 1))) then
+                    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
             end
-        end
-        if (jexc != 0) then
+            if (jexc != 0) then
+                break
+            end
+            return jm_toString_0(l_stringBuffer)
             break
         end
-        return jm_toString_0(l_stringBuffer)
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0) then
+                return 0
+            end
+            PreLogUtil__s_putOE_4__hSSSU(jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit("jls_4a7a675b7ea7590e")), jr_str(jr_lit("jls_229bb95704db0670")), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+            return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        end
         if (jexc != 0) then
             return 0
         end
-        PreLogUtil__s_putOE_4__hSSSU(jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit("jls_4a7a675b7ea7590e")), jr_str(jr_lit("jls_229bb95704db0670")), l_e)
-        if (jexc != 0) then
-            return 0
-        end
-        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -124,65 +124,65 @@ def DatabaseEncoder__s_decode_1__pS(p_value)
     l_commonStrings = 0
     DatabaseEncoder__clinit()
     l_value = p_value
-    while true do
-        l_tokenizer = Tokenizer__new_1(jgetf_SPACE(CommonSeps__s_getInstance_0()))
-        if (jexc != 0) then
-            break
-        end
-        l_vector = jm_getTokensFromString_2__hSO(l_tokenizer, l_value, BasicArrayListD__new_0())
-        if (jexc != 0) then
-            break
-        end
-        l_size = jm_size_0(l_vector)
-        if (jexc != 0) then
-            break
-        end
-        l_decode = jr_newArray(l_size)
-        if (jexc != 0) then
-            break
-        end
-        l_byteOfData = 0
-        l_index = 0
-        jfirst_N68725 = 1
         while true do
-            if (not (jfirst_N68725 != 0)) then
-                l_index = ji((l_index + 1))
-            end
-            jfirst_N68725 = 0
-            if (not (l_index < l_size)) then
-                break
-            end
-            l_byteOfData = jr_aget(jgetf_objectArray(l_vector), l_index)
+            l_tokenizer = Tokenizer__new_1(jgetf_SPACE(CommonSeps__s_getInstance_0()))
             if (jexc != 0) then
                 break
             end
-            jr_aset(l_decode, l_index, Byte__s_parseByte_1__hS(l_byteOfData))
+            l_vector = jm_getTokensFromString_2__hSO(l_tokenizer, l_value, BasicArrayListD__new_0())
             if (jexc != 0) then
                 break
             end
-        end
-        if (jexc != 0) then
+            l_size = jm_size_0(l_vector)
+            if (jexc != 0) then
+                break
+            end
+            l_decode = jr_newArray(l_size)
+            if (jexc != 0) then
+                break
+            end
+            l_byteOfData = 0
+            l_index = 0
+            jfirst_N68725 = 1
+            while true do
+                if (not (jfirst_N68725 != 0)) then
+                    l_index = ji((l_index + 1))
+                end
+                jfirst_N68725 = 0
+                if (not (l_index < l_size)) then
+                    break
+                end
+                l_byteOfData = jr_aget(jgetf_objectArray(l_vector), l_index)
+                if (jexc != 0) then
+                    break
+                end
+                jr_aset(l_decode, l_index, Byte__s_parseByte_1__hS(l_byteOfData))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (jexc != 0) then
+                break
+            end
+            return l_decode
             break
         end
-        return l_decode
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0) then
+                return 0
+            end
+            PreLogUtil__s_putSE_4__hSSSU(jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit("jls_4a7a675b7ea7590e")), jr_str(jr_lit("jls_229bb95704db0670")), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+            return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
+        end
         if (jexc != 0) then
             return 0
         end
-        PreLogUtil__s_putSE_4__hSSSU(jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit("jls_4a7a675b7ea7590e")), jr_str(jr_lit("jls_229bb95704db0670")), l_e)
-        if (jexc != 0) then
-            return 0
-        end
-        return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

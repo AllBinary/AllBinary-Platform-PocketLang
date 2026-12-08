@@ -61,7 +61,7 @@ def TouchButtonFactory__initFields(this)
 end
 def TouchButtonFactory__s_getInstance_0()
     TouchButtonFactory__clinit()
-    return TouchButtonFactory__sget_SINGLETON()
+        return TouchButtonFactory__sget_SINGLETON()
     return 0
     return 0
 end
@@ -86,11 +86,11 @@ def TouchButtonFactory__new_0()
     return 0
 end
 def TouchButtonFactory__m_defaultList_0(this)
-    TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_LIST(this))
-    jm_toggle_2__hZO(this, 0, TouchButtonFactory__uget_LIST(this))
-    if (jexc != 0) then
-        return 0
-    end
+        TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_LIST(this))
+        jm_toggle_2__hZO(this, 0, TouchButtonFactory__uget_LIST(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -99,42 +99,42 @@ def TouchButtonFactory__m_toggle_2__pZO(this, p_save, p_list)
     l_list = 0
     l_save = p_save
     l_list = p_list
-    if (l_list != jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())) then
-        TouchButtonFactory__uset_savedList(this, l_list)
-        if (not (TouchButtonFactory__uget_saved(this) != 0)) then
-            TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_savedList(this))
-        end
-    else
-        if (l_save != 0) then
+        if (l_list != jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())) then
+            TouchButtonFactory__uset_savedList(this, l_list)
             if (not (TouchButtonFactory__uget_saved(this) != 0)) then
-                TouchButtonFactory__uset_saved(this, 1)
-                TouchButtonFactory__uset_savedList(this, TouchButtonFactory__uget_list(this))
-                TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_LIST(this))
-            else
+                TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_savedList(this))
             end
         else
-            TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_savedList(this))
-            TouchButtonFactory__uset_saved(this, 0)
+            if (l_save != 0) then
+                if (not (TouchButtonFactory__uget_saved(this) != 0)) then
+                    TouchButtonFactory__uset_saved(this, 1)
+                    TouchButtonFactory__uset_savedList(this, TouchButtonFactory__uget_list(this))
+                    TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_LIST(this))
+                else
+                end
+            else
+                TouchButtonFactory__uset_list(this, TouchButtonFactory__uget_savedList(this))
+                TouchButtonFactory__uset_saved(this, 0)
+            end
         end
-    end
     return 0
     return 0
 end
 def TouchButtonFactory__m_setList_1__pO(this, p_list)
     l_list = 0
     l_list = p_list
-    if (l_list == 0) then
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_122d466c6edd16de"))))
-        if (jexc != 0) then
-            return 0
+        if (l_list == 0) then
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_122d466c6edd16de"))))
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    TouchButtonFactory__uset_list(this, l_list)
+        TouchButtonFactory__uset_list(this, l_list)
     return 0
     return 0
 end
 def TouchButtonFactory__m_getList_0(this)
-    return TouchButtonFactory__uget_list(this)
+        return TouchButtonFactory__uget_list(this)
     return 0
     return 0
 end

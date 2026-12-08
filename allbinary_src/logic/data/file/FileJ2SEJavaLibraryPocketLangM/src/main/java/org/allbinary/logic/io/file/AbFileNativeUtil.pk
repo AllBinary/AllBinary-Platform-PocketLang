@@ -52,7 +52,7 @@ def AbFileNativeUtil__s_get_1__pO(p_file)
     l_file = 0
     AbFileNativeUtil__clinit()
     l_file = p_file
-    return jm_getFile_0(l_file)
+        return jm_getFile_0(l_file)
     return 0
     return 0
 end

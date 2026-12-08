@@ -45,12 +45,12 @@ def ColorCompositeSpriteIndexedAnimationFactory__init_5(this, p_image, p_basicCo
     l_width = p_width
     l_height = p_height
     l_animationBehaviorFactory = p_animationBehaviorFactory
-    BaseImageAnimationFactory__init_7(this, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), l_width, l_height, 0, 0, l_animationBehaviorFactory)
-    if (jexc != 0) then
-        return 0
-    end
-    ColorCompositeSpriteIndexedAnimationFactory__initFields(this)
-    ColorCompositeSpriteIndexedAnimationFactory__uset_basicColorArray(this, l_basicColorArray)
+        BaseImageAnimationFactory__init_7(this, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), l_width, l_height, 0, 0, l_animationBehaviorFactory)
+        if (jexc != 0) then
+            return 0
+        end
+        ColorCompositeSpriteIndexedAnimationFactory__initFields(this)
+        ColorCompositeSpriteIndexedAnimationFactory__uset_basicColorArray(this, l_basicColorArray)
     return 0
     return 0
 end
@@ -69,18 +69,18 @@ def ColorCompositeSpriteIndexedAnimationFactory__m_getInstance_1__pI(this, p_ins
     l_instanceId = 0
     l_sprite = 0
     l_instanceId = p_instanceId
-    l_sprite = jm_createImage_5__hUIIII(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    return SpriteIndexedAnimation__new_4(l_sprite, jm_getImage_0(this), ColorCompositeSpriteIndexedAnimationFactory__uget_basicColorArray(this), jm_getOrCreateInstance_0(ColorCompositeSpriteIndexedAnimationFactory__uget_animationBehaviorFactory(this)))
+        l_sprite = jm_createImage_5__hUIIII(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), jm_getImage_0(this), jgetf_width(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(ColorCompositeSpriteIndexedAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ColorCompositeSpriteIndexedAnimationFactory__uget_scaleProperties(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        return SpriteIndexedAnimation__new_4(l_sprite, jm_getImage_0(this), ColorCompositeSpriteIndexedAnimationFactory__uget_basicColorArray(this), jm_getOrCreateInstance_0(ColorCompositeSpriteIndexedAnimationFactory__uget_animationBehaviorFactory(this)))
     return 0
     return 0
 end
 def ColorCompositeSpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO(this, p_animationInterface)
     l_animationInterface = 0
     l_animationInterface = p_animationInterface
-    return jm_getInstance_1__hI(this, 0)
+        return jm_getInstance_1__hI(this, 0)
     return 0
     return 0
 end

@@ -57,31 +57,31 @@ def AngleIncrementInfo__init_1(this, p_angleIncrement)
         return 0
     end
     AngleIncrementInfo__initFields(this)
-    AngleIncrementInfo__uset_angleIncrement(this, l_angleIncrement)
-    l_angleFactory = AngleFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_smallIntegerSingletonFactory = SmallIntegerSingletonFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    AngleIncrementInfo__uset_DOWN_FRAME(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, jidiv(jm_getValue_0(jgetf_DOWN(l_angleFactory)), AngleIncrementInfo__uget_angleIncrement(this))))
-    if (jexc != 0) then
-        return 0
-    end
-    AngleIncrementInfo__uset_UP_FRAME(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_getValue_0(jgetf_UP(l_angleFactory))))
-    if (jexc != 0) then
-        return 0
-    end
-    AngleIncrementInfo__uset_LEFT_FRAME(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, jidiv(jm_getValue_0(jgetf_LEFT(l_angleFactory)), AngleIncrementInfo__uget_angleIncrement(this))))
-    if (jexc != 0) then
-        return 0
-    end
-    AngleIncrementInfo__uset_RIGHT_FRAME(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, jidiv(jm_getValue_0(jgetf_RIGHT(l_angleFactory)), AngleIncrementInfo__uget_angleIncrement(this))))
-    if (jexc != 0) then
-        return 0
-    end
+        AngleIncrementInfo__uset_angleIncrement(this, l_angleIncrement)
+        l_angleFactory = AngleFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_smallIntegerSingletonFactory = SmallIntegerSingletonFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        AngleIncrementInfo__uset_DOWN_FRAME(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, jidiv(jm_getValue_0(jgetf_DOWN(l_angleFactory)), AngleIncrementInfo__uget_angleIncrement(this))))
+        if (jexc != 0) then
+            return 0
+        end
+        AngleIncrementInfo__uset_UP_FRAME(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_getValue_0(jgetf_UP(l_angleFactory))))
+        if (jexc != 0) then
+            return 0
+        end
+        AngleIncrementInfo__uset_LEFT_FRAME(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, jidiv(jm_getValue_0(jgetf_LEFT(l_angleFactory)), AngleIncrementInfo__uget_angleIncrement(this))))
+        if (jexc != 0) then
+            return 0
+        end
+        AngleIncrementInfo__uset_RIGHT_FRAME(this, jm_getAt_1__hI(l_smallIntegerSingletonFactory, jidiv(jm_getValue_0(jgetf_RIGHT(l_angleFactory)), AngleIncrementInfo__uget_angleIncrement(this))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -99,17 +99,17 @@ end
 def AngleIncrementInfo__m_getFrameAngle_1__pI(this, p_frame)
     l_frame = 0
     l_frame = p_frame
-    return jm_getFrameAngle_2__hII(AngleIncrementInfo__uget_frameUtil(this), l_frame, AngleIncrementInfo__uget_angleIncrement(this))
+        return jm_getFrameAngle_2__hII(AngleIncrementInfo__uget_frameUtil(this), l_frame, AngleIncrementInfo__uget_angleIncrement(this))
     return 0
     return 0
 end
 def AngleIncrementInfo__m_getAngleIncrement_0(this)
-    return AngleIncrementInfo__uget_angleIncrement(this)
+        return AngleIncrementInfo__uget_angleIncrement(this)
     return 0
     return 0
 end
 def AngleIncrementInfo__m_toString_0(this)
-    return jm_toString_0(jm_appendshort_1__hI(jm_append_1__hS(StringMaker__new_0(), AngleIncrementInfo__sget_INCREMENT()), AngleIncrementInfo__uget_angleIncrement(this)))
+        return jm_toString_0(jm_appendshort_1__hI(jm_append_1__hS(StringMaker__new_0(), AngleIncrementInfo__sget_INCREMENT()), AngleIncrementInfo__uget_angleIncrement(this)))
     return 0
     return 0
 end
@@ -117,23 +117,23 @@ def AngleIncrementInfo__m_getClosestGeneralDirection_1__pI(this, p_angle)
     l_angle = 0
     l_closestDirection = 0
     l_angle = p_angle
-    l_closestDirection = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 360)
-    if (jexc != 0) then
-        return 0
-    end
-    if (ji((jm_intValue_0(AngleIncrementInfo__uget_UP_FRAME(this)) - l_angle)) < ji((jm_intValue_0(l_closestDirection) - l_angle))) then
-        l_closestDirection = AngleIncrementInfo__uget_UP_FRAME(this)
-    end
-    if (ji((jm_intValue_0(AngleIncrementInfo__uget_DOWN_FRAME(this)) - l_angle)) < ji((jm_intValue_0(l_closestDirection) - l_angle))) then
-        l_closestDirection = AngleIncrementInfo__uget_DOWN_FRAME(this)
-    end
-    if (ji((jm_intValue_0(AngleIncrementInfo__uget_LEFT_FRAME(this)) - l_angle)) < ji((jm_intValue_0(l_closestDirection) - l_angle))) then
-        l_closestDirection = AngleIncrementInfo__uget_LEFT_FRAME(this)
-    end
-    if (ji((jm_intValue_0(AngleIncrementInfo__uget_RIGHT_FRAME(this)) - l_angle)) < ji((jm_intValue_0(l_closestDirection) - l_angle))) then
-        l_closestDirection = AngleIncrementInfo__uget_RIGHT_FRAME(this)
-    end
-    return jm_intValue_0(l_closestDirection)
+        l_closestDirection = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 360)
+        if (jexc != 0) then
+            return 0
+        end
+        if (ji((jm_intValue_0(AngleIncrementInfo__uget_UP_FRAME(this)) - l_angle)) < ji((jm_intValue_0(l_closestDirection) - l_angle))) then
+            l_closestDirection = AngleIncrementInfo__uget_UP_FRAME(this)
+        end
+        if (ji((jm_intValue_0(AngleIncrementInfo__uget_DOWN_FRAME(this)) - l_angle)) < ji((jm_intValue_0(l_closestDirection) - l_angle))) then
+            l_closestDirection = AngleIncrementInfo__uget_DOWN_FRAME(this)
+        end
+        if (ji((jm_intValue_0(AngleIncrementInfo__uget_LEFT_FRAME(this)) - l_angle)) < ji((jm_intValue_0(l_closestDirection) - l_angle))) then
+            l_closestDirection = AngleIncrementInfo__uget_LEFT_FRAME(this)
+        end
+        if (ji((jm_intValue_0(AngleIncrementInfo__uget_RIGHT_FRAME(this)) - l_angle)) < ji((jm_intValue_0(l_closestDirection) - l_angle))) then
+            l_closestDirection = AngleIncrementInfo__uget_RIGHT_FRAME(this)
+        end
+        return jm_intValue_0(l_closestDirection)
     return 0
     return 0
 end

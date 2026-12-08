@@ -44,7 +44,7 @@ def GameInputProcessor__initFields(this)
 end
 def GameInputProcessor__s_getInstance_0()
     GameInputProcessor__clinit()
-    return GameInputProcessor__sget_instance()
+        return GameInputProcessor__sget_instance()
     return 0
     return 0
 end

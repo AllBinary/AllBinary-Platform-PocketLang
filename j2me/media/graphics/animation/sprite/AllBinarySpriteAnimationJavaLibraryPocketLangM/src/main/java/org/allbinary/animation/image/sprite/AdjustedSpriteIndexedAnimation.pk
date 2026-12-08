@@ -43,13 +43,13 @@ def AdjustedSpriteIndexedAnimation__init_6(this, p_sprite, p_image, p_basicColor
     l_dx = p_dx
     l_dy = p_dy
     l_animationBehavior = p_animationBehavior
-    SpriteIndexedAnimation__init_4(this, l_sprite, l_image, l_basicColorArray, l_animationBehavior)
-    if (jexc != 0) then
-        return 0
-    end
-    AdjustedSpriteIndexedAnimation__initFields(this)
-    AdjustedSpriteIndexedAnimation__uset_dx(this, l_dx)
-    AdjustedSpriteIndexedAnimation__uset_dy(this, l_dy)
+        SpriteIndexedAnimation__init_4(this, l_sprite, l_image, l_basicColorArray, l_animationBehavior)
+        if (jexc != 0) then
+            return 0
+        end
+        AdjustedSpriteIndexedAnimation__initFields(this)
+        AdjustedSpriteIndexedAnimation__uset_dx(this, l_dx)
+        AdjustedSpriteIndexedAnimation__uset_dy(this, l_dy)
     return 0
     return 0
 end
@@ -73,18 +73,18 @@ def AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(this, p_graphics, p_fr
     l_frame = p_frame
     l_x = p_x
     l_y = p_y
-    jm_setFrame_1__hI(this, l_frame)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), ji((l_x + AdjustedSpriteIndexedAnimation__uget_dx(this))), ji((l_y + AdjustedSpriteIndexedAnimation__uget_dy(this))))
-    if (jexc != 0) then
-        return 0
-    end
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_graphics)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setFrame_1__hI(this, l_frame)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), ji((l_x + AdjustedSpriteIndexedAnimation__uget_dx(this))), ji((l_y + AdjustedSpriteIndexedAnimation__uget_dy(this))))
+        if (jexc != 0) then
+            return 0
+        end
+        SpriteIndexedAnimation__m_paint_1__hO(this, l_graphics)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -95,28 +95,28 @@ def AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(this, p_g, p_x, p_y)
     l_g = p_g
     l_x = p_x
     l_y = p_y
-    jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), ji((l_x + AdjustedSpriteIndexedAnimation__uget_dx(this))), ji((l_y + AdjustedSpriteIndexedAnimation__uget_dy(this))))
-    if (jexc != 0) then
-        return 0
-    end
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_g)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), ji((l_x + AdjustedSpriteIndexedAnimation__uget_dx(this))), ji((l_y + AdjustedSpriteIndexedAnimation__uget_dy(this))))
+        if (jexc != 0) then
+            return 0
+        end
+        SpriteIndexedAnimation__m_paint_1__hO(this, l_g)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def AdjustedSpriteIndexedAnimation__m_paint_1__pO(this, p_g)
     l_g = 0
     l_g = p_g
-    jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), AdjustedSpriteIndexedAnimation__uget_dx(this), AdjustedSpriteIndexedAnimation__uget_dy(this))
-    if (jexc != 0) then
-        return 0
-    end
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_g)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), AdjustedSpriteIndexedAnimation__uget_dx(this), AdjustedSpriteIndexedAnimation__uget_dy(this))
+        if (jexc != 0) then
+            return 0
+        end
+        SpriteIndexedAnimation__m_paint_1__hO(this, l_g)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

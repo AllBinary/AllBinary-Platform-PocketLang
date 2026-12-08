@@ -32,11 +32,11 @@ end
 def ImageArraySingletonAnimationInterfaceFactory__init_1(this, p_imageArray)
     l_imageArray = 0
     l_imageArray = p_imageArray
-    SingletonAnimationInterfaceFactory__init_1(this, ImageArrayAnimation__new_2(l_imageArray, AnimationBehavior__s_getInstance_0()))
-    if (jexc != 0) then
-        return 0
-    end
-    ImageArraySingletonAnimationInterfaceFactory__initFields(this)
+        SingletonAnimationInterfaceFactory__init_1(this, ImageArrayAnimation__new_2(l_imageArray, AnimationBehavior__s_getInstance_0()))
+        if (jexc != 0) then
+            return 0
+        end
+        ImageArraySingletonAnimationInterfaceFactory__initFields(this)
     return 0
     return 0
 end

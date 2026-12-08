@@ -96,7 +96,7 @@ def PositionStrings__new_0()
 end
 def PositionStrings__s_getInstance_0()
     PositionStrings__clinit()
-    return PositionStrings__sget_instance()
+        return PositionStrings__sget_instance()
     return 0
     return 0
 end

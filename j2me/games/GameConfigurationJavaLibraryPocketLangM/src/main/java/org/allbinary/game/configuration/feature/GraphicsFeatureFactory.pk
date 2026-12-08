@@ -81,7 +81,7 @@ def GraphicsFeatureFactory__initFields(this)
 end
 def GraphicsFeatureFactory__s_getInstance_0()
     GraphicsFeatureFactory__clinit()
-    return GraphicsFeatureFactory__sget_instance()
+        return GraphicsFeatureFactory__sget_instance()
     return 0
     return 0
 end

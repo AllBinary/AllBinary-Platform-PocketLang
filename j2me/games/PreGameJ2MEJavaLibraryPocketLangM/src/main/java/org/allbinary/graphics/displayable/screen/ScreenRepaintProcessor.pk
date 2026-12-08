@@ -38,7 +38,7 @@ def ScreenRepaintProcessor__init_1(this, p_displayable)
         return 0
     end
     ScreenRepaintProcessor__initFields(this)
-    ScreenRepaintProcessor__uset_displayable(this, l_displayable)
+        ScreenRepaintProcessor__uset_displayable(this, l_displayable)
     return 0
     return 0
 end
@@ -54,10 +54,10 @@ def ScreenRepaintProcessor__new_1(p_displayable)
     return 0
 end
 def ScreenRepaintProcessor__m_process_0(this)
-    ScreenRepaintUtil__s_repaint_1__hO(ScreenRepaintProcessor__uget_displayable(this))
-    if (jexc != 0) then
-        return 0
-    end
+        ScreenRepaintUtil__s_repaint_1__hO(ScreenRepaintProcessor__uget_displayable(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -68,12 +68,12 @@ def InputProcessorFactory__new_0()
 end
 def InputProcessorFactory__s_getInstance_0()
     InputProcessorFactory__clinit()
-    return InputProcessorFactory__sget_instance()
+        return InputProcessorFactory__sget_instance()
     return 0
     return 0
 end
 def InputProcessorFactory__m_getInputProcessor_0(this)
-    return InputProcessorFactory__uget_inputProcessor(this)
+        return InputProcessorFactory__uget_inputProcessor(this)
     return 0
     return 0
 end

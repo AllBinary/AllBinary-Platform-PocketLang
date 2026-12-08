@@ -38,7 +38,7 @@ def RunAtEndAnimationListener__init_1(this, p_runnable)
         return 0
     end
     RunAtEndAnimationListener__initFields(this)
-    RunAtEndAnimationListener__uset_runnable(this, l_runnable)
+        RunAtEndAnimationListener__uset_runnable(this, l_runnable)
     return 0
     return 0
 end

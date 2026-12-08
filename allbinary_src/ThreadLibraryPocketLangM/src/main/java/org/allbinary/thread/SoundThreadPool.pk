@@ -63,7 +63,7 @@ def SoundThreadPool__new_0()
 end
 def SoundThreadPool__s_getInstance_0()
     SoundThreadPool__clinit()
-    return SoundThreadPool__sget_instance()
+        return SoundThreadPool__sget_instance()
     return 0
     return 0
 end

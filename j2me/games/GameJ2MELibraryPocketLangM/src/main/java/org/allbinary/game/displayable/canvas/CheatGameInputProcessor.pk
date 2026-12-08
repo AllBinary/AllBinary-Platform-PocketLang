@@ -54,12 +54,12 @@ end
 def CheatGameInputProcessor__init_1(this, p_gameCanvas)
     l_gameCanvas = 0
     l_gameCanvas = p_gameCanvas
-    PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)))
-    if (jexc != 0) then
-        return 0
-    end
-    CheatGameInputProcessor__initFields(this)
-    CheatGameInputProcessor__uset_gameCanvas(this, l_gameCanvas)
+        PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1)))
+        if (jexc != 0) then
+            return 0
+        end
+        CheatGameInputProcessor__initFields(this)
+        CheatGameInputProcessor__uset_gameCanvas(this, l_gameCanvas)
     return 0
     return 0
 end
@@ -83,108 +83,108 @@ def CheatGameInputProcessor__m_update_0(this)
     l_anyType = 0
     l_key = 0
     l_e = 0
-    while true do
-        l_gameLayerManager = jm_getLayerManager_0(CheatGameInputProcessor__uget_gameCanvas(this))
-        if (jexc != 0) then
-            break
-        end
-        l_list = jm_getGameKeyEventList_0(this)
-        if (jexc != 0) then
-            break
-        end
-        l_size = jm_size_0(l_list)
-        if (jexc != 0) then
-            break
-        end
-        l_index = 0
-        jfirst_N83136 = 1
         while true do
-            if (not (jfirst_N83136 != 0)) then
-                l_index = ji((l_index + 1))
-            end
-            jfirst_N83136 = 0
-            if (not (l_index < l_size)) then
-                break
-            end
-            l_anyType = jr_aget(jgetf_objectArray(l_list), l_index)
+            l_gameLayerManager = jm_getLayerManager_0(CheatGameInputProcessor__uget_gameCanvas(this))
             if (jexc != 0) then
                 break
             end
-            l_key = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
+            l_list = jm_getGameKeyEventList_0(this)
             if (jexc != 0) then
                 break
             end
-            if (l_key == jm_getId_0(jgetf_LEVEL_DOWN(CheatGameInputProcessor__uget_gameKeyFactory(this)))) then
-                jm_strafeLeft_0(CheatGameInputProcessor__sget_inputProcessor())
-                if (jexc != 0) then
-                    break
-                end
-                break
-            elif (l_key == jm_getId_0(jgetf_LEVEL_UP(CheatGameInputProcessor__uget_gameKeyFactory(this)))) then
-                jm_strafeRight_0(CheatGameInputProcessor__sget_inputProcessor())
-                if (jexc != 0) then
-                    break
-                end
+            l_size = jm_size_0(l_list)
+            if (jexc != 0) then
                 break
             end
-            if (l_key == jm_getId_0(jgetf_LEFT(CheatGameInputProcessor__uget_gameKeyFactory(this)))) then
-                jm_left_0(CheatGameInputProcessor__sget_inputProcessor())
+            l_index = 0
+            jfirst_N83136 = 1
+            while true do
+                if (not (jfirst_N83136 != 0)) then
+                    l_index = ji((l_index + 1))
+                end
+                jfirst_N83136 = 0
+                if (not (l_index < l_size)) then
+                    break
+                end
+                l_anyType = jr_aget(jgetf_objectArray(l_list), l_index)
                 if (jexc != 0) then
                     break
                 end
-                break
-            elif (l_key == jm_getId_0(jgetf_RIGHT(CheatGameInputProcessor__uget_gameKeyFactory(this)))) then
-                jm_right_0(CheatGameInputProcessor__sget_inputProcessor())
+                l_key = GameKeyEventUtil__s_getKey_1__hO(l_anyType)
                 if (jexc != 0) then
                     break
                 end
-                break
-            elif (l_key == jm_getId_0(jgetf_UP(CheatGameInputProcessor__uget_gameKeyFactory(this)))) then
-                jm_up_0(CheatGameInputProcessor__sget_inputProcessor())
-                if (jexc != 0) then
+                if (l_key == jm_getId_0(jgetf_LEVEL_DOWN(CheatGameInputProcessor__uget_gameKeyFactory(this)))) then
+                    jm_strafeLeft_0(CheatGameInputProcessor__sget_inputProcessor())
+                    if (jexc != 0) then
+                        break
+                    end
+                    break
+                elif (l_key == jm_getId_0(jgetf_LEVEL_UP(CheatGameInputProcessor__uget_gameKeyFactory(this)))) then
+                    jm_strafeRight_0(CheatGameInputProcessor__sget_inputProcessor())
+                    if (jexc != 0) then
+                        break
+                    end
                     break
                 end
-                break
-            elif (l_key == jm_getId_0(jgetf_DOWN(CheatGameInputProcessor__uget_gameKeyFactory(this)))) then
-                jm_down_0(CheatGameInputProcessor__sget_inputProcessor())
-                if (jexc != 0) then
+                if (l_key == jm_getId_0(jgetf_LEFT(CheatGameInputProcessor__uget_gameKeyFactory(this)))) then
+                    jm_left_0(CheatGameInputProcessor__sget_inputProcessor())
+                    if (jexc != 0) then
+                        break
+                    end
+                    break
+                elif (l_key == jm_getId_0(jgetf_RIGHT(CheatGameInputProcessor__uget_gameKeyFactory(this)))) then
+                    jm_right_0(CheatGameInputProcessor__sget_inputProcessor())
+                    if (jexc != 0) then
+                        break
+                    end
+                    break
+                elif (l_key == jm_getId_0(jgetf_UP(CheatGameInputProcessor__uget_gameKeyFactory(this)))) then
+                    jm_up_0(CheatGameInputProcessor__sget_inputProcessor())
+                    if (jexc != 0) then
+                        break
+                    end
+                    break
+                elif (l_key == jm_getId_0(jgetf_DOWN(CheatGameInputProcessor__uget_gameKeyFactory(this)))) then
+                    jm_down_0(CheatGameInputProcessor__sget_inputProcessor())
+                    if (jexc != 0) then
+                        break
+                    end
+                    break
+                elif (l_key == jm_getId_0(jgetf_KEY_NUM1(CheatGameInputProcessor__uget_gameKeyFactory(this)))) then
+                    jm_special1_2__hOU(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE())
+                    if (jexc != 0) then
+                        break
+                    end
+                    break
+                elif (l_key == jm_getId_0(jgetf_KEY_NUM3(CheatGameInputProcessor__uget_gameKeyFactory(this)))) then
+                    jm_special2_2__hOU(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE())
+                    if (jexc != 0) then
+                        break
+                    end
                     break
                 end
-                break
-            elif (l_key == jm_getId_0(jgetf_KEY_NUM1(CheatGameInputProcessor__uget_gameKeyFactory(this)))) then
-                jm_special1_2__hOU(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE())
-                if (jexc != 0) then
-                    break
-                end
-                break
-            elif (l_key == jm_getId_0(jgetf_KEY_NUM3(CheatGameInputProcessor__uget_gameKeyFactory(this)))) then
-                jm_special2_2__hOU(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE())
-                if (jexc != 0) then
-                    break
-                end
+            end
+            if (jexc != 0) then
                 break
             end
-        end
-        if (jexc != 0) then
+            jm_clear_0(l_list)
+            if (jexc != 0) then
+                break
+            end
             break
         end
-        jm_clear_0(l_list)
-        if (jexc != 0) then
-            break
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(CheatGameInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(CheatGameInputProcessor__uget_commonStrings(this)), this, jgetf_UPDATE(CheatGameInputProcessor__uget_commonStrings(this)), l_e)
+            if (jexc != 0) then
+                return 0
+            end
         end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(CheatGameInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(CheatGameInputProcessor__uget_commonStrings(this)), this, jgetf_UPDATE(CheatGameInputProcessor__uget_commonStrings(this)), l_e)
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

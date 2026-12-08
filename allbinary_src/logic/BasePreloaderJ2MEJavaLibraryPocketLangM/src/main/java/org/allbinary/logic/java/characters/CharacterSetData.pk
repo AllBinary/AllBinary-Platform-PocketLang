@@ -69,7 +69,7 @@ def CharacterSetData__initFields(this)
 end
 def CharacterSetData__s_getInstance_0()
     CharacterSetData__clinit()
-    return CharacterSetData__sget_instance()
+        return CharacterSetData__sget_instance()
     return 0
     return 0
 end

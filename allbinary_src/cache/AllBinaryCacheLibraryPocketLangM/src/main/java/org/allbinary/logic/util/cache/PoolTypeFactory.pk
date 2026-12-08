@@ -54,7 +54,7 @@ def PoolTypeFactory__new_0()
 end
 def PoolTypeFactory__s_getInstance_0()
     PoolTypeFactory__clinit()
-    return PoolTypeFactory__sget_instance()
+        return PoolTypeFactory__sget_instance()
     return 0
     return 0
 end

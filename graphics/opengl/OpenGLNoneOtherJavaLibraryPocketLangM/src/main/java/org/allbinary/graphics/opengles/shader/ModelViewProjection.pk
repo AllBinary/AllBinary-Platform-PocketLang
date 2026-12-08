@@ -63,12 +63,12 @@ def ModelViewProjection__new_0()
 end
 def ModelViewProjection__s_getInstance_0()
     ModelViewProjection__clinit()
-    return ModelViewProjection__sget_instance()
+        return ModelViewProjection__sget_instance()
     return 0
     return 0
 end
 def ModelViewProjection__m_get_0(this)
-    return jgetf_NULL_FLOAT_ARRAY(NullUtil__s_getInstance_0())
+        return jgetf_NULL_FLOAT_ARRAY(NullUtil__s_getInstance_0())
     return 0
     return 0
 end

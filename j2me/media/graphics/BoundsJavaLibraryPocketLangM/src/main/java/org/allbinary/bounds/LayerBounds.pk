@@ -42,7 +42,7 @@ def LayerBounds__init_1(this, p_rectangle)
         return 0
     end
     LayerBounds__initFields(this)
-    LayerBounds__uset_rectangle(this, l_rectangle)
+        LayerBounds__uset_rectangle(this, l_rectangle)
     return 0
     return 0
 end
@@ -58,7 +58,7 @@ def LayerBounds__new_1(p_rectangle)
     return 0
 end
 def LayerBounds__m_getRectangleP_0(this)
-    return LayerBounds__uget_rectangle(this)
+        return LayerBounds__uget_rectangle(this)
     return 0
     return 0
 end
@@ -71,20 +71,20 @@ end
 def LayerBounds__m_onEvent_1__pO(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
-    if (jexc != 0) then
-        return 0
-    end
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def LayerBounds__m_onBoundsChangeEvent_1__pO(this, p_boundsChangeEvent)
     l_boundsChangeEvent = 0
     l_boundsChangeEvent = p_boundsChangeEvent
-    LayerBounds__uset_rectangle(this, jm_getRectangle_0(l_boundsChangeEvent))
-    if (jexc != 0) then
-        return 0
-    end
+        LayerBounds__uset_rectangle(this, jm_getRectangle_0(l_boundsChangeEvent))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

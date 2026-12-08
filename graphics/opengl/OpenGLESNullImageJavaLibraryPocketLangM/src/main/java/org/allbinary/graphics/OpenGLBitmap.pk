@@ -24,7 +24,7 @@ def OpenGLBitmap__init_1(this, p_bitmap)
         return 0
     end
     OpenGLBitmap__initFields(this)
-    OpenGLBitmap__uset_bitmap(this, l_bitmap)
+        OpenGLBitmap__uset_bitmap(this, l_bitmap)
     return 0
     return 0
 end

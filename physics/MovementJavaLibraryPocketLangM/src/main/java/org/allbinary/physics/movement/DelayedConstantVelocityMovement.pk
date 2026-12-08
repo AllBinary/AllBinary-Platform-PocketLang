@@ -39,11 +39,11 @@ def DelayedConstantVelocityMovement__init_2(this, p_basicDecimal, p_velocityProp
     l_velocityProperties = 0
     l_basicDecimal = p_basicDecimal
     l_velocityProperties = p_velocityProperties
-    BasicConstantVelocityMovement__init_2(this, l_basicDecimal, l_velocityProperties)
-    if (jexc != 0) then
-        return 0
-    end
-    DelayedConstantVelocityMovement__initFields(this)
+        BasicConstantVelocityMovement__init_2(this, l_basicDecimal, l_velocityProperties)
+        if (jexc != 0) then
+            return 0
+        end
+        DelayedConstantVelocityMovement__initFields(this)
     return 0
     return 0
 end
@@ -71,12 +71,12 @@ end
 def DelayedConstantVelocityMovement__m_process_1__pO(this, p_layer)
     l_layer = 0
     l_layer = p_layer
-    if (jm_isTime_1__hL(DelayedConstantVelocityMovement__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) != 0) then
-        BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
-        if (jexc != 0) then
-            return 0
+        if (jm_isTime_1__hL(DelayedConstantVelocityMovement__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) != 0) then
+            BasicConstantVelocityMovement__m_process_1__hO(this, l_layer)
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end

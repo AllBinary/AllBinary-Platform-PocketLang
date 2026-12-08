@@ -49,7 +49,7 @@ def LifeLayerFactory__new_0()
     return 0
 end
 def LifeLayerFactory__m_getInstance_0(this)
-    return LifeLayer__new_0()
+        return LifeLayer__new_0()
     return 0
     return 0
 end

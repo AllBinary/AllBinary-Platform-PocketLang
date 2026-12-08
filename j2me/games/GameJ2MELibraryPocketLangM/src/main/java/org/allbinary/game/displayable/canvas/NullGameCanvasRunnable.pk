@@ -67,17 +67,17 @@ def NullGameCanvasRunnable__new_0()
     return 0
 end
 def NullGameCanvasRunnable__m_getTitle_0(this)
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end
 def NullGameCanvasRunnable__m_isInitialized_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def NullGameCanvasRunnable__m_isPaused_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -90,7 +90,7 @@ def NullGameCanvasRunnable__m_pause_0(this)
     return 0
 end
 def NullGameCanvasRunnable__m_isHighScoreSubmitted_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -105,7 +105,7 @@ def NullGameCanvasRunnable__m_processGameOver_0(this)
     return 0
 end
 def NullGameCanvasRunnable__m_isGameOver_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -116,12 +116,12 @@ def NullGameCanvasRunnable__m_initCommands_1__pO(this, p_cmdListener)
     return 0
 end
 def NullGameCanvasRunnable__m_getCurrentStateHashtable_0(this)
-    return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
+        return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
     return 0
     return 0
 end
 def NullGameCanvasRunnable__m_getLoadStateHashtable_0(this)
-    return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
+        return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())
     return 0
     return 0
 end
@@ -132,7 +132,7 @@ def NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO(this, p_hashtable)
     return 0
 end
 def NullGameCanvasRunnable__m_getType_0(this)
-    return ((-1))
+        return ((-1))
     return 0
     return 0
 end
@@ -143,7 +143,7 @@ def NullGameCanvasRunnable__m_setGameState_1__pO(this, p_gameState)
     return 0
 end
 def NullGameCanvasRunnable__m_getGameState_0(this)
-    return jgetf_NO_GAME_STATE(NullGameCanvasRunnable__uget_gameStateFactory(this))
+        return jgetf_NO_GAME_STATE(NullGameCanvasRunnable__uget_gameStateFactory(this))
     return 0
     return 0
 end
@@ -166,7 +166,7 @@ def NullGameCanvasRunnable__m_paintThreed_1__pO(this, p_graphics)
     return 0
 end
 def NullGameCanvasRunnable__m_isRunning_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end

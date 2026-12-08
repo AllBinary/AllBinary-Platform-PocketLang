@@ -24,10 +24,10 @@ def XmlRpcClient__init_1(this, p_url)
         return 0
     end
     XmlRpcClient__initFields(this)
-    XmlRpcClient__uset_url(this, URL__new_1(l_url))
-    if (jexc != 0) then
-        return 0
-    end
+        XmlRpcClient__uset_url(this, URL__new_1(l_url))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -43,7 +43,7 @@ def XmlRpcClient__new_1(p_url)
     return 0
 end
 def XmlRpcClient__m_getURL_0(this)
-    return XmlRpcClient__uget_url(this)
+        return XmlRpcClient__uget_url(this)
     return 0
     return 0
 end
@@ -60,7 +60,7 @@ def XmlRpcClient__m_execute_2__pSO(this, p_method, p_params)
     l_params = 0
     l_method = p_method
     l_params = p_params
-    return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+        return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
     return 0
     return 0
 end
@@ -71,7 +71,7 @@ def XmlRpcClient__m_executeWithCrypt_3__pSOO(this, p_method, p_params, p_cryptIn
     l_method = p_method
     l_params = p_params
     l_cryptInterface = p_cryptInterface
-    return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+        return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
     return 0
     return 0
 end

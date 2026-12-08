@@ -50,7 +50,7 @@ def CharacterSet__new_0()
     return 0
 end
 def CharacterSet__m_toString_0(this)
-    return jr_str(jr_lit("jls_a4af2032032dbf2c"))
+        return jr_str(jr_lit("jls_a4af2032032dbf2c"))
     return 0
     return 0
 end

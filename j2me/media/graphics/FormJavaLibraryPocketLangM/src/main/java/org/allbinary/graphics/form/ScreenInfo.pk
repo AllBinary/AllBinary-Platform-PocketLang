@@ -66,7 +66,7 @@ def ScreenInfo__new_0()
 end
 def ScreenInfo__s_getInstance_0()
     ScreenInfo__clinit()
-    return ScreenInfo__sget_instance()
+        return ScreenInfo__sget_instance()
     return 0
     return 0
 end

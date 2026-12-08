@@ -56,32 +56,32 @@ def AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI(this, p_
     jfirst_N66933 = 0
     l_allbinaryLayerFactoryInterface = p_allbinaryLayerFactoryInterface
     l_total = p_total
-    AllBinaryLayerCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(l_total))
-    if (jexc != 0) then
-        return 0
-    end
-    AllBinaryLayerCircularPool__uset_OBJECT_ARRAY(this, jr_newArray(l_total))
-    if (jexc != 0) then
-        return 0
-    end
-    l_localIndex = 0
-    jfirst_N66933 = 1
-    while true do
-        if (not (jfirst_N66933 != 0)) then
-            l_localIndex = ji((l_localIndex + 1))
-        end
-        jfirst_N66933 = 0
-        if (not (l_localIndex < l_total)) then
-            break
-        end
-        jr_aset(AllBinaryLayerCircularPool__uget_OBJECT_ARRAY(this), l_localIndex, jm_getInstance_0(l_allbinaryLayerFactoryInterface))
+        AllBinaryLayerCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(l_total))
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        AllBinaryLayerCircularPool__uset_OBJECT_ARRAY(this, jr_newArray(l_total))
+        if (jexc != 0) then
+            return 0
+        end
+        l_localIndex = 0
+        jfirst_N66933 = 1
+        while true do
+            if (not (jfirst_N66933 != 0)) then
+                l_localIndex = ji((l_localIndex + 1))
+            end
+            jfirst_N66933 = 0
+            if (not (l_localIndex < l_total)) then
+                break
+            end
+            jr_aset(AllBinaryLayerCircularPool__uget_OBJECT_ARRAY(this), l_localIndex, jm_getInstance_0(l_allbinaryLayerFactoryInterface))
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

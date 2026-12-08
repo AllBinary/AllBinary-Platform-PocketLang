@@ -88,7 +88,7 @@ def SoundStrings__new_0()
 end
 def SoundStrings__s_getInstance_0()
     SoundStrings__clinit()
-    return SoundStrings__sget_instance()
+        return SoundStrings__sget_instance()
     return 0
     return 0
 end

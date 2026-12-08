@@ -35,12 +35,12 @@ def NamedAngle__init_2(this, p_angle, p_name)
     l_name = 0
     l_angle = p_angle
     l_name = p_name
-    Angle__init_1(this, l_angle)
-    if (jexc != 0) then
-        return 0
-    end
-    NamedAngle__initFields(this)
-    NamedAngle__uset_name(this, l_name)
+        Angle__init_1(this, l_angle)
+        if (jexc != 0) then
+            return 0
+        end
+        NamedAngle__initFields(this)
+        NamedAngle__uset_name(this, l_name)
     return 0
     return 0
 end

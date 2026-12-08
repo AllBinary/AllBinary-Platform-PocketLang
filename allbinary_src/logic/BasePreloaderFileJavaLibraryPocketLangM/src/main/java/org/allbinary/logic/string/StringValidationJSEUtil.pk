@@ -57,32 +57,32 @@ def StringValidationJSEUtil__s_isBlank_1__pS(p_string)
     l_c = 0
     StringValidationJSEUtil__clinit()
     l_string = p_string
-    l_len = jm_length_0(l_string)
-    if (jexc != 0) then
-        return 0
-    end
-    l_i = 0
-    jfirst_N66168 = 1
-    while true do
-        if (not (jfirst_N66168 != 0)) then
-            l_i = ji((l_i + 1))
-        end
-        jfirst_N66168 = 0
-        if (not (l_i < l_len)) then
-            break
-        end
-        l_c = jm_charAt_1__hI(l_string, l_i)
+        l_len = jm_length_0(l_string)
         if (jexc != 0) then
-            break
-        end
-        if (Character__s_isWhitespace_1__hC(l_c) == 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return 1
+        l_i = 0
+        jfirst_N66168 = 1
+        while true do
+            if (not (jfirst_N66168 != 0)) then
+                l_i = ji((l_i + 1))
+            end
+            jfirst_N66168 = 0
+            if (not (l_i < l_len)) then
+                break
+            end
+            l_c = jm_charAt_1__hI(l_string, l_i)
+            if (jexc != 0) then
+                break
+            end
+            if (Character__s_isWhitespace_1__hC(l_c) == 0) then
+                return 0
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        return 1
     return 0
     return 0
 end

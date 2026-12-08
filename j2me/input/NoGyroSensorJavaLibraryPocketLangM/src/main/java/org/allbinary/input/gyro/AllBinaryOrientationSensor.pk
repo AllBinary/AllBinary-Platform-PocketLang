@@ -50,7 +50,7 @@ end
 def AllBinaryOrientationSensor__m_setListener_1__pO(this, p_completeMotionGestureInputEventListenerInterface)
     l_completeMotionGestureInputEventListenerInterface = 0
     l_completeMotionGestureInputEventListenerInterface = p_completeMotionGestureInputEventListenerInterface
-    AllBinaryOrientationSensor__uset_listener(this, l_completeMotionGestureInputEventListenerInterface)
+        AllBinaryOrientationSensor__uset_listener(this, l_completeMotionGestureInputEventListenerInterface)
     return 0
     return 0
 end
@@ -75,10 +75,10 @@ def AllBinaryOrientationSensor__new_0()
     return 0
 end
 def AllBinaryOrientationSensor__m_getOrientation_0(this)
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryOrientationSensor__uget_commonStrings(this))))
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AllBinaryOrientationSensor__uget_commonStrings(this))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

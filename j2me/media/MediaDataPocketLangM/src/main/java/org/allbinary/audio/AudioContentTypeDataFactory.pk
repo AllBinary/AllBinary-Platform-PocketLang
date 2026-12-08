@@ -69,7 +69,7 @@ def AudioContentTypeDataFactory__initFields(this)
 end
 def AudioContentTypeDataFactory__s_getInstance_0()
     AudioContentTypeDataFactory__clinit()
-    return AudioContentTypeDataFactory__sget_instance()
+        return AudioContentTypeDataFactory__sget_instance()
     return 0
     return 0
 end

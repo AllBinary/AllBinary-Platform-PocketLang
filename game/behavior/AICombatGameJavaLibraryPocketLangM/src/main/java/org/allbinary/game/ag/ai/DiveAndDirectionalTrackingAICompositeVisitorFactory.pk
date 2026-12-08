@@ -51,7 +51,7 @@ end
 def DiveAndDirectionalTrackingAICompositeVisitorFactory__m_getInstance_1__pO(this, p_diveBombAI)
     l_diveBombAI = 0
     l_diveBombAI = p_diveBombAI
-    return Visitor__s_getInstance_0()
+        return Visitor__s_getInstance_0()
     return 0
     return 0
 end

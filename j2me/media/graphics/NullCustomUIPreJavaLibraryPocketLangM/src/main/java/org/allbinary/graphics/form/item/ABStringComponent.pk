@@ -29,7 +29,7 @@ def ABStringComponent__initFields(this)
     return 0
 end
 def ABStringComponent__m_getBackgroundBasicColor_0(this)
-    return jgetf_WHITE(BasicColorFactory__s_getInstance_0())
+        return jgetf_WHITE(BasicColorFactory__s_getInstance_0())
     return 0
     return 0
 end
@@ -58,7 +58,7 @@ def ABStringComponent__new_2(p_backgroundBasicColor, p_foregroundBasicColor)
     return 0
 end
 def ABStringComponent__m_getForegroundBasicColor_0(this)
-    return jgetf_WHITE(BasicColorFactory__s_getInstance_0())
+        return jgetf_WHITE(BasicColorFactory__s_getInstance_0())
     return 0
     return 0
 end

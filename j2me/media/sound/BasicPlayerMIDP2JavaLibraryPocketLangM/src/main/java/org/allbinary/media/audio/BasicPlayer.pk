@@ -53,14 +53,14 @@ def BasicPlayer__init_0(this)
         return 0
     end
     BasicPlayer__initFields(this)
-    jm_setLoopCount_1__hI(this, 0)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setState_1__hI(this, Player__sget_UNREALIZED())
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setLoopCount_1__hI(this, 0)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setState_1__hI(this, Player__sget_UNREALIZED())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -76,19 +76,19 @@ def BasicPlayer__new_0()
     return 0
 end
 def BasicPlayer__m_getContentType_0(this)
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end
 def BasicPlayer__m_getControl_1__pS(this, p_controlType)
     l_controlType = 0
     l_controlType = p_controlType
-    return NullControl__new_0()
+        return NullControl__new_0()
     return 0
     return 0
 end
 def BasicPlayer__m_getControls_0(this)
-    return jr_newArray(0)
+        return jr_newArray(0)
     return 0
     return 0
 end
@@ -99,56 +99,56 @@ end
 def BasicPlayer__m_addPlayerListener_1__pO(this, p_playerListener)
     l_playerListener = 0
     l_playerListener = p_playerListener
-    if (not (jm_contains_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener) != 0)) then
-        jm_add_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener)
-        if (jexc != 0) then
-            return 0
+        if (not (jm_contains_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener) != 0)) then
+            jm_add_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener)
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end
 def BasicPlayer__m_removePlayerListener_1__pO(this, p_playerListener)
     l_playerListener = 0
     l_playerListener = p_playerListener
-    jm_remove_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_remove_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def BasicPlayer__m_getState_0(this)
-    return BasicPlayer__uget_stateP(this)
+        return BasicPlayer__uget_stateP(this)
     return 0
     return 0
 end
 def BasicPlayer__m_setState_1__pI(this, p_state)
     l_state = 0
     l_state = p_state
-    BasicPlayer__uset_stateP(this, l_state)
+        BasicPlayer__uset_stateP(this, l_state)
     return 0
     return 0
 end
 def BasicPlayer__m_getDuration_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def BasicPlayer__m_getMediaTime_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def BasicPlayer__m_getTimeBase_0(this)
-    return BasicPlayer__uget_timeBase(this)
+        return BasicPlayer__uget_timeBase(this)
     return 0
     return 0
 end
 def BasicPlayer__m_setTimeBase_1__pO(this, p_timeBase)
     l_timeBase = 0
     l_timeBase = p_timeBase
-    BasicPlayer__uset_timeBase(this, l_timeBase)
+        BasicPlayer__uset_timeBase(this, l_timeBase)
     return 0
     return 0
 end
@@ -167,35 +167,35 @@ end
 def BasicPlayer__m_setLoopCount_1__pI(this, p_count)
     l_count = 0
     l_count = p_count
-    BasicPlayer__uset_loopCountP(this, l_count)
+        BasicPlayer__uset_loopCountP(this, l_count)
     return 0
     return 0
 end
 def BasicPlayer__m_getLoopCount_0(this)
-    return BasicPlayer__uget_loopCountP(this)
+        return BasicPlayer__uget_loopCountP(this)
     return 0
     return 0
 end
 def BasicPlayer__m_setMediaTime_1__pL(this, p_now)
     l_now = 0
     l_now = p_now
-    return 0
+        return 0
     return 0
     return 0
 end
 def BasicPlayer__m_start_0(this)
-    jm_setState_1__hU(this, Player__sget_STARTED())
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setState_1__hU(this, Player__sget_STARTED())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def BasicPlayer__m_stop_0(this)
-    jm_setState_1__hI(this, Player__sget_PREFETCHED())
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setState_1__hI(this, Player__sget_PREFETCHED())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

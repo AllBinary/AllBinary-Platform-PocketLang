@@ -44,7 +44,7 @@ def NullRunnable__initFields(this)
 end
 def NullRunnable__s_getInstance_0()
     NullRunnable__clinit()
-    return NullRunnable__sget_instance()
+        return NullRunnable__sget_instance()
     return 0
     return 0
 end

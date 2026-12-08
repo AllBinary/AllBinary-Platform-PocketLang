@@ -57,10 +57,10 @@ def InputProbability__init_4(this, p_likelyhoodIntegerArray, p_repeatLikelyhoodI
         return 0
     end
     InputProbability__initFields(this)
-    InputProbability__uset_likelyhoodIntegerArray(this, l_likelyhoodIntegerArray)
-    InputProbability__uset_repeatLikelyhoodIntegerArray(this, l_repeatLikelyhoodIntegerArray)
-    InputProbability__uset_max(this, l_max)
-    InputProbability__uset_timeDelayHelper(this, l_timeDelayHelper)
+        InputProbability__uset_likelyhoodIntegerArray(this, l_likelyhoodIntegerArray)
+        InputProbability__uset_repeatLikelyhoodIntegerArray(this, l_repeatLikelyhoodIntegerArray)
+        InputProbability__uset_max(this, l_max)
+        InputProbability__uset_timeDelayHelper(this, l_timeDelayHelper)
     return 0
     return 0
 end
@@ -76,36 +76,36 @@ def InputProbability__new_4(p_likelyhoodIntegerArray, p_repeatLikelyhoodIntegerA
     return 0
 end
 def InputProbability__m_getLikelyhoodIntegerArray_0(this)
-    return InputProbability__uget_likelyhoodIntegerArray(this)
+        return InputProbability__uget_likelyhoodIntegerArray(this)
     return 0
     return 0
 end
 def InputProbability__m_getRepeatLikelyhoodIntegerArray_0(this)
-    return InputProbability__uget_repeatLikelyhoodIntegerArray(this)
+        return InputProbability__uget_repeatLikelyhoodIntegerArray(this)
     return 0
     return 0
 end
 def InputProbability__m_getMax_0(this)
-    return InputProbability__uget_max(this)
+        return InputProbability__uget_max(this)
     return 0
     return 0
 end
 def InputProbability__m_getTimeDelayHelper_0(this)
-    return InputProbability__uget_timeDelayHelper(this)
+        return InputProbability__uget_timeDelayHelper(this)
     return 0
     return 0
 end
 def InputProbability__m_toHashtable_0(this)
     l_hashtable = 0
-    l_hashtable = jm_createHashtable_0(StdUtil__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_put_2__hOO(l_hashtable, InputProbability__sget_INPUT_PROBABILITY(), this)
-    if (jexc != 0) then
-        return 0
-    end
-    return l_hashtable
+        l_hashtable = jm_createHashtable_0(StdUtil__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_put_2__hOO(l_hashtable, InputProbability__sget_INPUT_PROBABILITY(), this)
+        if (jexc != 0) then
+            return 0
+        end
+        return l_hashtable
     return 0
     return 0
 end

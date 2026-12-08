@@ -38,7 +38,7 @@ def Angle__init_1(this, p_angle)
         return 0
     end
     Angle__initFields(this)
-    Angle__uset_value(this, l_angle)
+        Angle__uset_value(this, l_angle)
     return 0
     return 0
 end
@@ -54,7 +54,7 @@ def Angle__new_1(p_angle)
     return 0
 end
 def Angle__m_getValue_0(this)
-    return Angle__uget_value(this)
+        return Angle__uget_value(this)
     return 0
     return 0
 end

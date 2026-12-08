@@ -40,11 +40,11 @@ def SelectableTextItem__init_5(this, p_label, p_layout, p_altText, p_backgroundB
     l_altText = p_altText
     l_backgroundBasicColor = p_backgroundBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
-    ABTextItem__init_5(this, l_label, l_layout, l_altText, l_backgroundBasicColor, l_foregroundBasicColor)
-    if (jexc != 0) then
-        return 0
-    end
-    SelectableTextItem__initFields(this)
+        ABTextItem__init_5(this, l_label, l_layout, l_altText, l_backgroundBasicColor, l_foregroundBasicColor)
+        if (jexc != 0) then
+            return 0
+        end
+        SelectableTextItem__initFields(this)
     return 0
     return 0
 end
@@ -60,7 +60,7 @@ def SelectableTextItem__new_5(p_label, p_layout, p_altText, p_backgroundBasicCol
     return 0
 end
 def SelectableTextItem__m_isFocusable_0(this)
-    return 1
+        return 1
     return 0
     return 0
 end
@@ -72,24 +72,24 @@ def SelectableTextItem__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    jm_process_1__hO(SelectableTextItem__uget_myFontProcessor(this), l_graphics)
-    if (jexc != 0) then
-        return 0
-    end
-    l_stringComponent = jm_getLabelStringComponent_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_stringComponent != 0) then
-        jm_setColor_1__hI(l_graphics, jm_intValue_0(jm_getForegroundBasicColor_0(l_stringComponent)))
+        jm_process_1__hO(SelectableTextItem__uget_myFontProcessor(this), l_graphics)
         if (jexc != 0) then
             return 0
         end
-    end
-    jm_drawString_4__hUIII(l_graphics, jm_getLabel_0(this), ji((l_x + 2)), l_y, 0)
-    if (jexc != 0) then
-        return 0
-    end
+        l_stringComponent = jm_getLabelStringComponent_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_stringComponent != 0) then
+            jm_setColor_1__hI(l_graphics, jm_intValue_0(jm_getForegroundBasicColor_0(l_stringComponent)))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        jm_drawString_4__hUIII(l_graphics, jm_getLabel_0(this), ji((l_x + 2)), l_y, 0)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

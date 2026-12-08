@@ -48,7 +48,7 @@ def E__new_0()
     return 0
 end
 def E__m_newInstance_0(this)
-    return E__sget_e()
+        return E__sget_e()
     return 0
     return 0
 end

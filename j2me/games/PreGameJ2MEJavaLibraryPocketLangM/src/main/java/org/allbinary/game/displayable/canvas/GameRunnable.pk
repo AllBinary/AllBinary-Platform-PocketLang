@@ -63,18 +63,18 @@ def GameRunnable__new_0()
     return 0
 end
 def GameRunnable__m_run_0(this)
-    jm_process_0(DisplayInfoSingleton__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jm_process_0(DisplayInfoSingleton__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def GameRunnable__m_processLoopSleep_0(this)
-    Thread__s_sleep_1__hL(GameRunnable__uget_waitInMillis(this))
-    if (jexc != 0) then
-        return 0
-    end
+        Thread__s_sleep_1__hL(GameRunnable__uget_waitInMillis(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

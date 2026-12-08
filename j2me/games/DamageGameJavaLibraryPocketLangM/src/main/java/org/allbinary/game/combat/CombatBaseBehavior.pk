@@ -53,8 +53,8 @@ def CombatBaseBehavior__init_2(this, p_damageableBaseBehavior, p_destroyableBase
         return 0
     end
     CombatBaseBehavior__initFields(this)
-    CombatBaseBehavior__uset_damageableBaseBehavior(this, l_damageableBaseBehavior)
-    CombatBaseBehavior__uset_destroyableBaseBehavior(this, l_destroyableBaseBehavior)
+        CombatBaseBehavior__uset_damageableBaseBehavior(this, l_damageableBaseBehavior)
+        CombatBaseBehavior__uset_destroyableBaseBehavior(this, l_destroyableBaseBehavior)
     return 0
     return 0
 end
@@ -70,24 +70,24 @@ def CombatBaseBehavior__new_2(p_damageableBaseBehavior, p_destroyableBaseBehavio
     return 0
 end
 def CombatBaseBehavior__m_getDamageableBaseBehavior_0(this)
-    return CombatBaseBehavior__uget_damageableBaseBehavior(this)
+        return CombatBaseBehavior__uget_damageableBaseBehavior(this)
     return 0
     return 0
 end
 def CombatBaseBehavior__m_getDestroyableBaseBehavior_0(this)
-    return CombatBaseBehavior__uget_destroyableBaseBehavior(this)
+        return CombatBaseBehavior__uget_destroyableBaseBehavior(this)
     return 0
     return 0
 end
 def CombatBaseBehavior__m_isReadyForExplosion_0(this)
-    return CombatBaseBehavior__uget_readyForExplosion(this)
+        return CombatBaseBehavior__uget_readyForExplosion(this)
     return 0
     return 0
 end
 def CombatBaseBehavior__m_setReadyForExplosion_1__pZ(this, p_readyForExplosion)
     l_readyForExplosion = 0
     l_readyForExplosion = p_readyForExplosion
-    CombatBaseBehavior__uset_readyForExplosion(this, l_readyForExplosion)
+        CombatBaseBehavior__uset_readyForExplosion(this, l_readyForExplosion)
     return 0
     return 0
 end

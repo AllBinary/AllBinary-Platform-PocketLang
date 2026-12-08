@@ -64,17 +64,17 @@ end
 def GameKeyUtil__m_isDirectionKey_1__pI(this, p_key)
     l_key = 0
     l_key = p_key
-    if ((((l_key == Canvas__sget_UP()) or (l_key == Canvas__sget_DOWN())) or (l_key == Canvas__sget_LEFT())) or (l_key == Canvas__sget_RIGHT())) then
-        return 1
-    else
-        return 0
-    end
+        if ((((l_key == Canvas__sget_UP()) or (l_key == Canvas__sget_DOWN())) or (l_key == Canvas__sget_LEFT())) or (l_key == Canvas__sget_RIGHT())) then
+            return 1
+        else
+            return 0
+        end
     return 0
     return 0
 end
 def GameKeyUtil__s_getInstance_0()
     GameKeyUtil__clinit()
-    return GameKeyUtil__sget_instance()
+        return GameKeyUtil__sget_instance()
     return 0
     return 0
 end

@@ -34,11 +34,11 @@ def AutoCompoundRotationAnimationInterfaceFactory__init_2(this, p_basicAnimation
     l_animationBehaviorFactory = 0
     l_basicAnimationInterfaceFactoryInterfaceArray = p_basicAnimationInterfaceFactoryInterfaceArray
     l_animationBehaviorFactory = p_animationBehaviorFactory
-    CompoundAnimationInterfaceFactory__init_2(this, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory)
-    if (jexc != 0) then
-        return 0
-    end
-    AutoCompoundRotationAnimationInterfaceFactory__initFields(this)
+        CompoundAnimationInterfaceFactory__init_2(this, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory)
+        if (jexc != 0) then
+            return 0
+        end
+        AutoCompoundRotationAnimationInterfaceFactory__initFields(this)
     return 0
     return 0
 end
@@ -56,14 +56,14 @@ end
 def AutoCompoundRotationAnimationInterfaceFactory__m_createArray_1__pI(this, p_size)
     l_size = 0
     l_size = p_size
-    return jr_newArray(l_size)
+        return jr_newArray(l_size)
     return 0
     return 0
 end
 def AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA(this, p_animationInterfaceArray)
     l_animationInterfaceArray = 0
     l_animationInterfaceArray = p_animationInterfaceArray
-    return AutoCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(AutoCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this)))
+        return AutoCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(AutoCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this)))
     return 0
     return 0
 end

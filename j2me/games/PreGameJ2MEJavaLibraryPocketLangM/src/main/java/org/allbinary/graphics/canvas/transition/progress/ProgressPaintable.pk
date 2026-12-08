@@ -38,7 +38,7 @@ def ProgressPaintable__init_1(this, p_progressCanvas)
         return 0
     end
     ProgressPaintable__initFields(this)
-    ProgressPaintable__uset_progressCanvas(this, l_progressCanvas)
+        ProgressPaintable__uset_progressCanvas(this, l_progressCanvas)
     return 0
     return 0
 end
@@ -56,10 +56,10 @@ end
 def ProgressPaintable__m_paint_1__pO(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paint2_1__hO(ProgressPaintable__uget_progressCanvas(this), l_graphics)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_paint2_1__hO(ProgressPaintable__uget_progressCanvas(this), l_graphics)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

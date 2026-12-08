@@ -76,7 +76,7 @@ def GameGlobalsFactory__new_0()
 end
 def GameGlobalsFactory__s_getInstance_0()
     GameGlobalsFactory__clinit()
-    return GameGlobalsFactory__sget_instance()
+        return GameGlobalsFactory__sget_instance()
     return 0
     return 0
 end

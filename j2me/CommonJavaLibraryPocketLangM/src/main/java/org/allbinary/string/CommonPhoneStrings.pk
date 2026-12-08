@@ -132,7 +132,7 @@ def CommonPhoneStrings__new_0()
 end
 def CommonPhoneStrings__s_getInstance_0()
     CommonPhoneStrings__clinit()
-    return CommonPhoneStrings__sget_instance()
+        return CommonPhoneStrings__sget_instance()
     return 0
     return 0
 end

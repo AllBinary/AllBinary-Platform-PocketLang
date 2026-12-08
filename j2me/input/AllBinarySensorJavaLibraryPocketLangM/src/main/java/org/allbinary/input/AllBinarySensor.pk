@@ -96,34 +96,34 @@ def AllBinarySensor__s_setMax_1__pI(p_max)
     l_max = 0
     AllBinarySensor__clinit()
     l_max = p_max
-    AllBinarySensor__sset_max(l_max)
+        AllBinarySensor__sset_max(l_max)
     return 0
     return 0
 end
 def AllBinarySensor__s_getMax_0()
     AllBinarySensor__clinit()
-    return AllBinarySensor__sget_max()
+        return AllBinarySensor__sget_max()
     return 0
     return 0
 end
 def AllBinarySensor__m_getId_0(this)
-    return AllBinarySensor__s_getMax_0()
+        return AllBinarySensor__s_getMax_0()
     return 0
     return 0
 end
 def AllBinarySensor__m_shutdown_0(this)
-    jm_putF_3__hSOS(AllBinarySensor__uget_logUtil(this), jgetf_START(AllBinarySensor__uget_commonStrings(this)), this, jr_str(jr_lit("jls_aa08f4c243a0cad2")))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_putF_3__hSOS(AllBinarySensor__uget_logUtil(this), jgetf_START(AllBinarySensor__uget_commonStrings(this)), this, jr_str(jr_lit("jls_aa08f4c243a0cad2")))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def AllBinarySensor__m_onSensorChange_0(this)
-    ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(AllBinarySensor__uget_commonStrings(this)), this)
-    if (jexc != 0) then
-        return 0
-    end
+        ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(AllBinarySensor__uget_commonStrings(this)), this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

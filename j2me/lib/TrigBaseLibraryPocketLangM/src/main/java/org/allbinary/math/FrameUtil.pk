@@ -44,7 +44,7 @@ def FrameUtil__initFields(this)
 end
 def FrameUtil__s_getInstance_0()
     FrameUtil__clinit()
-    return FrameUtil__sget_instance()
+        return FrameUtil__sget_instance()
     return 0
     return 0
 end
@@ -73,7 +73,7 @@ def FrameUtil__m_getFrameForAngle_2__pII(this, p_angle, p_angleIncrement)
     l_angleIncrement = 0
     l_angle = p_angle
     l_angleIncrement = p_angleIncrement
-    return jidiv(jm_adjustAngleToFrameAngle_1__hI(this, l_angle), l_angleIncrement)
+        return jidiv(jm_adjustAngleToFrameAngle_1__hI(this, l_angle), l_angleIncrement)
     return 0
     return 0
 end
@@ -83,8 +83,8 @@ def FrameUtil__m_getFrameAngle_2__pII(this, p_frame, p_angleIncrement)
     l_frameAngle = 0
     l_frame = p_frame
     l_angleIncrement = p_angleIncrement
-    l_frameAngle = ji((ji(jr_imul(l_angleIncrement, l_frame)) - 90))
-    return jm_adjustAngleToFrameAngle_1__hI(this, l_frameAngle)
+        l_frameAngle = ji((ji(jr_imul(l_angleIncrement, l_frame)) - 90))
+        return jm_adjustAngleToFrameAngle_1__hI(this, l_frameAngle)
     return 0
     return 0
 end
@@ -92,23 +92,23 @@ def FrameUtil__m_adjustAngleToFrameAngle_1__pI(this, p_currentAngle)
     l_currentAngle = 0
     l_angleFactory = 0
     l_currentAngle = p_currentAngle
-    l_angleFactory = AngleFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_currentAngle > 359) then
-        l_currentAngle = (ji((l_currentAngle - jgetf_TOTAL_ANGLE(l_angleFactory))))
-        while (l_currentAngle > 359) do
+        l_angleFactory = AngleFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_currentAngle > 359) then
             l_currentAngle = (ji((l_currentAngle - jgetf_TOTAL_ANGLE(l_angleFactory))))
+            while (l_currentAngle > 359) do
+                l_currentAngle = (ji((l_currentAngle - jgetf_TOTAL_ANGLE(l_angleFactory))))
+            end
         end
-    end
-    if (l_currentAngle < 0) then
-        l_currentAngle = (ji((l_currentAngle + jgetf_TOTAL_ANGLE(l_angleFactory))))
-        while (l_currentAngle < 0) do
+        if (l_currentAngle < 0) then
             l_currentAngle = (ji((l_currentAngle + jgetf_TOTAL_ANGLE(l_angleFactory))))
+            while (l_currentAngle < 0) do
+                l_currentAngle = (ji((l_currentAngle + jgetf_TOTAL_ANGLE(l_angleFactory))))
+            end
         end
-    end
-    return l_currentAngle
+        return l_currentAngle
     return 0
     return 0
 end

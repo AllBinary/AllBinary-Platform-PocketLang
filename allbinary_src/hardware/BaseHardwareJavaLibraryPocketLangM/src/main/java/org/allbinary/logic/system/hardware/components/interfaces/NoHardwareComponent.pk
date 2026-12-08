@@ -63,22 +63,22 @@ def NoHardwareComponent__new_0()
 end
 def NoHardwareComponent__s_getInstance_0()
     NoHardwareComponent__clinit()
-    return NoHardwareComponent__sget_instance()
+        return NoHardwareComponent__sget_instance()
     return 0
     return 0
 end
 def NoHardwareComponent__m_compareTo_1__pO(this, p_componentInterface)
     l_componentInterface = 0
     l_componentInterface = p_componentInterface
-    if (this == l_componentInterface) then
-        return 1
-    end
-    return 0
+        if (this == l_componentInterface) then
+            return 1
+        end
+        return 0
     return 0
     return 0
 end
 def NoHardwareComponent__m_toString_0(this)
-    return jgetf_NULL_STRING(StringUtil__s_getInstance_0())
+        return jgetf_NULL_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end

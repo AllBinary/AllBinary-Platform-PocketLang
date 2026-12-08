@@ -62,7 +62,7 @@ def ExceptionUtil__initFields(this)
 end
 def ExceptionUtil__s_getInstance_0()
     ExceptionUtil__clinit()
-    return ExceptionUtil__sget_instance()
+        return ExceptionUtil__sget_instance()
     return 0
     return 0
 end
@@ -89,11 +89,11 @@ end
 def ExceptionUtil__m_getStackTrace_1__pO(this, p_e)
     l_e = 0
     l_e = p_e
-    jm_printStackTrace_0(l_e)
-    if (jexc != 0) then
-        return 0
-    end
-    return ExceptionUtil__uget_NONE(this)
+        jm_printStackTrace_0(l_e)
+        if (jexc != 0) then
+            return 0
+        end
+        return ExceptionUtil__uget_NONE(this)
     return 0
     return 0
 end

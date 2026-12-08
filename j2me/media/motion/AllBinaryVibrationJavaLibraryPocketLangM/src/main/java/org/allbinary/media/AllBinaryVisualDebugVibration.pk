@@ -73,18 +73,18 @@ def AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO(this, p_graphics)
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
-    l_font = jm_getFont_0(l_graphics)
-    if (jexc != 0) then
-        return 0
-    end
-    AllBinaryVisualDebugVibration__uset_width(this, jm_stringWidth_1__hS(l_font, AllBinaryVisualDebugVibration__uget_VIBRATING(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    AllBinaryVisualDebugVibration__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
+        l_font = jm_getFont_0(l_graphics)
+        if (jexc != 0) then
+            return 0
+        end
+        AllBinaryVisualDebugVibration__uset_width(this, jm_stringWidth_1__hS(l_font, AllBinaryVisualDebugVibration__uget_VIBRATING(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        AllBinaryVisualDebugVibration__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -95,24 +95,24 @@ def AllBinaryVisualDebugVibration__m_vibrate_3__pIII(this, p_duration, p_type, p
     l_duration = p_duration
     l_type = p_type
     l_volume = p_volume
-    jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), l_duration)
+        jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), l_duration)
     return 0
     return 0
 end
 def AllBinaryVisualDebugVibration__m_paint_1__pO(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
-    if (jm_isTimeTNT_0(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this)) != 0) then
-        jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), Integer__sget_MAX_VALUE())
-        jm_process_1__hO(AllBinaryVisualDebugVibration__uget_myFontProcessor(this), l_graphics)
-        if (jexc != 0) then
-            return 0
+        if (jm_isTimeTNT_0(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this)) != 0) then
+            jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), Integer__sget_MAX_VALUE())
+            jm_process_1__hO(AllBinaryVisualDebugVibration__uget_myFontProcessor(this), l_graphics)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_drawString_4__hSIII(l_graphics, AllBinaryVisualDebugVibration__uget_VIBRATING(this), ji((jm_getLastHalfWidth_0(AllBinaryVisualDebugVibration__uget_displayInfoSingleton(this)) - (jishr(AllBinaryVisualDebugVibration__uget_width(this), 1)))), 0, AllBinaryVisualDebugVibration__uget_anchor(this))
+            if (jexc != 0) then
+                return 0
+            end
         end
-        jm_drawString_4__hSIII(l_graphics, AllBinaryVisualDebugVibration__uget_VIBRATING(this), ji((jm_getLastHalfWidth_0(AllBinaryVisualDebugVibration__uget_displayInfoSingleton(this)) - (jishr(AllBinaryVisualDebugVibration__uget_width(this), 1)))), 0, AllBinaryVisualDebugVibration__uget_anchor(this))
-        if (jexc != 0) then
-            return 0
-        end
-    end
     return 0
     return 0
 end

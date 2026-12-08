@@ -73,21 +73,21 @@ def NullRotationAnimationFactory__new_0()
 end
 def NullRotationAnimationFactory__s_getFactoryInstance_0()
     NullRotationAnimationFactory__clinit()
-    return NullRotationAnimationFactory__sget_NULL_ROTATION_ANIMATION_FACTORY()
+        return NullRotationAnimationFactory__sget_NULL_ROTATION_ANIMATION_FACTORY()
     return 0
     return 0
 end
 def NullRotationAnimationFactory__m_getInstance_1__pI(this, p_instanceId)
     l_instanceId = 0
     l_instanceId = p_instanceId
-    return NullRotationAnimationFactory__uget_NULL_ANIMATION(this)
+        return NullRotationAnimationFactory__uget_NULL_ANIMATION(this)
     return 0
     return 0
 end
 def NullRotationAnimationFactory__m_getInstanceAnimation_1__pO(this, p_animationInterface)
     l_animationInterface = 0
     l_animationInterface = p_animationInterface
-    return NullRotationAnimationFactory__uget_NULL_ANIMATION(this)
+        return NullRotationAnimationFactory__uget_NULL_ANIMATION(this)
     return 0
     return 0
 end

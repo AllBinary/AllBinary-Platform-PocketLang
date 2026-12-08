@@ -35,7 +35,7 @@ def LinuxOS__init_0(this)
         return 0
     end
     LinuxOS__initFields(this)
-    LinuxOS__uset_scalable(this, 1)
+        LinuxOS__uset_scalable(this, 1)
     return 0
     return 0
 end
@@ -51,7 +51,7 @@ def LinuxOS__new_0()
     return 0
 end
 def LinuxOS__m_isAutoHide_0(this)
-    return 1
+        return 1
     return 0
     return 0
 end

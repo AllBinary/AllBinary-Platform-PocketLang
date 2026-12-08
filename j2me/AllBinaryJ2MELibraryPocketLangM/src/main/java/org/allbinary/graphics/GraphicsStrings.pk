@@ -96,7 +96,7 @@ def GraphicsStrings__new_0()
 end
 def GraphicsStrings__s_getInstance_0()
     GraphicsStrings__clinit()
-    return GraphicsStrings__sget_instance()
+        return GraphicsStrings__sget_instance()
     return 0
     return 0
 end

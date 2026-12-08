@@ -51,7 +51,7 @@ end
 def ThirdPartyInApplicationPurchase__m_isPurchased_1__pO(this, p_lockableFeature)
     l_lockableFeature = 0
     l_lockableFeature = p_lockableFeature
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -108,12 +108,12 @@ def ThirdPartyInApplicationPurchase__m_add_1__pO(this, p_lockableFeature)
     return 0
 end
 def ThirdPartyInApplicationPurchase__m_getUserName_0(this)
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end
 def ThirdPartyInApplicationPurchase__m_isEnabled_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end

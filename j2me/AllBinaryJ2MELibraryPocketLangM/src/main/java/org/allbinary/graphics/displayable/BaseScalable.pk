@@ -51,21 +51,21 @@ end
 def BaseScalable__m_getRatio_1__pD(this, p_ratio)
     l_ratio = 0
     l_ratio = p_ratio
-    return 1.0
+        return 1.0
     return 0
     return 0
 end
 def BaseScalable__m_getLeft_1__pI(this, p_xOffset)
     l_xOffset = 0
     l_xOffset = p_xOffset
-    return ((-1))
+        return ((-1))
     return 0
     return 0
 end
 def BaseScalable__m_getTop_1__pI(this, p_yOffset)
     l_yOffset = 0
     l_yOffset = p_yOffset
-    return ((-1))
+        return ((-1))
     return 0
     return 0
 end

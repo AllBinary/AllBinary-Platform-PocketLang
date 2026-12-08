@@ -38,7 +38,7 @@ def DestroyEventFactory__init_1(this, p_combatGameCanvas)
         return 0
     end
     DestroyEventFactory__initFields(this)
-    DestroyEventFactory__uset_combatGameCanvas(this, l_combatGameCanvas)
+        DestroyEventFactory__uset_combatGameCanvas(this, l_combatGameCanvas)
     return 0
     return 0
 end
@@ -54,7 +54,7 @@ def DestroyEventFactory__new_1(p_combatGameCanvas)
     return 0
 end
 def DestroyEventFactory__m_getInstance_0(this)
-    return DestroyedEvent__new_1(DestroyEventFactory__uget_combatGameCanvas(this))
+        return DestroyedEvent__new_1(DestroyEventFactory__uget_combatGameCanvas(this))
     return 0
     return 0
 end

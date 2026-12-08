@@ -69,7 +69,7 @@ def LifeResources__new_0()
 end
 def LifeResources__s_getInstance_0()
     LifeResources__clinit()
-    return LifeResources__sget_SINGLETON()
+        return LifeResources__sget_SINGLETON()
     return 0
     return 0
 end

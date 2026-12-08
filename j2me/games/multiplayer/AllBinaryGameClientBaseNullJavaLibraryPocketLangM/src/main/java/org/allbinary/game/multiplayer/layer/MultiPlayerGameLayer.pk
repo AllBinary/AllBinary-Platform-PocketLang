@@ -40,11 +40,11 @@ def MultiPlayerGameLayer__init_5(this, p_remoteInfo, p_groupInterface, p_name, p
     l_name = p_name
     l_layerInfo = p_layerInfo
     l_viewPosition = p_viewPosition
-    CollidableDestroyableDamageableLayer__init_4(this, l_groupInterface, l_name, l_layerInfo, l_viewPosition)
-    if (jexc != 0) then
-        return 0
-    end
-    MultiPlayerGameLayer__initFields(this)
+        CollidableDestroyableDamageableLayer__init_4(this, l_groupInterface, l_name, l_layerInfo, l_viewPosition)
+        if (jexc != 0) then
+            return 0
+        end
+        MultiPlayerGameLayer__initFields(this)
     return 0
     return 0
 end
@@ -60,7 +60,7 @@ def MultiPlayerGameLayer__new_5(p_remoteInfo, p_groupInterface, p_name, p_layerI
     return 0
 end
 def MultiPlayerGameLayer__m_getMultiplayerBehavior_0(this)
-    return MultiplayerBehavior__sget_NULL_MULTIPLAYER_BEHAVIOR()
+        return MultiplayerBehavior__sget_NULL_MULTIPLAYER_BEHAVIOR()
     return 0
     return 0
 end
@@ -77,7 +77,7 @@ def MultiPlayerGameLayer__m_setFiring_1__pI(this, p_firing)
     return 0
 end
 def MultiPlayerGameLayer__m_getFiring_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end

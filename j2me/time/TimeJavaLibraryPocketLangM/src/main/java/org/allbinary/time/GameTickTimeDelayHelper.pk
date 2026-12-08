@@ -38,8 +38,8 @@ def GameTickTimeDelayHelper__init_1(this, p_startTime)
         return 0
     end
     GameTickTimeDelayHelper__initFields(this)
-    GameTickTimeDelayHelper__uset_startTime(this, l_startTime)
-    GameTickTimeDelayHelper__uset_lastStartTime(this, 0)
+        GameTickTimeDelayHelper__uset_startTime(this, l_startTime)
+        GameTickTimeDelayHelper__uset_lastStartTime(this, 0)
     return 0
     return 0
 end
@@ -55,28 +55,28 @@ def GameTickTimeDelayHelper__new_1(p_startTime)
     return 0
 end
 def GameTickTimeDelayHelper__m_setStartTime_0(this)
-    GameTickTimeDelayHelper__uset_startTime(this, System__s_currentTimeMillis_0())
-    if (jexc != 0) then
-        return 0
-    end
-    return GameTickTimeDelayHelper__uget_startTime(this)
+        GameTickTimeDelayHelper__uset_startTime(this, System__s_currentTimeMillis_0())
+        if (jexc != 0) then
+            return 0
+        end
+        return GameTickTimeDelayHelper__uget_startTime(this)
     return 0
     return 0
 end
 def GameTickTimeDelayHelper__m_loop_0(this)
-    if (GameTickTimeDelayHelper__uget_lastStartTime(this) == Long__sget_MIN_VALUE()) then
-        GameTickTimeDelayHelper__uset_timeDelta(this, 0)
-    else
-        GameTickTimeDelayHelper__uset_timeDelta(this, jlsub(System__s_currentTimeMillis_0(), GameTickTimeDelayHelper__uget_lastStartTime(this)))
-        if (jexc != 0) then
-            return 0
+        if (GameTickTimeDelayHelper__uget_lastStartTime(this) == Long__sget_MIN_VALUE()) then
+            GameTickTimeDelayHelper__uset_timeDelta(this, 0)
+        else
+            GameTickTimeDelayHelper__uset_timeDelta(this, jlsub(System__s_currentTimeMillis_0(), GameTickTimeDelayHelper__uget_lastStartTime(this)))
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end
 def GameTickTimeDelayHelper__m_getTimeFromStart_0(this)
-    return jlsub(GameTickTimeDelayHelper__uget_startTime(this), GameTickTimeDelayHelper__uget_lastStartTime(this))
+        return jlsub(GameTickTimeDelayHelper__uget_startTime(this), GameTickTimeDelayHelper__uget_lastStartTime(this))
     return 0
     return 0
 end

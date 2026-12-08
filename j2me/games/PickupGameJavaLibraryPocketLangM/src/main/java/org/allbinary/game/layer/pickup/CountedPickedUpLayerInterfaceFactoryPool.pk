@@ -49,10 +49,10 @@ def CountedPickedUpLayerInterfaceFactoryPool__init_0(this)
         return 0
     end
     CountedPickedUpLayerInterfaceFactoryPool__initFields(this)
-    CountedPickedUpLayerInterfaceFactoryPool__uset_list(this, BasicArrayListD__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        CountedPickedUpLayerInterfaceFactoryPool__uset_list(this, BasicArrayListD__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -68,22 +68,22 @@ def CountedPickedUpLayerInterfaceFactoryPool__new_0()
     return 0
 end
 def CountedPickedUpLayerInterfaceFactoryPool__m_getList_0(this)
-    return CountedPickedUpLayerInterfaceFactoryPool__uget_list(this)
+        return CountedPickedUpLayerInterfaceFactoryPool__uget_list(this)
     return 0
     return 0
 end
 def CountedPickedUpLayerInterfaceFactoryPool__s_getInstance_0()
     CountedPickedUpLayerInterfaceFactoryPool__clinit()
-    return CountedPickedUpLayerInterfaceFactoryPool__sget_SINGLETON()
+        return CountedPickedUpLayerInterfaceFactoryPool__sget_SINGLETON()
     return 0
     return 0
 end
 def CountedPickedUpLayerInterfaceFactoryPool__s_init_0()
     CountedPickedUpLayerInterfaceFactoryPool__clinit()
-    CountedPickedUpLayerInterfaceFactoryPool__sset_SINGLETON(CountedPickedUpLayerInterfaceFactoryPool__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        CountedPickedUpLayerInterfaceFactoryPool__sset_SINGLETON(CountedPickedUpLayerInterfaceFactoryPool__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

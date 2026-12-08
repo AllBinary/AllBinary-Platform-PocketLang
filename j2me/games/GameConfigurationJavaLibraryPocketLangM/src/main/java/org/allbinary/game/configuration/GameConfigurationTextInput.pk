@@ -87,18 +87,18 @@ def GameConfigurationTextInput__init_2(this, p_label, p_text)
         return 0
     end
     GameConfigurationTextInput__initFields(this)
-    jm_setText_1__hS(this, l_text)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setLabel_1__hS(this, l_label)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_put_2__hOO(GameConfigurationTextInput__sget_hashtable(), jm_getLabel_0(this), this)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setText_1__hS(this, l_text)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setLabel_1__hS(this, l_label)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_put_2__hOO(GameConfigurationTextInput__sget_hashtable(), jm_getLabel_0(this), this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -119,48 +119,48 @@ def GameConfigurationTextInput__s_update_1__pO(p_textField)
     l_gameConfigurationTextInput = 0
     GameConfigurationTextInput__clinit()
     l_textField = p_textField
-    l_anyType = jm_getLabel_0(l_textField)
-    if (jexc != 0) then
-        return 0
-    end
-    l_gameConfigurationTextInput = jm_get_1__hO(GameConfigurationTextInput__sget_hashtable(), l_anyType)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(l_gameConfigurationTextInput, jm_getString_0(l_textField))
-    if (jexc != 0) then
-        return 0
-    end
+        l_anyType = jm_getLabel_0(l_textField)
+        if (jexc != 0) then
+            return 0
+        end
+        l_gameConfigurationTextInput = jm_get_1__hO(GameConfigurationTextInput__sget_hashtable(), l_anyType)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(l_gameConfigurationTextInput, jm_getString_0(l_textField))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def GameConfigurationTextInput__m_setText_1__pS(this, p_text)
     l_text = 0
     l_text = p_text
-    GameConfigurationTextInput__uset_text(this, l_text)
+        GameConfigurationTextInput__uset_text(this, l_text)
     return 0
     return 0
 end
 def GameConfigurationTextInput__m_getText_0(this)
-    return GameConfigurationTextInput__uget_text(this)
+        return GameConfigurationTextInput__uget_text(this)
     return 0
     return 0
 end
 def GameConfigurationTextInput__m_setLabel_1__pS(this, p_label)
     l_label = 0
     l_label = p_label
-    GameConfigurationTextInput__uset_label(this, l_label)
+        GameConfigurationTextInput__uset_label(this, l_label)
     return 0
     return 0
 end
 def GameConfigurationTextInput__m_getLabel_0(this)
-    return GameConfigurationTextInput__uget_label(this)
+        return GameConfigurationTextInput__uget_label(this)
     return 0
     return 0
 end
 def GameConfigurationTextInput__s_getHashtable_0()
     GameConfigurationTextInput__clinit()
-    return GameConfigurationTextInput__sget_hashtable()
+        return GameConfigurationTextInput__sget_hashtable()
     return 0
     return 0
 end

@@ -68,7 +68,7 @@ def ShaderInitializer__new_0()
 end
 def ShaderInitializer__s_getInstance_0()
     ShaderInitializer__clinit()
-    return ShaderInitializer__sget_instance()
+        return ShaderInitializer__sget_instance()
     return 0
     return 0
 end
@@ -79,7 +79,7 @@ def ShaderInitializer__m_init_3__pOAA(this, p_gl, p_shader, p_attributeArray)
     l_gl = p_gl
     l_shader = p_shader
     l_attributeArray = p_attributeArray
-    return ((-1))
+        return ((-1))
     return 0
     return 0
 end

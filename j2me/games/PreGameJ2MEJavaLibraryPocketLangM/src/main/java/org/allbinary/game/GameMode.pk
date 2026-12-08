@@ -81,10 +81,10 @@ def GameMode__init_1(this, p_name)
         return 0
     end
     GameMode__initFields(this)
-    jm_setName_1__hS(this, l_name)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setName_1__hS(this, l_name)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -102,17 +102,17 @@ end
 def GameMode__m_setName_1__pS(this, p_name)
     l_name = 0
     l_name = p_name
-    GameMode__uset_name(this, l_name)
+        GameMode__uset_name(this, l_name)
     return 0
     return 0
 end
 def GameMode__m_getName_0(this)
-    return GameMode__uget_name(this)
+        return GameMode__uget_name(this)
     return 0
     return 0
 end
 def GameMode__m_toString_0(this)
-    return jm_getName_0(this)
+        return jm_getName_0(this)
     return 0
     return 0
 end

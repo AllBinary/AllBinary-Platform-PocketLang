@@ -38,7 +38,7 @@ def AnimationInterfaceFactoryInterfaceComposite__init_1(this, p_basicAnimationIn
         return 0
     end
     AnimationInterfaceFactoryInterfaceComposite__initFields(this)
-    AnimationInterfaceFactoryInterfaceComposite__uset_animationInterfaceFactoryInterfaceArray(this, l_basicAnimationInterfaceFactoryInterfaceArray)
+        AnimationInterfaceFactoryInterfaceComposite__uset_animationInterfaceFactoryInterfaceArray(this, l_basicAnimationInterfaceFactoryInterfaceArray)
     return 0
     return 0
 end
@@ -56,12 +56,12 @@ end
 def AnimationInterfaceFactoryInterfaceComposite__m_getInstance_1__pI(this, p_instanceId)
     l_instanceId = 0
     l_instanceId = p_instanceId
-    return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
+        return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
     return 0
     return 0
 end
 def AnimationInterfaceFactoryInterfaceComposite__m_getAnimationInterfaceFactoryInterfaceArray_0(this)
-    return AnimationInterfaceFactoryInterfaceComposite__uget_animationInterfaceFactoryInterfaceArray(this)
+        return AnimationInterfaceFactoryInterfaceComposite__uget_animationInterfaceFactoryInterfaceArray(this)
     return 0
     return 0
 end

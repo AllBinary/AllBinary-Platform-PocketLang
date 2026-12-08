@@ -68,13 +68,13 @@ def LastFetchHighScoresFactory__new_0()
 end
 def LastFetchHighScoresFactory__s_getInstance_0()
     LastFetchHighScoresFactory__clinit()
-    if (LastFetchHighScoresFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
-        LastFetchHighScoresFactory__sset_instance(LastFetchHighScoresFactory__new_0())
-        if (jexc != 0) then
-            return 0
+        if (LastFetchHighScoresFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
+            LastFetchHighScoresFactory__sset_instance(LastFetchHighScoresFactory__new_0())
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    return LastFetchHighScoresFactory__sget_instance()
+        return LastFetchHighScoresFactory__sget_instance()
     return 0
     return 0
 end

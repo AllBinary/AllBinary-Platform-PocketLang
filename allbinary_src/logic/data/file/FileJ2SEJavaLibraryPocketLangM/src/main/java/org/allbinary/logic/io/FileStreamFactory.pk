@@ -44,13 +44,13 @@ def FileStreamFactory__initFields(this)
 end
 def FileStreamFactory__s_getInstance_0()
     FileStreamFactory__clinit()
-    if (FileStreamFactory__sget_SINGLETON() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
-        FileStreamFactory__sset_SINGLETON(FileStreamFactory__new_0())
-        if (jexc != 0) then
-            return 0
+        if (FileStreamFactory__sget_SINGLETON() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
+            FileStreamFactory__sset_SINGLETON(FileStreamFactory__new_0())
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    return FileStreamFactory__sget_SINGLETON()
+        return FileStreamFactory__sget_SINGLETON()
     return 0
     return 0
 end
@@ -81,15 +81,15 @@ def FileStreamFactory__m_getFileInputStreamInstance_2__pSS(this, p_path, p_fileN
     l_file = 0
     l_path = p_path
     l_fileName = p_fileName
-    l_FILEABPATH = AbPath__new_2(l_path, l_fileName)
-    if (jexc != 0) then
-        return 0
-    end
-    l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
-    if (jexc != 0) then
-        return 0
-    end
-    return AbFileInputStream__s_createFromAbFile_1__hO(l_file)
+        l_FILEABPATH = AbPath__new_2(l_path, l_fileName)
+        if (jexc != 0) then
+            return 0
+        end
+        l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+        if (jexc != 0) then
+            return 0
+        end
+        return AbFileInputStream__s_createFromAbFile_1__hO(l_file)
     return 0
     return 0
 end
@@ -100,25 +100,25 @@ def FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(this, p_path, p_file
     l_file = 0
     l_path = p_path
     l_fileName = p_fileName
-    l_FILEABPATH = AbPath__new_2(l_path, l_fileName)
-    if (jexc != 0) then
-        return 0
-    end
-    l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_exists_0(l_file) != 0) then
-        jm_delete_0(l_file)
+        l_FILEABPATH = AbPath__new_2(l_path, l_fileName)
         if (jexc != 0) then
             return 0
         end
-        jm_createNewFile_0(l_file)
+        l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
         if (jexc != 0) then
             return 0
         end
-    end
-    return AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+        if (jm_exists_0(l_file) != 0) then
+            jm_delete_0(l_file)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_createNewFile_0(l_file)
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        return AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
     return 0
     return 0
 end
@@ -129,18 +129,18 @@ def FileStreamFactory__m_delete_2__pSS(this, p_path, p_fileName)
     l_file = 0
     l_path = p_path
     l_fileName = p_fileName
-    l_FILEABPATH = AbPath__new_2(l_path, l_fileName)
-    if (jexc != 0) then
-        return 0
-    end
-    l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_delete_0(l_file)
-    if (jexc != 0) then
-        return 0
-    end
+        l_FILEABPATH = AbPath__new_2(l_path, l_fileName)
+        if (jexc != 0) then
+            return 0
+        end
+        l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_delete_0(l_file)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

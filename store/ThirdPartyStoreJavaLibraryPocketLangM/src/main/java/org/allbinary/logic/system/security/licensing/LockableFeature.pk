@@ -38,7 +38,7 @@ def LockableFeature__init_1(this, p_name)
         return 0
     end
     LockableFeature__initFields(this)
-    LockableFeature__uset_name(this, l_name)
+        LockableFeature__uset_name(this, l_name)
     return 0
     return 0
 end
@@ -54,7 +54,7 @@ def LockableFeature__new_1(p_name)
     return 0
 end
 def LockableFeature__m_getName_0(this)
-    return LockableFeature__uget_name(this)
+        return LockableFeature__uget_name(this)
     return 0
     return 0
 end

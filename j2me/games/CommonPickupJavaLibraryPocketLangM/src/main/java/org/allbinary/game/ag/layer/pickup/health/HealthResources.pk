@@ -69,7 +69,7 @@ def HealthResources__new_0()
 end
 def HealthResources__s_getInstance_0()
     HealthResources__clinit()
-    return HealthResources__sget_SINGLETON()
+        return HealthResources__sget_SINGLETON()
     return 0
     return 0
 end

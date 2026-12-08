@@ -63,7 +63,7 @@ def LayerManagerNoDebug__new_0()
 end
 def LayerManagerNoDebug__s_getInstance_0()
     LayerManagerNoDebug__clinit()
-    return LayerManagerNoDebug__sget_instance()
+        return LayerManagerNoDebug__sget_instance()
     return 0
     return 0
 end

@@ -44,7 +44,7 @@ def LogFormatUtil__initFields(this)
 end
 def LogFormatUtil__s_getInstance_0()
     LogFormatUtil__clinit()
-    return LogFormatUtil__sget_instance()
+        return LogFormatUtil__sget_instance()
     return 0
     return 0
 end
@@ -77,10 +77,10 @@ def LogFormatUtil__m_get_4__pSSSO(this, p_className, p_functionName, p_specialMe
     l_functionName = p_functionName
     l_specialMessage = p_specialMessage
     l_exception = p_exception
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -91,20 +91,20 @@ def LogFormatUtil__m_getS_3__pSSS(this, p_className, p_functionName, p_specialMe
     l_className = p_className
     l_functionName = p_functionName
     l_specialMessage = p_specialMessage
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def LogFormatUtil__m_getO_1__pO(this, p_exception)
     l_exception = 0
     l_exception = p_exception
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

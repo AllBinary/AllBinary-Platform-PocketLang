@@ -84,13 +84,13 @@ def GroupCommonFactory__new_0()
 end
 def GroupCommonFactory__s_getInstance_0()
     GroupCommonFactory__clinit()
-    if (GroupCommonFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
-        GroupCommonFactory__sset_instance(GroupCommonFactory__new_0())
-        if (jexc != 0) then
-            return 0
+        if (GroupCommonFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
+            GroupCommonFactory__sset_instance(GroupCommonFactory__new_0())
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    return GroupCommonFactory__sget_instance()
+        return GroupCommonFactory__sget_instance()
     return 0
     return 0
 end

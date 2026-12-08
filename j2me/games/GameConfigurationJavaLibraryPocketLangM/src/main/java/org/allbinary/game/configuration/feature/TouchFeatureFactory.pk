@@ -61,7 +61,7 @@ def TouchFeatureFactory__initFields(this)
 end
 def TouchFeatureFactory__s_getInstance_0()
     TouchFeatureFactory__clinit()
-    return TouchFeatureFactory__sget_instance()
+        return TouchFeatureFactory__sget_instance()
     return 0
     return 0
 end

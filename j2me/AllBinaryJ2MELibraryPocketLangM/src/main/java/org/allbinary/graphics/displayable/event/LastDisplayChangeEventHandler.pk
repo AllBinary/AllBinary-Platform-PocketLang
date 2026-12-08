@@ -44,7 +44,7 @@ def LastDisplayChangeEventHandler__initFields(this)
 end
 def LastDisplayChangeEventHandler__s_getInstance_0()
     LastDisplayChangeEventHandler__clinit()
-    return LastDisplayChangeEventHandler__sget_SINGLETON()
+        return LastDisplayChangeEventHandler__sget_SINGLETON()
     return 0
     return 0
 end
@@ -74,11 +74,11 @@ def LastDisplayChangeEventHandler__m_process_2__pOO(this, p_eventObject, p_event
     l_displayChangeEventListener = 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    l_displayChangeEventListener = (l_eventListenerInterface)
-    jm_onDisplayChangeEvent_1__hO(l_displayChangeEventListener, l_eventObject)
-    if (jexc != 0) then
-        return 0
-    end
+        l_displayChangeEventListener = (l_eventListenerInterface)
+        jm_onDisplayChangeEvent_1__hO(l_displayChangeEventListener, l_eventObject)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

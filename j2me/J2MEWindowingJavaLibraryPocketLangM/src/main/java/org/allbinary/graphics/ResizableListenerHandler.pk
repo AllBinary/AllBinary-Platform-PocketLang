@@ -63,7 +63,7 @@ def ResizableListenerHandler__new_0()
 end
 def ResizableListenerHandler__s_getInstance_0()
     ResizableListenerHandler__clinit()
-    return ResizableListenerHandler__sget_instance()
+        return ResizableListenerHandler__sget_instance()
     return 0
     return 0
 end

@@ -50,7 +50,7 @@ def ScrollSelectionFormNoneFactory__new_0()
 end
 def ScrollSelectionFormNoneFactory__s_getInstance_0()
     ScrollSelectionFormNoneFactory__clinit()
-    return ScrollSelectionForm__s_getNullScrollSelectionFormHorizontal_0()
+        return ScrollSelectionForm__s_getNullScrollSelectionFormHorizontal_0()
     return 0
     return 0
 end

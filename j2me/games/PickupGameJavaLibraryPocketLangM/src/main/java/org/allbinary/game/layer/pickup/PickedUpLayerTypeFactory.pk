@@ -104,7 +104,7 @@ def PickedUpLayerTypeFactory__new_0()
 end
 def PickedUpLayerTypeFactory__s_getInstance_0()
     PickedUpLayerTypeFactory__clinit()
-    return PickedUpLayerTypeFactory__sget_instance()
+        return PickedUpLayerTypeFactory__sget_instance()
     return 0
     return 0
 end

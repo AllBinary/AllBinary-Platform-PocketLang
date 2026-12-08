@@ -53,10 +53,10 @@ def BasicEventHandler__init_0(this)
         return 0
     end
     BasicEventHandler__initFields(this)
-    BasicEventHandler__uset_eventListenerInterfaceList(this, BasicArrayListD__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        BasicEventHandler__uset_eventListenerInterfaceList(this, BasicArrayListD__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -78,110 +78,110 @@ def BasicEventHandler__m_toString_0(this)
     l_index = 0
     l_e = 0
     l_commonStrings = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_LISTENER = jr_str(jr_lit("jls_8ce2d422c1cccaf4"))
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_3de369829468f169")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendint_1__hI(l_stringBuffer, jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    l_eventListenerInterface = 0
-    l_index = 0
-    while (l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this))) do
-        while true do
-            l_eventListenerInterface = jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this)), l_index)
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, l_LISTENER)
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_eventListenerInterface))
-            if (jexc != 0) then
-                break
-            end
-            break
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0) then
+            return 0
         end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            l_commonStrings = CommonStrings__s_getInstance_0()
+        l_LISTENER = jr_str(jr_lit("jls_8ce2d422c1cccaf4"))
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_3de369829468f169")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_appendint_1__hI(l_stringBuffer, jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        l_eventListenerInterface = 0
+        l_index = 0
+        while (l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this))) do
+            while true do
+                l_eventListenerInterface = jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this)), l_index)
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, l_LISTENER)
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_eventListenerInterface))
+                if (jexc != 0) then
+                    break
+                end
+                break
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                l_commonStrings = CommonStrings__s_getInstance_0()
+                if (jexc != 0) then
+                    break
+                end
+                jm_put_4__hSOSU(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_TOSTRING(l_commonStrings), l_e)
+                if (jexc != 0) then
+                    break
+                end
+            end
             if (jexc != 0) then
                 break
             end
-            jm_put_4__hSOSU(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_TOSTRING(l_commonStrings), l_e)
-            if (jexc != 0) then
-                break
-            end
+            l_index = ji((l_index + 1))
         end
         if (jexc != 0) then
-            break
+            return 0
         end
-        l_index = ji((l_index + 1))
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_toString_0(l_stringBuffer)
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 end
 def BasicEventHandler__m_removeAllListeners_0(this)
-    BasicEventHandler__uset_eventListenerInterfaceList(this, BasicArrayListD__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        BasicEventHandler__uset_eventListenerInterfaceList(this, BasicArrayListD__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def BasicEventHandler__m_addListenerSingleThreaded_1__pO(this, p_eventListenerInterface)
     l_eventListenerInterface = 0
     l_eventListenerInterface = p_eventListenerInterface
-    if (not (jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) != 0)) then
-        jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
-        if (jexc != 0) then
-            return 0
+        if (not (jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) != 0)) then
+            jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end
 def BasicEventHandler__m_addListenerInterface_1__pO(this, p_eventListenerInterface)
     l_eventListenerInterface = 0
     l_eventListenerInterface = p_eventListenerInterface
-    if (not (jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) != 0)) then
-        jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
-        if (jexc != 0) then
-            return 0
+        if (not (jm_contains_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) != 0)) then
+            jm_add_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end
 def BasicEventHandler__m_removeListenerSingleThreaded_1__pO(this, p_eventListenerInterface)
     l_eventListenerInterface = 0
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def BasicEventHandler__m_removeListener_1__pO(this, p_eventListenerInterface)
     l_eventListenerInterface = 0
     l_eventListenerInterface = p_eventListenerInterface
-    jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_remove_1__hO(BasicEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -192,40 +192,40 @@ def BasicEventHandler__m_fireEvent_1__pO(this, p_eventObject)
     l_e = 0
     l_commonStrings = 0
     l_eventObject = p_eventObject
-    l_index = 0
-    l_eventListenerInterface = 0
-    while (l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this))) do
-        while true do
-            l_eventListenerInterface = jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this)), l_index)
+        l_index = 0
+        l_eventListenerInterface = 0
+        while (l_index < jm_size_0(BasicEventHandler__uget_eventListenerInterfaceList(this))) do
+            while true do
+                l_eventListenerInterface = jr_aget(jgetf_objectArray(BasicEventHandler__uget_eventListenerInterfaceList(this)), l_index)
+                if (jexc != 0) then
+                    break
+                end
+                jm_process_2__hOO(this, l_eventObject, l_eventListenerInterface)
+                if (jexc != 0) then
+                    break
+                end
+                break
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                l_commonStrings = CommonStrings__s_getInstance_0()
+                if (jexc != 0) then
+                    break
+                end
+                jm_put_4__hSOSU(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
+                if (jexc != 0) then
+                    break
+                end
+            end
             if (jexc != 0) then
                 break
             end
-            jm_process_2__hOO(this, l_eventObject, l_eventListenerInterface)
-            if (jexc != 0) then
-                break
-            end
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            l_commonStrings = CommonStrings__s_getInstance_0()
-            if (jexc != 0) then
-                break
-            end
-            jm_put_4__hSOSU(BasicEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e)
-            if (jexc != 0) then
-                break
-            end
+            l_index = ji((l_index + 1))
         end
         if (jexc != 0) then
-            break
+            return 0
         end
-        l_index = ji((l_index + 1))
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -234,15 +234,15 @@ def BasicEventHandler__m_process_2__pOO(this, p_eventObject, p_eventListenerInte
     l_eventListenerInterface = 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    jm_onEvent_1__hO(l_eventListenerInterface, l_eventObject)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_onEvent_1__hO(l_eventListenerInterface, l_eventObject)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def BasicEventHandler__m_getEventListenerInterfaceListP_0(this)
-    return BasicEventHandler__uget_eventListenerInterfaceList(this)
+        return BasicEventHandler__uget_eventListenerInterfaceList(this)
     return 0
     return 0
 end

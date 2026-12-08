@@ -32,11 +32,11 @@ end
 def CollidableNeverCollideBehavior__init_1(this, p_isCollidable)
     l_isCollidable = 0
     l_isCollidable = p_isCollidable
-    CollidableBaseBehavior__init_1(this, l_isCollidable)
-    if (jexc != 0) then
-        return 0
-    end
-    CollidableNeverCollideBehavior__initFields(this)
+        CollidableBaseBehavior__init_1(this, l_isCollidable)
+        if (jexc != 0) then
+            return 0
+        end
+        CollidableNeverCollideBehavior__initFields(this)
     return 0
     return 0
 end
@@ -56,7 +56,7 @@ def CollidableNeverCollideBehavior__m_isCollision_2__pOO(this, p_ownerLayer, p_a
     l_allbinaryCollidableLayer = 0
     l_ownerLayer = p_ownerLayer
     l_allbinaryCollidableLayer = p_allbinaryCollidableLayer
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -81,7 +81,7 @@ def CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO(this, p_ownerL
     l_collidableInterfaceCompositeInterface = 0
     l_ownerLayer = p_ownerLayer
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
-    return 0
+        return 0
     return 0
     return 0
 end

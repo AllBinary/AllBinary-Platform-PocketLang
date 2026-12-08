@@ -60,10 +60,10 @@ end
 def SingleSensorGameUpdateProcessor__m_process_1__pO(this, p_anyType)
     l_anyType = 0
     l_anyType = p_anyType
-    jm_setNoSensors_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setNoSensors_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -38,7 +38,7 @@ def MultipleScrollSelectionFormRectPaintable__init_1(this, p_multipleScrollSelec
         return 0
     end
     MultipleScrollSelectionFormRectPaintable__initFields(this)
-    MultipleScrollSelectionFormRectPaintable__uset_multipleScrollSelectionForm(this, l_multipleScrollSelectionForm)
+        MultipleScrollSelectionFormRectPaintable__uset_multipleScrollSelectionForm(this, l_multipleScrollSelectionForm)
     return 0
     return 0
 end
@@ -56,10 +56,10 @@ end
 def MultipleScrollSelectionFormRectPaintable__m_paint_1__pO(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
-    jm_fillRect_1__hO(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(this), l_graphics)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_fillRect_1__hO(MultipleScrollSelectionFormRectPaintable__uget_multipleScrollSelectionForm(this), l_graphics)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

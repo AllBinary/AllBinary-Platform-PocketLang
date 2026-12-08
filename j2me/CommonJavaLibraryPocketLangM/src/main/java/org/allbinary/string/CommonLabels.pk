@@ -124,7 +124,7 @@ def CommonLabels__new_0()
 end
 def CommonLabels__s_getInstance_0()
     CommonLabels__clinit()
-    return CommonLabels__sget_instance()
+        return CommonLabels__sget_instance()
     return 0
     return 0
 end

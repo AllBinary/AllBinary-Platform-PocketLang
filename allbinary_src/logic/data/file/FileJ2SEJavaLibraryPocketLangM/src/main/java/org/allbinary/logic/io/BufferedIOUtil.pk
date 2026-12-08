@@ -57,39 +57,39 @@ def BufferedIOUtil__s_copy_2__pOO(p_backupFile, p_backupFileBak)
     BufferedIOUtil__clinit()
     l_backupFile = p_backupFile
     l_backupFileBak = p_backupFileBak
-    l_line = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    l_tmpOut = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFileBak)))
-    if (jexc != 0) then
-        return 0
-    end
-    l_tmpIn = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFile)))
-    if (jexc != 0) then
-        return 0
-    end
-    while (jm_ready_0(l_tmpIn) != 0) do
-        l_line = jm_readLine_0(l_tmpIn)
+        l_line = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_write_3__hSII(l_tmpOut, l_line, 0, jm_length_0(l_line))
+        l_tmpOut = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFileBak)))
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_newLine_0(l_tmpOut)
+        l_tmpIn = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFile)))
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    jm_flush_0(l_tmpOut)
-    if (jexc != 0) then
-        return 0
-    end
+        while (jm_ready_0(l_tmpIn) != 0) do
+            l_line = jm_readLine_0(l_tmpIn)
+            if (jexc != 0) then
+                break
+            end
+            jm_write_3__hSII(l_tmpOut, l_line, 0, jm_length_0(l_line))
+            if (jexc != 0) then
+                break
+            end
+            jm_newLine_0(l_tmpOut)
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        jm_flush_0(l_tmpOut)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

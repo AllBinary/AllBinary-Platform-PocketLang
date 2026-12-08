@@ -59,34 +59,34 @@ def LicenseInitInfo__new_0()
     return 0
 end
 def LicenseInitInfo__m_getLicenseId_0(this)
-    return LicenseInitInfo__uget_id(this)
+        return LicenseInitInfo__uget_id(this)
     return 0
     return 0
 end
 def LicenseInitInfo__m_getServer_1__pI(this, p_index)
     l_index = 0
     l_index = p_index
-    return jm_get_1__hI(LicenseInitInfo__uget_serverList(this), l_index)
+        return jm_get_1__hI(LicenseInitInfo__uget_serverList(this), l_index)
     return 0
     return 0
 end
 def LicenseInitInfo__m_getNumberOfServers_0(this)
-    return jm_size_0(LicenseInitInfo__uget_serverList(this))
+        return jm_size_0(LicenseInitInfo__uget_serverList(this))
     return 0
     return 0
 end
 def LicenseInitInfo__m_setLicenseId_1__pS(this, p_value)
     l_value = 0
     l_value = p_value
-    LicenseInitInfo__uset_id(this, l_value)
+        LicenseInitInfo__uset_id(this, l_value)
     return 0
     return 0
 end
 def LicenseInitInfo__m_clearServers_0(this)
-    jm_clear_0(LicenseInitInfo__uget_serverList(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_clear_0(LicenseInitInfo__uget_serverList(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -95,34 +95,34 @@ def LicenseInitInfo__m_setServer_2__pSI(this, p_value, p_index)
     l_index = 0
     l_value = p_value
     l_index = p_index
-    jm_addAt_2__hIS(LicenseInitInfo__uget_serverList(this), l_index, l_value)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_addAt_2__hIS(LicenseInitInfo__uget_serverList(this), l_index, l_value)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def LicenseInitInfo__m_addServer_1__pS(this, p_value)
     l_value = 0
     l_value = p_value
-    jm_add_1__hS(LicenseInitInfo__uget_serverList(this), l_value)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_add_1__hS(LicenseInitInfo__uget_serverList(this), l_value)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def LicenseInitInfo__m_getServerList_0(this)
-    return LicenseInitInfo__uget_serverList(this)
+        return LicenseInitInfo__uget_serverList(this)
     return 0
     return 0
 end
 def LicenseInitInfo__m_setServerList_1__pO(this, p_servers)
     l_servers = 0
     l_servers = p_servers
-    if (DebugFactory__s_getInstance_0() == NoDebug__s_getInstance_0()) then
-        LicenseInitInfo__uset_serverList(this, l_servers)
-    end
+        if (DebugFactory__s_getInstance_0() == NoDebug__s_getInstance_0()) then
+            LicenseInitInfo__uset_serverList(this, l_servers)
+        end
     return 0
     return 0
 end

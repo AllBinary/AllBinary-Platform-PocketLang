@@ -63,7 +63,7 @@ def LastKeyAIVisitorFactory__new_0()
 end
 def LastKeyAIVisitorFactory__s_getInstance_0()
     LastKeyAIVisitorFactory__clinit()
-    return LastKeyAIVisitorFactory__sget_instance()
+        return LastKeyAIVisitorFactory__sget_instance()
     return 0
     return 0
 end

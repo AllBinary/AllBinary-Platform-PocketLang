@@ -64,7 +64,7 @@ def ColorChangeEventHandler__new_0()
 end
 def ColorChangeEventHandler__s_getInstance_0()
     ColorChangeEventHandler__clinit()
-    return ColorChangeEventHandler__sget_eventHandler()
+        return ColorChangeEventHandler__sget_eventHandler()
     return 0
     return 0
 end

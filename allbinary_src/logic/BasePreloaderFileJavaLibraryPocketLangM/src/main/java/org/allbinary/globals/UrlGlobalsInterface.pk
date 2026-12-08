@@ -49,22 +49,22 @@ def UrlGlobalsInterface__new_0()
     return 0
 end
 def UrlGlobalsInterface__m_getMainPath_0(this)
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end
 def UrlGlobalsInterface__m_getTestHtmlPath_0(this)
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end
 def UrlGlobalsInterface__m_getWebappPath_0(this)
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end
 def UrlGlobalsInterface__m_isTestingMode_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end

@@ -44,17 +44,17 @@ def HealthBar__init_4(this, p_layerInterface, p_healthInterface, p_animationInte
         return 0
     end
     HealthBar__initFields(this)
-    HealthBar__uset_allbinaryLayer(this, l_layerInterface)
-    HealthBar__uset_animationInterface(this, l_animationInterface)
-    HealthBar__uset_healthInterface(this, l_healthInterface)
-    jm_addListener_1__hO(HealthBar__uget_healthInterface(this), this)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_onHealthChange_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        HealthBar__uset_allbinaryLayer(this, l_layerInterface)
+        HealthBar__uset_animationInterface(this, l_animationInterface)
+        HealthBar__uset_healthInterface(this, l_healthInterface)
+        jm_addListener_1__hO(HealthBar__uget_healthInterface(this), this)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_onHealthChange_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -70,30 +70,30 @@ def HealthBar__new_4(p_layerInterface, p_healthInterface, p_animationInterface, 
     return 0
 end
 def HealthBar__m_onHealthChange_0(this)
-    jm_onHealthChange_1__hI(HealthBar__uget_animationInterface(this), jidiv(ji(jr_imul(jm_getHealth_0(HealthBar__uget_healthInterface(this)), jm_getWidth_0(HealthBar__uget_allbinaryLayer(this)))), jm_getMaxHealth_0(HealthBar__uget_healthInterface(this))))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_onHealthChange_1__hI(HealthBar__uget_animationInterface(this), jidiv(ji(jr_imul(jm_getHealth_0(HealthBar__uget_healthInterface(this)), jm_getWidth_0(HealthBar__uget_allbinaryLayer(this)))), jm_getMaxHealth_0(HealthBar__uget_healthInterface(this))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def HealthBar__m_paint_1__pO(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paintXY_3__hOII(HealthBar__uget_animationInterface(this), l_graphics, 0, 0)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_paintXY_3__hOII(HealthBar__uget_animationInterface(this), l_graphics, 0, 0)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def HealthBar__m_paintThreed_1__pO(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
-    jm_paintThreedXYZ_4__hOIII(HealthBar__uget_animationInterface(this), l_graphics, 0, 0, 0)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_paintThreedXYZ_4__hOIII(HealthBar__uget_animationInterface(this), l_graphics, 0, 0, 0)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

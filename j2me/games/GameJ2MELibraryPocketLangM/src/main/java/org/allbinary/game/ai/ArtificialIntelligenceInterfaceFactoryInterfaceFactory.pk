@@ -67,16 +67,16 @@ def ArtificialIntelligenceInterfaceFactoryInterfaceFactory__new_0()
     return 0
 end
 def ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_clear_0(this)
-    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uset_list(this, BasicArrayListD__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uset_list(this, BasicArrayListD__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0()
     ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit()
-    return ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON()
+        return ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON()
     return 0
     return 0
 end
@@ -86,29 +86,29 @@ def ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCol
     l_type = 0
     l_artificialIntelligenceInterfaceFactoryInterface = 0
     l_hashtable = p_hashtable
-    l_typeInteger = jm_get_1__hO(l_hashtable, BasicAI__sget_ID())
-    if (jexc != 0) then
-        return 0
-    end
-    l_type = jm_intValue_0(l_typeInteger)
-    if (jexc != 0) then
-        return 0
-    end
-    l_artificialIntelligenceInterfaceFactoryInterface = jr_aget(jgetf_objectArray(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this)), ji((l_type - 1)))
-    if (jexc != 0) then
-        return 0
-    end
-    return l_artificialIntelligenceInterfaceFactoryInterface
+        l_typeInteger = jm_get_1__hO(l_hashtable, BasicAI__sget_ID())
+        if (jexc != 0) then
+            return 0
+        end
+        l_type = jm_intValue_0(l_typeInteger)
+        if (jexc != 0) then
+            return 0
+        end
+        l_artificialIntelligenceInterfaceFactoryInterface = jr_aget(jgetf_objectArray(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this)), ji((l_type - 1)))
+        if (jexc != 0) then
+            return 0
+        end
+        return l_artificialIntelligenceInterfaceFactoryInterface
     return 0
     return 0
 end
 def ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO(this, p_artificialIntelligenceInterfaceFactoryInterface)
     l_artificialIntelligenceInterfaceFactoryInterface = 0
     l_artificialIntelligenceInterfaceFactoryInterface = p_artificialIntelligenceInterfaceFactoryInterface
-    jm_add_1__hO(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_add_1__hO(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

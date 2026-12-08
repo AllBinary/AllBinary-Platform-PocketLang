@@ -38,7 +38,7 @@ def LineAnimationFactory__init_1(this, p_basicColor)
         return 0
     end
     LineAnimationFactory__initFields(this)
-    LineAnimationFactory__uset_basicColor(this, l_basicColor)
+        LineAnimationFactory__uset_basicColor(this, l_basicColor)
     return 0
     return 0
 end
@@ -56,7 +56,7 @@ end
 def LineAnimationFactory__m_getInstance_1__pI(this, p_instanceId)
     l_instanceId = 0
     l_instanceId = p_instanceId
-    return LineAnimation__new_1(LineAnimationFactory__uget_basicColor(this))
+        return LineAnimation__new_1(LineAnimationFactory__uget_basicColor(this))
     return 0
     return 0
 end

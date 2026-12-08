@@ -52,10 +52,10 @@ def DemoCanvasProgressUtil__s_showProgress_1__pO(p_demoCanvas)
     l_demoCanvas = 0
     DemoCanvasProgressUtil__clinit()
     l_demoCanvas = p_demoCanvas
-    DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ(l_demoCanvas, 0)
-    if (jexc != 0) then
-        return 0
-    end
+        DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ(l_demoCanvas, 0)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -67,34 +67,34 @@ def DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ(p_dem
     DemoCanvasProgressUtil__clinit()
     l_demoCanvas = p_demoCanvas
     l_background = p_background
-    l_progressCanvas = ProgressCanvasFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_startBackground_1__hZ(l_progressCanvas, l_background)
-    if (jexc != 0) then
-        return 0
-    end
-    l_paintableArray = jr_newArray(2)
-    if (jexc != 0) then
-        return 0
-    end
-    jr_aset(l_paintableArray, 0, l_progressCanvas)
-    if (jexc != 0) then
-        return 0
-    end
-    jr_aset(l_paintableArray, 1, jm_getDefaultPaintableInterface_0(l_demoCanvas))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setDefaultPaintableInterface_1__hO(l_demoCanvas, PaintableComposite__new_1(l_paintableArray))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setPaintableInterface_1__hU(l_demoCanvas, jm_getDefaultPaintableInterface_0(l_demoCanvas))
-    if (jexc != 0) then
-        return 0
-    end
+        l_progressCanvas = ProgressCanvasFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_startBackground_1__hZ(l_progressCanvas, l_background)
+        if (jexc != 0) then
+            return 0
+        end
+        l_paintableArray = jr_newArray(2)
+        if (jexc != 0) then
+            return 0
+        end
+        jr_aset(l_paintableArray, 0, l_progressCanvas)
+        if (jexc != 0) then
+            return 0
+        end
+        jr_aset(l_paintableArray, 1, jm_getDefaultPaintableInterface_0(l_demoCanvas))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setDefaultPaintableInterface_1__hO(l_demoCanvas, PaintableComposite__new_1(l_paintableArray))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setPaintableInterface_1__hU(l_demoCanvas, jm_getDefaultPaintableInterface_0(l_demoCanvas))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

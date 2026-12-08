@@ -53,7 +53,7 @@ def ErrorData__initFields(this)
 end
 def ErrorData__s_getInstance_0()
     ErrorData__clinit()
-    return ErrorData__sget_instance()
+        return ErrorData__sget_instance()
     return 0
     return 0
 end

@@ -49,7 +49,7 @@ def MotionLaptopGameInputMapping__new_0()
     return 0
 end
 def MotionLaptopGameInputMapping__m_getDefault_0(this)
-    return jm_getInputMapping_0(MotionLaptopDefaultGameInputMapping__new_0())
+        return jm_getInputMapping_0(MotionLaptopDefaultGameInputMapping__new_0())
     return 0
     return 0
 end

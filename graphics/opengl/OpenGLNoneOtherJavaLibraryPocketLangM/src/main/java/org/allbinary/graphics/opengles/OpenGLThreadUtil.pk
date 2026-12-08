@@ -49,7 +49,7 @@ def OpenGLThreadUtil__new_0()
 end
 def OpenGLThreadUtil__s_getInstance_0()
     OpenGLThreadUtil__clinit()
-    return OpenGLThreadUtil__sget_instance()
+        return OpenGLThreadUtil__sget_instance()
     return 0
     return 0
 end

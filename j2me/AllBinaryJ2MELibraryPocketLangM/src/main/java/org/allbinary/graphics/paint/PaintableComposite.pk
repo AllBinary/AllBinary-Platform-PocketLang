@@ -38,7 +38,7 @@ def PaintableComposite__init_1(this, p_paintableArray)
         return 0
     end
     PaintableComposite__initFields(this)
-    PaintableComposite__uset_paintableArray(this, l_paintableArray)
+        PaintableComposite__uset_paintableArray(this, l_paintableArray)
     return 0
     return 0
 end
@@ -58,24 +58,24 @@ def PaintableComposite__m_paint_1__pO(this, p_graphics)
     l_index = 0
     jfirst_N66519 = 0
     l_graphics = p_graphics
-    l_index = ji((jr_alen(PaintableComposite__uget_paintableArray(this)) - 1))
-    jfirst_N66519 = 1
-    while true do
-        if (not (jfirst_N66519 != 0)) then
-            l_index = ji((l_index - 1))
+        l_index = ji((jr_alen(PaintableComposite__uget_paintableArray(this)) - 1))
+        jfirst_N66519 = 1
+        while true do
+            if (not (jfirst_N66519 != 0)) then
+                l_index = ji((l_index - 1))
+            end
+            jfirst_N66519 = 0
+            if (not (l_index >= 0)) then
+                break
+            end
+            jm_paint_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics)
+            if (jexc != 0) then
+                break
+            end
         end
-        jfirst_N66519 = 0
-        if (not (l_index >= 0)) then
-            break
-        end
-        jm_paint_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics)
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -84,24 +84,24 @@ def PaintableComposite__m_paintThreed_1__pO(this, p_graphics)
     l_index = 0
     jfirst_N66722 = 0
     l_graphics = p_graphics
-    l_index = ji((jr_alen(PaintableComposite__uget_paintableArray(this)) - 1))
-    jfirst_N66722 = 1
-    while true do
-        if (not (jfirst_N66722 != 0)) then
-            l_index = ji((l_index - 1))
+        l_index = ji((jr_alen(PaintableComposite__uget_paintableArray(this)) - 1))
+        jfirst_N66722 = 1
+        while true do
+            if (not (jfirst_N66722 != 0)) then
+                l_index = ji((l_index - 1))
+            end
+            jfirst_N66722 = 0
+            if (not (l_index >= 0)) then
+                break
+            end
+            jm_paintThreed_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics)
+            if (jexc != 0) then
+                break
+            end
         end
-        jfirst_N66722 = 0
-        if (not (l_index >= 0)) then
-            break
-        end
-        jm_paintThreed_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics)
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

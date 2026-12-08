@@ -38,7 +38,7 @@ def HorizontalFormProcessor__init_1(this, p_scrollCurrentSelectionForm)
         return 0
     end
     HorizontalFormProcessor__initFields(this)
-    HorizontalFormProcessor__uset_scrollCurrentSelectionForm(this, l_scrollCurrentSelectionForm)
+        HorizontalFormProcessor__uset_scrollCurrentSelectionForm(this, l_scrollCurrentSelectionForm)
     return 0
     return 0
 end
@@ -54,14 +54,14 @@ def HorizontalFormProcessor__new_1(p_scrollCurrentSelectionForm)
     return 0
 end
 def HorizontalFormProcessor__m_process_0(this)
-    jm_processHorizontalForm_0(HorizontalFormProcessor__uget_scrollCurrentSelectionForm(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jsetf_processor(HorizontalFormProcessor__uget_scrollCurrentSelectionForm(this), Processor__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jm_processHorizontalForm_0(HorizontalFormProcessor__uget_scrollCurrentSelectionForm(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jsetf_processor(HorizontalFormProcessor__uget_scrollCurrentSelectionForm(this), Processor__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

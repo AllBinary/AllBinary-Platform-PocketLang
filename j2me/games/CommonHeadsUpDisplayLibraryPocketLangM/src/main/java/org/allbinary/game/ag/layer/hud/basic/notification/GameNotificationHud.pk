@@ -60,11 +60,11 @@ def GameNotificationHud__init_4(this, p_location, p_direction, p_bufferZone, p_b
     l_direction = p_direction
     l_bufferZone = p_bufferZone
     l_basicColor = p_basicColor
-    BasicHud__init_4(this, l_location, l_direction, l_bufferZone, l_basicColor)
-    if (jexc != 0) then
-        return 0
-    end
-    GameNotificationHud__initFields(this)
+        BasicHud__init_4(this, l_location, l_direction, l_bufferZone, l_basicColor)
+        if (jexc != 0) then
+            return 0
+        end
+        GameNotificationHud__initFields(this)
     return 0
     return 0
 end
@@ -82,27 +82,27 @@ end
 def GameNotificationHud__m_onEvent_1__pO(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
-    if (jexc != 0) then
-        return 0
-    end
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def GameNotificationHud__m_onGameNotificationEvent_1__pO(this, p_gameNotificationEvent)
     l_gameNotificationEvent = 0
     l_gameNotificationEvent = p_gameNotificationEvent
-    if (GameNotificationHud__uget_lastGameNotificationEvent(this) != l_gameNotificationEvent) then
-        GameNotificationHud__uset_lastGameNotificationEvent(this, l_gameNotificationEvent)
-        jm_putF_3__hSOS(GameNotificationHud__uget_logUtil(this), jm_getString_0(l_gameNotificationEvent), this, GameNotificationHud__uget_METHOD_NAME(this))
+        if (GameNotificationHud__uget_lastGameNotificationEvent(this) != l_gameNotificationEvent) then
+            GameNotificationHud__uset_lastGameNotificationEvent(this, l_gameNotificationEvent)
+            jm_putF_3__hSOS(GameNotificationHud__uget_logUtil(this), jm_getString_0(l_gameNotificationEvent), this, GameNotificationHud__uget_METHOD_NAME(this))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        jm_add_4__hSUUU(this, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent))
         if (jexc != 0) then
             return 0
         end
-    end
-    jm_add_4__hSUUU(this, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent))
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

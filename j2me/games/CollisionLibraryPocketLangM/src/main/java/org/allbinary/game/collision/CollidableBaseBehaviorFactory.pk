@@ -49,10 +49,10 @@ def CollidableBaseBehaviorFactory__new_0()
     return 0
 end
 def CollidableBaseBehaviorFactory__m_createBehavior_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

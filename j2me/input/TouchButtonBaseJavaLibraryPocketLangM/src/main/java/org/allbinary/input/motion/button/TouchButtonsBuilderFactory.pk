@@ -62,7 +62,7 @@ def TouchButtonsBuilderFactory__new_0()
     return 0
 end
 def TouchButtonsBuilderFactory__m_getInstance_0(this)
-    return NoButtonsTouchInputFactory__s_getInstance_0()
+        return NoButtonsTouchInputFactory__s_getInstance_0()
     return 0
     return 0
 end

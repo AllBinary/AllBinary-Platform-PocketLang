@@ -63,7 +63,7 @@ def NullLocationPaintable__new_0()
 end
 def NullLocationPaintable__s_getInstance_0()
     NullLocationPaintable__clinit()
-    return NullLocationPaintable__sget_instanceC()
+        return NullLocationPaintable__sget_instanceC()
     return 0
     return 0
 end

@@ -62,7 +62,7 @@ def BasicBuildGameInitializerFactory__new_0()
     return 0
 end
 def BasicBuildGameInitializerFactory__m_getInstance_0(this)
-    return BaseGameInitialization__sget_NULL_BASE_GAME_INITIALIZATION()
+        return BaseGameInitialization__sget_NULL_BASE_GAME_INITIALIZATION()
     return 0
     return 0
 end

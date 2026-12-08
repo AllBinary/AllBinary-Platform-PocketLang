@@ -53,18 +53,18 @@ def CustomGameMenuUtil__s_add_1__pO(p_canvas)
     l_gameCommandsFactory = 0
     CustomGameMenuUtil__clinit()
     l_canvas = p_canvas
-    l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    if (AppletUtil__s_isAppletLoader_1__hO(l_canvas) != 0) then
-    elif (J2MEUtil__s_isHTML_0() != 0) then
-    else
-        jm_addCommand_1__hU(l_canvas, jgetf_EXIT_COMMAND(l_gameCommandsFactory))
+        l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-    end
+        if (AppletUtil__s_isAppletLoader_1__hO(l_canvas) != 0) then
+        elif (J2MEUtil__s_isHTML_0() != 0) then
+        else
+            jm_addCommand_1__hU(l_canvas, jgetf_EXIT_COMMAND(l_gameCommandsFactory))
+            if (jexc != 0) then
+                return 0
+            end
+        end
     return 0
     return 0
 end

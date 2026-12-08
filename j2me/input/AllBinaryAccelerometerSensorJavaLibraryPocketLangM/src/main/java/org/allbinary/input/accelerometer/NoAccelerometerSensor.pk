@@ -50,7 +50,7 @@ def NoAccelerometerSensor__new_0()
     return 0
 end
 def NoAccelerometerSensor__m_getOrientation_0(this)
-    return Orientation__sget_NONE()
+        return Orientation__sget_NONE()
     return 0
     return 0
 end

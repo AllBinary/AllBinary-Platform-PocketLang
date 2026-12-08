@@ -50,7 +50,7 @@ def BasicColorUtilFactory__new_0()
 end
 def BasicColorUtilFactory__s_getInstance_0()
     BasicColorUtilFactory__clinit()
-    return BasicColorUtil__s_getInstance_0()
+        return BasicColorUtil__s_getInstance_0()
     return 0
     return 0
 end

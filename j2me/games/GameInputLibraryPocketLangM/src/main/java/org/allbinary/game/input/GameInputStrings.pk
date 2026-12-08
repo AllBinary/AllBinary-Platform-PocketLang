@@ -128,7 +128,7 @@ def GameInputStrings__new_0()
 end
 def GameInputStrings__s_getInstance_0()
     GameInputStrings__clinit()
-    return GameInputStrings__sget_instance()
+        return GameInputStrings__sget_instance()
     return 0
     return 0
 end

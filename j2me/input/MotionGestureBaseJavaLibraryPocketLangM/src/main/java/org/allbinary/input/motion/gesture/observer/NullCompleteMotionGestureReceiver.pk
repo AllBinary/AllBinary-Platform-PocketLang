@@ -41,14 +41,14 @@ def NullCompleteMotionGestureReceiver__init_0(this)
         return 0
     end
     NullCompleteMotionGestureReceiver__initFields(this)
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_putF_3__hSOS(NullCompleteMotionGestureReceiver__uget_logUtil(this), jr_str(jr_lit("jls_ff0a0ac99013775c")), this, jgetf_CONSTRUCTOR(l_commonStrings))
-    if (jexc != 0) then
-        return 0
-    end
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_putF_3__hSOS(NullCompleteMotionGestureReceiver__uget_logUtil(this), jr_str(jr_lit("jls_ff0a0ac99013775c")), this, jgetf_CONSTRUCTOR(l_commonStrings))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

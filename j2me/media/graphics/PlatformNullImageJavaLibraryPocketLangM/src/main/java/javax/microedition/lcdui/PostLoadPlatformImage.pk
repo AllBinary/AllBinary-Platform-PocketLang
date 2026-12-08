@@ -63,7 +63,7 @@ def PostLoadPlatformImage__new_0()
 end
 def PostLoadPlatformImage__s_getInstance_0()
     PostLoadPlatformImage__clinit()
-    return PostLoadPlatformImage__sget_instance()
+        return PostLoadPlatformImage__sget_instance()
     return 0
     return 0
 end

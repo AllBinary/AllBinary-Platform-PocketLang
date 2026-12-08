@@ -65,7 +65,7 @@ def InputFeatureFactory__initFields(this)
 end
 def InputFeatureFactory__s_getInstance_0()
     InputFeatureFactory__clinit()
-    return InputFeatureFactory__sget_instance()
+        return InputFeatureFactory__sget_instance()
     return 0
     return 0
 end
@@ -91,15 +91,15 @@ def InputFeatureFactory__new_0()
 end
 def InputFeatureFactory__m_isSingleKeyProcessing_0(this)
     l_features = 0
-    l_features = Features__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    if ((jm_isFeature_1__hO(l_features, InputFeatureFactory__uget_SINGLE_KEY_REPEAT_PRESS(this)) != 0) or (jm_isFeature_1__hO(l_features, InputFeatureFactory__uget_SINGLE_KEY_PRESS(this)) != 0)) then
-        return 1
-    else
-        return 0
-    end
+        l_features = Features__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        if ((jm_isFeature_1__hO(l_features, InputFeatureFactory__uget_SINGLE_KEY_REPEAT_PRESS(this)) != 0) or (jm_isFeature_1__hO(l_features, InputFeatureFactory__uget_SINGLE_KEY_PRESS(this)) != 0)) then
+            return 1
+        else
+            return 0
+        end
     return 0
     return 0
 end

@@ -49,7 +49,7 @@ def MidletFactoryInterface__new_0()
     return 0
 end
 def MidletFactoryInterface__m_getInstance_0(this)
-    return AllBinaryMidlet__s_getNullInstance_0()
+        return AllBinaryMidlet__s_getNullInstance_0()
     return 0
     return 0
 end

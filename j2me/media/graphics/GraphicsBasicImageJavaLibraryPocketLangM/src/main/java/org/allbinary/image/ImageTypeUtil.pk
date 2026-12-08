@@ -65,18 +65,18 @@ def ImageTypeUtil__init_0(this)
         return 0
     end
     ImageTypeUtil__initFields(this)
-    jm_add_1__hS(ImageTypeUtil__uget_list(this), ImageTypeUtil__uget_JPG(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hS(ImageTypeUtil__uget_list(this), ImageTypeUtil__uget_GIF(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hS(ImageTypeUtil__uget_list(this), ImageTypeUtil__uget_PNG(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_add_1__hS(ImageTypeUtil__uget_list(this), ImageTypeUtil__uget_JPG(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hS(ImageTypeUtil__uget_list(this), ImageTypeUtil__uget_GIF(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hS(ImageTypeUtil__uget_list(this), ImageTypeUtil__uget_PNG(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -97,38 +97,38 @@ def ImageTypeUtil__m_isSupported_1__pS(this, p_mediaFileType)
     jfirst_N66672 = 0
     l_name = 0
     l_mediaFileType = p_mediaFileType
-    l_mediaFileType = jm_toLowerCase_0(l_mediaFileType)
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = ji((jm_size_0(ImageTypeUtil__uget_list(this)) - 1))
-    jfirst_N66672 = 1
-    while true do
-        if (not (jfirst_N66672 != 0)) then
-            l_index = ji((l_index - 1))
-        end
-        jfirst_N66672 = 0
-        if (not (l_index >= 0)) then
-            break
-        end
-        l_name = jm_get_1__hI(ImageTypeUtil__uget_list(this), l_index)
+        l_mediaFileType = jm_toLowerCase_0(l_mediaFileType)
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (jm_compareTo_1__hS(l_mediaFileType, l_name) == 0) then
-            return 1
+        l_index = ji((jm_size_0(ImageTypeUtil__uget_list(this)) - 1))
+        jfirst_N66672 = 1
+        while true do
+            if (not (jfirst_N66672 != 0)) then
+                l_index = ji((l_index - 1))
+            end
+            jfirst_N66672 = 0
+            if (not (l_index >= 0)) then
+                break
+            end
+            l_name = jm_get_1__hI(ImageTypeUtil__uget_list(this), l_index)
+            if (jexc != 0) then
+                break
+            end
+            if (jm_compareTo_1__hS(l_mediaFileType, l_name) == 0) then
+                return 1
+            end
         end
-    end
-    if (jexc != 0) then
+        if (jexc != 0) then
+            return 0
+        end
         return 0
-    end
-    return 0
     return 0
     return 0
 end
 def ImageTypeUtil__s_getInstance_0()
     ImageTypeUtil__clinit()
-    return ImageTypeUtil__sget_SINGLETON()
+        return ImageTypeUtil__sget_SINGLETON()
     return 0
     return 0
 end

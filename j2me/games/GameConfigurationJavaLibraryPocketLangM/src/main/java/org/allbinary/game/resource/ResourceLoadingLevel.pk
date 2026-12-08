@@ -40,8 +40,8 @@ def ResourceLoadingLevel__init_2(this, p_name, p_level)
         return 0
     end
     ResourceLoadingLevel__initFields(this)
-    ResourceLoadingLevel__uset_name(this, l_name)
-    ResourceLoadingLevel__uset_level(this, l_level)
+        ResourceLoadingLevel__uset_name(this, l_name)
+        ResourceLoadingLevel__uset_level(this, l_level)
     return 0
     return 0
 end
@@ -57,12 +57,12 @@ def ResourceLoadingLevel__new_2(p_name, p_level)
     return 0
 end
 def ResourceLoadingLevel__m_getLevel_0(this)
-    return ResourceLoadingLevel__uget_level(this)
+        return ResourceLoadingLevel__uget_level(this)
     return 0
     return 0
 end
 def ResourceLoadingLevel__m_getName_0(this)
-    return ResourceLoadingLevel__uget_name(this)
+        return ResourceLoadingLevel__uget_name(this)
     return 0
     return 0
 end

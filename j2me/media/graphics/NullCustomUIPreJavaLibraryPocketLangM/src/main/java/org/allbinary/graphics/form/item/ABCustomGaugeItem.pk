@@ -39,11 +39,11 @@ def ABCustomGaugeItem__init_5(this, p_label, p_maxValue, p_initialValue, p_backg
     l_initialValue = p_initialValue
     l_backgroundBasicColor = p_backgroundBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
-    ABCustomItem__init_3(this, l_label, l_backgroundBasicColor, l_foregroundBasicColor)
-    if (jexc != 0) then
-        return 0
-    end
-    ABCustomGaugeItem__initFields(this)
+        ABCustomItem__init_3(this, l_label, l_backgroundBasicColor, l_foregroundBasicColor)
+        if (jexc != 0) then
+            return 0
+        end
+        ABCustomGaugeItem__initFields(this)
     return 0
     return 0
 end

@@ -72,7 +72,7 @@ def RandomRotationFactory__new_0()
 end
 def RandomRotationFactory__s_getInstance_0()
     RandomRotationFactory__clinit()
-    return RandomRotationFactory__sget_instance()
+        return RandomRotationFactory__sget_instance()
     return 0
     return 0
 end
@@ -82,26 +82,26 @@ def RandomRotationFactory__m_getInstanceList_2__pOI(this, p_vector, p_howMuch)
     l_graphicsPipe = 0
     l_vector = p_vector
     l_howMuch = p_howMuch
-    l_graphicsPipe = BasicGraphicsPipeline__new_1(l_vector)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_createMatrix_0(l_graphicsPipe)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_rotateToAngle_1__hU(l_graphicsPipe, jm_getAt_1__hI(RandomRotationFactory__uget_angleFactory(this), jm_getNextRandomAngle_1__hI(this, l_howMuch)))
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_getMatrix_0(l_graphicsPipe)
+        l_graphicsPipe = BasicGraphicsPipeline__new_1(l_vector)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_createMatrix_0(l_graphicsPipe)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_rotateToAngle_1__hU(l_graphicsPipe, jm_getAt_1__hI(RandomRotationFactory__uget_angleFactory(this), jm_getNextRandomAngle_1__hI(this, l_howMuch)))
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_getMatrix_0(l_graphicsPipe)
     return 0
     return 0
 end
 def RandomRotationFactory__m_getNextRandomAngle_1__pI(this, p_howMuch)
     l_howMuch = 0
     l_howMuch = p_howMuch
-    return jm_getNextInt_1__hI(RandomRotationFactory__uget_myRandomFactory(this), ji(jr_imul(l_howMuch, 10)))
+        return jm_getNextInt_1__hI(RandomRotationFactory__uget_myRandomFactory(this), ji(jr_imul(l_howMuch, 10)))
     return 0
     return 0
 end

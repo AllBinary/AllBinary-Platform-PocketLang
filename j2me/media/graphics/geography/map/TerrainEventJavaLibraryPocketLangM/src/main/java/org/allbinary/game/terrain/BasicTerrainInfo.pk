@@ -51,7 +51,7 @@ def BasicTerrainInfo__init_1(this, p_angle)
         return 0
     end
     BasicTerrainInfo__initFields(this)
-    BasicTerrainInfo__uset_angle(this, l_angle)
+        BasicTerrainInfo__uset_angle(this, l_angle)
     return 0
     return 0
 end
@@ -67,14 +67,14 @@ def BasicTerrainInfo__new_1(p_angle)
     return 0
 end
 def BasicTerrainInfo__m_getAngle_0(this)
-    return BasicTerrainInfo__uget_angle(this)
+        return BasicTerrainInfo__uget_angle(this)
     return 0
     return 0
 end
 def BasicTerrainInfo__m_setAngle_1__pO(this, p_angle)
     l_angle = 0
     l_angle = p_angle
-    BasicTerrainInfo__uset_angle(this, l_angle)
+        BasicTerrainInfo__uset_angle(this, l_angle)
     return 0
     return 0
 end

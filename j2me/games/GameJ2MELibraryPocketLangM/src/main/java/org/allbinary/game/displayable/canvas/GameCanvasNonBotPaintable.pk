@@ -38,7 +38,7 @@ def GameCanvasNonBotPaintable__init_1(this, p_gameCanvas)
         return 0
     end
     GameCanvasNonBotPaintable__initFields(this)
-    GameCanvasNonBotPaintable__uset_gameCanvas(this, l_gameCanvas)
+        GameCanvasNonBotPaintable__uset_gameCanvas(this, l_gameCanvas)
     return 0
     return 0
 end
@@ -56,10 +56,10 @@ end
 def GameCanvasNonBotPaintable__m_paint_1__pO(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
-    jm_nonBotPaint_1__hO(GameCanvasNonBotPaintable__uget_gameCanvas(this), l_graphics)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_nonBotPaint_1__hO(GameCanvasNonBotPaintable__uget_gameCanvas(this), l_graphics)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

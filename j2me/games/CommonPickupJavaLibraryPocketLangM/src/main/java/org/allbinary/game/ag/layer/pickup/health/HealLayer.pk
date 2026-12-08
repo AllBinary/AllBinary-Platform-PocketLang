@@ -30,11 +30,11 @@ def HealLayer__initFields(this)
     return 0
 end
 def HealLayer__init_0(this)
-    AllBinaryLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), ViewPosition__s_getInstanceD_0())
-    if (jexc != 0) then
-        return 0
-    end
-    HealLayer__initFields(this)
+        AllBinaryLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), ViewPosition__s_getInstanceD_0())
+        if (jexc != 0) then
+            return 0
+        end
+        HealLayer__initFields(this)
     return 0
     return 0
 end
@@ -58,17 +58,17 @@ end
 def HealLayer__m_visit_1__pO(this, p_healthInterface)
     l_healthInterface = 0
     l_healthInterface = p_healthInterface
-    if (jm_isAlive_0(l_healthInterface) != 0) then
-        jm_healMax_0(l_healthInterface)
-        if (jexc != 0) then
-            return 0
+        if (jm_isAlive_0(l_healthInterface) != 0) then
+            jm_healMax_0(l_healthInterface)
+            if (jexc != 0) then
+                return 0
+            end
+        else
+            jm_putF_3__hSOS(HealLayer__uget_logUtil(this), jr_str(jr_lit("jls_3aadde9aa20f07e2")), this, jr_str(jr_lit("jls_e246c779473efd5b")))
+            if (jexc != 0) then
+                return 0
+            end
         end
-    else
-        jm_putF_3__hSOS(HealLayer__uget_logUtil(this), jr_str(jr_lit("jls_3aadde9aa20f07e2")), this, jr_str(jr_lit("jls_e246c779473efd5b")))
-        if (jexc != 0) then
-            return 0
-        end
-    end
     return 0
     return 0
 end

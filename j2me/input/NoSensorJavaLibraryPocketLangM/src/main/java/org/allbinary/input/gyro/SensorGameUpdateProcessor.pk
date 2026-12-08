@@ -56,12 +56,12 @@ end
 def SensorGameUpdateProcessor__m_setInputSensor_1__pO(this, p_inputSensor)
     l_inputSensor = 0
     l_inputSensor = p_inputSensor
-    SensorGameUpdateProcessor__uset_inputSensor(this, l_inputSensor)
+        SensorGameUpdateProcessor__uset_inputSensor(this, l_inputSensor)
     return 0
     return 0
 end
 def SensorGameUpdateProcessor__m_getInputSensor_0(this)
-    return SensorGameUpdateProcessor__uget_inputSensor(this)
+        return SensorGameUpdateProcessor__uget_inputSensor(this)
     return 0
     return 0
 end
@@ -78,19 +78,19 @@ def SensorGameUpdateProcessor__m_sendNotifications_1__pO(this, p_anyType)
     return 0
 end
 def SensorGameUpdateProcessor__m_isAnySensor_0(this)
-    if (SensorGameUpdateProcessor__uget_inputSensor(this) == NoAllBinarySensor__s_getInstance_0()) then
-        return 0
-    else
-        return 1
-    end
+        if (SensorGameUpdateProcessor__uget_inputSensor(this) == NoAllBinarySensor__s_getInstance_0()) then
+            return 0
+        else
+            return 1
+        end
     return 0
     return 0
 end
 def SensorGameUpdateProcessor__m_setNoSensors_0(this)
-    jm_setInputSensor_1__hU(this, NoAllBinarySensor__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setInputSensor_1__hU(this, NoAllBinarySensor__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

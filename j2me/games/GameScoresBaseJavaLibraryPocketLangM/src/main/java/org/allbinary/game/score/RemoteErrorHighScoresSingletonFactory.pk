@@ -63,7 +63,7 @@ def RemoteErrorHighScoresSingletonFactory__new_0()
 end
 def RemoteErrorHighScoresSingletonFactory__s_getInstance_0()
     RemoteErrorHighScoresSingletonFactory__clinit()
-    return RemoteErrorHighScoresSingletonFactory__sget_SINGLETON()
+        return RemoteErrorHighScoresSingletonFactory__sget_SINGLETON()
     return 0
     return 0
 end

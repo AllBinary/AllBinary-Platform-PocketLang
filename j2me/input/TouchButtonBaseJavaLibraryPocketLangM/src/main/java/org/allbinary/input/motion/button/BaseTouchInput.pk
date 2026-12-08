@@ -59,12 +59,12 @@ def BaseTouchInput__new_0()
     return 0
 end
 def BaseTouchInput__m_getList_0(this)
-    return jm_getImmutableInstance_0(BaseTouchInput__uget_basicArrayListUtil(this))
+        return jm_getImmutableInstance_0(BaseTouchInput__uget_basicArrayListUtil(this))
     return 0
     return 0
 end
 def BaseTouchInput__m_toString_0(this)
-    return jr_classNameOf(this)
+        return jr_classNameOf(this)
     return 0
     return 0
 end

@@ -49,7 +49,7 @@ def TimeStampUtil__initFields(this)
 end
 def TimeStampUtil__s_getInstance_0()
     TimeStampUtil__clinit()
-    return TimeStampUtil__sget_instance()
+        return TimeStampUtil__sget_instance()
     return 0
     return 0
 end
@@ -76,15 +76,15 @@ end
 def TimeStampUtil__m_getAsString_0(this)
     l_calendar = 0
     l_date = 0
-    l_calendar = Calendar__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_date = jm_getTime_0(l_calendar)
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_format_1__hO(TimeStampUtil__uget_simpleDataFormat(this), l_date)
+        l_calendar = Calendar__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_date = jm_getTime_0(l_calendar)
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_format_1__hO(TimeStampUtil__uget_simpleDataFormat(this), l_date)
     return 0
     return 0
 end

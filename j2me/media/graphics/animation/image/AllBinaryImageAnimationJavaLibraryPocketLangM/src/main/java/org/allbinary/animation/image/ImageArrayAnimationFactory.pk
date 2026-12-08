@@ -52,10 +52,10 @@ def ImageArrayAnimationFactory__init_4(this, p_imageArray, p_dx, p_dy, p_animati
         return 0
     end
     ImageArrayAnimationFactory__initFields(this)
-    ImageArrayAnimationFactory__uset_imageArray(this, l_imageArray)
-    ImageArrayAnimationFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory)
-    ImageArrayAnimationFactory__uset_dx(this, l_dx)
-    ImageArrayAnimationFactory__uset_dy(this, l_dy)
+        ImageArrayAnimationFactory__uset_imageArray(this, l_imageArray)
+        ImageArrayAnimationFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory)
+        ImageArrayAnimationFactory__uset_dx(this, l_dx)
+        ImageArrayAnimationFactory__uset_dy(this, l_dy)
     return 0
     return 0
 end
@@ -73,11 +73,11 @@ end
 def ImageArrayAnimationFactory__m_getInstance_1__pI(this, p_instanceId)
     l_instanceId = 0
     l_instanceId = p_instanceId
-    if ((ImageArrayAnimationFactory__uget_dx(this) != 0) or (ImageArrayAnimationFactory__uget_dy(this) != 0)) then
-        return AdjustedImageArrayAnimation__new_4(ImageArrayAnimationFactory__uget_imageArray(this), ImageArrayAnimationFactory__uget_dx(this), ImageArrayAnimationFactory__uget_dy(this), jm_getOrCreateInstance_0(ImageArrayAnimationFactory__uget_animationBehaviorFactory(this)))
-    else
-        return ImageArrayAnimation__new_2(ImageArrayAnimationFactory__uget_imageArray(this), AnimationBehavior__s_getInstance_0())
-    end
+        if ((ImageArrayAnimationFactory__uget_dx(this) != 0) or (ImageArrayAnimationFactory__uget_dy(this) != 0)) then
+            return AdjustedImageArrayAnimation__new_4(ImageArrayAnimationFactory__uget_imageArray(this), ImageArrayAnimationFactory__uget_dx(this), ImageArrayAnimationFactory__uget_dy(this), jm_getOrCreateInstance_0(ImageArrayAnimationFactory__uget_animationBehaviorFactory(this)))
+        else
+            return ImageArrayAnimation__new_2(ImageArrayAnimationFactory__uget_imageArray(this), AnimationBehavior__s_getInstance_0())
+        end
     return 0
     return 0
 end

@@ -50,7 +50,7 @@ def StartIntermissionProcessor__init_1(this, p_gameCanvas)
         return 0
     end
     StartIntermissionProcessor__initFields(this)
-    StartIntermissionProcessor__uset_gameCanvas(this, l_gameCanvas)
+        StartIntermissionProcessor__uset_gameCanvas(this, l_gameCanvas)
     return 0
     return 0
 end
@@ -66,16 +66,16 @@ def StartIntermissionProcessor__new_1(p_gameCanvas)
     return 0
 end
 def StartIntermissionProcessor__m_process_0(this)
-    if (jm_isElapsedTNT_1__hL(jm_getTimeDelayHelper_0(jm_getStartIntermissionInterface_0(StartIntermissionProcessor__uget_gameCanvas(this))), StartIntermissionProcessor__uget_WAIT(this)) != 0) then
-        jm_putF_3__hSOS(StartIntermissionProcessor__uget_logUtil(this), jr_str(jr_lit("jls_2c1c1b752fb89f06")), this, jgetf_PROCESS(StartIntermissionProcessor__uget_commonStrings(this)))
-        if (jexc != 0) then
-            return 0
+        if (jm_isElapsedTNT_1__hL(jm_getTimeDelayHelper_0(jm_getStartIntermissionInterface_0(StartIntermissionProcessor__uget_gameCanvas(this))), StartIntermissionProcessor__uget_WAIT(this)) != 0) then
+            jm_putF_3__hSOS(StartIntermissionProcessor__uget_logUtil(this), jr_str(jr_lit("jls_2c1c1b752fb89f06")), this, jgetf_PROCESS(StartIntermissionProcessor__uget_commonStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_setEnabled_1__hZ(jm_getStartIntermissionInterface_0(StartIntermissionProcessor__uget_gameCanvas(this)), 0)
+            if (jexc != 0) then
+                return 0
+            end
         end
-        jm_setEnabled_1__hZ(jm_getStartIntermissionInterface_0(StartIntermissionProcessor__uget_gameCanvas(this)), 0)
-        if (jexc != 0) then
-            return 0
-        end
-    end
     return 0
     return 0
 end

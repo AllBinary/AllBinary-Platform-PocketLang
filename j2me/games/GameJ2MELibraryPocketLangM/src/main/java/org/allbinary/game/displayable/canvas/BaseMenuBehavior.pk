@@ -63,7 +63,7 @@ def BaseMenuBehavior__new_0()
 end
 def BaseMenuBehavior__s_getInstance_0()
     BaseMenuBehavior__clinit()
-    return BaseMenuBehavior__sget_instance()
+        return BaseMenuBehavior__sget_instance()
     return 0
     return 0
 end
@@ -78,10 +78,10 @@ end
 def BaseMenuBehavior__m_initSpecialPaint_1__pO(this, p_allBinaryGameCanvas)
     l_allBinaryGameCanvas = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
-    jm_setNonBotPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setNonBotPaintableP_1__hU(l_allBinaryGameCanvas, NullPaintable__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

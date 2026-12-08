@@ -51,7 +51,7 @@ def PrimitiveFloatUtil__new_0()
 end
 def PrimitiveFloatUtil__s_getArrayInstance_0()
     PrimitiveFloatUtil__clinit()
-    return jr_newArray(0)
+        return jr_newArray(0)
     return 0
     return 0
 end

@@ -38,7 +38,7 @@ def PointsLayerFactory__init_1(this, p_points)
         return 0
     end
     PointsLayerFactory__initFields(this)
-    PointsLayerFactory__uset_points(this, l_points)
+        PointsLayerFactory__uset_points(this, l_points)
     return 0
     return 0
 end
@@ -54,7 +54,7 @@ def PointsLayerFactory__new_1(p_points)
     return 0
 end
 def PointsLayerFactory__m_getInstance_0(this)
-    return PointsLayer__new_1(PointsLayerFactory__uget_points(this))
+        return PointsLayer__new_1(PointsLayerFactory__uget_points(this))
     return 0
     return 0
 end

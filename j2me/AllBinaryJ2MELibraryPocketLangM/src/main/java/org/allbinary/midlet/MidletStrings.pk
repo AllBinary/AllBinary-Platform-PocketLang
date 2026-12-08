@@ -68,7 +68,7 @@ def MidletStrings__new_0()
 end
 def MidletStrings__s_getInstance_0()
     MidletStrings__clinit()
-    return MidletStrings__sget_instance()
+        return MidletStrings__sget_instance()
     return 0
     return 0
 end

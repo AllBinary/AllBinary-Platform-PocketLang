@@ -49,7 +49,7 @@ def NormalJ2MEGameInputMapping__new_0()
     return 0
 end
 def NormalJ2MEGameInputMapping__m_getDefault_0(this)
-    return jm_getInputMapping_0(NormalJ2MEDefaultGameInputMapping__new_0())
+        return jm_getInputMapping_0(NormalJ2MEDefaultGameInputMapping__new_0())
     return 0
     return 0
 end

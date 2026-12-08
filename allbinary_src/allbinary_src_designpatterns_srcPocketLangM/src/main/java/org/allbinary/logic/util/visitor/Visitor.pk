@@ -69,13 +69,13 @@ end
 def Visitor__m_visit_1__pO(this, p_anyType)
     l_anyType = 0
     l_anyType = p_anyType
-    return jgetf_NULL_OBJECT(Visitor__uget_nullUtil(this))
+        return jgetf_NULL_OBJECT(Visitor__uget_nullUtil(this))
     return 0
     return 0
 end
 def Visitor__s_getInstance_0()
     Visitor__clinit()
-    return Visitor__sget_instance()
+        return Visitor__sget_instance()
     return 0
     return 0
 end

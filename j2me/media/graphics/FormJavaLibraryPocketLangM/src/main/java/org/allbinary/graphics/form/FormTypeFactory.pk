@@ -84,24 +84,24 @@ def FormTypeFactory__new_0()
 end
 def FormTypeFactory__s_getInstance_0()
     FormTypeFactory__clinit()
-    return FormTypeFactory__sget_instance()
+        return FormTypeFactory__sget_instance()
     return 0
     return 0
 end
 def FormTypeFactory__m_getFormType_0(this)
     l_displayInfo = 0
     l_formType = 0
-    l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_formType = 0
-    if (jm_isPortrait_0(l_displayInfo) != 0) then
-        l_formType = FormTypeFactory__uget_VERTICAL_CENTER_FORM(this)
-    else
-        l_formType = FormTypeFactory__uget_HORIZONTAL_FORM(this)
-    end
-    return l_formType
+        l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_formType = 0
+        if (jm_isPortrait_0(l_displayInfo) != 0) then
+            l_formType = FormTypeFactory__uget_VERTICAL_CENTER_FORM(this)
+        else
+            l_formType = FormTypeFactory__uget_HORIZONTAL_FORM(this)
+        end
+        return l_formType
     return 0
     return 0
 end

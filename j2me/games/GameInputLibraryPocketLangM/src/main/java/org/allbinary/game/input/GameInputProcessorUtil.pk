@@ -57,38 +57,38 @@ def GameInputProcessorUtil__s_init_1__pA(p_inputProcessorArray)
     l_inputProcessorCanBeNull = 0
     GameInputProcessorUtil__clinit()
     l_inputProcessorArray = p_inputProcessorArray
-    l_noInputProcessor = GameInputProcessor__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_total = jgetf_MAX(InputFactory__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N66597 = 1
-    while true do
-        if (not (jfirst_N66597 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N66597 = 0
-        if (not (l_index < l_total)) then
-            break
-        end
-        l_inputProcessorCanBeNull = jr_aget(l_inputProcessorArray, l_index)
+        l_noInputProcessor = GameInputProcessor__s_getInstance_0()
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (l_inputProcessorCanBeNull == 0) then
-            jr_aset(l_inputProcessorArray, l_index, l_noInputProcessor)
+        l_total = jgetf_MAX(InputFactory__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
+        l_index = 0
+        jfirst_N66597 = 1
+        while true do
+            if (not (jfirst_N66597 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N66597 = 0
+            if (not (l_index < l_total)) then
+                break
+            end
+            l_inputProcessorCanBeNull = jr_aget(l_inputProcessorArray, l_index)
             if (jexc != 0) then
                 break
             end
+            if (l_inputProcessorCanBeNull == 0) then
+                jr_aset(l_inputProcessorArray, l_index, l_noInputProcessor)
+                if (jexc != 0) then
+                    break
+                end
+            end
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

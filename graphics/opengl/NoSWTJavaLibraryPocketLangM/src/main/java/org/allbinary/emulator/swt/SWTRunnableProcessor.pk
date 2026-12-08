@@ -63,7 +63,7 @@ def SWTRunnableProcessor__new_0()
 end
 def SWTRunnableProcessor__s_getInstance_0()
     SWTRunnableProcessor__clinit()
-    return SWTRunnableProcessor__sget_instanceR()
+        return SWTRunnableProcessor__sget_instanceR()
     return 0
     return 0
 end

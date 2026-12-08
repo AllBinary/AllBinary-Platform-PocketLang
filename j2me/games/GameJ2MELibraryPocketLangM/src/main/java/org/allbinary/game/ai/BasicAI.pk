@@ -82,8 +82,8 @@ def BasicAI__init_2(this, p_ownerLayerInterface, p_gameInput)
         return 0
     end
     BasicAI__initFields(this)
-    BasicAI__uset_ownerLayerInterface(this, l_ownerLayerInterface)
-    BasicAI__uset_gameInput(this, l_gameInput)
+        BasicAI__uset_ownerLayerInterface(this, l_ownerLayerInterface)
+        BasicAI__uset_gameInput(this, l_gameInput)
     return 0
     return 0
 end
@@ -101,80 +101,80 @@ end
 def BasicAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
     l_allBinaryLayerManager = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(BasicAI__uget_commonStrings(this))))
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(BasicAI__uget_commonStrings(this))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def BasicAI__m_processKeyAI_1__pI(this, p_key)
     l_key = 0
     l_key = p_key
-    if (l_key != ((-1))) then
-        jm_add_1__hU(BasicAI__uget_gameInput(this), jm_getInstanceForKey_2__hOI(BasicAI__uget_gameKeyEventFactory(this), this, l_key))
-        if (jexc != 0) then
-            return 0
+        if (l_key != ((-1))) then
+            jm_add_1__hU(BasicAI__uget_gameInput(this), jm_getInstanceForKey_2__hOI(BasicAI__uget_gameKeyEventFactory(this), this, l_key))
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end
 def BasicAI__m_setLastKey_1__pI(this, p_lastKey)
     l_lastKey = 0
     l_lastKey = p_lastKey
-    BasicAI__uset_lastKey(this, l_lastKey)
+        BasicAI__uset_lastKey(this, l_lastKey)
     return 0
     return 0
 end
 def BasicAI__m_getLastKey_0(this)
-    return BasicAI__uget_lastKey(this)
+        return BasicAI__uget_lastKey(this)
     return 0
     return 0
 end
 def BasicAI__m_getOwnerLayerInterface_0(this)
-    return BasicAI__uget_ownerLayerInterface(this)
+        return BasicAI__uget_ownerLayerInterface(this)
     return 0
     return 0
 end
 def BasicAI__m_getGameInput_0(this)
-    return BasicAI__uget_gameInput(this)
+        return BasicAI__uget_gameInput(this)
     return 0
     return 0
 end
 def BasicAI__m_getName_0(this)
-    return jr_classNameOf(this)
+        return jr_classNameOf(this)
     return 0
     return 0
 end
 def BasicAI__m_toString_0(this)
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jm_getName_0(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_79dbd2bf5bf0cc57")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_79dbd2bf5bf0cc57")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 end
 def BasicAI__m_getSourceId_0(this)
-    return 1
+        return 1
     return 0
     return 0
 end

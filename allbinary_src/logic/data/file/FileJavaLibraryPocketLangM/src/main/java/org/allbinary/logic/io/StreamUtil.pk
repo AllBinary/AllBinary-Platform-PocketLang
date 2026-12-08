@@ -49,7 +49,7 @@ def StreamUtil__initFields(this)
 end
 def StreamUtil__s_getInstance_0()
     StreamUtil__clinit()
-    return StreamUtil__sget_instance()
+        return StreamUtil__sget_instance()
     return 0
     return 0
 end
@@ -81,25 +81,25 @@ def StreamUtil__m_get_3__pOOA(this, p_inputStream, p_outputStream, p_buffer)
     l_inputStream = p_inputStream
     l_outputStream = p_outputStream
     l_buffer = p_buffer
-    l_len = 0
-    while (1 != 0) do
-        l_len = jm_read_3__hAII(l_inputStream, l_buffer, 0, jr_alen(l_buffer))
+        l_len = 0
+        while (1 != 0) do
+            l_len = jm_read_3__hAII(l_inputStream, l_buffer, 0, jr_alen(l_buffer))
+            if (jexc != 0) then
+                break
+            end
+            if (l_len != ((-1))) then
+            else
+                break
+            end
+            jm_write_3__hAII(l_outputStream, l_buffer, 0, l_len)
+            if (jexc != 0) then
+                break
+            end
+        end
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (l_len != ((-1))) then
-        else
-            break
-        end
-        jm_write_3__hAII(l_outputStream, l_buffer, 0, l_len)
-        if (jexc != 0) then
-            break
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return l_outputStream
+        return l_outputStream
     return 0
     return 0
 end
@@ -113,35 +113,35 @@ def StreamUtil__m_getByteArray_3__pOOA(this, p_inputStream, p_outputStream2, p_b
     l_inputStream = p_inputStream
     l_outputStream2 = p_outputStream2
     l_byteArray = p_byteArray
-    l_outputStream = l_outputStream2
-    while true do
-        jm_get_3__hOOA(this, l_inputStream, l_outputStream, l_byteArray)
-        if (jexc != 0) then
+        l_outputStream = l_outputStream2
+        while true do
+            jm_get_3__hOOA(this, l_inputStream, l_outputStream, l_byteArray)
+            if (jexc != 0) then
+                break
+            end
+            return jm_toByteArray_0(l_outputStream)
             break
         end
-        return jm_toByteArray_0(l_outputStream)
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jthrow(l_e)
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        jsave_N69233 = jexc
         jexc = 0
-        jthrow(l_e)
+            jm_close_1__hO(this, l_outputStream)
+            if (jexc != 0) then
+                return 0
+            end
+        if (jexc == 0) then
+            jexc = jsave_N69233
+        end
         if (jexc != 0) then
             return 0
         end
-    end
-    jsave_N69233 = jexc
-    jexc = 0
-    jm_close_1__hO(this, l_outputStream)
-    if (jexc != 0) then
-        return 0
-    end
-    if (jexc == 0) then
-        jexc = jsave_N69233
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -150,32 +150,32 @@ def StreamUtil__m_close_1__pO(this, p_closeable)
     l_e = 0
     l_commonStrings = 0
     l_closeable = p_closeable
-    while true do
-        if (l_closeable != 0) then
-            jm_close_0(l_closeable)
-            if (jexc != 0) then
-                break
+        while true do
+            if (l_closeable != 0) then
+                jm_close_0(l_closeable)
+                if (jexc != 0) then
+                    break
+                end
             end
+            return 1
+            break
         end
-        return 1
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0) then
+                return 0
+            end
+            jm_put_4__hSOSU(StreamUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CLOSE(l_commonStrings), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+            return 0
+        end
         if (jexc != 0) then
             return 0
         end
-        jm_put_4__hSOSU(StreamUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CLOSE(l_commonStrings), l_e)
-        if (jexc != 0) then
-            return 0
-        end
-        return 0
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

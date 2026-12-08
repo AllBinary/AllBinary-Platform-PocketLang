@@ -51,7 +51,7 @@ def Scoreable__init_1(this, p_points)
         return 0
     end
     Scoreable__initFields(this)
-    Scoreable__uset_points(this, l_points)
+        Scoreable__uset_points(this, l_points)
     return 0
     return 0
 end
@@ -69,26 +69,26 @@ end
 def Scoreable__m_addPoints_1__pI(this, p_points)
     l_points = 0
     l_points = p_points
-    Scoreable__uset_points(this, ji((Scoreable__uget_points(this) + l_points)))
+        Scoreable__uset_points(this, ji((Scoreable__uget_points(this) + l_points)))
     return 0
     return 0
 end
 def Scoreable__m_removePoints_1__pI(this, p_points)
     l_points = 0
     l_points = p_points
-    Scoreable__uset_points(this, ji((Scoreable__uget_points(this) - l_points)))
+        Scoreable__uset_points(this, ji((Scoreable__uget_points(this) - l_points)))
     return 0
     return 0
 end
 def Scoreable__m_setPoints_1__pI(this, p_points)
     l_points = 0
     l_points = p_points
-    Scoreable__uset_points(this, l_points)
+        Scoreable__uset_points(this, l_points)
     return 0
     return 0
 end
 def Scoreable__m_getPoints_0(this)
-    return Scoreable__uget_points(this)
+        return Scoreable__uget_points(this)
     return 0
     return 0
 end

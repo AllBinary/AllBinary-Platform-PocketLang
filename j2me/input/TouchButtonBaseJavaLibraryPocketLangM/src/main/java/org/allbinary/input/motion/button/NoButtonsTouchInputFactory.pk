@@ -63,7 +63,7 @@ def NoButtonsTouchInputFactory__new_0()
 end
 def NoButtonsTouchInputFactory__s_getInstance_0()
     NoButtonsTouchInputFactory__clinit()
-    return NoButtonsTouchInputFactory__sget_instance()
+        return NoButtonsTouchInputFactory__sget_instance()
     return 0
     return 0
 end

@@ -30,13 +30,13 @@ def ABCustomItem__initFields(this)
 end
 def ABCustomItem__s_getNullInstance_0()
     ABCustomItem__clinit()
-    if (ABCustomItem__sget_NULL_CUSTOM_ITEM() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
-        ABCustomItem__sset_NULL_CUSTOM_ITEM(ABCustomItem__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
-        if (jexc != 0) then
-            return 0
+        if (ABCustomItem__sget_NULL_CUSTOM_ITEM() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
+            ABCustomItem__sset_NULL_CUSTOM_ITEM(ABCustomItem__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    return ABCustomItem__sget_NULL_CUSTOM_ITEM()
+        return ABCustomItem__sget_NULL_CUSTOM_ITEM()
     return 0
     return 0
 end
@@ -93,12 +93,12 @@ def ABCustomItem__m_paintUnselected_3__pOII(this, p_graphics, p_x, p_y)
     return 0
 end
 def ABCustomItem__m_isFocusable_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def ABCustomItem__m_getLabel_0(this)
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end
@@ -109,7 +109,7 @@ def ABCustomItem__m_setLabel_1__pS(this, p_label)
     return 0
 end
 def ABCustomItem__m_getHeight_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -120,7 +120,7 @@ def ABCustomItem__m_setHeight_1__pI(this, p_height)
     return 0
 end
 def ABCustomItem__m_getValue_0(this)
-    return 0.0
+        return 0.0
     return 0
     return 0
 end
@@ -131,12 +131,12 @@ def ABCustomItem__m_setValue_1__pD(this, p_value)
     return 0
 end
 def ABCustomItem__m_getMinimumWidth_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def ABCustomItem__m_getMinimumHeight_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end

@@ -68,15 +68,15 @@ def CompleteMotionGestureInputToGameMotionGestureInput__new_0()
 end
 def CompleteMotionGestureInputToGameMotionGestureInput__s_getInstance_0()
     CompleteMotionGestureInputToGameMotionGestureInput__clinit()
-    return CompleteMotionGestureInputToGameMotionGestureInput__sget_instance()
+        return CompleteMotionGestureInputToGameMotionGestureInput__sget_instance()
     return 0
     return 0
 end
 def CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this)
-    PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_366d5909d86472fa")), this, jgetf_INIT(CompleteMotionGestureInputToGameMotionGestureInput__uget_commonStrings(this)))
-    if (jexc != 0) then
-        return 0
-    end
+        PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_366d5909d86472fa")), this, jgetf_INIT(CompleteMotionGestureInputToGameMotionGestureInput__uget_commonStrings(this)))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

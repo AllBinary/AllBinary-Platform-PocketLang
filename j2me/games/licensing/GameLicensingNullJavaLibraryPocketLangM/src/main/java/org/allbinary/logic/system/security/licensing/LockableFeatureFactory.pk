@@ -68,12 +68,12 @@ def LockableFeatureFactory__new_0()
 end
 def LockableFeatureFactory__s_getInstance_0()
     LockableFeatureFactory__clinit()
-    return LockableFeatureFactory__sget_instance()
+        return LockableFeatureFactory__sget_instance()
     return 0
     return 0
 end
 def LockableFeatureFactory__m_getList_0(this)
-    return LockableFeatureFactory__uget_list(this)
+        return LockableFeatureFactory__uget_list(this)
     return 0
     return 0
 end

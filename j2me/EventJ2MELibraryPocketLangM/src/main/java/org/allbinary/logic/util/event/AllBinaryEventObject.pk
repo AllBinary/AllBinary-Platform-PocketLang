@@ -51,7 +51,7 @@ def AllBinaryEventObject__init_1(this, p_anyType)
         return 0
     end
     AllBinaryEventObject__initFields(this)
-    AllBinaryEventObject__uset_source(this, l_anyType)
+        AllBinaryEventObject__uset_source(this, l_anyType)
     return 0
     return 0
 end
@@ -67,14 +67,14 @@ def AllBinaryEventObject__new_1(p_anyType)
     return 0
 end
 def AllBinaryEventObject__m_getSource_0(this)
-    return AllBinaryEventObject__uget_source(this)
+        return AllBinaryEventObject__uget_source(this)
     return 0
     return 0
 end
 def AllBinaryEventObject__m_setSource_1__pO(this, p_source)
     l_source = 0
     l_source = p_source
-    AllBinaryEventObject__uset_source(this, l_source)
+        AllBinaryEventObject__uset_source(this, l_source)
     return 0
     return 0
 end

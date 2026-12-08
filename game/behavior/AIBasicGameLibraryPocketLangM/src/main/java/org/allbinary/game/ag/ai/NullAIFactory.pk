@@ -68,13 +68,13 @@ def NullAIFactory__m_getInstance_3__pOOO(this, p_hashtable, p_ownerLayerInterfac
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
-    return NullAIFactory__sget_NULL_AI()
+        return NullAIFactory__sget_NULL_AI()
     return 0
     return 0
 end
 def NullAIFactory__s_getInstance_0()
     NullAIFactory__clinit()
-    return NullAIFactory__sget_NULL_AI()
+        return NullAIFactory__sget_NULL_AI()
     return 0
     return 0
 end

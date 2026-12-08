@@ -104,7 +104,7 @@ def NullUtil__new_0()
 end
 def NullUtil__s_getInstance_0()
     NullUtil__clinit()
-    return NullUtil__sget_instance()
+        return NullUtil__sget_instance()
     return 0
     return 0
 end

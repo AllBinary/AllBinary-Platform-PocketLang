@@ -63,7 +63,7 @@ def LicenseLevelUtil__new_0()
 end
 def LicenseLevelUtil__s_getInstance_0()
     LicenseLevelUtil__clinit()
-    return LicenseLevelUtil__sget_instance()
+        return LicenseLevelUtil__sget_instance()
     return 0
     return 0
 end
@@ -72,7 +72,7 @@ def LicenseLevelUtil__m_getMaxLevel_2__pII(this, p_maxLevel, p_demoLevel)
     l_demoLevel = 0
     l_maxLevel = p_maxLevel
     l_demoLevel = p_demoLevel
-    return l_demoLevel
+        return l_demoLevel
     return 0
     return 0
 end

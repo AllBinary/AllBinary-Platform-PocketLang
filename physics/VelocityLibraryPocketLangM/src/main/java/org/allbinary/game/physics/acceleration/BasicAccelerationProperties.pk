@@ -40,14 +40,14 @@ def BasicAccelerationProperties__init_2(this, p_forward, p_reverse)
         return 0
     end
     BasicAccelerationProperties__initFields(this)
-    jm_setForward_1__hI(this, l_forward)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setReverse_1__hI(this, l_reverse)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setForward_1__hI(this, l_forward)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setReverse_1__hI(this, l_reverse)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -65,24 +65,24 @@ end
 def BasicAccelerationProperties__m_setReverse_1__pI(this, p_reverse)
     l_reverse = 0
     l_reverse = p_reverse
-    BasicAccelerationProperties__uset_reverse(this, l_reverse)
+        BasicAccelerationProperties__uset_reverse(this, l_reverse)
     return 0
     return 0
 end
 def BasicAccelerationProperties__m_getReverse_0(this)
-    return BasicAccelerationProperties__uget_reverse(this)
+        return BasicAccelerationProperties__uget_reverse(this)
     return 0
     return 0
 end
 def BasicAccelerationProperties__m_setForward_1__pI(this, p_forward)
     l_forward = 0
     l_forward = p_forward
-    BasicAccelerationProperties__uset_forward(this, l_forward)
+        BasicAccelerationProperties__uset_forward(this, l_forward)
     return 0
     return 0
 end
 def BasicAccelerationProperties__m_getForward_0(this)
-    return BasicAccelerationProperties__uget_forward(this)
+        return BasicAccelerationProperties__uget_forward(this)
     return 0
     return 0
 end

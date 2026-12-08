@@ -43,7 +43,7 @@ def FullTouchButton__s_createButton_6__pOOOOII(p_touchButtonInput, p_touchButton
     l_cellPosition = p_cellPosition
     l_xBorder = p_xBorder
     l_yBorder = p_yBorder
-    return FullTouchButton__new_7(l_touchButtonInput, jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(l_touchButtonResource)), 0), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_HINT(l_touchButtonResource)), 0), l_rawRectangle, l_cellPosition, l_xBorder, l_yBorder)
+        return FullTouchButton__new_7(l_touchButtonInput, jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(l_touchButtonResource)), 0), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_HINT(l_touchButtonResource)), 0), l_rawRectangle, l_cellPosition, l_xBorder, l_yBorder)
     return 0
     return 0
 end
@@ -62,11 +62,11 @@ def FullTouchButton__init_7(this, p_touchButtonInput, p_animationInterface, p_hi
     l_cellPosition = p_cellPosition
     l_xBorder = p_xBorder
     l_yBorder = p_yBorder
-    TouchButton__init_7(this, l_touchButtonInput, l_animationInterface, l_hintAnimationInterface, l_rawRectangle, l_cellPosition, l_xBorder, l_yBorder)
-    if (jexc != 0) then
-        return 0
-    end
-    FullTouchButton__initFields(this)
+        TouchButton__init_7(this, l_touchButtonInput, l_animationInterface, l_hintAnimationInterface, l_rawRectangle, l_cellPosition, l_xBorder, l_yBorder)
+        if (jexc != 0) then
+            return 0
+        end
+        FullTouchButton__initFields(this)
     return 0
     return 0
 end
@@ -87,52 +87,52 @@ def FullTouchButton__m_updateRectangle_0(this)
     l_y = 0
     l_point = 0
     l_e = 0
-    while true do
-        l_pointFactory = PointFactory__s_getInstance_0()
-        if (jexc != 0) then
+        while true do
+            l_pointFactory = PointFactory__s_getInstance_0()
+            if (jexc != 0) then
+                break
+            end
+            l_x = ji(jr_imul(jm_getWidth_0(FullTouchButton__uget_rawRectangle(this)), jm_getColumn_0(FullTouchButton__uget_cellPositionP(this))))
+            if (jexc != 0) then
+                break
+            end
+            l_y = ji(jr_imul(jm_getHeight_0(FullTouchButton__uget_rawRectangle(this)), jm_getRow_0(FullTouchButton__uget_cellPositionP(this))))
+            if (jexc != 0) then
+                break
+            end
+            FullTouchButton__uset_rectangleP(this, Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, l_x, l_y), ji((jm_getWidth_0(FullTouchButton__uget_rawRectangle(this)) + (ji(jr_imul(2, FullTouchButton__uget_xBorder(this)))))), ji((jm_getHeight_0(FullTouchButton__uget_rawRectangle(this)) + (ji(jr_imul(2, FullTouchButton__uget_yBorder(this))))))))
+            if (jexc != 0) then
+                break
+            end
+            l_point = jm_getPoint_0(FullTouchButton__uget_rectangleP(this))
+            if (jexc != 0) then
+                break
+            end
+            FullTouchButton__uset_animationX(this, ji((jm_getX_0(l_point) + FullTouchButton__uget_xBorder(this))))
+            if (jexc != 0) then
+                break
+            end
+            FullTouchButton__uset_animationY(this, ji((jm_getY_0(l_point) + FullTouchButton__uget_yBorder(this))))
+            if (jexc != 0) then
+                break
+            end
+            FullTouchButton__uset_hintAnimationY(this, jishr(ji((FullTouchButton__uget_animationY(this) - jm_getHeight_0(FullTouchButton__uget_rectangleP(this)))), 1))
+            if (jexc != 0) then
+                break
+            end
             break
         end
-        l_x = ji(jr_imul(jm_getWidth_0(FullTouchButton__uget_rawRectangle(this)), jm_getColumn_0(FullTouchButton__uget_cellPositionP(this))))
-        if (jexc != 0) then
-            break
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(FullTouchButton__uget_logUtil(this), jgetf_EXCEPTION(FullTouchButton__uget_commonStrings(this)), this, jr_str(jr_lit("jls_fe19d3efba193b9e")), l_e)
+            if (jexc != 0) then
+                return 0
+            end
         end
-        l_y = ji(jr_imul(jm_getHeight_0(FullTouchButton__uget_rawRectangle(this)), jm_getRow_0(FullTouchButton__uget_cellPositionP(this))))
-        if (jexc != 0) then
-            break
-        end
-        FullTouchButton__uset_rectangleP(this, Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, l_x, l_y), ji((jm_getWidth_0(FullTouchButton__uget_rawRectangle(this)) + (ji(jr_imul(2, FullTouchButton__uget_xBorder(this)))))), ji((jm_getHeight_0(FullTouchButton__uget_rawRectangle(this)) + (ji(jr_imul(2, FullTouchButton__uget_yBorder(this))))))))
-        if (jexc != 0) then
-            break
-        end
-        l_point = jm_getPoint_0(FullTouchButton__uget_rectangleP(this))
-        if (jexc != 0) then
-            break
-        end
-        FullTouchButton__uset_animationX(this, ji((jm_getX_0(l_point) + FullTouchButton__uget_xBorder(this))))
-        if (jexc != 0) then
-            break
-        end
-        FullTouchButton__uset_animationY(this, ji((jm_getY_0(l_point) + FullTouchButton__uget_yBorder(this))))
-        if (jexc != 0) then
-            break
-        end
-        FullTouchButton__uset_hintAnimationY(this, jishr(ji((FullTouchButton__uget_animationY(this) - jm_getHeight_0(FullTouchButton__uget_rectangleP(this)))), 1))
-        if (jexc != 0) then
-            break
-        end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(FullTouchButton__uget_logUtil(this), jgetf_EXCEPTION(FullTouchButton__uget_commonStrings(this)), this, jr_str(jr_lit("jls_fe19d3efba193b9e")), l_e)
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

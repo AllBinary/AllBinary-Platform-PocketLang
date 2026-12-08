@@ -49,7 +49,7 @@ def CompositeShaderUpdater__initFields(this)
 end
 def CompositeShaderUpdater__s_getInstance_0()
     CompositeShaderUpdater__clinit()
-    return CompositeShaderUpdater__sget_instanceC()
+        return CompositeShaderUpdater__sget_instanceC()
     return 0
     return 0
 end

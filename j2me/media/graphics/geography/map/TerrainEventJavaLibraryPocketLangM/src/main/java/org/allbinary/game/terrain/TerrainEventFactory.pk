@@ -50,7 +50,7 @@ def TerrainEventFactory__new_0()
     return 0
 end
 def TerrainEventFactory__m_getInstance_0(this)
-    return TerrainEvent__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
+        return TerrainEvent__new_1(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
     return 0
     return 0
 end

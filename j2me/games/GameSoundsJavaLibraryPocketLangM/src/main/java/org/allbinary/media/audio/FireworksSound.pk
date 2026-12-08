@@ -43,11 +43,11 @@ def FireworksSound__initFields(this)
     return 0
 end
 def FireworksSound__init_0(this)
-    CompositeSound__init_1(this, jr_str(jr_lit("jls_2dde43ceb3f7bdaf")))
-    if (jexc != 0) then
-        return 0
-    end
-    FireworksSound__initFields(this)
+        CompositeSound__init_1(this, jr_str(jr_lit("jls_2dde43ceb3f7bdaf")))
+        if (jexc != 0) then
+            return 0
+        end
+        FireworksSound__initFields(this)
     return 0
     return 0
 end
@@ -64,7 +64,7 @@ def FireworksSound__new_0()
 end
 def FireworksSound__s_getInstance_0()
     FireworksSound__clinit()
-    return FireworksSound__sget_soundInterface()
+        return FireworksSound__sget_soundInterface()
     return 0
     return 0
 end

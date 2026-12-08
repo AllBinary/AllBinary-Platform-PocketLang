@@ -32,11 +32,11 @@ end
 def AbFileInputStream__init_1(this, p_name)
     l_name = 0
     l_name = p_name
-    FileInputStream__init_1(this, l_name)
-    if (jexc != 0) then
-        return 0
-    end
-    AbFileInputStream__initFields(this)
+        FileInputStream__init_1(this, l_name)
+        if (jexc != 0) then
+            return 0
+        end
+        AbFileInputStream__initFields(this)
     return 0
     return 0
 end
@@ -55,7 +55,7 @@ def AbFileInputStream__s_createFromAbFile_1__pO(p_file)
     l_file = 0
     AbFileInputStream__clinit()
     l_file = p_file
-    return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)))
+        return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)))
     return 0
     return 0
 end
@@ -63,7 +63,7 @@ def AbFileInputStream__s_createFromFile_1__pO(p_file)
     l_file = 0
     AbFileInputStream__clinit()
     l_file = p_file
-    return AbFileInputStream__new_1(jm_getPath_0(l_file))
+        return AbFileInputStream__new_1(jm_getPath_0(l_file))
     return 0
     return 0
 end

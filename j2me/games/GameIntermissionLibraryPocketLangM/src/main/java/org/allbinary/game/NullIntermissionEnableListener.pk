@@ -44,7 +44,7 @@ def NullIntermissionEnableListener__initFields(this)
 end
 def NullIntermissionEnableListener__s_getInstance_0()
     NullIntermissionEnableListener__clinit()
-    return NullIntermissionEnableListener__sget_SINGLETON()
+        return NullIntermissionEnableListener__sget_SINGLETON()
     return 0
     return 0
 end

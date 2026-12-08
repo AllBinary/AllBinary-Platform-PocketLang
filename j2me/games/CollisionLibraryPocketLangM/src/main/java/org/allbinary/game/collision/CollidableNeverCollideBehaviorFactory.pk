@@ -68,12 +68,12 @@ def CollidableNeverCollideBehaviorFactory__new_0()
 end
 def CollidableNeverCollideBehaviorFactory__s_getInstance_0()
     CollidableNeverCollideBehaviorFactory__clinit()
-    return CollidableNeverCollideBehaviorFactory__sget_instanceC()
+        return CollidableNeverCollideBehaviorFactory__sget_instanceC()
     return 0
     return 0
 end
 def CollidableNeverCollideBehaviorFactory__m_createBehavior_0(this)
-    return CollidableNeverCollideBehaviorFactory__uget_instance(this)
+        return CollidableNeverCollideBehaviorFactory__uget_instance(this)
     return 0
     return 0
 end

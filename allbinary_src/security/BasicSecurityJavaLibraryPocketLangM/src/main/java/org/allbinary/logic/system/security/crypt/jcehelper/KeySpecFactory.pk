@@ -57,7 +57,7 @@ def KeySpecFactory__initFields(this)
 end
 def KeySpecFactory__s_getInstance_0()
     KeySpecFactory__clinit()
-    return KeySpecFactory__sget_instance()
+        return KeySpecFactory__sget_instance()
     return 0
     return 0
 end
@@ -89,42 +89,42 @@ def KeySpecFactory__m_getInstance_2__pSA(this, p_algorithm, p_keyData)
     l_commonStrings = 0
     l_algorithm = p_algorithm
     l_keyData = p_keyData
-    while true do
-        l_tsUtil = TsUtil__s_getInstance_0()
-        if (jexc != 0) then
-            break
-        end
-        if (jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DES(this)) == 0) then
-            return DESKeySpec__new_1(l_keyData)
-        elif (jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DESEDE(this)) == 0) then
-            return DESedeKeySpec__new_1(l_keyData)
-        else
-            jthrow(RuntimeException__new_0())
+        while true do
+            l_tsUtil = TsUtil__s_getInstance_0()
             if (jexc != 0) then
                 break
             end
+            if (jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DES(this)) == 0) then
+                return DESKeySpec__new_1(l_keyData)
+            elif (jm_compareTo_2__hSS(l_tsUtil, l_algorithm, KeySpecFactory__uget_DESEDE(this)) == 0) then
+                return DESedeKeySpec__new_1(l_keyData)
+            else
+                jthrow(RuntimeException__new_0())
+                if (jexc != 0) then
+                    break
+                end
+            end
+            break
         end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0) then
+                return 0
+            end
+            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+            jthrow(RuntimeException__new_0())
+            if (jexc != 0) then
+                return 0
+            end
+        end
         if (jexc != 0) then
             return 0
         end
-        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
-        if (jexc != 0) then
-            return 0
-        end
-        jthrow(RuntimeException__new_0())
-        if (jexc != 0) then
-            return 0
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

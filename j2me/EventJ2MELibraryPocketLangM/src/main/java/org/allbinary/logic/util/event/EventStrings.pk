@@ -80,7 +80,7 @@ def EventStrings__new_0()
 end
 def EventStrings__s_getInstance_0()
     EventStrings__clinit()
-    return EventStrings__sget_instance()
+        return EventStrings__sget_instance()
     return 0
     return 0
 end

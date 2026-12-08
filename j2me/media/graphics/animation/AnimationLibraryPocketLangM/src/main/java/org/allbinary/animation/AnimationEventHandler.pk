@@ -64,7 +64,7 @@ def AnimationEventHandler__new_0()
 end
 def AnimationEventHandler__s_getInstance_0()
     AnimationEventHandler__clinit()
-    return AnimationEventHandler__sget_eventHandler()
+        return AnimationEventHandler__sget_eventHandler()
     return 0
     return 0
 end

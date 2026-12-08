@@ -63,14 +63,14 @@ def ItemPaintableFactory__new_0()
 end
 def ItemPaintableFactory__s_getInstance_0()
     ItemPaintableFactory__clinit()
-    return ItemPaintableFactory__sget_instance()
+        return ItemPaintableFactory__sget_instance()
     return 0
     return 0
 end
 def ItemPaintableFactory__m_getInstanceItemPaintable_1__pO(this, p_paintableForm)
     l_paintableForm = 0
     l_paintableForm = p_paintableForm
-    return ItemPaintableFactory__sget_instance()
+        return ItemPaintableFactory__sget_instance()
     return 0
     return 0
 end

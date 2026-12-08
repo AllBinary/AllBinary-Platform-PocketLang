@@ -112,7 +112,7 @@ def CommonStateStrings__new_0()
 end
 def CommonStateStrings__s_getInstance_0()
     CommonStateStrings__clinit()
-    return CommonStateStrings__sget_instance()
+        return CommonStateStrings__sget_instance()
     return 0
     return 0
 end

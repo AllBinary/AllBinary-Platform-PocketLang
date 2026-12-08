@@ -75,10 +75,10 @@ def BufferedGameCanvasPaintHelper__init_1(this, p_gameCanvas)
         return 0
     end
     BufferedGameCanvasPaintHelper__initFields(this)
-    jthrow(Exception__new_1(jr_str(jr_lit("jls_156c905bd3ffc8ce"))))
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(Exception__new_1(jr_str(jr_lit("jls_156c905bd3ffc8ce"))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -95,33 +95,33 @@ def BufferedGameCanvasPaintHelper__new_1(p_gameCanvas)
 end
 def BufferedGameCanvasPaintHelper__m_process_0(this)
     l_myCanvas = 0
-    l_myCanvas = (BufferedGameCanvasPaintHelper__uget_gameCanvas(this))
-    jm_draw_1__hU(l_myCanvas, jm_getGraphics_0(jr_aget(BufferedGameCanvasPaintHelper__uget_offScreenImage(this), jm_getIndex_0(BufferedGameCanvasPaintHelper__uget_circularIndexUtil(this)))))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_next_0(BufferedGameCanvasPaintHelper__uget_circularIndexUtil(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_next_0(BufferedGameCanvasPaintHelper__uget_drawCircularIndexUtil(this))
-    if (jexc != 0) then
-        return 0
-    end
+        l_myCanvas = (BufferedGameCanvasPaintHelper__uget_gameCanvas(this))
+        jm_draw_1__hU(l_myCanvas, jm_getGraphics_0(jr_aget(BufferedGameCanvasPaintHelper__uget_offScreenImage(this), jm_getIndex_0(BufferedGameCanvasPaintHelper__uget_circularIndexUtil(this)))))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_next_0(BufferedGameCanvasPaintHelper__uget_circularIndexUtil(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_next_0(BufferedGameCanvasPaintHelper__uget_drawCircularIndexUtil(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def BufferedGameCanvasPaintHelper__m_paint_1__pO(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
-    BufferedGameCanvasPaintHelper__uset_previousImage(this, jr_aget(BufferedGameCanvasPaintHelper__uget_offScreenImage(this), jm_getIndex_0(BufferedGameCanvasPaintHelper__uget_drawCircularIndexUtil(this))))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_drawImage_4__hOIII(l_graphics, BufferedGameCanvasPaintHelper__uget_previousImage(this), 0, 0, BufferedGameCanvasPaintHelper__uget_anchor(this))
-    if (jexc != 0) then
-        return 0
-    end
+        BufferedGameCanvasPaintHelper__uset_previousImage(this, jr_aget(BufferedGameCanvasPaintHelper__uget_offScreenImage(this), jm_getIndex_0(BufferedGameCanvasPaintHelper__uget_drawCircularIndexUtil(this))))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_drawImage_4__hOIII(l_graphics, BufferedGameCanvasPaintHelper__uget_previousImage(this), 0, 0, BufferedGameCanvasPaintHelper__uget_anchor(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

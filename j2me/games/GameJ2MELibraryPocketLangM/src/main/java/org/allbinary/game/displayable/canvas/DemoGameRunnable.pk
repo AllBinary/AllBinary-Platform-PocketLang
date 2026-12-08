@@ -46,7 +46,7 @@ def DemoGameRunnable__init_1(this, p_demoCanvas)
         return 0
     end
     DemoGameRunnable__initFields(this)
-    DemoGameRunnable__uset_demoCanvas(this, l_demoCanvas)
+        DemoGameRunnable__uset_demoCanvas(this, l_demoCanvas)
     return 0
     return 0
 end
@@ -64,40 +64,40 @@ end
 def DemoGameRunnable__m_run_0(this)
     l_e = 0
     l_commonStrings = 0
-    while true do
-        jm_setStartTime_1__hL(jm_getLoopTimeHelperP_0(DemoGameRunnable__uget_demoCanvas(this)), jm_setStartTime_0(DemoGameRunnable__uget_gameTickTimeDelayHelper(this)))
-        if (jexc != 0) then
+        while true do
+            jm_setStartTime_1__hL(jm_getLoopTimeHelperP_0(DemoGameRunnable__uget_demoCanvas(this)), jm_setStartTime_0(DemoGameRunnable__uget_gameTickTimeDelayHelper(this)))
+            if (jexc != 0) then
+                break
+            end
+            jm_processGame_0(DemoGameRunnable__uget_demoCanvas(this))
+            if (jexc != 0) then
+                break
+            end
             break
         end
-        jm_processGame_0(DemoGameRunnable__uget_demoCanvas(this))
-        if (jexc != 0) then
-            break
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0) then
+                return 0
+            end
+            jm_put_4__hSOSU(DemoGameRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e)
+            if (jexc != 0) then
+                return 0
+            end
         end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-        jm_put_4__hSOSU(DemoGameRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e)
-        if (jexc != 0) then
-            return 0
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
 def DemoGameRunnable__m_processLoopSleep_0(this)
-    jm_processLoopSleep_0(DemoGameRunnable__uget_demoCanvas(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_processLoopSleep_0(DemoGameRunnable__uget_demoCanvas(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

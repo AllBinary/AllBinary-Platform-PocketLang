@@ -54,7 +54,7 @@ def FontDebugBase__new_0()
 end
 def FontDebugBase__s_getInstance_0()
     FontDebugBase__clinit()
-    return FontDebugBase__sget_instanceBase()
+        return FontDebugBase__sget_instanceBase()
     return 0
     return 0
 end

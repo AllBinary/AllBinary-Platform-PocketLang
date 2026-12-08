@@ -57,14 +57,14 @@ def HudGraphicsPosition__init_2(this, p_point, p_anchor)
         return 0
     end
     HudGraphicsPosition__initFields(this)
-    jm_setAnchor_1__hI(this, l_anchor)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setPoint_1__hO(this, l_point)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setAnchor_1__hI(this, l_anchor)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setPoint_1__hO(this, l_point)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -80,26 +80,26 @@ def HudGraphicsPosition__new_2(p_point, p_anchor)
     return 0
 end
 def HudGraphicsPosition__m_getAnchor_0(this)
-    return HudGraphicsPosition__uget_anchor(this)
+        return HudGraphicsPosition__uget_anchor(this)
     return 0
     return 0
 end
 def HudGraphicsPosition__m_setAnchor_1__pI(this, p_anchor)
     l_anchor = 0
     l_anchor = p_anchor
-    HudGraphicsPosition__uset_anchor(this, l_anchor)
+        HudGraphicsPosition__uset_anchor(this, l_anchor)
     return 0
     return 0
 end
 def HudGraphicsPosition__m_getPoint_0(this)
-    return HudGraphicsPosition__uget_point(this)
+        return HudGraphicsPosition__uget_point(this)
     return 0
     return 0
 end
 def HudGraphicsPosition__m_setPoint_1__pO(this, p_point)
     l_point = 0
     l_point = p_point
-    HudGraphicsPosition__uset_point(this, l_point)
+        HudGraphicsPosition__uset_point(this, l_point)
     return 0
     return 0
 end

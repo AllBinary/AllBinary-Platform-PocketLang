@@ -50,7 +50,7 @@ def ShakeAnimationListenerFactory__new_0()
 end
 def ShakeAnimationListenerFactory__s_getInstance_0()
     ShakeAnimationListenerFactory__clinit()
-    return NoShakeAnimationListener__new_0()
+        return NoShakeAnimationListener__new_0()
     return 0
     return 0
 end

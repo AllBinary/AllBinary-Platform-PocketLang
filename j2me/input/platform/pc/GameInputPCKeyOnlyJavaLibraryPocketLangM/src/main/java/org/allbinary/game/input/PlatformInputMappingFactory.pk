@@ -72,38 +72,38 @@ def PlatformInputMappingFactory__new_0()
 end
 def PlatformInputMappingFactory__s_getInstance_0()
     PlatformInputMappingFactory__clinit()
-    return PlatformInputMappingFactory__sget_instance()
+        return PlatformInputMappingFactory__sget_instance()
     return 0
     return 0
 end
 def PlatformInputMappingFactory__m_getPersistentInputMappingInstance_0(this)
     l_e = 0
     l_commonStrings = 0
-    while true do
-        if (PlatformInputMappingFactory__uget_inputToGameKeyMapping(this) == PersistentInputMapping__s_getNullInstance_0()) then
-            PlatformInputMappingFactory__uset_inputToGameKeyMapping(this, LaptopGameInputMapping__new_0())
+        while true do
+            if (PlatformInputMappingFactory__uget_inputToGameKeyMapping(this) == PersistentInputMapping__s_getNullInstance_0()) then
+                PlatformInputMappingFactory__uset_inputToGameKeyMapping(this, LaptopGameInputMapping__new_0())
+                if (jexc != 0) then
+                    break
+                end
+            end
+            break
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
             if (jexc != 0) then
-                break
+                return 0
+            end
+            jm_put_4__hSOSU(PlatformInputMappingFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
+            if (jexc != 0) then
+                return 0
             end
         end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-        jm_put_4__hSOSU(PlatformInputMappingFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
-        if (jexc != 0) then
-            return 0
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return PlatformInputMappingFactory__uget_inputToGameKeyMapping(this)
+        return PlatformInputMappingFactory__uget_inputToGameKeyMapping(this)
     return 0
     return 0
 end

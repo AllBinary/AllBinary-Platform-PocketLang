@@ -63,14 +63,14 @@ def ChangedGameFeatureListener__new_0()
 end
 def ChangedGameFeatureListener__s_getInstance_0()
     ChangedGameFeatureListener__clinit()
-    return ChangedGameFeatureListener__sget_gameFeatureListener()
+        return ChangedGameFeatureListener__sget_gameFeatureListener()
     return 0
     return 0
 end
 def ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO(this, p_gameConfiguration)
     l_gameConfiguration = 0
     l_gameConfiguration = p_gameConfiguration
-    return jm_contains_1__hO(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration)
+        return jm_contains_1__hO(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration)
     return 0
     return 0
 end

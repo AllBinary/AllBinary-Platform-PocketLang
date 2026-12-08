@@ -41,11 +41,11 @@ def TimedVectorAnimation__init_3(this, p_currentPoints, p_basicColor, p_animatio
     l_currentPoints = p_currentPoints
     l_basicColor = p_basicColor
     l_animationBehavior = p_animationBehavior
-    VectorAnimation__init_3(this, l_currentPoints, l_basicColor, l_animationBehavior)
-    if (jexc != 0) then
-        return 0
-    end
-    TimedVectorAnimation__initFields(this)
+        VectorAnimation__init_3(this, l_currentPoints, l_basicColor, l_animationBehavior)
+        if (jexc != 0) then
+            return 0
+        end
+        TimedVectorAnimation__initFields(this)
     return 0
     return 0
 end
@@ -61,12 +61,12 @@ def TimedVectorAnimation__new_3(p_currentPoints, p_basicColor, p_animationBehavi
     return 0
 end
 def TimedVectorAnimation__m_nextFrame_0(this)
-    if (jm_isTime_1__hL(TimedVectorAnimation__uget_timeElapsedHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) != 0) then
-        VectorAnimation__m_nextFrame_0(this)
-        if (jexc != 0) then
-            return 0
+        if (jm_isTime_1__hL(TimedVectorAnimation__uget_timeElapsedHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0())) != 0) then
+            VectorAnimation__m_nextFrame_0(this)
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end

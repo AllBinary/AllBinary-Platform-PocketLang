@@ -92,7 +92,7 @@ def CachePolicyFactory__new_0()
 end
 def CachePolicyFactory__s_getInstance_0()
     CachePolicyFactory__clinit()
-    return CachePolicyFactory__sget_instance()
+        return CachePolicyFactory__sget_instance()
     return 0
     return 0
 end

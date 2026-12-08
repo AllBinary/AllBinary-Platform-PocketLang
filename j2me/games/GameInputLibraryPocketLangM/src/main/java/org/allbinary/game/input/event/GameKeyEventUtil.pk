@@ -54,8 +54,8 @@ def GameKeyEventUtil__s_getKey_1__pO(p_anyType)
     l_gameKeyEvent = 0
     GameKeyEventUtil__clinit()
     l_anyType = p_anyType
-    l_gameKeyEvent = l_anyType
-    return jm_getKey_0(l_gameKeyEvent)
+        l_gameKeyEvent = l_anyType
+        return jm_getKey_0(l_gameKeyEvent)
     return 0
     return 0
 end

@@ -36,13 +36,13 @@ def KotlinUtil__new_0()
 end
 def KotlinUtil__s_isKotlin_0()
     KotlinUtil__clinit()
-    return 0
+        return 0
     return 0
     return 0
 end
 def KotlinUtil__s_getShortName_0()
     KotlinUtil__clinit()
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end

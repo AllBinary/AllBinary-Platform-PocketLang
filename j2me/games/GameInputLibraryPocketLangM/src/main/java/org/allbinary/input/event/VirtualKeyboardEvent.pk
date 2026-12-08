@@ -32,11 +32,11 @@ end
 def VirtualKeyboardEvent__init_1(this, p_anyType)
     l_anyType = 0
     l_anyType = p_anyType
-    AllBinaryEventObject__init_1(this, l_anyType)
-    if (jexc != 0) then
-        return 0
-    end
-    VirtualKeyboardEvent__initFields(this)
+        AllBinaryEventObject__init_1(this, l_anyType)
+        if (jexc != 0) then
+            return 0
+        end
+        VirtualKeyboardEvent__initFields(this)
     return 0
     return 0
 end

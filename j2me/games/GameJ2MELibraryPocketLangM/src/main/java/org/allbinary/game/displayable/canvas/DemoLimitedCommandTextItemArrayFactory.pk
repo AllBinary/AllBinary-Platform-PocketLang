@@ -68,12 +68,12 @@ def DemoLimitedCommandTextItemArrayFactory__new_0()
 end
 def DemoLimitedCommandTextItemArrayFactory__s_getInstance_0()
     DemoLimitedCommandTextItemArrayFactory__clinit()
-    return DemoLimitedCommandTextItemArrayFactory__sget_instance()
+        return DemoLimitedCommandTextItemArrayFactory__sget_instance()
     return 0
     return 0
 end
 def DemoLimitedCommandTextItemArrayFactory__m_getCommandTextItemArrayFactory_0(this)
-    return DemoLimitedCommandTextItemArrayFactory__uget_commandTextItemArrayFactory(this)
+        return DemoLimitedCommandTextItemArrayFactory__uget_commandTextItemArrayFactory(this)
     return 0
     return 0
 end

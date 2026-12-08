@@ -80,7 +80,7 @@ def GamePersistanceStrings__new_0()
 end
 def GamePersistanceStrings__s_getInstance_0()
     GamePersistanceStrings__clinit()
-    return GamePersistanceStrings__sget_instance()
+        return GamePersistanceStrings__sget_instance()
     return 0
     return 0
 end

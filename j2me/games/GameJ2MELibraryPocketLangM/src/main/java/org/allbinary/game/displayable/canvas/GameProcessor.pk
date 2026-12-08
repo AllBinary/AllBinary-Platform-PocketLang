@@ -38,7 +38,7 @@ def GameProcessor__init_1(this, p_gameCanvas)
         return 0
     end
     GameProcessor__initFields(this)
-    GameProcessor__uset_gameCanvas(this, l_gameCanvas)
+        GameProcessor__uset_gameCanvas(this, l_gameCanvas)
     return 0
     return 0
 end
@@ -54,10 +54,10 @@ def GameProcessor__new_1(p_gameCanvas)
     return 0
 end
 def GameProcessor__m_process_0(this)
-    jm_processPlayingGame_0(GameProcessor__uget_gameCanvas(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_processPlayingGame_0(GameProcessor__uget_gameCanvas(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

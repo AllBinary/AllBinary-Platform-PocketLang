@@ -116,7 +116,7 @@ def ComponentFactory__new_0()
 end
 def ComponentFactory__s_getInstance_0()
     ComponentFactory__clinit()
-    return ComponentFactory__sget_instance()
+        return ComponentFactory__sget_instance()
     return 0
     return 0
 end

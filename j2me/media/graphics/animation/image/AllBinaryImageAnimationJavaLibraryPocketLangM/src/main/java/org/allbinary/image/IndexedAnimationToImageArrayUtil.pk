@@ -60,37 +60,37 @@ def IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width, p_height, p
     l_width = p_width
     l_height = p_height
     l_sequentialAnimationInterface = p_sequentialAnimationInterface
-    l_size = jm_getAnimationSize_0(l_sequentialAnimationInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    l_imageArray = jr_newArray(l_size)
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N71234 = 1
-    while true do
-        if (not (jfirst_N71234 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N71234 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        jm_setFrame_1__hI(l_sequentialAnimationInterface, l_index)
+        l_size = jm_getAnimationSize_0(l_sequentialAnimationInterface)
         if (jexc != 0) then
-            break
+            return 0
         end
-        jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface))
+        l_imageArray = jr_newArray(l_size)
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return l_imageArray
+        l_index = 0
+        jfirst_N71234 = 1
+        while true do
+            if (not (jfirst_N71234 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N71234 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            jm_setFrame_1__hI(l_sequentialAnimationInterface, l_index)
+            if (jexc != 0) then
+                break
+            end
+            jr_aset(l_imageArray, l_index, jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_sequentialAnimationInterface))
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        return l_imageArray
     return 0
     return 0
 end

@@ -81,7 +81,7 @@ def PointsResources__new_0()
 end
 def PointsResources__s_getInstance_0()
     PointsResources__clinit()
-    return PointsResources__sget_SINGLETON()
+        return PointsResources__sget_SINGLETON()
     return 0
     return 0
 end

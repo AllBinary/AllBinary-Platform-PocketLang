@@ -49,7 +49,7 @@ def CurrentlyPressedTouchButtonSingleton__initFields(this)
 end
 def CurrentlyPressedTouchButtonSingleton__s_getInstance_0()
     CurrentlyPressedTouchButtonSingleton__clinit()
-    return CurrentlyPressedTouchButtonSingleton__sget_instance()
+        return CurrentlyPressedTouchButtonSingleton__sget_instance()
     return 0
     return 0
 end
@@ -74,45 +74,45 @@ def CurrentlyPressedTouchButtonSingleton__new_0()
     return 0
 end
 def CurrentlyPressedTouchButtonSingleton__m_size_0(this)
-    return jm_size_0(CurrentlyPressedTouchButtonSingleton__uget_list(this))
+        return jm_size_0(CurrentlyPressedTouchButtonSingleton__uget_list(this))
     return 0
     return 0
 end
 def CurrentlyPressedTouchButtonSingleton__m_removeAt_1__pI(this, p_index)
     l_index = 0
     l_index = p_index
-    return jm_removeAt_1__hI(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_index)
+        return jm_removeAt_1__hI(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_index)
     return 0
     return 0
 end
 def CurrentlyPressedTouchButtonSingleton__m_remove_1__pO(this, p_touchButtonInput)
     l_touchButtonInput = 0
     l_touchButtonInput = p_touchButtonInput
-    return jm_remove_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
+        return jm_remove_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
     return 0
     return 0
 end
 def CurrentlyPressedTouchButtonSingleton__m_get_1__pI(this, p_index)
     l_index = 0
     l_index = p_index
-    return jr_aget(jgetf_objectArray(CurrentlyPressedTouchButtonSingleton__uget_list(this)), l_index)
+        return jr_aget(jgetf_objectArray(CurrentlyPressedTouchButtonSingleton__uget_list(this)), l_index)
     return 0
     return 0
 end
 def CurrentlyPressedTouchButtonSingleton__m_contains_1__pO(this, p_touchButtonInput)
     l_touchButtonInput = 0
     l_touchButtonInput = p_touchButtonInput
-    return jm_contains_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
+        return jm_contains_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
     return 0
     return 0
 end
 def CurrentlyPressedTouchButtonSingleton__m_add_1__pO(this, p_touchButtonInput)
     l_touchButtonInput = 0
     l_touchButtonInput = p_touchButtonInput
-    jm_add_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_add_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -53,12 +53,12 @@ def TextItemVisitor__m_visit_1__pO(this, p_anyType)
     l_anyType = 0
     l_value = 0
     l_anyType = p_anyType
-    l_value = l_anyType
-    if (jm_length_0(l_value) < 2) then
-        return jgetf_TRUE(BooleanFactory__s_getInstance_0())
-    else
-        return jgetf_FALSE(BooleanFactory__s_getInstance_0())
-    end
+        l_value = l_anyType
+        if (jm_length_0(l_value) < 2) then
+            return jgetf_TRUE(BooleanFactory__s_getInstance_0())
+        else
+            return jgetf_FALSE(BooleanFactory__s_getInstance_0())
+        end
     return 0
     return 0
 end

@@ -109,7 +109,7 @@ def GameFeatureFactory__initFields(this)
 end
 def GameFeatureFactory__s_getInstance_0()
     GameFeatureFactory__clinit()
-    return GameFeatureFactory__sget_instance()
+        return GameFeatureFactory__sget_instance()
     return 0
     return 0
 end

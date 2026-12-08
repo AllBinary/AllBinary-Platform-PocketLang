@@ -62,56 +62,56 @@ def NullAllBinaryGameCanvas__new_0()
     return 0
 end
 def NullAllBinaryGameCanvas__m_getLayerManager_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def NullAllBinaryGameCanvas__m_addCommand_1__pO(this, p_cmd)
     l_cmd = 0
     l_cmd = p_cmd
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def NullAllBinaryGameCanvas__m_getHeight_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def NullAllBinaryGameCanvas__m_getWidth_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def NullAllBinaryGameCanvas__m_removeCommand_1__pO(this, p_cmd)
     l_cmd = 0
     l_cmd = p_cmd
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def NullAllBinaryGameCanvas__m_setCommandListener_1__pO(this, p_l)
     l_l = 0
     l_l = p_l
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

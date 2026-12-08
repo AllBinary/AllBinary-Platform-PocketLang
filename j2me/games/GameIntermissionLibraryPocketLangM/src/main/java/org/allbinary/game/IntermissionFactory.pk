@@ -80,7 +80,7 @@ def IntermissionFactory__new_0()
 end
 def IntermissionFactory__s_getInstance_0()
     IntermissionFactory__clinit()
-    return IntermissionFactory__sget_instance()
+        return IntermissionFactory__sget_instance()
     return 0
     return 0
 end

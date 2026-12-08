@@ -52,7 +52,7 @@ def TouchButtonsPaintableFactory__s_getInstance_1__pO(p_basicColor)
     l_basicColor = 0
     TouchButtonsPaintableFactory__clinit()
     l_basicColor = p_basicColor
-    return TouchButtonsPaintable__new_1(l_basicColor)
+        return TouchButtonsPaintable__new_1(l_basicColor)
     return 0
     return 0
 end

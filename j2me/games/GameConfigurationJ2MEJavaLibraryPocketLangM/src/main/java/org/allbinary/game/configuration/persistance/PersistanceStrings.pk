@@ -108,7 +108,7 @@ def PersistanceStrings__new_0()
 end
 def PersistanceStrings__s_getInstance_0()
     PersistanceStrings__clinit()
-    return PersistanceStrings__sget_instance()
+        return PersistanceStrings__sget_instance()
     return 0
     return 0
 end

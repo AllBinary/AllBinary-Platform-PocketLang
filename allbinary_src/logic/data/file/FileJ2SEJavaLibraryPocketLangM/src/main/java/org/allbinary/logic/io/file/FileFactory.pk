@@ -63,14 +63,14 @@ def FileFactory__new_0()
 end
 def FileFactory__s_getInstance_0()
     FileFactory__clinit()
-    return FileFactory__sget_instance()
+        return FileFactory__sget_instance()
     return 0
     return 0
 end
 def FileFactory__m_getInstance_1__pS(this, p_filePath)
     l_filePath = 0
     l_filePath = p_filePath
-    return AbFile__s_createAbFileFromRawPath_1__hS(l_filePath)
+        return AbFile__s_createAbFileFromRawPath_1__hS(l_filePath)
     return 0
     return 0
 end
@@ -79,7 +79,7 @@ def FileFactory__m_getInstance_2__pOS(this, p_file, p_childFilePath)
     l_childFilePath = 0
     l_file = p_file
     l_childFilePath = p_childFilePath
-    return AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath)
+        return AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath)
     return 0
     return 0
 end
@@ -87,15 +87,15 @@ def FileFactory__m_isFile_1__pS(this, p_path)
     l_path = 0
     l_file = 0
     l_path = p_path
-    l_file = AbFile__s_createAbFile_1__hS(l_path)
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_exists_0(l_file) != 0) then
-        return 1
-    else
-        return 0
-    end
+        l_file = AbFile__s_createAbFile_1__hS(l_path)
+        if (jexc != 0) then
+            return 0
+        end
+        if (jm_exists_0(l_file) != 0) then
+            return 1
+        else
+            return 0
+        end
     return 0
     return 0
 end

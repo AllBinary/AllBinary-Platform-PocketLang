@@ -63,14 +63,14 @@ def PreResourceImageUtil__new_0()
 end
 def PreResourceImageUtil__s_getInstance_0()
     PreResourceImageUtil__clinit()
-    return PreResourceImageUtil__sget_instance()
+        return PreResourceImageUtil__sget_instance()
     return 0
     return 0
 end
 def PreResourceImageUtil__m_encapsulate_1__pO(this, p_image)
     l_image = 0
     l_image = p_image
-    return l_image
+        return l_image
     return 0
     return 0
 end

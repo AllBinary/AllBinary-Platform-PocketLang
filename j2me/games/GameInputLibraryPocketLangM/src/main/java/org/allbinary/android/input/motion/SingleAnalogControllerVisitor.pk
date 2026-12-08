@@ -38,7 +38,7 @@ def SingleAnalogControllerVisitor__init_1(this, p_playerInputId)
         return 0
     end
     SingleAnalogControllerVisitor__initFields(this)
-    SingleAnalogControllerVisitor__uset_playerInputId(this, l_playerInputId)
+        SingleAnalogControllerVisitor__uset_playerInputId(this, l_playerInputId)
     return 0
     return 0
 end
@@ -59,14 +59,14 @@ def SingleAnalogControllerVisitor__m_process_2__pOO(this, p_allbinaryLayerManage
     l_analogLocationInput = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_analogLocationInputProcessor = p_analogLocationInputProcessor
-    l_analogLocationInput = jm_getInstanceForPlayer_1__hI(AnalogLocationInputFactory__s_getInstance_0(), SingleAnalogControllerVisitor__uget_playerInputId(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
-    if (jexc != 0) then
-        return 0
-    end
+        l_analogLocationInput = jm_getInstanceForPlayer_1__hI(AnalogLocationInputFactory__s_getInstance_0(), SingleAnalogControllerVisitor__uget_playerInputId(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

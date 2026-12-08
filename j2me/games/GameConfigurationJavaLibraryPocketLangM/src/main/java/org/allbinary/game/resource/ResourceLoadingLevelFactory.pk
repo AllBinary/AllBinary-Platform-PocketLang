@@ -92,7 +92,7 @@ def ResourceLoadingLevelFactory__new_0()
 end
 def ResourceLoadingLevelFactory__s_getInstance_0()
     ResourceLoadingLevelFactory__clinit()
-    return ResourceLoadingLevelFactory__sget_instance()
+        return ResourceLoadingLevelFactory__sget_instance()
     return 0
     return 0
 end
@@ -101,24 +101,24 @@ def ResourceLoadingLevelFactory__m_getLevelString_1__pI(this, p_level)
     l_index = 0
     jfirst_N66737 = 0
     l_level = p_level
-    l_index = 0
-    jfirst_N66737 = 1
-    while true do
-        if (not (jfirst_N66737 != 0)) then
-            l_index = ji((l_index + 1))
+        l_index = 0
+        jfirst_N66737 = 1
+        while true do
+            if (not (jfirst_N66737 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N66737 = 0
+            if (not (l_index < jr_alen(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this)))) then
+                break
+            end
+            if (l_level == jm_getLevel_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this), l_index))) then
+                return jm_getName_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this), l_index))
+            end
         end
-        jfirst_N66737 = 0
-        if (not (l_index < jr_alen(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this)))) then
-            break
+        if (jexc != 0) then
+            return 0
         end
-        if (l_level == jm_getLevel_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this), l_index))) then
-            return jm_getName_0(jr_aget(ResourceLoadingLevelFactory__uget_RESOURCE_LOADING_LEVEL_ARRAY(this), l_index))
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return jr_strOfLong(l_level)
+        return jr_strOfLong(l_level)
     return 0
     return 0
 end

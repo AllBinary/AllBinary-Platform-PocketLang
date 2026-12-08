@@ -49,14 +49,14 @@ def OnDemandResourcesFactory__new_0()
     return 0
 end
 def OnDemandResourcesFactory__m_size_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def OnDemandResourcesFactory__m_remove_1__pI(this, p_layerId)
     l_layerId = 0
     l_layerId = p_layerId
-    return OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES()
+        return OnDemandResources__sget_NULL_ON_DEMAND_RESOURCES()
     return 0
     return 0
 end

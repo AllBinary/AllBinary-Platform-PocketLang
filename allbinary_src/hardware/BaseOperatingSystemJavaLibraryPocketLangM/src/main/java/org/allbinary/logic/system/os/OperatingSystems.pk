@@ -112,20 +112,20 @@ def OperatingSystems__new_0()
     return 0
 end
 def OperatingSystems__m_isUnknownSpecificOSAllowed_0(this)
-    return OperatingSystems__uget_unknownSpecificOSAllowed(this)
+        return OperatingSystems__uget_unknownSpecificOSAllowed(this)
     return 0
     return 0
 end
 def OperatingSystems__m_setUnknownSpecificOSAllowed_1__pZ(this, p_aUnknownSpecificOSAllowed)
     l_aUnknownSpecificOSAllowed = 0
     l_aUnknownSpecificOSAllowed = p_aUnknownSpecificOSAllowed
-    OperatingSystems__uset_unknownSpecificOSAllowed(this, l_aUnknownSpecificOSAllowed)
+        OperatingSystems__uset_unknownSpecificOSAllowed(this, l_aUnknownSpecificOSAllowed)
     return 0
     return 0
 end
 def OperatingSystems__s_getInstance_0()
     OperatingSystems__clinit()
-    return OperatingSystems__sget_instance()
+        return OperatingSystems__sget_instance()
     return 0
     return 0
 end

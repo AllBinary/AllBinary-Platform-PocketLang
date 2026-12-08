@@ -63,7 +63,7 @@ def J2SEUtil__new_0()
 end
 def J2SEUtil__s_getInstance_0()
     J2SEUtil__clinit()
-    return J2SEUtil__sget_instance()
+        return J2SEUtil__sget_instance()
     return 0
     return 0
 end
@@ -71,11 +71,11 @@ def J2SEUtil__m_getHashMapAsArray_1__pO(this, p_hashMap)
     l_hashMap = 0
     l_objectArray = 0
     l_hashMap = p_hashMap
-    l_objectArray = jm_toArray_0(jm_keySet_0(l_hashMap))
-    if (jexc != 0) then
-        return 0
-    end
-    return l_objectArray
+        l_objectArray = jm_toArray_0(jm_keySet_0(l_hashMap))
+        if (jexc != 0) then
+            return 0
+        end
+        return l_objectArray
     return 0
     return 0
 end
@@ -83,11 +83,11 @@ def J2SEUtil__m_getMapAsArray_1__pO(this, p_map)
     l_map = 0
     l_objectArray = 0
     l_map = p_map
-    l_objectArray = jm_toArray_0(jm_keySet_0(l_map))
-    if (jexc != 0) then
-        return 0
-    end
-    return l_objectArray
+        l_objectArray = jm_toArray_0(jm_keySet_0(l_map))
+        if (jexc != 0) then
+            return 0
+        end
+        return l_objectArray
     return 0
     return 0
 end
@@ -95,11 +95,11 @@ def J2SEUtil__m_getSetAsArray_1__pO(this, p_set)
     l_set = 0
     l_objectArray = 0
     l_set = p_set
-    l_objectArray = jm_toArray_0(l_set)
-    if (jexc != 0) then
-        return 0
-    end
-    return l_objectArray
+        l_objectArray = jm_toArray_0(l_set)
+        if (jexc != 0) then
+            return 0
+        end
+        return l_objectArray
     return 0
     return 0
 end

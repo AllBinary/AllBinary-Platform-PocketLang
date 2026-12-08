@@ -136,7 +136,7 @@ def CanvasStrings__new_0()
 end
 def CanvasStrings__s_getInstance_0()
     CanvasStrings__clinit()
-    return CanvasStrings__sget_instance()
+        return CanvasStrings__sget_instance()
     return 0
     return 0
 end

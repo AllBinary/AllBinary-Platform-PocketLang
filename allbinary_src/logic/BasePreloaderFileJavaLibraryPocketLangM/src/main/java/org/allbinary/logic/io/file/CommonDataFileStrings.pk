@@ -820,7 +820,7 @@ def CommonDataFileStrings__new_0()
 end
 def CommonDataFileStrings__s_getInstance_0()
     CommonDataFileStrings__clinit()
-    return CommonDataFileStrings__sget_instance()
+        return CommonDataFileStrings__sget_instance()
     return 0
     return 0
 end

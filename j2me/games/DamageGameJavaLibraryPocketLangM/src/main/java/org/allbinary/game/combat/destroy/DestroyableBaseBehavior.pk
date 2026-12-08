@@ -63,20 +63,20 @@ def DestroyableBaseBehavior__new_0()
 end
 def DestroyableBaseBehavior__s_getInstance_0()
     DestroyableBaseBehavior__clinit()
-    return DestroyableBaseBehavior__sget_instance()
+        return DestroyableBaseBehavior__sget_instance()
     return 0
     return 0
 end
 def DestroyableBaseBehavior__m_getName_0(this)
-    return jr_classNameOf(this)
+        return jr_classNameOf(this)
     return 0
     return 0
 end
 def DestroyableBaseBehavior__m_isDestroyed_0(this)
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

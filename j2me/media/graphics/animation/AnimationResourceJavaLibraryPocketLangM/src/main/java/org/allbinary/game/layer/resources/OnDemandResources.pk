@@ -86,7 +86,7 @@ def OnDemandResources__m_initAt_5__pOOISI(this, p_imageCache, p_resourceAnimatio
     l_portion = p_portion
     l_loadingString = p_loadingString
     l_index = p_index
-    return 0
+        return 0
     return 0
     return 0
 end

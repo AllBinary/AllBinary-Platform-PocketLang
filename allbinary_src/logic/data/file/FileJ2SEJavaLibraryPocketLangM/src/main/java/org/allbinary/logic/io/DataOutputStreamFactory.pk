@@ -63,7 +63,7 @@ def DataOutputStreamFactory__new_0()
 end
 def DataOutputStreamFactory__s_getInstance_0()
     DataOutputStreamFactory__clinit()
-    return DataOutputStreamFactory__sget_instance()
+        return DataOutputStreamFactory__sget_instance()
     return 0
     return 0
 end
@@ -72,15 +72,15 @@ def DataOutputStreamFactory__m_getInstanceForAbFile_1__pO(this, p_file)
     l_idFileOutputStream = 0
     l_idOutData = 0
     l_file = p_file
-    l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
-    if (jexc != 0) then
-        return 0
-    end
-    l_idOutData = AbDataOutputStream__new_1(l_idFileOutputStream)
-    if (jexc != 0) then
-        return 0
-    end
-    return l_idOutData
+        l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO(l_file)
+        if (jexc != 0) then
+            return 0
+        end
+        l_idOutData = AbDataOutputStream__new_1(l_idFileOutputStream)
+        if (jexc != 0) then
+            return 0
+        end
+        return l_idOutData
     return 0
     return 0
 end
@@ -92,19 +92,19 @@ def DataOutputStreamFactory__m_getInstance_2__pSS(this, p_filePath, p_fileName)
     l_idOutData = 0
     l_filePath = p_filePath
     l_fileName = p_fileName
-    l_fileStreamFactory = FileStreamFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_fileOutputStream = jm_getFileOutputStreamInstance_2__hSS(l_fileStreamFactory, l_filePath, l_fileName)
-    if (jexc != 0) then
-        return 0
-    end
-    l_idOutData = AbDataOutputStream__new_1(l_fileOutputStream)
-    if (jexc != 0) then
-        return 0
-    end
-    return l_idOutData
+        l_fileStreamFactory = FileStreamFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_fileOutputStream = jm_getFileOutputStreamInstance_2__hSS(l_fileStreamFactory, l_filePath, l_fileName)
+        if (jexc != 0) then
+            return 0
+        end
+        l_idOutData = AbDataOutputStream__new_1(l_fileOutputStream)
+        if (jexc != 0) then
+            return 0
+        end
+        return l_idOutData
     return 0
     return 0
 end

@@ -73,7 +73,7 @@ def OrientationData__new_0()
 end
 def OrientationData__s_getInstance_0()
     OrientationData__clinit()
-    return OrientationData__sget_SINGLETON()
+        return OrientationData__sget_SINGLETON()
     return 0
     return 0
 end

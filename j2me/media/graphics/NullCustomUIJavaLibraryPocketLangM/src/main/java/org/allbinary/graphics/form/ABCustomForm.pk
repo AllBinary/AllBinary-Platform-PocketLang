@@ -53,12 +53,12 @@ def ABCustomForm__new_4(p_title, p_items, p_backgroundBasicColor, p_foregroundBa
     return 0
 end
 def ABCustomForm__m_getAllitems_0(this)
-    return jr_newArray(0)
+        return jr_newArray(0)
     return 0
     return 0
 end
 def ABCustomForm__m_size_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -69,7 +69,7 @@ def ABCustomForm__m_setSelectedIndex_1__pI(this, p_index)
     return 0
 end
 def ABCustomForm__m_getSelectedIndex_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -86,7 +86,7 @@ end
 def ABCustomForm__m_append_1__pO(this, p_item)
     l_item = 0
     l_item = p_item
-    return ((-1))
+        return ((-1))
     return 0
     return 0
 end
@@ -109,15 +109,15 @@ end
 def ABCustomForm__m_get_1__pI(this, p_itemNum)
     l_itemNum = 0
     l_itemNum = p_itemNum
-    return ABCustomItem__s_getNullInstance_0()
+        return ABCustomItem__s_getNullInstance_0()
     return 0
     return 0
 end
 def ABCustomForm__m_getWidth_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -128,7 +128,7 @@ def ABCustomForm__m_paint_1__pO(this, p_graphics)
     return 0
 end
 def ABCustomForm__m_getTitle_0(this)
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end

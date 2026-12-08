@@ -133,7 +133,7 @@ def OpenGLFeatureFactory__initFields(this)
 end
 def OpenGLFeatureFactory__s_getInstance_0()
     OpenGLFeatureFactory__clinit()
-    return OpenGLFeatureFactory__sget_instance()
+        return OpenGLFeatureFactory__sget_instance()
     return 0
     return 0
 end

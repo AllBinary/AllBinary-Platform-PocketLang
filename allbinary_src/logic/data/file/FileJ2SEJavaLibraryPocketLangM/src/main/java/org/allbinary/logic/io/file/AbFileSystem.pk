@@ -72,7 +72,7 @@ def AbFileSystem__new_0()
 end
 def AbFileSystem__s_getInstance_0()
     AbFileSystem__clinit()
-    return AbFileSystem__sget_instance()
+        return AbFileSystem__sget_instance()
     return 0
     return 0
 end
@@ -80,18 +80,18 @@ def AbFileSystem__m_isDirectoryOrFile_1__pS(this, p_path)
     l_path = 0
     l_file = 0
     l_path = p_path
-    l_file = File__new_1(l_path)
-    if (jexc != 0) then
-        return 0
-    end
-    return (((jm_isDirectory_0(l_file) != 0) or (jm_isFile_0(l_file) != 0)) + 0)
+        l_file = File__new_1(l_path)
+        if (jexc != 0) then
+            return 0
+        end
+        return (((jm_isDirectory_0(l_file) != 0) or (jm_isFile_0(l_file) != 0)) + 0)
     return 0
     return 0
 end
 def AbFileSystem__m_isDirectory_1__pS(this, p_path)
     l_path = 0
     l_path = p_path
-    return jm_isDirectory_0(File__new_1(l_path))
+        return jm_isDirectory_0(File__new_1(l_path))
     return 0
     return 0
 end
@@ -99,15 +99,15 @@ def AbFileSystem__m_getFilesAsStringArrayForPath_1__pS(this, p_currentDirPath)
     l_currentDirPath = 0
     l_file = 0
     l_currentDirPath = p_currentDirPath
-    l_file = File__new_1(l_currentDirPath)
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_exists_0(l_file) != 0) then
-        return jm_list_0(l_file)
-    else
-        return jm_getArrayInstance_0(StringUtil__s_getInstance_0())
-    end
+        l_file = File__new_1(l_currentDirPath)
+        if (jexc != 0) then
+            return 0
+        end
+        if (jm_exists_0(l_file) != 0) then
+            return jm_list_0(l_file)
+        else
+            return jm_getArrayInstance_0(StringUtil__s_getInstance_0())
+        end
     return 0
     return 0
 end
@@ -115,11 +115,11 @@ def AbFileSystem__m_readAsString_1__pS(this, p_fileName)
     l_fileName = 0
     l_bytes = 0
     l_fileName = p_fileName
-    l_bytes = jr_newArray(1000000)
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_readAsString_2__hSA(this, l_fileName, l_bytes)
+        l_bytes = jr_newArray(1000000)
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_readAsString_2__hSA(this, l_fileName, l_bytes)
     return 0
     return 0
 end
@@ -133,46 +133,46 @@ def AbFileSystem__m_readAsString_2__pSA(this, p_fileName, p_bytes)
     jsave_N70261 = 0
     l_fileName = p_fileName
     l_bytes = p_bytes
-    l_closeable = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    while true do
-        l_idFile = FileInputStream__new_1(l_fileName)
-        if (jexc != 0) then
-            break
-        end
-        l_closeable = l_idFile
-        l_size = jm_read_1__hA(l_idFile, l_bytes)
-        if (jexc != 0) then
-            break
-        end
-        if (l_size > 0) then
-            return jr_newString3(l_bytes, 0, l_size)
-        end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(AbFileSystem__uget_logUtil(this), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this)), this, jr_str(jr_lit("jls_44caf6cd209b48f2")), l_e)
+        l_closeable = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
         if (jexc != 0) then
             return 0
         end
-    end
-    jsave_N70261 = jexc
-    jexc = 0
-    jm_close_1__hO(this, l_closeable)
-    if (jexc != 0) then
-        return 0
-    end
-    if (jexc == 0) then
-        jexc = jsave_N70261
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        while true do
+            l_idFile = FileInputStream__new_1(l_fileName)
+            if (jexc != 0) then
+                break
+            end
+            l_closeable = l_idFile
+            l_size = jm_read_1__hA(l_idFile, l_bytes)
+            if (jexc != 0) then
+                break
+            end
+            if (l_size > 0) then
+                return jr_newString3(l_bytes, 0, l_size)
+            end
+            break
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(AbFileSystem__uget_logUtil(this), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this)), this, jr_str(jr_lit("jls_44caf6cd209b48f2")), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        jsave_N70261 = jexc
+        jexc = 0
+            jm_close_1__hO(this, l_closeable)
+            if (jexc != 0) then
+                return 0
+            end
+        if (jexc == 0) then
+            jexc = jsave_N70261
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end
@@ -181,29 +181,29 @@ def AbFileSystem__m_close_1__pO(this, p_closeable)
     l_inputStream = 0
     l_e = 0
     l_closeable = p_closeable
-    while true do
-        if (l_closeable != 0) then
-            l_inputStream = (l_closeable)
-            jm_close_0(l_inputStream)
-            if (jexc != 0) then
-                break
+        while true do
+            if (l_closeable != 0) then
+                l_inputStream = (l_closeable)
+                jm_close_0(l_inputStream)
+                if (jexc != 0) then
+                    break
+                end
             end
+            return 1
+            break
         end
-        return 1
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(AbFileSystem__uget_logUtil(this), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this)), this, jgetf_CLOSE(AbFileSystem__uget_commonStrings(this)), l_e)
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(AbFileSystem__uget_logUtil(this), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this)), this, jgetf_CLOSE(AbFileSystem__uget_commonStrings(this)), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+            return 0
+        end
         if (jexc != 0) then
             return 0
         end
-        return 0
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

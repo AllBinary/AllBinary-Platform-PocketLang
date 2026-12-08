@@ -62,7 +62,7 @@ def ExceptionUtil__initFields(this)
 end
 def ExceptionUtil__s_getInstance_0()
     ExceptionUtil__clinit()
-    return ExceptionUtil__sget_instance()
+        return ExceptionUtil__sget_instance()
     return 0
     return 0
 end
@@ -92,26 +92,26 @@ def ExceptionUtil__m_getStackTrace_1__pO(this, p_e)
     l_printStream = 0
     l_output = 0
     l_e = p_e
-    if (l_e != 0) then
-        l_byteArrayOutputStream = ByteArrayOutputStream__new_0()
-        if (jexc != 0) then
-            return 0
+        if (l_e != 0) then
+            l_byteArrayOutputStream = ByteArrayOutputStream__new_0()
+            if (jexc != 0) then
+                return 0
+            end
+            l_printStream = PrintStream__new_1(l_byteArrayOutputStream)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_printStackTrace_1__hO(l_e, l_printStream)
+            if (jexc != 0) then
+                return 0
+            end
+            l_output = jm_toString_0(l_byteArrayOutputStream)
+            if (jexc != 0) then
+                return 0
+            end
+            return jr_newString1(l_output)
         end
-        l_printStream = PrintStream__new_1(l_byteArrayOutputStream)
-        if (jexc != 0) then
-            return 0
-        end
-        jm_printStackTrace_1__hO(l_e, l_printStream)
-        if (jexc != 0) then
-            return 0
-        end
-        l_output = jm_toString_0(l_byteArrayOutputStream)
-        if (jexc != 0) then
-            return 0
-        end
-        return jr_newString1(l_output)
-    end
-    return ExceptionUtil__uget_NONE(this)
+        return ExceptionUtil__uget_NONE(this)
     return 0
     return 0
 end

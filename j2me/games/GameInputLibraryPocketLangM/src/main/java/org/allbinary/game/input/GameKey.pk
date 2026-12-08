@@ -47,11 +47,11 @@ def GameKey__init_2(this, p_key, p_name)
     l_name = 0
     l_key = p_key
     l_name = p_name
-    Input__init_2(this, l_key, l_name)
-    if (jexc != 0) then
-        return 0
-    end
-    GameKey__initFields(this)
+        Input__init_2(this, l_key, l_name)
+        if (jexc != 0) then
+            return 0
+        end
+        GameKey__initFields(this)
     return 0
     return 0
 end
@@ -67,7 +67,7 @@ def GameKey__new_2(p_key, p_name)
     return 0
 end
 def GameKey__m_toString_0(this)
-    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_f614d4832f6480b1"))), Input__m_toString_0(this)))
+        return jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_f614d4832f6480b1"))), Input__m_toString_0(this)))
     return 0
     return 0
 end

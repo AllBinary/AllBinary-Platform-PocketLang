@@ -168,7 +168,7 @@ def CommonSeps__new_0()
 end
 def CommonSeps__s_getInstance_0()
     CommonSeps__clinit()
-    return CommonSeps__sget_instance()
+        return CommonSeps__sget_instance()
     return 0
     return 0
 end

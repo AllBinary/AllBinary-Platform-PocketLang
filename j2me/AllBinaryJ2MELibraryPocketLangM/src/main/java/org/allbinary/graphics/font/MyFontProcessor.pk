@@ -65,7 +65,7 @@ def MyFontProcessor__s_defaultCharWidth_1__pO(p_font)
     l_font = 0
     MyFontProcessor__clinit()
     l_font = p_font
-    return jm_charWidth_1__hC(l_font, 67)
+        return jm_charWidth_1__hC(l_font, 67)
     return 0
     return 0
 end
@@ -75,13 +75,13 @@ def MyFontProcessor__s_defaultStringWidth_2__pOI(p_font, p_size)
     MyFontProcessor__clinit()
     l_font = p_font
     l_size = p_size
-    return ji(jr_imul(MyFontProcessor__s_defaultCharWidth_1__hO(l_font), l_size))
+        return ji(jr_imul(MyFontProcessor__s_defaultCharWidth_1__hO(l_font), l_size))
     return 0
     return 0
 end
 def MyFontProcessor__s_getInstance_0()
     MyFontProcessor__clinit()
-    return MyFontProcessor__sget_instance()
+        return MyFontProcessor__sget_instance()
     return 0
     return 0
 end

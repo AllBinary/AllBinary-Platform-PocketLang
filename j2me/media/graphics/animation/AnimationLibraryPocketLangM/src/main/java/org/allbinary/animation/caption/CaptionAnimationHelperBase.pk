@@ -62,7 +62,7 @@ def CaptionAnimationHelperBase__new_0()
     return 0
 end
 def CaptionAnimationHelperBase__m_isShowing_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end

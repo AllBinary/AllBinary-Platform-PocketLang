@@ -80,7 +80,7 @@ def CollisionTypeFactory__new_0()
 end
 def CollisionTypeFactory__s_getInstance_0()
     CollisionTypeFactory__clinit()
-    return CollisionTypeFactory__sget_SINGLETON()
+        return CollisionTypeFactory__sget_SINGLETON()
     return 0
     return 0
 end

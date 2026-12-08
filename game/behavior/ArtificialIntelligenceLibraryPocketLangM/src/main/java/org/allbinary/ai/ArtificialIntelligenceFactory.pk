@@ -51,10 +51,10 @@ end
 def ArtificialIntelligenceFactory__m_getInstance_1__pO(this, p_anyType)
     l_anyType = 0
     l_anyType = p_anyType
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

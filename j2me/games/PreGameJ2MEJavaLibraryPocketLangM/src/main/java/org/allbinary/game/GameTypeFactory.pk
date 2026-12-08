@@ -84,7 +84,7 @@ def GameTypeFactory__new_0()
 end
 def GameTypeFactory__s_getInstance_0()
     GameTypeFactory__clinit()
-    return GameTypeFactory__sget_instance()
+        return GameTypeFactory__sget_instance()
     return 0
     return 0
 end

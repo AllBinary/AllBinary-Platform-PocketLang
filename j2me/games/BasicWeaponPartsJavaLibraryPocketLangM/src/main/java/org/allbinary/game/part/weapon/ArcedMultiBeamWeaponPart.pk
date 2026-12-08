@@ -49,13 +49,13 @@ def ArcedMultiBeamWeaponPart__init_7(this, p_animationInterface, p_sourceLayerIn
     l_weaponProperties = p_weaponProperties
     l_scoreableInterface = p_scoreableInterface
     l_relativeRelationship = p_relativeRelationship
-    BasicWeaponPart__init_5(this, l_animationInterface, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
-    if (jexc != 0) then
-        return 0
-    end
-    ArcedMultiBeamWeaponPart__initFields(this)
-    ArcedMultiBeamWeaponPart__uset_total(this, l_total)
-    ArcedMultiBeamWeaponPart__uset_weaponLayerCircularStaticPool(this, l_weaponLayerCircularStaticPool)
+        BasicWeaponPart__init_5(this, l_animationInterface, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship)
+        if (jexc != 0) then
+            return 0
+        end
+        ArcedMultiBeamWeaponPart__initFields(this)
+        ArcedMultiBeamWeaponPart__uset_total(this, l_total)
+        ArcedMultiBeamWeaponPart__uset_weaponLayerCircularStaticPool(this, l_weaponLayerCircularStaticPool)
     return 0
     return 0
 end
@@ -87,33 +87,33 @@ def ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO(this, p_allbinaryLayerMan
     l_otherAngle = p_otherAngle
     l_weaponProperties = p_weaponProperties
     l_scoreableInterface = p_scoreableInterface
-    l_increment = jr_i16((jidiv((ji((ArcedMultiBeamWeaponPart__uget_total(this) - 1))), ArcedMultiBeamWeaponPart__uget_TOTAL_ANGLE(this))))
-    l_minAngle = jr_i16((ji((l_angle - (jishr((ji(jr_imul(l_increment, ArcedMultiBeamWeaponPart__uget_total(this)))), 1))))))
-    l_next = 0
-    l_weaponLayer = 0
-    l_index = 0
-    jfirst_N73847 = 1
-    while true do
-        if (not (jfirst_N73847 != 0)) then
-            l_index = ji((l_index + 1))
+        l_increment = jr_i16((jidiv((ji((ArcedMultiBeamWeaponPart__uget_total(this) - 1))), ArcedMultiBeamWeaponPart__uget_TOTAL_ANGLE(this))))
+        l_minAngle = jr_i16((ji((l_angle - (jishr((ji(jr_imul(l_increment, ArcedMultiBeamWeaponPart__uget_total(this)))), 1))))))
+        l_next = 0
+        l_weaponLayer = 0
+        l_index = 0
+        jfirst_N73847 = 1
+        while true do
+            if (not (jfirst_N73847 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N73847 = 0
+            if (not (l_index < ArcedMultiBeamWeaponPart__uget_total(this))) then
+                break
+            end
+            l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO(ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), jm_getY_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), 0, (ji((l_minAngle + l_increment))), l_otherAngle, l_weaponProperties, l_scoreableInterface)
+            if (jexc != 0) then
+                break
+            end
+            jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer))
+            if (jexc != 0) then
+                break
+            end
+            l_next = ji((l_next + l_increment))
         end
-        jfirst_N73847 = 0
-        if (not (l_index < ArcedMultiBeamWeaponPart__uget_total(this))) then
-            break
-        end
-        l_weaponLayer = jm_getInstanceWeaponLayer_8__hUIIIIIOO(ArcedMultiBeamWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), jm_getY_0(ArcedMultiBeamWeaponPart__uget_relativeRelationship(this)), 0, (ji((l_minAngle + l_increment))), l_otherAngle, l_weaponProperties, l_scoreableInterface)
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer))
-        if (jexc != 0) then
-            break
-        end
-        l_next = ji((l_next + l_increment))
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

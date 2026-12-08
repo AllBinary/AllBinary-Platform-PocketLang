@@ -68,7 +68,7 @@ def CustomItemUtil__new_0()
 end
 def CustomItemUtil__s_getInstance_0()
     CustomItemUtil__clinit()
-    return CustomItemUtil__sget_instance()
+        return CustomItemUtil__sget_instance()
     return 0
     return 0
 end

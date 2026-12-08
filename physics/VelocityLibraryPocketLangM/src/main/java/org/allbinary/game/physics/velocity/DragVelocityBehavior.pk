@@ -69,34 +69,34 @@ def DragVelocityBehavior__m_reduce_3__pOII(this, p_velocityProperties, p_nominat
     l_velocityProperties = p_velocityProperties
     l_nominator = p_nominator
     l_denominator = p_denominator
-    if (jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(l_velocityProperties)) != 0) then
-        l_basicDecimal = jm_getVelocityXBasicDecimalP_0(l_velocityProperties)
-        if (jexc != 0) then
-            return 0
+        if (jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(l_velocityProperties)) != 0) then
+            l_basicDecimal = jm_getVelocityXBasicDecimalP_0(l_velocityProperties)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_multiplyint_1__hI(l_basicDecimal, l_nominator)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_divideint_1__hI(l_basicDecimal, l_denominator)
+            if (jexc != 0) then
+                return 0
+            end
         end
-        jm_multiplyint_1__hI(l_basicDecimal, l_nominator)
-        if (jexc != 0) then
-            return 0
+        if (jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) != 0) then
+            l_basicDecimal = jm_getVelocityYBasicDecimalP_0(l_velocityProperties)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_multiplyint_1__hI(l_basicDecimal, l_nominator)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_divideint_1__hI(l_basicDecimal, l_denominator)
+            if (jexc != 0) then
+                return 0
+            end
         end
-        jm_divideint_1__hI(l_basicDecimal, l_denominator)
-        if (jexc != 0) then
-            return 0
-        end
-    end
-    if (jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) != 0) then
-        l_basicDecimal = jm_getVelocityYBasicDecimalP_0(l_velocityProperties)
-        if (jexc != 0) then
-            return 0
-        end
-        jm_multiplyint_1__hI(l_basicDecimal, l_nominator)
-        if (jexc != 0) then
-            return 0
-        end
-        jm_divideint_1__hI(l_basicDecimal, l_denominator)
-        if (jexc != 0) then
-            return 0
-        end
-    end
     return 0
     return 0
 end
@@ -108,20 +108,20 @@ def DragVelocityBehavior__m_reduceX_3__pOII(this, p_velocityProperties, p_nomina
     l_velocityProperties = p_velocityProperties
     l_nominator = p_nominator
     l_denominator = p_denominator
-    l_basicDecimal = jm_getVelocityXBasicDecimalP_0(l_velocityProperties)
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_getUnscaled_0(l_basicDecimal) != 0) then
-        jm_multiplyint_1__hI(l_basicDecimal, l_nominator)
+        l_basicDecimal = jm_getVelocityXBasicDecimalP_0(l_velocityProperties)
         if (jexc != 0) then
             return 0
         end
-        jm_divideint_1__hI(l_basicDecimal, l_denominator)
-        if (jexc != 0) then
-            return 0
+        if (jm_getUnscaled_0(l_basicDecimal) != 0) then
+            jm_multiplyint_1__hI(l_basicDecimal, l_nominator)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_divideint_1__hI(l_basicDecimal, l_denominator)
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end
@@ -133,20 +133,20 @@ def DragVelocityBehavior__m_reduceY_3__pOII(this, p_velocityProperties, p_nomina
     l_velocityProperties = p_velocityProperties
     l_nominator = p_nominator
     l_denominator = p_denominator
-    if (jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) != 0) then
-        l_basicDecimal = jm_getVelocityYBasicDecimalP_0(l_velocityProperties)
-        if (jexc != 0) then
-            return 0
+        if (jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) != 0) then
+            l_basicDecimal = jm_getVelocityYBasicDecimalP_0(l_velocityProperties)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_multiplyint_1__hI(l_basicDecimal, l_nominator)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_divideint_1__hI(l_basicDecimal, l_denominator)
+            if (jexc != 0) then
+                return 0
+            end
         end
-        jm_multiplyint_1__hI(l_basicDecimal, l_nominator)
-        if (jexc != 0) then
-            return 0
-        end
-        jm_divideint_1__hI(l_basicDecimal, l_denominator)
-        if (jexc != 0) then
-            return 0
-        end
-    end
     return 0
     return 0
 end

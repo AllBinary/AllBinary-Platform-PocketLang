@@ -80,7 +80,7 @@ def ShakeEventFactory__new_0()
 end
 def ShakeEventFactory__s_getInstance_0()
     ShakeEventFactory__clinit()
-    return ShakeEventFactory__sget_instance()
+        return ShakeEventFactory__sget_instance()
     return 0
     return 0
 end

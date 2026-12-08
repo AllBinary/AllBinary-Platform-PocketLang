@@ -49,7 +49,7 @@ def NullOpenGLProcessorFactory__new_0()
 end
 def NullOpenGLProcessorFactory__s_getInstance_0()
     NullOpenGLProcessorFactory__clinit()
-    return NullOpenGLProcessorFactory__sget_instance()
+        return NullOpenGLProcessorFactory__sget_instance()
     return 0
     return 0
 end

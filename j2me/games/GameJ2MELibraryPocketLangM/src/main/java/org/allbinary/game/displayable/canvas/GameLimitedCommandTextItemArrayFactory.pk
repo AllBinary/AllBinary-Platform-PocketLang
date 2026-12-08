@@ -68,12 +68,12 @@ def GameLimitedCommandTextItemArrayFactory__new_0()
 end
 def GameLimitedCommandTextItemArrayFactory__s_getInstance_0()
     GameLimitedCommandTextItemArrayFactory__clinit()
-    return GameLimitedCommandTextItemArrayFactory__sget_instance()
+        return GameLimitedCommandTextItemArrayFactory__sget_instance()
     return 0
     return 0
 end
 def GameLimitedCommandTextItemArrayFactory__m_getCommandTextItemArrayFactory_0(this)
-    return GameLimitedCommandTextItemArrayFactory__uget_commandTextItemArrayFactory(this)
+        return GameLimitedCommandTextItemArrayFactory__uget_commandTextItemArrayFactory(this)
     return 0
     return 0
 end

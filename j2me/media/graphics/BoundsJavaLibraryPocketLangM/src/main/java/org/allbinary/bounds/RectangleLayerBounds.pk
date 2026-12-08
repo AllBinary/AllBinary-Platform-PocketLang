@@ -32,11 +32,11 @@ end
 def RectangleLayerBounds__init_1(this, p_rectangle)
     l_rectangle = 0
     l_rectangle = p_rectangle
-    LayerBounds__init_1(this, l_rectangle)
-    if (jexc != 0) then
-        return 0
-    end
-    RectangleLayerBounds__initFields(this)
+        LayerBounds__init_1(this, l_rectangle)
+        if (jexc != 0) then
+            return 0
+        end
+        RectangleLayerBounds__initFields(this)
     return 0
     return 0
 end
@@ -54,30 +54,30 @@ end
 def RectangleLayerBounds__m_visit_1__pO(this, p_boundsVisitorInterface)
     l_boundsVisitorInterface = 0
     l_boundsVisitorInterface = p_boundsVisitorInterface
-    if (jm_getX_0(l_boundsVisitorInterface) > jm_getMaxX_0(RectangleLayerBounds__uget_rectangle(this))) then
-        jm_maxX_0(l_boundsVisitorInterface)
-        if (jexc != 0) then
-            return 0
+        if (jm_getX_0(l_boundsVisitorInterface) > jm_getMaxX_0(RectangleLayerBounds__uget_rectangle(this))) then
+            jm_maxX_0(l_boundsVisitorInterface)
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    if (jm_getY_0(l_boundsVisitorInterface) > jm_getMaxY_0(RectangleLayerBounds__uget_rectangle(this))) then
-        jm_maxY_0(l_boundsVisitorInterface)
-        if (jexc != 0) then
-            return 0
+        if (jm_getY_0(l_boundsVisitorInterface) > jm_getMaxY_0(RectangleLayerBounds__uget_rectangle(this))) then
+            jm_maxY_0(l_boundsVisitorInterface)
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    if (jm_getX_0(l_boundsVisitorInterface) < jm_getX_0(jm_getPoint_0(RectangleLayerBounds__uget_rectangle(this)))) then
-        jm_minX_0(l_boundsVisitorInterface)
-        if (jexc != 0) then
-            return 0
+        if (jm_getX_0(l_boundsVisitorInterface) < jm_getX_0(jm_getPoint_0(RectangleLayerBounds__uget_rectangle(this)))) then
+            jm_minX_0(l_boundsVisitorInterface)
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    if (jm_getY_0(l_boundsVisitorInterface) < jm_getY_0(jm_getPoint_0(RectangleLayerBounds__uget_rectangle(this)))) then
-        jm_minY_0(l_boundsVisitorInterface)
-        if (jexc != 0) then
-            return 0
+        if (jm_getY_0(l_boundsVisitorInterface) < jm_getY_0(jm_getPoint_0(RectangleLayerBounds__uget_rectangle(this)))) then
+            jm_minY_0(l_boundsVisitorInterface)
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end

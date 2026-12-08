@@ -44,22 +44,22 @@ def RightTrackballInputToGameKeyEventAction__initFields(this)
 end
 def RightTrackballInputToGameKeyEventAction__s_getInstance_0()
     RightTrackballInputToGameKeyEventAction__clinit()
-    if (RightTrackballInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
-        RightTrackballInputToGameKeyEventAction__sset_instance(RightTrackballInputToGameKeyEventAction__new_0())
-        if (jexc != 0) then
-            return 0
+        if (RightTrackballInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
+            RightTrackballInputToGameKeyEventAction__sset_instance(RightTrackballInputToGameKeyEventAction__new_0())
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    return RightTrackballInputToGameKeyEventAction__sget_instance()
+        return RightTrackballInputToGameKeyEventAction__sget_instance()
     return 0
     return 0
 end
 def RightTrackballInputToGameKeyEventAction__init_0(this)
-    GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_str(jr_lit("jls_227d29b9460c6a4f")), jgetf_RIGHT(TrackballMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
-    if (jexc != 0) then
-        return 0
-    end
-    RightTrackballInputToGameKeyEventAction__initFields(this)
+        GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_str(jr_lit("jls_227d29b9460c6a4f")), jgetf_RIGHT(TrackballMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
+        if (jexc != 0) then
+            return 0
+        end
+        RightTrackballInputToGameKeyEventAction__initFields(this)
     return 0
     return 0
 end

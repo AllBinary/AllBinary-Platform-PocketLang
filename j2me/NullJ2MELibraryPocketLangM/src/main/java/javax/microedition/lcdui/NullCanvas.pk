@@ -63,20 +63,20 @@ def NullCanvas__m_sizeChanged_2__pII(this, p_w, p_h)
     return 0
 end
 def NullCanvas__m_getCommandStack_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def NullCanvas__m_isCommand_1__pO(this, p_command)
     l_command = 0
     l_command = p_command
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -103,18 +103,18 @@ def NullCanvas__m_setCommandListener_1__pO(this, p_l)
     return 0
 end
 def NullCanvas__m_getCustomCommandListener_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def NullCanvas__m_isPaused_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -147,10 +147,10 @@ end
 def NullCanvas__m_setPaused_1__pZ(this, p_isPaused)
     l_isPaused = 0
     l_isPaused = p_isPaused
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

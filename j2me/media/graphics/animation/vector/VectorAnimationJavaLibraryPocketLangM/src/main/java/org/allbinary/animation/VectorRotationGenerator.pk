@@ -57,7 +57,7 @@ def VectorRotationGenerator__initFields(this)
 end
 def VectorRotationGenerator__s_getInstance_0()
     VectorRotationGenerator__clinit()
-    return VectorRotationGenerator__sget_instance()
+        return VectorRotationGenerator__sget_instance()
     return 0
     return 0
 end
@@ -84,7 +84,7 @@ end
 def VectorRotationGenerator__m_getInstance_1__pO(this, p_vectorRotationInfo)
     l_vectorRotationInfo = 0
     l_vectorRotationInfo = p_vectorRotationInfo
-    return jm_getInstanceFrames_4__hIIUI(this, jm_getWidth_0(l_vectorRotationInfo), jm_getHeight_0(l_vectorRotationInfo), jm_getPoints_0(l_vectorRotationInfo), jm_getTotalFrames_0(l_vectorRotationInfo))
+        return jm_getInstanceFrames_4__hIIUI(this, jm_getWidth_0(l_vectorRotationInfo), jm_getHeight_0(l_vectorRotationInfo), jm_getPoints_0(l_vectorRotationInfo), jm_getTotalFrames_0(l_vectorRotationInfo))
     return 0
     return 0
 end
@@ -108,74 +108,74 @@ def VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this, p_width, p_heigh
     l_height = p_height
     l_points = p_points
     l_frames = p_frames
-    while true do
-        l_totalAngle = jgetf_TOTAL_ANGLE(VectorRotationGenerator__uget_angleFactory(this))
-        l_angleIncrement = jidiv(l_totalAngle, l_frames)
-        l_pointsBasicArrayList = BasicArrayListS__new_1(jidiv(l_totalAngle, l_angleIncrement))
-        if (jexc != 0) then
-            break
-        end
-        l_pointBasicArrayList = BasicArrayListS__new_1(jr_alen(l_points))
-        if (jexc != 0) then
-            break
-        end
-        l_pointFactory = PointFactory__s_getInstance_0()
-        if (jexc != 0) then
-            break
-        end
-        l_size = jr_alen(l_points)
-        l_index = 0
-        jfirst_N69311 = 1
         while true do
-            if (not (jfirst_N69311 != 0)) then
-                l_index = ji((l_index + 1))
-            end
-            jfirst_N69311 = 0
-            if (not (l_index < l_size)) then
-                break
-            end
-            jm_add_1__hU(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)))
+            l_totalAngle = jgetf_TOTAL_ANGLE(VectorRotationGenerator__uget_angleFactory(this))
+            l_angleIncrement = jidiv(l_totalAngle, l_frames)
+            l_pointsBasicArrayList = BasicArrayListS__new_1(jidiv(l_totalAngle, l_angleIncrement))
             if (jexc != 0) then
                 break
             end
-        end
-        if (jexc != 0) then
-            break
-        end
-        l_index = 0
-        while (l_index < l_totalAngle) do
-            jm_add_1__hO(l_pointsBasicArrayList, jm_getListAtAngle_4__hIIOU(this, l_width, l_height, l_pointBasicArrayList, jm_getAt_1__hI(VectorRotationGenerator__uget_angleFactory(this), l_index)))
+            l_pointBasicArrayList = BasicArrayListS__new_1(jr_alen(l_points))
             if (jexc != 0) then
                 break
             end
-            l_index = ji((l_index + l_angleIncrement))
-        end
-        if (jexc != 0) then
+            l_pointFactory = PointFactory__s_getInstance_0()
+            if (jexc != 0) then
+                break
+            end
+            l_size = jr_alen(l_points)
+            l_index = 0
+            jfirst_N69311 = 1
+            while true do
+                if (not (jfirst_N69311 != 0)) then
+                    l_index = ji((l_index + 1))
+                end
+                jfirst_N69311 = 0
+                if (not (l_index < l_size)) then
+                    break
+                end
+                jm_add_1__hU(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (jexc != 0) then
+                break
+            end
+            l_index = 0
+            while (l_index < l_totalAngle) do
+                jm_add_1__hO(l_pointsBasicArrayList, jm_getListAtAngle_4__hIIOU(this, l_width, l_height, l_pointBasicArrayList, jm_getAt_1__hI(VectorRotationGenerator__uget_angleFactory(this), l_index)))
+                if (jexc != 0) then
+                    break
+                end
+                l_index = ji((l_index + l_angleIncrement))
+            end
+            if (jexc != 0) then
+                break
+            end
+            l_newPoints = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList))
+            if (jexc != 0) then
+                break
+            end
+            return l_newPoints
             break
         end
-        l_newPoints = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList))
-        if (jexc != 0) then
-            break
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0) then
+                return 0
+            end
+            jm_put_4__hSOSU(VectorRotationGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+            return jgetf_NULL_INT_ARRAY_ARRAY_ARRAY(NullUtil__s_getInstance_0())
         end
-        return l_newPoints
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-        jm_put_4__hSOSU(VectorRotationGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
-        if (jexc != 0) then
-            return 0
-        end
-        return jgetf_NULL_INT_ARRAY_ARRAY_ARRAY(NullUtil__s_getInstance_0())
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -189,27 +189,27 @@ def VectorRotationGenerator__m_getListAtAngle_4__pIIOO(this, p_width, p_height, 
     l_height = p_height
     l_pointBasicArrayList = p_pointBasicArrayList
     l_angle = p_angle
-    l_graphicsPipe = BasicGraphicsPipeline__new_1(l_pointBasicArrayList)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_createMatrix_0(l_graphicsPipe)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_translate_2__hII(l_graphicsPipe, ji((0 - (jishr(l_width, 1)))), ji((0 - (jishr(l_height, 1)))))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_rotateToAngle_1__hO(l_graphicsPipe, l_angle)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_translate_2__hII(l_graphicsPipe, (jishr(l_width, 1)), (jishr(l_height, 1)))
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_getMatrix_0(l_graphicsPipe)
+        l_graphicsPipe = BasicGraphicsPipeline__new_1(l_pointBasicArrayList)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_createMatrix_0(l_graphicsPipe)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_translate_2__hII(l_graphicsPipe, ji((0 - (jishr(l_width, 1)))), ji((0 - (jishr(l_height, 1)))))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_rotateToAngle_1__hO(l_graphicsPipe, l_angle)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_translate_2__hII(l_graphicsPipe, (jishr(l_width, 1)), (jishr(l_height, 1)))
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_getMatrix_0(l_graphicsPipe)
     return 0
     return 0
 end

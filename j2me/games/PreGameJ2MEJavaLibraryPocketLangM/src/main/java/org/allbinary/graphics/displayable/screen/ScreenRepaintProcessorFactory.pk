@@ -44,7 +44,7 @@ def ScreenRepaintProcessorFactory__initFields(this)
 end
 def ScreenRepaintProcessorFactory__s_getInstance_0()
     ScreenRepaintProcessorFactory__clinit()
-    return ScreenRepaintProcessorFactory__sget_instance()
+        return ScreenRepaintProcessorFactory__sget_instance()
     return 0
     return 0
 end
@@ -71,11 +71,11 @@ end
 def ScreenRepaintProcessorFactory__m_create_1__pO(this, p_displayable)
     l_displayable = 0
     l_displayable = p_displayable
-    if (not (J2MEUtil__s_isJ2ME_0() != 0)) then
-        return ScreenRepaintProcessor__new_1(l_displayable)
-    else
-        return Processor__s_getInstance_0()
-    end
+        if (not (J2MEUtil__s_isJ2ME_0() != 0)) then
+            return ScreenRepaintProcessor__new_1(l_displayable)
+        else
+            return Processor__s_getInstance_0()
+        end
     return 0
     return 0
 end

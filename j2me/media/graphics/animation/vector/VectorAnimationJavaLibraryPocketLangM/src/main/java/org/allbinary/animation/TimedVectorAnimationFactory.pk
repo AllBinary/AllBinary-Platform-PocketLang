@@ -53,7 +53,7 @@ def TimedVectorAnimationFactory__m_getInstance_2__pAO(this, p_points, p_basicCol
     l_basicColor = 0
     l_points = p_points
     l_basicColor = p_basicColor
-    return TimedVectorAnimation__new_3(l_points, l_basicColor, AnimationBehavior__s_getInstance_0())
+        return TimedVectorAnimation__new_3(l_points, l_basicColor, AnimationBehavior__s_getInstance_0())
     return 0
     return 0
 end

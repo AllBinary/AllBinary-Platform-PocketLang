@@ -40,8 +40,8 @@ def IndexedAnimationBehaviorFactory__init_2(this, p_loopTotal, p_frameDelayTime)
         return 0
     end
     IndexedAnimationBehaviorFactory__initFields(this)
-    IndexedAnimationBehaviorFactory__uset_loopTotal(this, l_loopTotal)
-    IndexedAnimationBehaviorFactory__uset_frameDelayTime(this, l_frameDelayTime)
+        IndexedAnimationBehaviorFactory__uset_loopTotal(this, l_loopTotal)
+        IndexedAnimationBehaviorFactory__uset_frameDelayTime(this, l_frameDelayTime)
     return 0
     return 0
 end
@@ -57,7 +57,7 @@ def IndexedAnimationBehaviorFactory__new_2(p_loopTotal, p_frameDelayTime)
     return 0
 end
 def IndexedAnimationBehaviorFactory__m_getOrCreateInstance_0(this)
-    return IndexedAnimationBehavior__new_2(IndexedAnimationBehaviorFactory__uget_loopTotal(this), IndexedAnimationBehaviorFactory__uget_frameDelayTime(this))
+        return IndexedAnimationBehavior__new_2(IndexedAnimationBehaviorFactory__uget_loopTotal(this), IndexedAnimationBehaviorFactory__uget_frameDelayTime(this))
     return 0
     return 0
 end

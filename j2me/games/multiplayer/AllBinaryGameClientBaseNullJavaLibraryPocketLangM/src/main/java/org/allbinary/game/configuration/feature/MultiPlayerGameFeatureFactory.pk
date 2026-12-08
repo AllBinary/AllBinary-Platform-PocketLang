@@ -30,7 +30,7 @@ def MultiPlayerGameFeatureFactory__initFields(this)
 end
 def MultiPlayerGameFeatureFactory__s_getInstance_0()
     MultiPlayerGameFeatureFactory__clinit()
-    return MultiPlayerGameFeatureFactory__sget_instance()
+        return MultiPlayerGameFeatureFactory__sget_instance()
     return 0
     return 0
 end
@@ -59,15 +59,15 @@ def MultiPlayerGameFeatureFactory__m_addCommands_1__pO(this, p_anyType)
     l_gameCommandsFactory = 0
     l_canvas = 0
     l_anyType = p_anyType
-    l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_canvas = l_anyType
-    jm_addCommand_1__hU(l_canvas, jgetf_QUIT_COMMAND(l_gameCommandsFactory))
-    if (jexc != 0) then
-        return 0
-    end
+        l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_canvas = l_anyType
+        jm_addCommand_1__hU(l_canvas, jgetf_QUIT_COMMAND(l_gameCommandsFactory))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

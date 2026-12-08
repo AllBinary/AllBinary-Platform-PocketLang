@@ -63,7 +63,7 @@ def ThrustAIVisitorFactory__new_0()
 end
 def ThrustAIVisitorFactory__s_getInstance_0()
     ThrustAIVisitorFactory__clinit()
-    return ThrustAIVisitorFactory__sget_instance()
+        return ThrustAIVisitorFactory__sget_instance()
     return 0
     return 0
 end

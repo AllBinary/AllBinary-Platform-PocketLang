@@ -30,11 +30,11 @@ def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__initFields(this
     return 0
 end
 def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__init_0(this)
-    LayerProcessor__init_1(this, OptimizedAllBinaryCollisionLayerManager__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__initFields(this)
+        LayerProcessor__init_1(this, OptimizedAllBinaryCollisionLayerManager__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__initFields(this)
     return 0
     return 0
 end
@@ -64,66 +64,66 @@ def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_layerInterface = p_layerInterface
     l_startIndex = p_startIndex
-    l_collidableInterfaceCompositeInterface = l_layerInterface
-    l_collidableBase = jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_isCollidable_1__hO(l_collidableBase, l_collidableInterfaceCompositeInterface) != 0) then
-        l_layerManager = jm_getLayerManager_0(this)
+        l_collidableInterfaceCompositeInterface = l_layerInterface
+        l_collidableBase = jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface)
         if (jexc != 0) then
             return 0
         end
-        l_size = jm_getSize_0(l_layerManager)
-        if (jexc != 0) then
-            return 0
-        end
-        l_collidableInterfaceCompositeInterface2 = 0
-        l_collidableBase2 = 0
-        l_index = ji((l_startIndex + 1))
-        jfirst_N70569 = 1
-        while true do
-            if (not (jfirst_N70569 != 0)) then
-                l_index = ji((l_index + 1))
-            end
-            jfirst_N70569 = 0
-            if (not (l_index < l_size)) then
-                break
-            end
-            l_collidableInterfaceCompositeInterface2 = jm_getLayerAt_1__hI(l_layerManager, l_index)
+        if (jm_isCollidable_1__hO(l_collidableBase, l_collidableInterfaceCompositeInterface) != 0) then
+            l_layerManager = jm_getLayerManager_0(this)
             if (jexc != 0) then
-                break
+                return 0
             end
-            l_collidableBase2 = jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface2)
+            l_size = jm_getSize_0(l_layerManager)
             if (jexc != 0) then
-                break
+                return 0
             end
-            if ((jm_isCollidable_1__hO(l_collidableBase2, l_collidableInterfaceCompositeInterface) != 0) and (jm_isCollision_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2) != 0)) then
-                jm_collide_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
+            l_collidableInterfaceCompositeInterface2 = 0
+            l_collidableBase2 = 0
+            l_index = ji((l_startIndex + 1))
+            jfirst_N70569 = 1
+            while true do
+                if (not (jfirst_N70569 != 0)) then
+                    l_index = ji((l_index + 1))
+                end
+                jfirst_N70569 = 0
+                if (not (l_index < l_size)) then
+                    break
+                end
+                l_collidableInterfaceCompositeInterface2 = jm_getLayerAt_1__hI(l_layerManager, l_index)
                 if (jexc != 0) then
                     break
                 end
-                jm_collide_2__hOO(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface)
+                l_collidableBase2 = jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface2)
                 if (jexc != 0) then
                     break
                 end
+                if ((jm_isCollidable_1__hO(l_collidableBase2, l_collidableInterfaceCompositeInterface) != 0) and (jm_isCollision_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2) != 0)) then
+                    jm_collide_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_collide_2__hOO(l_collidableBase2, l_collidableInterfaceCompositeInterface2, l_collidableInterfaceCompositeInterface)
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+            end
+            if (jexc != 0) then
+                return 0
             end
         end
-        if (jexc != 0) then
-            return 0
-        end
-    end
     return 0
     return 0
 end
 def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO(this, p_layerInterface)
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
-    if (jm_implmentsCollidableInterface_0(l_layerInterface) != 0) then
-        return 1
-    else
-        return 0
-    end
+        if (jm_implmentsCollidableInterface_0(l_layerInterface) != 0) then
+            return 1
+        else
+            return 0
+        end
     return 0
     return 0
 end

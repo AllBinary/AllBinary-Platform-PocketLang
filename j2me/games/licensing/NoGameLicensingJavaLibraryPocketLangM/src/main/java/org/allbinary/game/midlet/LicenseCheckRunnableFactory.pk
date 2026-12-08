@@ -51,7 +51,7 @@ end
 def LicenseCheckRunnableFactory__m_getInstance_1__pO(this, p_specialDemoGameMidlet)
     l_specialDemoGameMidlet = 0
     l_specialDemoGameMidlet = p_specialDemoGameMidlet
-    return NullABRunnable__s_getInstance_0()
+        return NullABRunnable__s_getInstance_0()
     return 0
     return 0
 end

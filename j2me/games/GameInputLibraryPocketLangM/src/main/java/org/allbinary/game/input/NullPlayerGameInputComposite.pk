@@ -62,7 +62,7 @@ def NullPlayerGameInputComposite__new_0()
     return 0
 end
 def NullPlayerGameInputComposite__m_getName_0(this)
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end
@@ -77,7 +77,7 @@ def NullPlayerGameInputComposite__m_initInputProcessors_0(this)
     return 0
 end
 def NullPlayerGameInputComposite__m_getPlayerGameInput_0(this)
-    return NoPlayerGameInput__s_getInstance_0()
+        return NoPlayerGameInput__s_getInstance_0()
     return 0
     return 0
 end

@@ -43,11 +43,11 @@ def ExplosionBasicSound__initFields(this)
     return 0
 end
 def ExplosionBasicSound__init_0(this)
-    CompositeSound__init_1(this, jr_str(jr_lit("jls_6f0735f1dc859862")))
-    if (jexc != 0) then
-        return 0
-    end
-    ExplosionBasicSound__initFields(this)
+        CompositeSound__init_1(this, jr_str(jr_lit("jls_6f0735f1dc859862")))
+        if (jexc != 0) then
+            return 0
+        end
+        ExplosionBasicSound__initFields(this)
     return 0
     return 0
 end
@@ -64,7 +64,7 @@ def ExplosionBasicSound__new_0()
 end
 def ExplosionBasicSound__s_getInstance_0()
     ExplosionBasicSound__clinit()
-    return ExplosionBasicSound__sget_soundInterface()
+        return ExplosionBasicSound__sget_soundInterface()
     return 0
     return 0
 end

@@ -71,17 +71,17 @@ def PlatformBitmapBase__new_0()
     return 0
 end
 def PlatformBitmapBase__m_getWidth_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def PlatformBitmapBase__m_getHeight_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def PlatformBitmapBase__m_getImage_0(this)
-    return NullImage__sget_NULL_IMAGE()
+        return NullImage__sget_NULL_IMAGE()
     return 0
     return 0
 end

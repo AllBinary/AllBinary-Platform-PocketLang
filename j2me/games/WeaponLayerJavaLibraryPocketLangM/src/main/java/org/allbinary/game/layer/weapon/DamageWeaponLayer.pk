@@ -52,15 +52,15 @@ def DamageWeaponLayer__init_11(this, p_name, p_remoteInfo, p_movement, p_animati
     l_actorSessionId = p_actorSessionId
     l_id = p_id
     l_multiPlayerType = p_multiPlayerType
-    WeaponLayer__init_8(this, l_name, l_remoteInfo, l_multiPlayerType, l_movement, l_animationInterface, l_destroyedAnimationInterface, l_rectangle, l_viewPosition)
-    if (jexc != 0) then
-        return 0
-    end
-    DamageWeaponLayer__initFields(this)
-    jm_setCollidableInferface_1__hO(this, CollidableDamageWeaponBehavior__new_1(1))
-    if (jexc != 0) then
-        return 0
-    end
+        WeaponLayer__init_8(this, l_name, l_remoteInfo, l_multiPlayerType, l_movement, l_animationInterface, l_destroyedAnimationInterface, l_rectangle, l_viewPosition)
+        if (jexc != 0) then
+            return 0
+        end
+        DamageWeaponLayer__initFields(this)
+        jm_setCollidableInferface_1__hO(this, CollidableDamageWeaponBehavior__new_1(1))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

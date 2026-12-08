@@ -53,7 +53,7 @@ def OperatingSystemFactory__initFields(this)
 end
 def OperatingSystemFactory__s_getInstance_0()
     OperatingSystemFactory__clinit()
-    return OperatingSystemFactory__sget_instance()
+        return OperatingSystemFactory__sget_instance()
     return 0
     return 0
 end
@@ -81,37 +81,37 @@ def OperatingSystemFactory__m_getOperatingSystemInstance_0(this)
     l_commonStrings = 0
     l_osString = 0
     l_e = 0
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    while true do
-        l_osString = jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_3ac060ec3054042c"))), jm_toString_0(OperatingSystemFactory__uget_genericOperatingSystem(this))))
-        if (jexc != 0) then
-            break
-        end
-        jr_println(l_osString)
-        if (jexc != 0) then
-            break
-        end
-        jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), l_osString, this, jgetf_GET_INSTANCE(l_commonStrings))
-        if (jexc != 0) then
-            break
-        end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(OperatingSystemFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
+        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return OperatingSystemFactory__uget_genericOperatingSystem(this)
+        while true do
+            l_osString = jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_3ac060ec3054042c"))), jm_toString_0(OperatingSystemFactory__uget_genericOperatingSystem(this))))
+            if (jexc != 0) then
+                break
+            end
+            jr_println(l_osString)
+            if (jexc != 0) then
+                break
+            end
+            jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), l_osString, this, jgetf_GET_INSTANCE(l_commonStrings))
+            if (jexc != 0) then
+                break
+            end
+            break
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(OperatingSystemFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        return OperatingSystemFactory__uget_genericOperatingSystem(this)
     return 0
     return 0
 end

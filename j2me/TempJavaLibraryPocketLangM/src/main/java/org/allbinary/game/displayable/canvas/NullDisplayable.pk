@@ -30,7 +30,7 @@ def NullDisplayable__initFields(this)
 end
 def NullDisplayable__s_getInstance_0()
     NullDisplayable__clinit()
-    return NullDisplayable__sget_SINGLETON()
+        return NullDisplayable__sget_SINGLETON()
     return 0
     return 0
 end

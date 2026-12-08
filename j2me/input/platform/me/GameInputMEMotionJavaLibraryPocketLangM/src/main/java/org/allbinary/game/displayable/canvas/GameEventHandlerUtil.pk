@@ -50,14 +50,14 @@ def GameEventHandlerUtil__new_0()
 end
 def GameEventHandlerUtil__s_removeAllListeners_0()
     GameEventHandlerUtil__clinit()
-    jm_removeAllListeners_0(UpGameKeyEventHandler__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_removeAllListeners_0(DownGameKeyEventHandler__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jm_removeAllListeners_0(UpGameKeyEventHandler__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_removeAllListeners_0(DownGameKeyEventHandler__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
