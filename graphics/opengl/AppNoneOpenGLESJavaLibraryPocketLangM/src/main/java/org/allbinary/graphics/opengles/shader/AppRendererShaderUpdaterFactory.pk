@@ -76,12 +76,12 @@ def AppRendererShaderUpdaterFactory__new_0()
 end
 def AppRendererShaderUpdaterFactory__s_getInstance_0()
     AppRendererShaderUpdaterFactory__clinit()
-    return AppRendererShaderUpdaterFactory__sget_instanceC()
+        return AppRendererShaderUpdaterFactory__sget_instanceC()
     return 0
     return 0
 end
 def AppRendererShaderUpdaterFactory__m_getTestShaders_0(this)
-    return AppRendererShaderUpdaterFactory__uget_shaderOpenGLProcessorArray(this)
+        return AppRendererShaderUpdaterFactory__uget_shaderOpenGLProcessorArray(this)
     return 0
     return 0
 end

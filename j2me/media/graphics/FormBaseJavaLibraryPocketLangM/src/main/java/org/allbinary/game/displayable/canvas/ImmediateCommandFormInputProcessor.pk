@@ -68,7 +68,7 @@ def ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this, p_game
     l_e = 0
     l_gameKeyEvent = p_gameKeyEvent
         while true do
-            CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent)
+            CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
             if (jexc != 0) then
                 break
             end
@@ -103,7 +103,7 @@ def ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this, p_gameK
     l_e = 0
     l_gameKeyEvent = p_gameKeyEvent
         while true do
-            CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent)
+            CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
             if (jexc != 0) then
                 break
             end
@@ -138,7 +138,7 @@ def ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this, p_gameKey
     l_e = 0
     l_gameKeyEvent = p_gameKeyEvent
         while true do
-            CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent)
+            CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent)
             if (jexc != 0) then
                 break
             end
@@ -173,7 +173,7 @@ def ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(this, p_mot
     l_e = 0
     l_motionGestureEvent = p_motionGestureEvent
         while true do
-            CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this, l_motionGestureEvent)
+            CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
             if (jexc != 0) then
                 break
             end

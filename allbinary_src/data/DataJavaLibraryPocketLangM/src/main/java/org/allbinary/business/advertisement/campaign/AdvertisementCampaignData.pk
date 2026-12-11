@@ -57,7 +57,7 @@ def AdvertisementCampaignData__initFields(this)
 end
 def AdvertisementCampaignData__s_getInstance_0()
     AdvertisementCampaignData__clinit()
-    return AdvertisementCampaignData__sget_instance()
+        return AdvertisementCampaignData__sget_instance()
     return 0
     return 0
 end

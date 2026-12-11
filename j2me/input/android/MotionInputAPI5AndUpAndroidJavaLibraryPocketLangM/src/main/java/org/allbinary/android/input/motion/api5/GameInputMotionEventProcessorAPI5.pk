@@ -53,13 +53,13 @@ def GameInputMotionEventProcessorAPI5__initFields(this)
 end
 def GameInputMotionEventProcessorAPI5__s_getInstance_0()
     GameInputMotionEventProcessorAPI5__clinit()
-    if (GameInputMotionEventProcessorAPI5__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
-        GameInputMotionEventProcessorAPI5__sset_instance(GameInputMotionEventProcessorAPI5__new_0())
-        if (jexc != 0) then
-            return 0
+        if (GameInputMotionEventProcessorAPI5__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
+            GameInputMotionEventProcessorAPI5__sset_instance(GameInputMotionEventProcessorAPI5__new_0())
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    return GameInputMotionEventProcessorAPI5__sget_instance()
+        return GameInputMotionEventProcessorAPI5__sget_instance()
     return 0
     return 0
 end
@@ -72,33 +72,33 @@ def GameInputMotionEventProcessorAPI5__init_0(this)
         return 0
     end
     GameInputMotionEventProcessorAPI5__initFields(this)
-    l_size = jgetf_MAX_POINTERS(GameInputMotionInfoAPI5__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    GameInputMotionEventProcessorAPI5__uset_motionRecognizerArray(this, jr_newArray(l_size))
-    if (jexc != 0) then
-        return 0
-    end
-    GameInputMotionEventProcessorAPI5__uset_TOTAL_MINUS_ONE(this, l_size)
-    l_index = 0
-    jfirst_N69629 = 1
-    while true do
-        if (not (jfirst_N69629 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N69629 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        jr_aset(GameInputMotionEventProcessorAPI5__uget_motionRecognizerArray(this), l_index, AllMotionRecognizer__new_0())
+        l_size = jgetf_MAX_POINTERS(GameInputMotionInfoAPI5__s_getInstance_0())
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        GameInputMotionEventProcessorAPI5__uset_motionRecognizerArray(this, jr_newArray(l_size))
+        if (jexc != 0) then
+            return 0
+        end
+        GameInputMotionEventProcessorAPI5__uset_TOTAL_MINUS_ONE(this, l_size)
+        l_index = 0
+        jfirst_N69629 = 1
+        while true do
+            if (not (jfirst_N69629 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N69629 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            jr_aset(GameInputMotionEventProcessorAPI5__uget_motionRecognizerArray(this), l_index, AllMotionRecognizer__new_0())
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -117,16 +117,16 @@ def GameInputMotionEventProcessorAPI5__m_isValid_1__pI(this, p_pointerId)
     l_pointerId = 0
     l_message = 0
     l_pointerId = p_pointerId
-    if (l_pointerId > GameInputMotionEventProcessorAPI5__uget_TOTAL_MINUS_ONE(this)) then
-        l_message = jr_str(jr_lit("jls_7901d82b757cbbcc"))
-        ForcedLogUtil__s_log_2__hSO(jr_concat(l_message, jr_strOfLong(l_pointerId)), this)
-        if (jexc != 0) then
+        if (l_pointerId > GameInputMotionEventProcessorAPI5__uget_TOTAL_MINUS_ONE(this)) then
+            l_message = jr_str(jr_lit("jls_7901d82b757cbbcc"))
+            ForcedLogUtil__s_log_2__hSO(jr_concat(l_message, jr_strOfLong(l_pointerId)), this)
+            if (jexc != 0) then
+                return 0
+            end
             return 0
+        else
+            return 1
         end
-        return 0
-    else
-        return 1
-    end
     return 0
     return 0
 end
@@ -146,150 +146,150 @@ def GameInputMotionEventProcessorAPI5__m_process_1__pO(this, p_motionEvent)
     jfirst_N70406 = 0
     l_e = 0
     l_motionEvent = p_motionEvent
-    while true do
-        l_action = jm_getAction_0(l_motionEvent)
-        if (jexc != 0) then
+        while true do
+            l_action = jm_getAction_0(l_motionEvent)
+            if (jexc != 0) then
+                break
+            end
+            l_total = jr_alen(GameInputMotionEventProcessorAPI5__uget_motionRecognizerArray(this))
+            if (l_total > jm_getPointerCount_0(l_motionEvent)) then
+                l_total = jm_getPointerCount_0(l_motionEvent)
+                if (jexc != 0) then
+                    break
+                end
+            else
+                l_message = jr_str(jr_lit("jls_57f7ae477cd8d6a7"))
+                ForcedLogUtil__s_log_2__hSO(jr_concat(l_message, jr_strOf(jm_getPointerCount_0(l_motionEvent))), this)
+                if (jexc != 0) then
+                    break
+                end
+            end
+            l_totalMinusOne = ji((l_total - 1))
+            if (l_action == MotionEvent__sget_ACTION_DOWN()) then
+                l_pointerIndex = l_totalMinusOne
+                jfirst_N71572 = 1
+                while true do
+                    if (not (jfirst_N71572 != 0)) then
+                        l_pointerIndex = ji((l_pointerIndex - 1))
+                    end
+                    jfirst_N71572 = 0
+                    if (not (l_pointerIndex >= 0)) then
+                        break
+                    end
+                    l_pointerId = jm_getPointerId_1__hI(l_motionEvent, l_pointerIndex)
+                    if (jexc != 0) then
+                        break
+                    end
+                    if (jm_isValid_1__hI(this, l_pointerId) != 0) then
+                        l_scalableListener = jm_getScalableListener_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this))
+                        if (jexc != 0) then
+                            break
+                        end
+                        l_x = ji((jr_f32(jr_ddiv((ji((jm_getX_1__hI(l_motionEvent, l_pointerIndex) - jm_getLeft_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this))))), jm_getRatio_1__hD(l_scalableListener, jm_getRatio_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this)))))))
+                        if (jexc != 0) then
+                            break
+                        end
+                        l_y = ji((jr_f32(jr_ddiv((ji((jm_getY_1__hI(l_motionEvent, l_pointerIndex) - jm_getTop_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this))))), jm_getRatio_1__hD(l_scalableListener, jm_getRatio_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this)))))))
+                        if (jexc != 0) then
+                            break
+                        end
+                        jm_processStartMotionEvent_4__hIIUI(jr_aget(GameInputMotionEventProcessorAPI5__uget_motionRecognizerArray(this), l_pointerId), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0)
+                        if (jexc != 0) then
+                            break
+                        end
+                    end
+                end
+                if (jexc != 0) then
+                    break
+                end
+            elif ((l_action == MotionEvent__sget_ACTION_UP()) or (l_action == MotionEvent__sget_ACTION_CANCEL())) then
+                l_pointerIndex = l_totalMinusOne
+                jfirst_N70985 = 1
+                while true do
+                    if (not (jfirst_N70985 != 0)) then
+                        l_pointerIndex = ji((l_pointerIndex - 1))
+                    end
+                    jfirst_N70985 = 0
+                    if (not (l_pointerIndex >= 0)) then
+                        break
+                    end
+                    l_pointerId = jm_getPointerId_1__hI(l_motionEvent, l_pointerIndex)
+                    if (jexc != 0) then
+                        break
+                    end
+                    if (jm_isValid_1__hI(this, l_pointerId) != 0) then
+                        l_scalableListener = jm_getScalableListener_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this))
+                        if (jexc != 0) then
+                            break
+                        end
+                        l_x = ji((jr_f32(jr_ddiv((ji((jm_getX_1__hI(l_motionEvent, l_pointerIndex) - jm_getLeft_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this))))), jm_getRatio_1__hD(l_scalableListener, jm_getRatio_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this)))))))
+                        if (jexc != 0) then
+                            break
+                        end
+                        l_y = ji((jr_f32(jr_ddiv((ji((jm_getY_1__hI(l_motionEvent, l_pointerIndex) - jm_getTop_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this))))), jm_getRatio_1__hD(l_scalableListener, jm_getRatio_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this)))))))
+                        if (jexc != 0) then
+                            break
+                        end
+                        jm_processEndMotionEvent_4__hIIUI(jr_aget(GameInputMotionEventProcessorAPI5__uget_motionRecognizerArray(this), l_pointerId), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0)
+                        if (jexc != 0) then
+                            break
+                        end
+                    end
+                end
+                if (jexc != 0) then
+                    break
+                end
+            elif (l_action == MotionEvent__sget_ACTION_MOVE()) then
+                l_pointerIndex = l_totalMinusOne
+                jfirst_N70406 = 1
+                while true do
+                    if (not (jfirst_N70406 != 0)) then
+                        l_pointerIndex = ji((l_pointerIndex - 1))
+                    end
+                    jfirst_N70406 = 0
+                    if (not (l_pointerIndex >= 0)) then
+                        break
+                    end
+                    l_pointerId = jm_getPointerId_1__hI(l_motionEvent, l_pointerIndex)
+                    if (jexc != 0) then
+                        break
+                    end
+                    if (jm_isValid_1__hI(this, l_pointerId) != 0) then
+                        l_scalableListener = jm_getScalableListener_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this))
+                        if (jexc != 0) then
+                            break
+                        end
+                        l_x = ji((jr_f32(jr_ddiv((ji((jm_getX_1__hI(l_motionEvent, l_pointerIndex) - jm_getLeft_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this))))), jm_getRatio_1__hD(l_scalableListener, jm_getRatio_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this)))))))
+                        if (jexc != 0) then
+                            break
+                        end
+                        l_y = ji((jr_f32(jr_ddiv((ji((jm_getY_1__hI(l_motionEvent, l_pointerIndex) - jm_getTop_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this))))), jm_getRatio_1__hD(l_scalableListener, jm_getRatio_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this)))))))
+                        if (jexc != 0) then
+                            break
+                        end
+                        jm_processDraggedMotionEvent_4__hIIUI(jr_aget(GameInputMotionEventProcessorAPI5__uget_motionRecognizerArray(this), l_pointerId), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0)
+                        if (jexc != 0) then
+                            break
+                        end
+                    end
+                end
+                if (jexc != 0) then
+                    break
+                end
+            end
             break
         end
-        l_total = jr_alen(GameInputMotionEventProcessorAPI5__uget_motionRecognizerArray(this))
-        if (l_total > jm_getPointerCount_0(l_motionEvent)) then
-            l_total = jm_getPointerCount_0(l_motionEvent)
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(GameInputMotionEventProcessorAPI5__uget_logUtil(this), jgetf_EXCEPTION(GameInputMotionEventProcessorAPI5__uget_commonStrings(this)), this, jgetf_PROCESS(GameInputMotionEventProcessorAPI5__uget_commonStrings(this)), l_e)
             if (jexc != 0) then
-                break
-            end
-        else
-            l_message = jr_str(jr_lit("jls_57f7ae477cd8d6a7"))
-            ForcedLogUtil__s_log_2__hSO(jr_concat(l_message, jr_strOf(jm_getPointerCount_0(l_motionEvent))), this)
-            if (jexc != 0) then
-                break
+                return 0
             end
         end
-        l_totalMinusOne = ji((l_total - 1))
-        if (l_action == MotionEvent__sget_ACTION_DOWN()) then
-            l_pointerIndex = l_totalMinusOne
-            jfirst_N71572 = 1
-            while true do
-                if (not (jfirst_N71572 != 0)) then
-                    l_pointerIndex = ji((l_pointerIndex - 1))
-                end
-                jfirst_N71572 = 0
-                if (not (l_pointerIndex >= 0)) then
-                    break
-                end
-                l_pointerId = jm_getPointerId_1__hI(l_motionEvent, l_pointerIndex)
-                if (jexc != 0) then
-                    break
-                end
-                if (jm_isValid_1__hI(this, l_pointerId) != 0) then
-                    l_scalableListener = jm_getScalableListener_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this))
-                    if (jexc != 0) then
-                        break
-                    end
-                    l_x = ji((jr_f32(jr_ddiv((ji((jm_getX_1__hI(l_motionEvent, l_pointerIndex) - jm_getLeft_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this))))), jm_getRatio_1__hD(l_scalableListener, jm_getRatio_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this)))))))
-                    if (jexc != 0) then
-                        break
-                    end
-                    l_y = ji((jr_f32(jr_ddiv((ji((jm_getY_1__hI(l_motionEvent, l_pointerIndex) - jm_getTop_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this))))), jm_getRatio_1__hD(l_scalableListener, jm_getRatio_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this)))))))
-                    if (jexc != 0) then
-                        break
-                    end
-                    jm_processStartMotionEvent_4__hIIUI(jr_aget(GameInputMotionEventProcessorAPI5__uget_motionRecognizerArray(this), l_pointerId), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0)
-                    if (jexc != 0) then
-                        break
-                    end
-                end
-            end
-            if (jexc != 0) then
-                break
-            end
-        elif ((l_action == MotionEvent__sget_ACTION_UP()) or (l_action == MotionEvent__sget_ACTION_CANCEL())) then
-            l_pointerIndex = l_totalMinusOne
-            jfirst_N70985 = 1
-            while true do
-                if (not (jfirst_N70985 != 0)) then
-                    l_pointerIndex = ji((l_pointerIndex - 1))
-                end
-                jfirst_N70985 = 0
-                if (not (l_pointerIndex >= 0)) then
-                    break
-                end
-                l_pointerId = jm_getPointerId_1__hI(l_motionEvent, l_pointerIndex)
-                if (jexc != 0) then
-                    break
-                end
-                if (jm_isValid_1__hI(this, l_pointerId) != 0) then
-                    l_scalableListener = jm_getScalableListener_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this))
-                    if (jexc != 0) then
-                        break
-                    end
-                    l_x = ji((jr_f32(jr_ddiv((ji((jm_getX_1__hI(l_motionEvent, l_pointerIndex) - jm_getLeft_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this))))), jm_getRatio_1__hD(l_scalableListener, jm_getRatio_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this)))))))
-                    if (jexc != 0) then
-                        break
-                    end
-                    l_y = ji((jr_f32(jr_ddiv((ji((jm_getY_1__hI(l_motionEvent, l_pointerIndex) - jm_getTop_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this))))), jm_getRatio_1__hD(l_scalableListener, jm_getRatio_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this)))))))
-                    if (jexc != 0) then
-                        break
-                    end
-                    jm_processEndMotionEvent_4__hIIUI(jr_aget(GameInputMotionEventProcessorAPI5__uget_motionRecognizerArray(this), l_pointerId), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0)
-                    if (jexc != 0) then
-                        break
-                    end
-                end
-            end
-            if (jexc != 0) then
-                break
-            end
-        elif (l_action == MotionEvent__sget_ACTION_MOVE()) then
-            l_pointerIndex = l_totalMinusOne
-            jfirst_N70406 = 1
-            while true do
-                if (not (jfirst_N70406 != 0)) then
-                    l_pointerIndex = ji((l_pointerIndex - 1))
-                end
-                jfirst_N70406 = 0
-                if (not (l_pointerIndex >= 0)) then
-                    break
-                end
-                l_pointerId = jm_getPointerId_1__hI(l_motionEvent, l_pointerIndex)
-                if (jexc != 0) then
-                    break
-                end
-                if (jm_isValid_1__hI(this, l_pointerId) != 0) then
-                    l_scalableListener = jm_getScalableListener_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this))
-                    if (jexc != 0) then
-                        break
-                    end
-                    l_x = ji((jr_f32(jr_ddiv((ji((jm_getX_1__hI(l_motionEvent, l_pointerIndex) - jm_getLeft_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this))))), jm_getRatio_1__hD(l_scalableListener, jm_getRatio_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this)))))))
-                    if (jexc != 0) then
-                        break
-                    end
-                    l_y = ji((jr_f32(jr_ddiv((ji((jm_getY_1__hI(l_motionEvent, l_pointerIndex) - jm_getTop_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this))))), jm_getRatio_1__hD(l_scalableListener, jm_getRatio_0(GameInputMotionEventProcessorAPI5__uget_displayInfo(this)))))))
-                    if (jexc != 0) then
-                        break
-                    end
-                    jm_processDraggedMotionEvent_4__hIIUI(jr_aget(GameInputMotionEventProcessorAPI5__uget_motionRecognizerArray(this), l_pointerId), l_x, l_y, jm_getDeviceId_0(l_motionEvent), 0)
-                    if (jexc != 0) then
-                        break
-                    end
-                end
-            end
-            if (jexc != 0) then
-                break
-            end
-        end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(GameInputMotionEventProcessorAPI5__uget_logUtil(this), jgetf_EXCEPTION(GameInputMotionEventProcessorAPI5__uget_commonStrings(this)), this, jgetf_PROCESS(GameInputMotionEventProcessorAPI5__uget_commonStrings(this)), l_e)
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

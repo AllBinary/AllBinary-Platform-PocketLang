@@ -49,12 +49,12 @@ def NullPriorityRunnable__new_0()
     return 0
 end
 def NullPriorityRunnable__m_getPriority_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def NullPriorityRunnable__m_isDone_0(this)
-    return 1
+        return 1
     return 0
     return 0
 end

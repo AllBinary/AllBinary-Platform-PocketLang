@@ -63,7 +63,7 @@ def ModifierBaseProcessor__new_0()
 end
 def ModifierBaseProcessor__s_getInstance_0()
     ModifierBaseProcessor__clinit()
-    return ModifierBaseProcessor__sget_instance()
+        return ModifierBaseProcessor__sget_instance()
     return 0
     return 0
 end

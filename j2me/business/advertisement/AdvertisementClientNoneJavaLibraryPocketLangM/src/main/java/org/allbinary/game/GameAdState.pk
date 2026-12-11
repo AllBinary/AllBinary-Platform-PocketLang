@@ -64,7 +64,7 @@ end
 def GameAdState__m_onEvent_1__pO(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
-        GameAdStateBase__m_onEvent_1__hO(this, l_eventObject)
+        GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
         if (jexc != 0) then
             return 0
         end

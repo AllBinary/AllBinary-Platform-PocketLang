@@ -77,45 +77,45 @@ def ColorsView__m_getColorNode_4__pOIII(this, p_document, p_redIndex, p_greenInd
     l_redIndex = p_redIndex
     l_greenIndex = p_greenIndex
     l_blueIndex = p_blueIndex
-    l_hexColorStringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_redIndex < ColorsView__uget_HEXRADIX(this)) then
-        jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)))
+        l_hexColorStringBuffer = StringMaker__new_0()
         if (jexc != 0) then
             return 0
         end
-    end
-    jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_redIndex, ColorsView__uget_HEXRADIX(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_greenIndex < ColorsView__uget_HEXRADIX(this)) then
-        jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)))
+        if (l_redIndex < ColorsView__uget_HEXRADIX(this)) then
+            jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_redIndex, ColorsView__uget_HEXRADIX(this)))
         if (jexc != 0) then
             return 0
         end
-    end
-    jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_greenIndex, ColorsView__uget_HEXRADIX(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_blueIndex < ColorsView__uget_HEXRADIX(this)) then
-        jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)))
+        if (l_greenIndex < ColorsView__uget_HEXRADIX(this)) then
+            jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_greenIndex, ColorsView__uget_HEXRADIX(this)))
         if (jexc != 0) then
             return 0
         end
-    end
-    jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_blueIndex, ColorsView__uget_HEXRADIX(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    l_colorNode = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jm_toString_0(l_hexColorStringBuffer))
-    if (jexc != 0) then
-        return 0
-    end
-    return l_colorNode
+        if (l_blueIndex < ColorsView__uget_HEXRADIX(this)) then
+            jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_blueIndex, ColorsView__uget_HEXRADIX(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        l_colorNode = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jm_toString_0(l_hexColorStringBuffer))
+        if (jexc != 0) then
+            return 0
+        end
+        return l_colorNode
     return 0
     return 0
 end
@@ -144,113 +144,117 @@ def ColorsView__m_toXmlNode_1__pO(this, p_document)
     jfirst_N70218 = 0
     jfirst_N70226 = 0
     l_document = p_document
-    l_node = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(ColorsData__s_getInstance_0()), jr_str(jr_lit("jls_ff1ad55a792e2979")))
-    if (jexc != 0) then
-        return 0
-    end
-    l_blackNode = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jr_str(jr_lit("jls_150cc623e59bea39")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendChild_1__hO(l_node, l_blackNode)
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N68323 = 1
-    while true do
-        if (not (jfirst_N68323 != 0)) then
-            l_index = ji((l_index + ColorsView__uget_delta(this)))
-        end
-        jfirst_N68323 = 0
-        if (not (l_index < ColorsView__uget_MAX(this))) then
-            break
-        end
-        l_hexColorStringBuffer = StringMaker__new_0()
+        l_node = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorsData__s_getInstance_0()), jr_str(jr_lit("jls_ff1ad55a792e2979")))
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (l_index < ColorsView__uget_HEXRADIX(this)) then
-            jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)))
-            if (jexc != 0) then
-                break
-            end
-        end
-        jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_index, ColorsView__uget_HEXRADIX(this)))
+        l_blackNode = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jr_str(jr_lit("jls_150cc623e59bea39")))
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (l_index < ColorsView__uget_HEXRADIX(this)) then
-            jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)))
-            if (jexc != 0) then
-                break
-            end
-        end
-        jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_index, ColorsView__uget_HEXRADIX(this)))
+        jm_appendChild_1__hO__xNode(l_node, l_blackNode)
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (l_index < ColorsView__uget_HEXRADIX(this)) then
-            jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)))
-            if (jexc != 0) then
-                break
-            end
-        end
-        jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_index, ColorsView__uget_HEXRADIX(this)))
-        if (jexc != 0) then
-            break
-        end
-        l_colorNode = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jm_toString_0(l_hexColorStringBuffer))
-        if (jexc != 0) then
-            break
-        end
-        jm_appendChild_1__hO(l_node, l_colorNode)
-        if (jexc != 0) then
-            break
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    l_whiteNode = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jr_str(jr_lit("jls_89d99182a8b6afff")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendChild_1__hO(l_node, l_whiteNode)
-    if (jexc != 0) then
-        return 0
-    end
-    l_blueIndex = jidiv(ColorsView__uget_MAX(this), 2)
-    jfirst_N69097 = 1
-    while true do
-        if (not (jfirst_N69097 != 0)) then
-            l_blueIndex = ji((l_blueIndex + ColorsView__uget_delta(this)))
-        end
-        jfirst_N69097 = 0
-        if (not (l_blueIndex < ColorsView__uget_MAX(this))) then
-            break
-        end
-        l_greenIndex = 0
-        jfirst_N69105 = 1
+        l_index = 0
+        jfirst_N68323 = 1
         while true do
-            if (not (jfirst_N69105 != 0)) then
-                l_greenIndex = ji((l_greenIndex + ColorsView__uget_delta(this)))
+            if (not (jfirst_N68323 != 0)) then
+                l_index = ji((l_index + ColorsView__uget_delta(this)))
             end
-            jfirst_N69105 = 0
-            if (not (l_greenIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
+            jfirst_N68323 = 0
+            if (not (l_index < ColorsView__uget_MAX(this))) then
                 break
             end
-            l_redIndex = 0
-            jfirst_N69113 = 1
-            while true do
-                if (not (jfirst_N69113 != 0)) then
-                    l_redIndex = ji((l_redIndex + ColorsView__uget_delta(this)))
-                end
-                jfirst_N69113 = 0
-                if (not (l_redIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
+            l_hexColorStringBuffer = StringMaker__new_0()
+            if (jexc != 0) then
+                break
+            end
+            if (l_index < ColorsView__uget_HEXRADIX(this)) then
+                jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)))
+                if (jexc != 0) then
                     break
                 end
-                jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII(this, l_document, l_redIndex, l_greenIndex, l_blueIndex))
+            end
+            jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_index, ColorsView__uget_HEXRADIX(this)))
+            if (jexc != 0) then
+                break
+            end
+            if (l_index < ColorsView__uget_HEXRADIX(this)) then
+                jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_index, ColorsView__uget_HEXRADIX(this)))
+            if (jexc != 0) then
+                break
+            end
+            if (l_index < ColorsView__uget_HEXRADIX(this)) then
+                jm_append_1__hS(l_hexColorStringBuffer, jgetf_ZERO(ColorsView__uget_commonPhoneStrings(this)))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            jm_append_1__hS(l_hexColorStringBuffer, Integer__s_toString_2__hII(l_index, ColorsView__uget_HEXRADIX(this)))
+            if (jexc != 0) then
+                break
+            end
+            l_colorNode = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jm_toString_0(l_hexColorStringBuffer))
+            if (jexc != 0) then
+                break
+            end
+            jm_appendChild_1__hO__xNode(l_node, l_colorNode)
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        l_whiteNode = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorData__s_getInstance_0()), jr_str(jr_lit("jls_89d99182a8b6afff")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_appendChild_1__hO__xNode(l_node, l_whiteNode)
+        if (jexc != 0) then
+            return 0
+        end
+        l_blueIndex = jidiv(ColorsView__uget_MAX(this), 2)
+        jfirst_N69097 = 1
+        while true do
+            if (not (jfirst_N69097 != 0)) then
+                l_blueIndex = ji((l_blueIndex + ColorsView__uget_delta(this)))
+            end
+            jfirst_N69097 = 0
+            if (not (l_blueIndex < ColorsView__uget_MAX(this))) then
+                break
+            end
+            l_greenIndex = 0
+            jfirst_N69105 = 1
+            while true do
+                if (not (jfirst_N69105 != 0)) then
+                    l_greenIndex = ji((l_greenIndex + ColorsView__uget_delta(this)))
+                end
+                jfirst_N69105 = 0
+                if (not (l_greenIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
+                    break
+                end
+                l_redIndex = 0
+                jfirst_N69113 = 1
+                while true do
+                    if (not (jfirst_N69113 != 0)) then
+                        l_redIndex = ji((l_redIndex + ColorsView__uget_delta(this)))
+                    end
+                    jfirst_N69113 = 0
+                    if (not (l_redIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
+                        break
+                    end
+                    jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII__xDocument_int_int_int(this, l_document, l_redIndex, l_greenIndex, l_blueIndex))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
                 if (jexc != 0) then
                     break
                 end
@@ -260,135 +264,43 @@ def ColorsView__m_toXmlNode_1__pO(this, p_document)
             end
         end
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    l_redIndex = jidiv(ColorsView__uget_MAX(this), 2)
-    jfirst_N69468 = 1
-    while true do
-        if (not (jfirst_N69468 != 0)) then
-            l_redIndex = ji((l_redIndex + ColorsView__uget_delta(this)))
-        end
-        jfirst_N69468 = 0
-        if (not (l_redIndex < ColorsView__uget_MAX(this))) then
-            break
-        end
-        l_greenIndex = 0
-        jfirst_N69476 = 1
+        l_redIndex = jidiv(ColorsView__uget_MAX(this), 2)
+        jfirst_N69468 = 1
         while true do
-            if (not (jfirst_N69476 != 0)) then
-                l_greenIndex = ji((l_greenIndex + ColorsView__uget_delta(this)))
-            end
-            jfirst_N69476 = 0
-            if (not (l_greenIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
-                break
-            end
-            l_blueIndex = 0
-            jfirst_N69484 = 1
-            while true do
-                if (not (jfirst_N69484 != 0)) then
-                    l_blueIndex = ji((l_blueIndex + ColorsView__uget_delta(this)))
-                end
-                jfirst_N69484 = 0
-                if (not (l_blueIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
-                    break
-                end
-                jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII(this, l_document, l_redIndex, l_greenIndex, l_blueIndex))
-                if (jexc != 0) then
-                    break
-                end
-            end
-            if (jexc != 0) then
-                break
-            end
-        end
-        if (jexc != 0) then
-            break
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    l_greenIndex = jidiv(ColorsView__uget_MAX(this), 2)
-    jfirst_N69839 = 1
-    while true do
-        if (not (jfirst_N69839 != 0)) then
-            l_greenIndex = ji((l_greenIndex + ColorsView__uget_delta(this)))
-        end
-        jfirst_N69839 = 0
-        if (not (l_greenIndex < ColorsView__uget_MAX(this))) then
-            break
-        end
-        l_redIndex = 0
-        jfirst_N69847 = 1
-        while true do
-            if (not (jfirst_N69847 != 0)) then
+            if (not (jfirst_N69468 != 0)) then
                 l_redIndex = ji((l_redIndex + ColorsView__uget_delta(this)))
             end
-            jfirst_N69847 = 0
-            if (not (l_redIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
-                break
-            end
-            l_blueIndex = 0
-            jfirst_N69855 = 1
-            while true do
-                if (not (jfirst_N69855 != 0)) then
-                    l_blueIndex = ji((l_blueIndex + ColorsView__uget_delta(this)))
-                end
-                jfirst_N69855 = 0
-                if (not (l_blueIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
-                    break
-                end
-                jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII(this, l_document, l_redIndex, l_greenIndex, l_blueIndex))
-                if (jexc != 0) then
-                    break
-                end
-            end
-            if (jexc != 0) then
-                break
-            end
-        end
-        if (jexc != 0) then
-            break
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    l_greenIndex = 0
-    jfirst_N70210 = 1
-    while true do
-        if (not (jfirst_N70210 != 0)) then
-            l_greenIndex = ji((l_greenIndex + ji(jr_imul(2, ColorsView__uget_delta(this)))))
-        end
-        jfirst_N70210 = 0
-        if (not (l_greenIndex < ColorsView__uget_MAX(this))) then
-            break
-        end
-        l_redIndex = 0
-        jfirst_N70218 = 1
-        while true do
-            if (not (jfirst_N70218 != 0)) then
-                l_redIndex = ji((l_redIndex + ji(jr_imul(2, ColorsView__uget_delta(this)))))
-            end
-            jfirst_N70218 = 0
+            jfirst_N69468 = 0
             if (not (l_redIndex < ColorsView__uget_MAX(this))) then
                 break
             end
-            l_blueIndex = 0
-            jfirst_N70226 = 1
+            l_greenIndex = 0
+            jfirst_N69476 = 1
             while true do
-                if (not (jfirst_N70226 != 0)) then
-                    l_blueIndex = ji((l_blueIndex + ji(jr_imul(2, ColorsView__uget_delta(this)))))
+                if (not (jfirst_N69476 != 0)) then
+                    l_greenIndex = ji((l_greenIndex + ColorsView__uget_delta(this)))
                 end
-                jfirst_N70226 = 0
-                if (not (l_blueIndex < ColorsView__uget_MAX(this))) then
+                jfirst_N69476 = 0
+                if (not (l_greenIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
                     break
                 end
-                jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII(this, l_document, l_redIndex, l_greenIndex, l_blueIndex))
+                l_blueIndex = 0
+                jfirst_N69484 = 1
+                while true do
+                    if (not (jfirst_N69484 != 0)) then
+                        l_blueIndex = ji((l_blueIndex + ColorsView__uget_delta(this)))
+                    end
+                    jfirst_N69484 = 0
+                    if (not (l_blueIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
+                        break
+                    end
+                    jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII__xDocument_int_int_int(this, l_document, l_redIndex, l_greenIndex, l_blueIndex))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
                 if (jexc != 0) then
                     break
                 end
@@ -398,13 +310,101 @@ def ColorsView__m_toXmlNode_1__pO(this, p_document)
             end
         end
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return l_node
+        l_greenIndex = jidiv(ColorsView__uget_MAX(this), 2)
+        jfirst_N69839 = 1
+        while true do
+            if (not (jfirst_N69839 != 0)) then
+                l_greenIndex = ji((l_greenIndex + ColorsView__uget_delta(this)))
+            end
+            jfirst_N69839 = 0
+            if (not (l_greenIndex < ColorsView__uget_MAX(this))) then
+                break
+            end
+            l_redIndex = 0
+            jfirst_N69847 = 1
+            while true do
+                if (not (jfirst_N69847 != 0)) then
+                    l_redIndex = ji((l_redIndex + ColorsView__uget_delta(this)))
+                end
+                jfirst_N69847 = 0
+                if (not (l_redIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
+                    break
+                end
+                l_blueIndex = 0
+                jfirst_N69855 = 1
+                while true do
+                    if (not (jfirst_N69855 != 0)) then
+                        l_blueIndex = ji((l_blueIndex + ColorsView__uget_delta(this)))
+                    end
+                    jfirst_N69855 = 0
+                    if (not (l_blueIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
+                        break
+                    end
+                    jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII__xDocument_int_int_int(this, l_document, l_redIndex, l_greenIndex, l_blueIndex))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        l_greenIndex = 0
+        jfirst_N70210 = 1
+        while true do
+            if (not (jfirst_N70210 != 0)) then
+                l_greenIndex = ji((l_greenIndex + ji(jr_imul(2, ColorsView__uget_delta(this)))))
+            end
+            jfirst_N70210 = 0
+            if (not (l_greenIndex < ColorsView__uget_MAX(this))) then
+                break
+            end
+            l_redIndex = 0
+            jfirst_N70218 = 1
+            while true do
+                if (not (jfirst_N70218 != 0)) then
+                    l_redIndex = ji((l_redIndex + ji(jr_imul(2, ColorsView__uget_delta(this)))))
+                end
+                jfirst_N70218 = 0
+                if (not (l_redIndex < ColorsView__uget_MAX(this))) then
+                    break
+                end
+                l_blueIndex = 0
+                jfirst_N70226 = 1
+                while true do
+                    if (not (jfirst_N70226 != 0)) then
+                        l_blueIndex = ji((l_blueIndex + ji(jr_imul(2, ColorsView__uget_delta(this)))))
+                    end
+                    jfirst_N70226 = 0
+                    if (not (l_blueIndex < ColorsView__uget_MAX(this))) then
+                        break
+                    end
+                    jm_appendChild_1__hO(l_node, jm_getColorNode_4__hOIII__xDocument_int_int_int(this, l_document, l_redIndex, l_greenIndex, l_blueIndex))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        return l_node
     return 0
     return 0
 end

@@ -34,15 +34,15 @@ def ContextTransformer__init_2(this, p_abeClientInformation, p_transformInfoInte
     l_transformInfoInterface = 0
     l_abeClientInformation = p_abeClientInformation
     l_transformInfoInterface = p_transformInfoInterface
-    BasicTransformer__init_2(this, l_abeClientInformation, l_transformInfoInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    ContextTransformer__initFields(this)
-    jm_setURIResolver_1__hO(this, ContextUriResolver__new_1(jm_getURIResolver_0(this)))
-    if (jexc != 0) then
-        return 0
-    end
+        BasicTransformer__init_2(this, l_abeClientInformation, l_transformInfoInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        ContextTransformer__initFields(this)
+        jm_setURIResolver_1__hO__xURIResolver(this, ContextUriResolver__new_1(jm_getURIResolver_0(this)))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

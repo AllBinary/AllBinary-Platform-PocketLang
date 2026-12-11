@@ -67,26 +67,26 @@ def ImageWaitCompleteUtil__m_waitForImage_2__pOS(this, p_image, p_name)
     l_name = 0
     l_image = p_image
     l_name = p_name
-    jm_setStartTimeTNT_0(ImageWaitCompleteUtil__uget_timeDelayHelper(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_waitForATime_3__hOSO(this, l_image, l_name, ImageWaitCompleteUtil__uget_timeDelayHelper(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setStartTimeTNT_0(ImageWaitCompleteUtil__uget_timeDelayHelper(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_waitForATime_3__hOSO(this, l_image, l_name, ImageWaitCompleteUtil__uget_timeDelayHelper(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def ImageWaitCompleteUtil__m_handleTimeout_1__pS(this, p_name)
     l_name = 0
     l_name = p_name
-    if (jm_isTimeTNT_0(ImageWaitCompleteUtil__uget_timeDelayHelper(this)) != 0) then
-        jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_01e42fd499d2d745")), l_name)))
-        if (jexc != 0) then
-            return 0
+        if (jm_isTimeTNT_0(ImageWaitCompleteUtil__uget_timeDelayHelper(this)) != 0) then
+            jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_01e42fd499d2d745")), l_name)))
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end
@@ -99,28 +99,28 @@ def ImageWaitCompleteUtil__m_waitForATime_3__pOSO(this, p_image, p_name, p_timeD
     l_image = p_image
     l_name = p_name
     l_timeDelayHelper = p_timeDelayHelper
-    l_playnImage = l_image
-    l_playnCoreImage = jm_getImage_0(l_playnImage)
-    if (jexc != 0) then
-        return 0
-    end
-    while ((not (jm_isReady_0(l_playnCoreImage) != 0)) or (jladd(jm_width_0(l_playnCoreImage), jm_height_0(l_playnCoreImage)) <= 0)) do
-        if (jm_isTimeTNT_0(l_timeDelayHelper) != 0) then
-            jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_aa0d66a9c9ecbb82")), l_name)))
-            if (jexc != 0) then
-                break
-            end
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    if (not (jm_isReady_0(l_image) != 0)) then
-        jm_init_1__hU(l_image, jm_getImage_0(l_image))
+        l_playnImage = l_image
+        l_playnCoreImage = jm_getImage_0(l_playnImage)
         if (jexc != 0) then
             return 0
         end
-    end
+        while ((not (jm_isReady_0(l_playnCoreImage) != 0)) or (jladd(jm_width_0(l_playnCoreImage), jm_height_0(l_playnCoreImage)) <= 0)) do
+            if (jm_isTimeTNT_0(l_timeDelayHelper) != 0) then
+                jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_aa0d66a9c9ecbb82")), l_name)))
+                if (jexc != 0) then
+                    break
+                end
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        if (not (jm_isReady_0(l_image) != 0)) then
+            jm_init_1__hU(l_image, jm_getImage_0(l_image))
+            if (jexc != 0) then
+                return 0
+            end
+        end
     return 0
     return 0
 end
@@ -130,41 +130,41 @@ def ImageWaitCompleteUtil__m_waitForAll_0(this)
     l_size = 0
     l_index = 0
     jfirst_N73906 = 0
-    jm_setStartTimeTNT_0(ImageWaitCompleteUtil__uget_allTimeDelayHelper(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_hashtable = jm_getHashtableP_0(GameFeatureImageCacheFactory__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    l_objectArray = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable)
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jr_alen(l_objectArray)
-    PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit("jls_4efc82ddb4596c97")), jr_strOfLong(l_size)), this, jr_str(jr_lit("jls_236217299fed2b11")))
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N73906 = 1
-    while true do
-        if (not (jfirst_N73906 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N73906 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        jm_waitForATime_3__hOOO(this, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)), jr_aget(l_objectArray, l_index), ImageWaitCompleteUtil__uget_allTimeDelayHelper(this))
+        jm_setStartTimeTNT_0(ImageWaitCompleteUtil__uget_allTimeDelayHelper(this))
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        l_hashtable = jm_getHashtableP_0(GameFeatureImageCacheFactory__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
+        l_objectArray = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable)
+        if (jexc != 0) then
+            return 0
+        end
+        l_size = jr_alen(l_objectArray)
+        PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit("jls_4efc82ddb4596c97")), jr_strOfLong(l_size)), this, jr_str(jr_lit("jls_236217299fed2b11")))
+        if (jexc != 0) then
+            return 0
+        end
+        l_index = 0
+        jfirst_N73906 = 1
+        while true do
+            if (not (jfirst_N73906 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N73906 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            jm_waitForATime_3__hOOO(this, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)), jr_aget(l_objectArray, l_index), ImageWaitCompleteUtil__uget_allTimeDelayHelper(this))
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

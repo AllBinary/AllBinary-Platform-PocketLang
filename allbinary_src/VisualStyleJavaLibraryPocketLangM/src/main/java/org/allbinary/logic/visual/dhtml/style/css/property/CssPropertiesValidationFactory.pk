@@ -49,7 +49,7 @@ def CssPropertiesValidationFactory__new_0()
     return this
     return 0
 end
-def CssPropertiesValidationFactory__s_getInstance_1__pO(p_nodeList)
+def CssPropertiesValidationFactory__s_getInstance_1__pO__xNodeList(p_nodeList)
     l_nodeList = 0
     l_propertiesVector = 0
     l_index = 0
@@ -58,52 +58,52 @@ def CssPropertiesValidationFactory__s_getInstance_1__pO(p_nodeList)
     l_cssPropertyValidationInterface = 0
     CssPropertiesValidationFactory__clinit()
     l_nodeList = p_nodeList
-    l_propertiesVector = BasicArrayListD__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N68124 = 1
-    while true do
-        if (not (jfirst_N68124 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N68124 = 0
-        if (not (l_index < jm_getLength_0(l_nodeList))) then
-            break
-        end
-        l_node = jm_item_1__hI(l_nodeList, l_index)
+        l_propertiesVector = BasicArrayListD__new_0()
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (jm_compareTo_1__hS(jm_getNodeName_0(l_node), jgetf_NAME(CssPropertyData__s_getInstance_0())) == 0) then
-            l_cssPropertyValidationInterface = CssPropertyValidationFactory__s_getInstance_1__hO(l_node)
+        l_index = 0
+        jfirst_N68124 = 1
+        while true do
+            if (not (jfirst_N68124 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N68124 = 0
+            if (not (l_index < jm_getLength_0(l_nodeList))) then
+                break
+            end
+            l_node = jm_item_1__hI(l_nodeList, l_index)
             if (jexc != 0) then
                 break
             end
-            jm_add_1__hO(l_propertiesVector, l_cssPropertyValidationInterface)
-            if (jexc != 0) then
-                break
+            if (jm_compareTo_1__hS(jm_getNodeName_0(l_node), jgetf_NAME(CssPropertyData__s_getInstance_0())) == 0) then
+                l_cssPropertyValidationInterface = CssPropertyValidationFactory__s_getInstance_1__hO__xNode(l_node)
+                if (jexc != 0) then
+                    break
+                end
+                jm_add_1__hO__xValidationInterface(l_propertiesVector, l_cssPropertyValidationInterface)
+                if (jexc != 0) then
+                    break
+                end
             end
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return l_propertiesVector
+        if (jexc != 0) then
+            return 0
+        end
+        return l_propertiesVector
     return 0
     return 0
 end
-def CssPropertiesValidationFactory__s_getInstance_1__pO(p_hashMap)
+def CssPropertiesValidationFactory__s_getInstance_1__pO__xHashMap(p_hashMap)
     l_hashMap = 0
     l_styles = 0
     CssPropertiesValidationFactory__clinit()
     l_hashMap = p_hashMap
-    l_styles = BasicArrayListD__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    return l_styles
+        l_styles = BasicArrayListD__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        return l_styles
     return 0
     return 0
 end

@@ -42,13 +42,13 @@ def HelperTag__init_1(this, p_tagHelperFactoryInterface)
         return 0
     end
     HelperTag__initFields(this)
-    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-        jm_putF_3__hSOS(HelperTag__uget_logUtil(this), jgetf_START(HelperTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(HelperTag__uget_commonStrings(this)))
-        if (jexc != 0) then
-            return 0
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            jm_putF_3__hSOS(HelperTag__uget_logUtil(this), jgetf_START(HelperTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(HelperTag__uget_commonStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    HelperTag__uset_tagHelperFactoryInterface(this, l_tagHelperFactoryInterface)
+        HelperTag__uset_tagHelperFactoryInterface(this, l_tagHelperFactoryInterface)
     return 0
     return 0
 end
@@ -64,35 +64,35 @@ def HelperTag__new_1(p_tagHelperFactoryInterface)
     return 0
 end
 def HelperTag__m_setHelper_0(this)
-    if (HelperTag__uget_anyType(this) == 0) then
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_putF_3__hSOS(HelperTag__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_773530032004e1b8")), jm_toString_0(jm_getPropertiesHashMap_0(this))), this, jr_str(jr_lit("jls_045987f9acbdbe58")))
+        if (HelperTag__uget_anyType(this) == 0) then
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_putF_3__hSOS(HelperTag__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_773530032004e1b8")), jm_toString_0(jm_getPropertiesHashMap_0(this))), this, jr_str(jr_lit("jls_045987f9acbdbe58")))
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            HelperTag__uset_anyType(this, jm_getInstance_2__hUU(HelperTag__uget_tagHelperFactoryInterface(this), jm_getPropertiesHashMap_0(this), HelperTag__uget_pageContext(this)))
             if (jexc != 0) then
                 return 0
             end
         end
-        HelperTag__uset_anyType(this, jm_getInstance_2__hUU(HelperTag__uget_tagHelperFactoryInterface(this), jm_getPropertiesHashMap_0(this), HelperTag__uget_pageContext(this)))
-        if (jexc != 0) then
-            return 0
-        end
-    end
     return 0
     return 0
 end
 def HelperTag__m_getHelper_0(this)
-    return HelperTag__uget_anyType(this)
+        return HelperTag__uget_anyType(this)
     return 0
     return 0
 end
 def HelperTag__m_doEndTag_0(this)
-    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-        jm_putF_3__hSOS(HelperTag__uget_logUtil(this), jr_str(jr_lit("jls_61e541a89152665c")), this, jr_str(jr_lit("jls_e1cd7938c942b134")))
-        if (jexc != 0) then
-            return 0
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            jm_putF_3__hSOS(HelperTag__uget_logUtil(this), jr_str(jr_lit("jls_61e541a89152665c")), this, jr_str(jr_lit("jls_e1cd7938c942b134")))
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    HelperTag__uset_anyType(this, 0)
-    return PropertiesTag__m_doEndTag_0(this)
+        HelperTag__uset_anyType(this, 0)
+        return PropertiesTag__m_doEndTag_0(this)
     return 0
     return 0
 end

@@ -48,10 +48,10 @@ def WaypointBehaviorBase__init_0(this)
         return 0
     end
     WaypointBehaviorBase__initFields(this)
-    WaypointBehaviorBase__uset_ownedWaypointList(this, BasicArrayListS__new_1(1))
-    if (jexc != 0) then
-        return 0
-    end
+        WaypointBehaviorBase__uset_ownedWaypointList(this, BasicArrayListS__new_1(1))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -67,12 +67,12 @@ def WaypointBehaviorBase__new_0()
     return 0
 end
 def WaypointBehaviorBase__m_getName_0(this)
-    return jr_classNameOf(this)
+        return jr_classNameOf(this)
     return 0
     return 0
 end
 def WaypointBehaviorBase__m_isRunning_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -83,40 +83,40 @@ def WaypointBehaviorBase__m_processTick_1__pO(this, p_allBinaryLayerManager)
     return 0
 end
 def WaypointBehaviorBase__m_getOwnedWaypointList_0(this)
-    return WaypointBehaviorBase__uget_ownedWaypointList(this)
+        return WaypointBehaviorBase__uget_ownedWaypointList(this)
     return 0
     return 0
 end
 def WaypointBehaviorBase__m_getWaypoint_0(this)
-    return WaypointBehaviorBase__uget_waypoint(this)
+        return WaypointBehaviorBase__uget_waypoint(this)
     return 0
     return 0
 end
 def WaypointBehaviorBase__m_setWaypoint_1__pO(this, p_waypoint)
     l_waypoint = 0
     l_waypoint = p_waypoint
-    WaypointBehaviorBase__uset_waypoint(this, l_waypoint)
+        WaypointBehaviorBase__uset_waypoint(this, l_waypoint)
     return 0
     return 0
 end
 def WaypointBehaviorBase__m_getSteeringVisitorList_0(this)
-    return WaypointBehaviorBase__uget_steeringVisitorList(this)
+        return WaypointBehaviorBase__uget_steeringVisitorList(this)
     return 0
     return 0
 end
 def WaypointBehaviorBase__m_getMovementLogicAsString_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def WaypointBehaviorBase__m_isWaypointListEmptyOrOnlyTargets_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -125,99 +125,99 @@ def WaypointBehaviorBase__m_isInSensorRange_2__pOI(this, p_layerInterface, p_tar
     l_targetDistance = 0
     l_layerInterface = p_layerInterface
     l_targetDistance = p_targetDistance
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def WaypointBehaviorBase__m_getCurrentTargetLayerInterface_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def WaypointBehaviorBase__m_getCurrentTargetingStateString_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def WaypointBehaviorBase__m_isTrackingWaypoint_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def WaypointBehaviorBase__m_getCurrentPathGeographicMapCellPosition_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def WaypointBehaviorBase__m_getCurrentGeographicMapCellHistory_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def WaypointBehaviorBase__m_isWaypointOverridesAttacking_0(this)
-    return WaypointBehaviorBase__uget_waypointOverridesAttacking(this)
+        return WaypointBehaviorBase__uget_waypointOverridesAttacking(this)
     return 0
     return 0
 end
 def WaypointBehaviorBase__m_getNextUnvisitedPathGeographicMapCellPosition_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def WaypointBehaviorBase__m_needToMove_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def WaypointBehaviorBase__m_setWaypointPathsList_1__pO(this, p_waypointPathsList)
     l_waypointPathsList = 0
     l_waypointPathsList = p_waypointPathsList
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def WaypointBehaviorBase__m_getWaypointPathsList_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def WaypointBehaviorBase__m_setTarget_1__pO(this, p_layerInterface)
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -226,18 +226,18 @@ def WaypointBehaviorBase__m_setTargetWithDistance_2__pOI(this, p_layerInterface,
     l_anotherTargetDistance = 0
     l_layerInterface = p_layerInterface
     l_anotherTargetDistance = p_anotherTargetDistance
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def WaypointBehaviorBase__m_clearTarget_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

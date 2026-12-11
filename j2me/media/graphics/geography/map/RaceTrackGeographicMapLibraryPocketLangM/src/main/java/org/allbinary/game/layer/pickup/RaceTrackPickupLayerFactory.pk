@@ -49,7 +49,7 @@ def RaceTrackPickupLayerFactory__new_0()
     return 0
 end
 def RaceTrackPickupLayerFactory__m_getInstance_0(this)
-    return RaceTrackPickupLayer__new_0()
+        return RaceTrackPickupLayer__new_0()
     return 0
     return 0
 end

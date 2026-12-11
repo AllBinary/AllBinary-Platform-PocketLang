@@ -49,7 +49,7 @@ def OpenGLGLU__new_0()
 end
 def OpenGLGLU__s_getInstance_0()
     OpenGLGLU__clinit()
-    return OpenGLGLU__sget_instance()
+        return OpenGLGLU__sget_instance()
     return 0
     return 0
 end
@@ -74,10 +74,10 @@ def OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD(this, p_gl, p_eyeX, p_eyeY, p_eyeZ, p
     l_upX = p_upX
     l_upY = p_upY
     l_upZ = p_upZ
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -106,10 +106,10 @@ def OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI(this, p_gl, p_objX, p_objY, p_objZ
     l_viewOffset = p_viewOffset
     l_win = p_win
     l_winOffset = p_winOffset
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -138,10 +138,10 @@ def OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI(this, p_gl, p_winX, p_winY, p_wi
     l_viewOffset = p_viewOffset
     l_obj = p_obj
     l_objOffset = p_objOffset
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -160,10 +160,10 @@ def OpenGLGLU__m_glFrustumf_7__pODDDDDD(this, p_gl, p_lt, p_rt, p_btm, p_top, p_
     l_top = p_top
     l_zNear = p_zNear
     l_zFar = p_zFar
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

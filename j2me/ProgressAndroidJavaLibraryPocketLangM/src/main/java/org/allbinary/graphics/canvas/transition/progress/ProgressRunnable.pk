@@ -41,9 +41,9 @@ def ProgressRunnable__init_2(this, p_midletActivity, p_progressCanvas)
         return 0
     end
     ProgressRunnable__initFields(this)
-    l_midletActivity2 = l_midletActivity
-    ProgressRunnable__uset_midletActivity(this, l_midletActivity2)
-    ProgressRunnable__uset_progressCanvas(this, l_progressCanvas)
+        l_midletActivity2 = l_midletActivity
+        ProgressRunnable__uset_midletActivity(this, l_midletActivity2)
+        ProgressRunnable__uset_progressCanvas(this, l_progressCanvas)
     return 0
     return 0
 end

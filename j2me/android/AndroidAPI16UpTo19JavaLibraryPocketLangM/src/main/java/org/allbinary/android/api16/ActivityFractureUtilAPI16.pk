@@ -63,7 +63,7 @@ def ActivityFractureUtilAPI16__new_0()
 end
 def ActivityFractureUtilAPI16__s_getInstance_0()
     ActivityFractureUtilAPI16__clinit()
-    return ActivityFractureUtilAPI16__sget_instance16()
+        return ActivityFractureUtilAPI16__sget_instance16()
     return 0
     return 0
 end
@@ -72,15 +72,15 @@ def ActivityFractureUtilAPI16__m_setFullScreen_1__pO(this, p_activity)
     l_decorView = 0
     l_visibility = 0
     l_activity = p_activity
-    l_decorView = jm_getDecorView_0(jm_getWindow_0(l_activity))
-    if (jexc != 0) then
-        return 0
-    end
-    l_visibility = (jr_or(View__sget_SYSTEM_UI_FLAG_HIDE_NAVIGATION(), View__sget_SYSTEM_UI_FLAG_FULLSCREEN()))
-    jm_setSystemUiVisibility_1__hI(l_decorView, l_visibility)
-    if (jexc != 0) then
-        return 0
-    end
+        l_decorView = jm_getDecorView_0(jm_getWindow_0(l_activity))
+        if (jexc != 0) then
+            return 0
+        end
+        l_visibility = (jr_or(View__sget_SYSTEM_UI_FLAG_HIDE_NAVIGATION(), View__sget_SYSTEM_UI_FLAG_FULLSCREEN()))
+        jm_setSystemUiVisibility_1__hI(l_decorView, l_visibility)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

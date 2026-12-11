@@ -84,7 +84,7 @@ def AbSqlTableUtil__new_0()
 end
 def AbSqlTableUtil__s_getInstance_0()
     AbSqlTableUtil__clinit()
-    return AbSqlTableUtil__sget_instance()
+        return AbSqlTableUtil__sget_instance()
     return 0
     return 0
 end
@@ -92,11 +92,11 @@ def AbSqlTableUtil__m_backupTable_1__pO(this, p_abSqlTable)
     l_abSqlTable = 0
     l_tableName = 0
     l_abSqlTable = p_abSqlTable
-    l_tableName = jm_getTableName_0(l_abSqlTable)
-    if (jexc != 0) then
-        return 0
-    end
-    return jr_concat(jr_concat(AbSqlTableUtil__uget_TABLE_LABEL(this), l_tableName), jr_str(jr_lit("jls_dfba89ccfda13af7")))
+        l_tableName = jm_getTableName_0(l_abSqlTable)
+        if (jexc != 0) then
+            return 0
+        end
+        return jr_concat(jr_concat(AbSqlTableUtil__uget_TABLE_LABEL(this), l_tableName), jr_str(jr_lit("jls_dfba89ccfda13af7")))
     return 0
     return 0
 end
@@ -107,27 +107,27 @@ def AbSqlTableUtil__m_restoreTable_2__pOO(this, p_abSqlTable, p_portion)
     l_stringBuffer = 0
     l_abSqlTable = p_abSqlTable
     l_portion = p_portion
-    l_tableName = jm_getTableName_0(l_abSqlTable)
-    if (jexc != 0) then
-        return 0
-    end
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, AbSqlTableUtil__uget_TABLE_LABEL(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, l_tableName)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_856c6e0e9512b5b5")))
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_toString_0(l_stringBuffer)
+        l_tableName = jm_getTableName_0(l_abSqlTable)
+        if (jexc != 0) then
+            return 0
+        end
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, AbSqlTableUtil__uget_TABLE_LABEL(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, l_tableName)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_856c6e0e9512b5b5")))
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 end

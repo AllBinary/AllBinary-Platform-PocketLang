@@ -77,13 +77,13 @@ def FinalPositionRaceTrackFactory__new_0()
 end
 def FinalPositionRaceTrackFactory__s_getInstance_0()
     FinalPositionRaceTrackFactory__clinit()
-    return ji((FinalPositionRaceTrackFactory__sset_index(ji((FinalPositionRaceTrackFactory__sget_index() + 1))) - 1))
+        return ji((FinalPositionRaceTrackFactory__sset_index(ji((FinalPositionRaceTrackFactory__sget_index() + 1))) - 1))
     return 0
     return 0
 end
 def FinalPositionRaceTrackFactory__s_reset_0()
     FinalPositionRaceTrackFactory__clinit()
-    FinalPositionRaceTrackFactory__sset_index(FinalPositionRaceTrackFactory__sget_FIRST_POSITION())
+        FinalPositionRaceTrackFactory__sset_index(FinalPositionRaceTrackFactory__sget_FIRST_POSITION())
     return 0
     return 0
 end

@@ -39,13 +39,13 @@ def RaceTrackGeographicMapCellType__init_4(this, p_name, p_type, p_travelCost, p
     l_type = p_type
     l_travelCost = p_travelCost
     l_reset = p_reset
-    GeographicMapCellType__init_2(this, l_type, l_reset)
-    if (jexc != 0) then
-        return 0
-    end
-    RaceTrackGeographicMapCellType__initFields(this)
-    RaceTrackGeographicMapCellType__uset_name(this, l_name)
-    RaceTrackGeographicMapCellType__uset_travelCost(this, l_travelCost)
+        GeographicMapCellType__init_2(this, l_type, l_reset)
+        if (jexc != 0) then
+            return 0
+        end
+        RaceTrackGeographicMapCellType__initFields(this)
+        RaceTrackGeographicMapCellType__uset_name(this, l_name)
+        RaceTrackGeographicMapCellType__uset_travelCost(this, l_travelCost)
     return 0
     return 0
 end
@@ -61,7 +61,7 @@ def RaceTrackGeographicMapCellType__new_4(p_name, p_type, p_travelCost, p_reset)
     return 0
 end
 def RaceTrackGeographicMapCellType__m_getTravelCost_0(this)
-    return RaceTrackGeographicMapCellType__uget_travelCost(this)
+        return RaceTrackGeographicMapCellType__uget_travelCost(this)
     return 0
     return 0
 end

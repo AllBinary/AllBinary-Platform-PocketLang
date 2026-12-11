@@ -190,7 +190,7 @@ def SqlStrings__new_0()
 end
 def SqlStrings__s_getInstance_0()
     SqlStrings__clinit()
-    return SqlStrings__sget_instance()
+        return SqlStrings__sget_instance()
     return 0
     return 0
 end

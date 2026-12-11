@@ -71,38 +71,38 @@ def EndGameInfo__m_update_2__pOO(this, p_gameInfo, p_myCanvas)
     l_myCanvas = 0
     l_gameInfo = p_gameInfo
     l_myCanvas = p_myCanvas
-    jm_setGameOverStr_1__hS(this, EndGameInfo__uget_NORMAL_GAME_OVER(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setWinStr_1__hS(this, EndGameInfo__uget_NORMAL_GAME_OVER_WIN(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setGameOverStr_1__hS(this, EndGameInfo__uget_NORMAL_GAME_OVER(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setWinStr_1__hS(this, EndGameInfo__uget_NORMAL_GAME_OVER_WIN(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def EndGameInfo__m_getGameOverStr_0(this)
-    return EndGameInfo__uget_gameOverStr(this)
+        return EndGameInfo__uget_gameOverStr(this)
     return 0
     return 0
 end
 def EndGameInfo__m_setGameOverStr_1__pS(this, p_gameOverStr)
     l_gameOverStr = 0
     l_gameOverStr = p_gameOverStr
-    EndGameInfo__uset_gameOverStr(this, l_gameOverStr)
+        EndGameInfo__uset_gameOverStr(this, l_gameOverStr)
     return 0
     return 0
 end
 def EndGameInfo__m_getWinStr_0(this)
-    return EndGameInfo__uget_winStr(this)
+        return EndGameInfo__uget_winStr(this)
     return 0
     return 0
 end
 def EndGameInfo__m_setWinStr_1__pS(this, p_winStr)
     l_winStr = 0
     l_winStr = p_winStr
-    EndGameInfo__uset_winStr(this, l_winStr)
+        EndGameInfo__uset_winStr(this, l_winStr)
     return 0
     return 0
 end

@@ -89,37 +89,37 @@ def ImageCache__m_getIndex_1__pO(this, p_key)
     l_index = 0
     jfirst_N75324 = 0
     l_key = p_key
-    l_gdResources = GDResources__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_resourceStringArray = jgetf_resourceStringArray(l_gdResources)
-    l_size = jr_alen(l_resourceStringArray)
-    l_index = 0
-    jfirst_N75324 = 1
-    while true do
-        if (not (jfirst_N75324 != 0)) then
-            l_index = ji((l_index + 1))
+        l_gdResources = GDResources__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
         end
-        jfirst_N75324 = 0
-        if (not (l_index < l_size)) then
-            break
+        l_resourceStringArray = jgetf_resourceStringArray(l_gdResources)
+        l_size = jr_alen(l_resourceStringArray)
+        l_index = 0
+        jfirst_N75324 = 1
+        while true do
+            if (not (jfirst_N75324 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N75324 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            if (jr_aget(l_resourceStringArray, l_index) == l_key) then
+                return l_index
+            end
         end
-        if (jr_aget(l_resourceStringArray, l_index) == l_key) then
-            return l_index
+        if (jexc != 0) then
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_1d069fa4ad133694"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_1d069fa4ad133694"))), jm_toString_1__hO__xAny(StringUtil__s_getInstance_0(), l_key))), this, jgetf_RUN(ImageCache__uget_commonStrings(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -132,45 +132,45 @@ def ImageCache__m_get_3__pSII(this, p_caller, p_width, p_height)
     l_caller = p_caller
     l_width = p_width
     l_height = p_height
-    l_foundIndex = jm_getIndexWH_2__hII(this, l_width, l_height)
-    if (jexc != 0) then
-        return 0
-    end
-    l_image = jm_getFromAvailable_3__hIII(this, l_foundIndex, l_width, l_height)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_image == NullImage__sget_NULL_IMAGE()) then
-        ImageCache__uset_volume(this, jladd(ImageCache__uget_volume(this), ji(jr_imul(l_width, l_height))))
-        if (ImageCache__uget_volume(this) > 32000) then
-            jm_gc_0(ImageCache__uget_tsUtil(this))
-            if (jexc != 0) then
-                return 0
-            end
-            ImageCache__uset_volume(this, 0)
-        end
-        l_image = jm_createImage_3__hSII(this, l_caller, l_width, l_height)
+        l_foundIndex = jm_getIndexWH_2__hII(this, l_width, l_height)
         if (jexc != 0) then
             return 0
         end
-        if (l_foundIndex == ((-1))) then
-            l_foundIndex = ImageCache__uget_nextIndex(this)
-            jr_aset(ImageCache__uget_widths(this), ImageCache__uget_nextIndex(this), l_width)
-            if (jexc != 0) then
-                return 0
-            end
-            jr_aset(ImageCache__uget_heights(this), ImageCache__uget_nextIndex(this), l_height)
-            if (jexc != 0) then
-                return 0
-            end
-            ImageCache__uset_nextIndex(this, ji((ImageCache__uget_nextIndex(this) + 1)))
-        end
-        jm_add_1__hO(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image)
+        l_image = jm_getFromAvailable_3__hIII(this, l_foundIndex, l_width, l_height)
         if (jexc != 0) then
             return 0
         end
-    end
-    return l_image
+        if (l_image == NullImage__sget_NULL_IMAGE()) then
+            ImageCache__uset_volume(this, jladd(ImageCache__uget_volume(this), ji(jr_imul(l_width, l_height))))
+            if (ImageCache__uget_volume(this) > 32000) then
+                jm_gc_0(ImageCache__uget_tsUtil(this))
+                if (jexc != 0) then
+                    return 0
+                end
+                ImageCache__uset_volume(this, 0)
+            end
+            l_image = jm_createImage_3__hSII(this, l_caller, l_width, l_height)
+            if (jexc != 0) then
+                return 0
+            end
+            if (l_foundIndex == ((-1))) then
+                l_foundIndex = ImageCache__uget_nextIndex(this)
+                jr_aset(ImageCache__uget_widths(this), ImageCache__uget_nextIndex(this), l_width)
+                if (jexc != 0) then
+                    return 0
+                end
+                jr_aset(ImageCache__uget_heights(this), ImageCache__uget_nextIndex(this), l_height)
+                if (jexc != 0) then
+                    return 0
+                end
+                ImageCache__uset_nextIndex(this, ji((ImageCache__uget_nextIndex(this) + 1)))
+            end
+            jm_add_1__hO__xImage(jr_aget(ImageCache__uget_listOfList(this), l_foundIndex), l_image)
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        return l_image
     return 0
     return 0
 end
@@ -182,79 +182,79 @@ def ImageCache__m_getWithKey_1__pO(this, p_key)
     l_inputStream = 0
     l_e = 0
     l_key = p_key
-    l_resourceUtil = ResourceUtil__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_resourceId = jm_getResourceId_1__hO(l_resourceUtil, l_key)
-    if (jexc != 0) then
-        return 0
-    end
-    l_image = jm_getImage_1__hO(this, l_resourceId)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_image == NullImage__sget_NULL_IMAGE()) then
-        l_inputStream = jm_getResourceAsStream_1__hO(l_resourceUtil, l_key)
+        l_resourceUtil = ResourceUtil__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-        while true do
-            jm_putF_3__hSOS(ImageCache__uget_logUtil(this), Memory__s_getInfo_0(), this, jgetf_GET(ImageCache__uget_commonStrings(this)))
+        l_resourceId = jm_getResourceId_1__hO__xString(l_resourceUtil, l_key)
+        if (jexc != 0) then
+            return 0
+        end
+        l_image = jm_getImage_1__hO__xInteger(this, l_resourceId)
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_image == NullImage__sget_NULL_IMAGE()) then
+            l_inputStream = jm_getResourceAsStream_1__hO__xString(l_resourceUtil, l_key)
             if (jexc != 0) then
+                return 0
+            end
+            while true do
+                jm_putF_3__hSOS(ImageCache__uget_logUtil(this), Memory__s_getInfo_0(), this, jgetf_GET(ImageCache__uget_commonStrings(this)))
+                if (jexc != 0) then
+                    break
+                end
+                l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_inputStream)
+                if (jexc != 0) then
+                    break
+                end
                 break
             end
-            l_image = jm_createImageFromInputStream_2__hOO(this, l_key, l_inputStream)
-            if (jexc != 0) then
-                break
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                jm_put_4__hSOSU(ImageCache__uget_logUtil(this), jr_str(jr_lit("jls_76750ffbe532dd46")), this, jgetf_GET(ImageCache__uget_commonStrings(this)), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+                jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_4ee0cde53ce6d175"))), jm_toString_1__hO__xInputStream(StringUtil__s_getInstance_0(), l_inputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this)))
+                if (jexc != 0) then
+                    return 0
+                end
+                jm_gc_0(ImageCache__uget_tsUtil(this))
+                if (jexc != 0) then
+                    return 0
+                end
+                jm_gc_0(ImageCache__uget_tsUtil(this))
+                if (jexc != 0) then
+                    return 0
+                end
+                jm_putF_3__hSOS(ImageCache__uget_logUtil(this), Memory__s_getInfo_0(), this, jgetf_GET(ImageCache__uget_commonStrings(this)))
+                if (jexc != 0) then
+                    return 0
+                end
+                Thread__s_sleep_1__hI(100)
+                if (jexc != 0) then
+                    return 0
+                end
+                l_image = jm_createImageFromInputStream_2__hOO__xAny_InputStream(this, l_key, l_inputStream)
+                if (jexc != 0) then
+                    return 0
+                end
             end
-            break
+            if (jexc != 0) then
+                return 0
+            end
+            jm_close_0(l_inputStream)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_put_2__hOO__xInteger_Image(ImageCache__uget_hashtable(this), l_resourceId, l_image)
+            if (jexc != 0) then
+                return 0
+            end
         end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            jm_put_4__hSOSU(ImageCache__uget_logUtil(this), jr_str(jr_lit("jls_76750ffbe532dd46")), this, jgetf_GET(ImageCache__uget_commonStrings(this)), l_e)
-            if (jexc != 0) then
-                return 0
-            end
-            jm_putF_3__hSOS(ImageCache__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_4ee0cde53ce6d175"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_inputStream))), this, jgetf_GET(ImageCache__uget_commonStrings(this)))
-            if (jexc != 0) then
-                return 0
-            end
-            jm_gc_0(ImageCache__uget_tsUtil(this))
-            if (jexc != 0) then
-                return 0
-            end
-            jm_gc_0(ImageCache__uget_tsUtil(this))
-            if (jexc != 0) then
-                return 0
-            end
-            jm_putF_3__hSOS(ImageCache__uget_logUtil(this), Memory__s_getInfo_0(), this, jgetf_GET(ImageCache__uget_commonStrings(this)))
-            if (jexc != 0) then
-                return 0
-            end
-            Thread__s_sleep_1__hI(100)
-            if (jexc != 0) then
-                return 0
-            end
-            l_image = jm_createImageFromInputStream_2__hOO(this, l_key, l_inputStream)
-            if (jexc != 0) then
-                return 0
-            end
-        end
-        if (jexc != 0) then
-            return 0
-        end
-        jm_close_0(l_inputStream)
-        if (jexc != 0) then
-            return 0
-        end
-        jm_put_2__hOO(ImageCache__uget_hashtable(this), l_resourceId, l_image)
-        if (jexc != 0) then
-            return 0
-        end
-    end
-    return l_image
+        return l_image
     return 0
     return 0
 end
@@ -263,7 +263,7 @@ def ImageCache__m_runTask_0(this)
     return 0
 end
 def ImageCache__m_isLazy_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end

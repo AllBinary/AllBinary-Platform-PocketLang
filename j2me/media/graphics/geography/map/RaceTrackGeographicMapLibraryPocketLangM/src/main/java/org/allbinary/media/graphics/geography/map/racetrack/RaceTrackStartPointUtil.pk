@@ -60,20 +60,20 @@ def RaceTrackStartPointUtil__s_get_3__pOOI(p_geographicMapInterface, p_pathFindi
     l_geographicMapInterface = p_geographicMapInterface
     l_pathFindingInfo = p_pathFindingInfo
     l_index = p_index
-    l_list = jm_getStartPathFindingNodeList_0(l_pathFindingInfo)
-    if (jexc != 0) then
-        return 0
-    end
-    l_startPathFindingNode = jm_get_1__hI(l_list, l_index)
-    if (jexc != 0) then
-        return 0
-    end
-    l_geographicMapCellPosition = jgetf_geographicMapCellPosition(l_startPathFindingNode)
-    l_point = jm_getPoint_0(l_geographicMapCellPosition)
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getX_0(l_point), ji((jm_getY_0(l_point) + jm_getHalfCellHeight_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)))))
+        l_list = jm_getStartPathFindingNodeList_0(l_pathFindingInfo)
+        if (jexc != 0) then
+            return 0
+        end
+        l_startPathFindingNode = jm_get_1__hI(l_list, l_index)
+        if (jexc != 0) then
+            return 0
+        end
+        l_geographicMapCellPosition = jgetf_geographicMapCellPosition(l_startPathFindingNode)
+        l_point = jm_getPoint_0(l_geographicMapCellPosition)
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getX_0(l_point), ji((jm_getY_0(l_point) + jm_getHalfCellHeight_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface)))))
     return 0
     return 0
 end

@@ -88,7 +88,7 @@ def TransactionTypeFactory__new_0()
 end
 def TransactionTypeFactory__s_getInstance_0()
     TransactionTypeFactory__clinit()
-    return TransactionTypeFactory__sget_instance()
+        return TransactionTypeFactory__sget_instance()
     return 0
     return 0
 end

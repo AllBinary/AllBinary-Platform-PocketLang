@@ -55,10 +55,10 @@ def NoLicense__s_init_2__pOS(p_classLoader, p_pathString)
     NoLicense__clinit()
     l_classLoader = p_classLoader
     l_pathString = p_pathString
-    Globals__s_init_2__hOS(l_classLoader, l_pathString)
-    if (jexc != 0) then
-        return 0
-    end
+        Globals__s_init_2__hOS__xClassLoader_String(l_classLoader, l_pathString)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

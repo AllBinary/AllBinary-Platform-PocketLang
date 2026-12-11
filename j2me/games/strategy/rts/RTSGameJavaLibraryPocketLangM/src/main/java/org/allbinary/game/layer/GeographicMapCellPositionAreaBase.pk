@@ -62,36 +62,36 @@ def GeographicMapCellPositionAreaBase__new_0()
     return 0
 end
 def GeographicMapCellPositionAreaBase__m_getNextSurroundingGeographicMapCellPosition_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def GeographicMapCellPositionAreaBase__m_getOccupyingGeographicMapCellPositionList_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def GeographicMapCellPositionAreaBase__m_getSurroundingGeographicMapCellPositionList_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def GeographicMapCellPositionAreaBase__m_update_1__pO(this, p_geographicMapInterface)
     l_geographicMapInterface = 0
     l_geographicMapInterface = p_geographicMapInterface
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

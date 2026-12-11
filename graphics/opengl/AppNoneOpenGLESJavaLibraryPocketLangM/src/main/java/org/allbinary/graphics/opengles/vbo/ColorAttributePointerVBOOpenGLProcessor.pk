@@ -44,7 +44,7 @@ def ColorAttributePointerVBOOpenGLProcessor__initFields(this)
 end
 def ColorAttributePointerVBOOpenGLProcessor__s_getInstance_0()
     ColorAttributePointerVBOOpenGLProcessor__clinit()
-    return ColorAttributePointerVBOOpenGLProcessor__sget_instance()
+        return ColorAttributePointerVBOOpenGLProcessor__sget_instance()
     return 0
     return 0
 end
@@ -73,10 +73,10 @@ def ColorAttributePointerVBOOpenGLProcessor__m_process_2__pOO(this, p_gl, p_anyT
     l_anyType = 0
     l_gl = p_gl
     l_anyType = p_anyType
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

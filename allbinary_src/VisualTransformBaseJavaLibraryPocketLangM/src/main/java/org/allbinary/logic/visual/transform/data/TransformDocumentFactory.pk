@@ -51,7 +51,7 @@ def TransformDocumentFactory__new_0()
 end
 def TransformDocumentFactory__s_getInstance_0()
     TransformDocumentFactory__clinit()
-    return TransformDocument__new_0()
+        return TransformDocument__new_0()
     return 0
     return 0
 end

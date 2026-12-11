@@ -30,11 +30,11 @@ def UserDbInitInfo__initFields(this)
     return 0
 end
 def UserDbInitInfo__init_0(this)
-    DbInitInfo__init_2(this, 0, 0)
-    if (jexc != 0) then
-        return 0
-    end
-    UserDbInitInfo__initFields(this)
+        DbInitInfo__init_2(this, 0, 0)
+        if (jexc != 0) then
+            return 0
+        end
+        UserDbInitInfo__initFields(this)
     return 0
     return 0
 end
@@ -52,11 +52,11 @@ end
 def UserDbInitInfo__init_1(this, p_read)
     l_read = 0
     l_read = p_read
-    DbInitInfo__init_2(this, 0, 0)
-    if (jexc != 0) then
-        return 0
-    end
-    UserDbInitInfo__initFields(this)
+        DbInitInfo__init_2(this, 0, 0)
+        if (jexc != 0) then
+            return 0
+        end
+        UserDbInitInfo__initFields(this)
     return 0
     return 0
 end

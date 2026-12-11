@@ -67,11 +67,11 @@ end
 def AddFileValidationView__init_1(this, p_transformInfoInterface)
     l_transformInfoInterface = 0
     l_transformInfoInterface = p_transformInfoInterface
-    InventoryItemView__init_1(this, l_transformInfoInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    AddFileValidationView__initFields(this)
+        InventoryItemView__init_1(this, l_transformInfoInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        AddFileValidationView__initFields(this)
     return 0
     return 0
 end
@@ -98,146 +98,146 @@ def AddFileValidationView__m_isValid_0(this)
     l_fileName = 0
     l_size = 0
     l_e = 0
-    while true do
-        l_command = jm_get_1__hS(jm_getRequestHashMap_0(this), GLOBALS2__sget_ADMINCOMMAND())
-        if (jexc != 0) then
-            break
-        end
-        if ((jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_command) != 0) or (((jm_compareTo_1__hS(l_command, AddFileValidationView__sget_ADDPRODUCT()) != 0) and (jm_compareTo_1__hS(l_command, AddFileValidationView__uget_NEXTSTEP(this)) != 0)))) then
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                l_stringBuffer = StringMaker__new_0()
-                if (jexc != 0) then
-                    break
-                end
-                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_75f6c33fd5218d86")))
-                if (jexc != 0) then
-                    break
-                end
-                jm_append_1__hS(l_stringBuffer, l_command)
-                if (jexc != 0) then
-                    break
-                end
-                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_6be93ba34b3d0996")))
-                if (jexc != 0) then
-                    break
-                end
-                jm_append_1__hS(l_stringBuffer, AddFileValidationView__sget_ADDPRODUCT())
-                if (jexc != 0) then
-                    break
-                end
-                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1014d967032d59b5")))
-                if (jexc != 0) then
-                    break
-                end
-                jm_append_1__hS(l_stringBuffer, AddFileValidationView__sget_NEXTSTEP())
-                if (jexc != 0) then
-                    break
-                end
-                jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)))
-                if (jexc != 0) then
-                    break
-                end
-            end
-            return 0
-        end
-        l_basicItemValidation = BasicItemValidation__new_1(AddFileValidationView__uget_itemInterface(this))
-        if (jexc != 0) then
-            break
-        end
-        if (jm_isValid_0(l_basicItemValidation) == 0) then
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_putF_3__hUOS(AddFileValidationView__uget_logUtil(this), jm_validationInfo_0(l_basicItemValidation), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)))
-                if (jexc != 0) then
-                    break
-                end
-            end
-            return 0
-        end
-        l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getWeblisketSession_0(this)))
-        if (jexc != 0) then
-            break
-        end
-        jm_setCategory_1__hS(AddFileValidationView__uget_itemInterface(this), jr_concat(jm_getCategoryPath_0(l_storeFrontInterface), jm_getCategory_0(AddFileValidationView__uget_itemInterface(this))))
-        if (jexc != 0) then
-            break
-        end
-        l_fullCategory = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), URLGLOBALS__s_getWebappPath_0()), jm_getCurrentHostNamePath_0(l_storeFrontInterface)), jm_getCategory_0(AddFileValidationView__uget_itemInterface(this))))
-        if (jexc != 0) then
-            break
-        end
-        l_categoryFile = AbFile__s_createAbFile_1__hS(l_fullCategory)
-        if (jexc != 0) then
-            break
-        end
-        if (not (jm_isDirectory_0(l_categoryFile) != 0)) then
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_def6d637392eba7b")), l_fullCategory), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)))
-                if (jexc != 0) then
-                    break
-                end
-            end
-            return 0
-        end
-        if (jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), jm_getId_0(AddFileValidationView__uget_itemInterface(this))) != 0) then
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit("jls_c42c6117394f779a")), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)))
-                if (jexc != 0) then
-                    break
-                end
-            end
-            return 0
-        end
-        l_imageFileItemObject = jm_get_1__hS(jm_getRequestHashMap_0(this), jgetf_IMAGE(AddFileValidationView__uget_basicItemData(this)))
-        if (jexc != 0) then
-            break
-        end
-        if (jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject) != 0) then
-            l_fileItem = l_imageFileItemObject
-            l_fileName = jm_getName_0(l_fileItem)
+        while true do
+            l_command = jm_get_1__hS(jm_getRequestHashMap_0(this), GLOBALS2__sget_ADMINCOMMAND())
             if (jexc != 0) then
                 break
             end
-            l_size = jm_getSize_0(l_fileItem)
-            if (jexc != 0) then
-                break
-            end
-            HttpFileUploadUtil__s_log_1__hO(l_fileItem)
-            if (jexc != 0) then
-                break
-            end
-            if (jm_isValid_2__hSL(this, l_fileName, l_size) == 0) then
+            if ((jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_command) != 0) or (((jm_compareTo_1__hS(l_command, AddFileValidationView__sget_ADDPRODUCT()) != 0) and (jm_compareTo_1__hS(l_command, AddFileValidationView__uget_NEXTSTEP(this)) != 0)))) then
+                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    l_stringBuffer = StringMaker__new_0()
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_75f6c33fd5218d86")))
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hS(l_stringBuffer, l_command)
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_6be93ba34b3d0996")))
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hS(l_stringBuffer, AddFileValidationView__sget_ADDPRODUCT())
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1014d967032d59b5")))
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hS(l_stringBuffer, AddFileValidationView__sget_NEXTSTEP())
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
                 return 0
             end
-        end
-        return 1
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit("jls_ba9b3206e42a927e")), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)), l_e)
+            l_basicItemValidation = BasicItemValidation__new_1(AddFileValidationView__uget_itemInterface(this))
             if (jexc != 0) then
+                break
+            end
+            if (jm_isValid_0(l_basicItemValidation) == 0) then
+                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    jm_putF_3__hUOS(AddFileValidationView__uget_logUtil(this), jm_validationInfo_0(l_basicItemValidation), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
                 return 0
             end
+            l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getWeblisketSession_0(this)))
+            if (jexc != 0) then
+                break
+            end
+            jm_setCategory_1__hS(AddFileValidationView__uget_itemInterface(this), jr_concat(jm_getCategoryPath_0(l_storeFrontInterface), jm_getCategory_0(AddFileValidationView__uget_itemInterface(this))))
+            if (jexc != 0) then
+                break
+            end
+            l_fullCategory = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), URLGLOBALS__s_getWebappPath_0()), jm_getCurrentHostNamePath_0(l_storeFrontInterface)), jm_getCategory_0(AddFileValidationView__uget_itemInterface(this))))
+            if (jexc != 0) then
+                break
+            end
+            l_categoryFile = AbFile__s_createAbFile_1__hS(l_fullCategory)
+            if (jexc != 0) then
+                break
+            end
+            if (not (jm_isDirectory_0(l_categoryFile) != 0)) then
+                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_def6d637392eba7b")), l_fullCategory), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+                return 0
+            end
+            if (jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), jm_getId_0(AddFileValidationView__uget_itemInterface(this))) != 0) then
+                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit("jls_c42c6117394f779a")), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+                return 0
+            end
+            l_imageFileItemObject = jm_get_1__hS(jm_getRequestHashMap_0(this), jgetf_IMAGE(AddFileValidationView__uget_basicItemData(this)))
+            if (jexc != 0) then
+                break
+            end
+            if (jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_imageFileItemObject) != 0) then
+                l_fileItem = l_imageFileItemObject
+                l_fileName = jm_getName_0(l_fileItem)
+                if (jexc != 0) then
+                    break
+                end
+                l_size = jm_getSize_0(l_fileItem)
+                if (jexc != 0) then
+                    break
+                end
+                HttpFileUploadUtil__s_log_1__hO__xFileItem(l_fileItem)
+                if (jexc != 0) then
+                    break
+                end
+                if (jm_isValid_2__hSL(this, l_fileName, l_size) == 0) then
+                    return 0
+                end
+            end
+            return 1
+            break
         end
-        return 0
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit("jls_ba9b3206e42a927e")), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            return 0
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def AddFileValidationView__m_toValidationInfoDoc_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def AddFileValidationView__m_toValidationInfoNode_1__pO(this, p_document)
     l_document = 0
     l_document = p_document
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -254,126 +254,126 @@ def AddFileValidationView__m_validationInfo_0(this)
     l_fileName = 0
     l_fileItemFieldName = 0
     l_size = 0
-    while true do
-        l_stringBuffer = StringMaker__new_0()
-        if (jexc != 0) then
-            break
-        end
-        l_command = jm_get_1__hS(jm_getRequestHashMap_0(this), GLOBALS2__sget_ADMINCOMMAND())
-        if (jexc != 0) then
-            break
-        end
-        if ((jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_command) != 0) or (((jm_compareTo_1__hS(l_command, AddFileValidationView__sget_ADDPRODUCT()) != 0) and (jm_compareTo_1__hS(l_command, AddFileValidationView__uget_NEXTSTEP(this)) != 0)))) then
-            return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-        end
-        l_basicItemValidation = BasicItemValidation__new_1(AddFileValidationView__uget_itemInterface(this))
-        if (jexc != 0) then
-            break
-        end
-        if (jm_isValid_0(l_basicItemValidation) == 0) then
-            jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(l_basicItemValidation))
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_34f63e976147f4ae")))
-            if (jexc != 0) then
-                break
-            end
-        end
-        l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getWeblisketSession_0(this)))
-        if (jexc != 0) then
-            break
-        end
-        l_fullCategory = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), URLGLOBALS__s_getWebappPath_0()), jm_getCurrentHostNamePath_0(l_storeFrontInterface)), jm_getCategory_0(AddFileValidationView__uget_itemInterface(this))))
-        if (jexc != 0) then
-            break
-        end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_a987c58cffda1a84")), l_fullCategory), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")))
-            if (jexc != 0) then
-                break
-            end
-        end
-        l_categoryFile = AbFile__s_createAbFile_1__hS(l_fullCategory)
-        if (jexc != 0) then
-            break
-        end
-        if (not (jm_isDirectory_0(l_categoryFile) != 0)) then
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_547a732f969709d8")))
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jm_getCategory_0(AddFileValidationView__uget_itemInterface(this)))
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_a3cd9f658790eb25")))
-            if (jexc != 0) then
-                break
-            end
-        end
         while true do
-            if (jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), jm_getId_0(AddFileValidationView__uget_itemInterface(this))) != 0) then
-                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_3344db03ef9608e7")))
+            l_stringBuffer = StringMaker__new_0()
+            if (jexc != 0) then
+                break
+            end
+            l_command = jm_get_1__hS(jm_getRequestHashMap_0(this), GLOBALS2__sget_ADMINCOMMAND())
+            if (jexc != 0) then
+                break
+            end
+            if ((jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_command) != 0) or (((jm_compareTo_1__hS(l_command, AddFileValidationView__sget_ADDPRODUCT()) != 0) and (jm_compareTo_1__hS(l_command, AddFileValidationView__uget_NEXTSTEP(this)) != 0)))) then
+                return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+            end
+            l_basicItemValidation = BasicItemValidation__new_1(AddFileValidationView__uget_itemInterface(this))
+            if (jexc != 0) then
+                break
+            end
+            if (jm_isValid_0(l_basicItemValidation) == 0) then
+                jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(l_basicItemValidation))
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_34f63e976147f4ae")))
                 if (jexc != 0) then
                     break
                 end
             end
+            l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getWeblisketSession_0(this)))
+            if (jexc != 0) then
+                break
+            end
+            l_fullCategory = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), URLGLOBALS__s_getWebappPath_0()), jm_getCurrentHostNamePath_0(l_storeFrontInterface)), jm_getCategory_0(AddFileValidationView__uget_itemInterface(this))))
+            if (jexc != 0) then
+                break
+            end
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_a987c58cffda1a84")), l_fullCategory), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            l_categoryFile = AbFile__s_createAbFile_1__hS(l_fullCategory)
+            if (jexc != 0) then
+                break
+            end
+            if (not (jm_isDirectory_0(l_categoryFile) != 0)) then
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_547a732f969709d8")))
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, jm_getCategory_0(AddFileValidationView__uget_itemInterface(this)))
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_a3cd9f658790eb25")))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            while true do
+                if (jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), jm_getId_0(AddFileValidationView__uget_itemInterface(this))) != 0) then
+                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_3344db03ef9608e7")))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+                break
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_MoneyException)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit("jls_1cecf3d7c89b5b37")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+            end
+            if (jexc != 0) then
+                break
+            end
+            l_anyType = jm_get_1__hS(jm_getRequestHashMap_0(this), jgetf_IMAGE(AddFileValidationView__uget_basicItemData(this)))
+            if (jexc != 0) then
+                break
+            end
+            if (jm_isValid_1__hO__xAny(HttpFileUploadUtil__s_getInstance_0(), l_anyType) != 0) then
+                l_fileItem = l_anyType
+                l_fileName = jm_getName_0(l_fileItem)
+                if (jexc != 0) then
+                    break
+                end
+                l_fileItemFieldName = jm_getFieldName_0(l_fileItem)
+                if (jexc != 0) then
+                    break
+                end
+                l_size = jm_getSize_0(l_fileItem)
+                if (jexc != 0) then
+                    break
+                end
+                jm_validationInfo_4__hOSSL__xStringMaker_String_String_long(this, l_stringBuffer, l_fileName, l_fileItemFieldName, l_size)
+                if (jexc != 0) then
+                    break
+                end
+            end
+            return jm_toString_0(l_stringBuffer)
             break
         end
-        if ((jexc != 0) and ((jr_catch(jcid_MoneyException)) != 0)) then
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit("jls_1cecf3d7c89b5b37")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")))
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
                 if (jexc != 0) then
-                    break
+                    return 0
                 end
             end
+            return jr_str(jr_lit("jls_cecfced3ac391c3b"))
         end
         if (jexc != 0) then
-            break
+            return 0
         end
-        l_anyType = jm_get_1__hS(jm_getRequestHashMap_0(this), jgetf_IMAGE(AddFileValidationView__uget_basicItemData(this)))
-        if (jexc != 0) then
-            break
-        end
-        if (jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_anyType) != 0) then
-            l_fileItem = l_anyType
-            l_fileName = jm_getName_0(l_fileItem)
-            if (jexc != 0) then
-                break
-            end
-            l_fileItemFieldName = jm_getFieldName_0(l_fileItem)
-            if (jexc != 0) then
-                break
-            end
-            l_size = jm_getSize_0(l_fileItem)
-            if (jexc != 0) then
-                break
-            end
-            jm_validationInfo_4__hOSSL(this, l_stringBuffer, l_fileName, l_fileItemFieldName, l_size)
-            if (jexc != 0) then
-                break
-            end
-        end
-        return jm_toString_0(l_stringBuffer)
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
-            if (jexc != 0) then
-                return 0
-            end
-        end
-        return jr_str(jr_lit("jls_cecfced3ac391c3b"))
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -387,30 +387,63 @@ def AddFileValidationView__m_isValid_2__pSL(this, p_fileName, p_size)
     l_stringBuffer = 0
     l_fileName = p_fileName
     l_size = p_size
-    l_fileData = FileData__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_size > jgetf_MINIMAGEFILESIZE(l_fileData)) then
-        if (l_size < jgetf_MAXIMAGEFILESIZE(l_fileData)) then
-            if (not (jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_fileName, jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)) != 0)) then
-                return 0
+        l_fileData = FileData__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_size > jgetf_MINIMAGEFILESIZE(l_fileData)) then
+            if (l_size < jgetf_MAXIMAGEFILESIZE(l_fileData)) then
+                if (not (jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_fileName, jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)) != 0)) then
+                    return 0
+                else
+                    l_pathData = AbPathData__s_getInstance_0()
+                    if (jexc != 0) then
+                        return 0
+                    end
+                    l_extension = jm_getExtension_1__hS(l_pathData, l_fileName)
+                    if (jexc != 0) then
+                        return 0
+                    end
+                    l_uploadMedia = UploadMediaSingleton__s_getInstance_0()
+                    if (jexc != 0) then
+                        return 0
+                    end
+                    if ((not (jm_isWriterSupported_1__hS(l_uploadMedia, l_extension) != 0)) and (not (jm_isReaderSupported_1__hS(l_uploadMedia, l_extension) != 0))) then
+                        return 0
+                    end
+                end
             else
-                l_pathData = AbPathData__s_getInstance_0()
-                if (jexc != 0) then
-                    return 0
+                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    l_stringBuffer = StringMaker__new_0()
+                    if (jexc != 0) then
+                        return 0
+                    end
+                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_36c76afaf2a25a30")))
+                    if (jexc != 0) then
+                        return 0
+                    end
+                    jm_appendlong_1__hL(l_stringBuffer, l_size)
+                    if (jexc != 0) then
+                        return 0
+                    end
+                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_60f0933a262c16b7")))
+                    if (jexc != 0) then
+                        return 0
+                    end
+                    jm_appendint_1__hI(l_stringBuffer, jgetf_MAXIMAGEFILESIZE(l_fileData))
+                    if (jexc != 0) then
+                        return 0
+                    end
+                    jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)))
+                    if (jexc != 0) then
+                        return 0
+                    end
                 end
-                l_extension = jm_getExtension_1__hS(l_pathData, l_fileName)
-                if (jexc != 0) then
-                    return 0
-                end
-                l_uploadMedia = UploadMediaSingleton__s_getInstance_0()
-                if (jexc != 0) then
-                    return 0
-                end
-                if ((not (jm_isWriterSupported_1__hS(l_uploadMedia, l_extension) != 0)) and (not (jm_isReaderSupported_1__hS(l_uploadMedia, l_extension) != 0))) then
-                    return 0
-                end
+                return 0
+            end
+            jm_processImageFiles_0(this)
+            if (jexc != 0) then
+                return 0
             end
         else
             if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
@@ -418,7 +451,7 @@ def AddFileValidationView__m_isValid_2__pSL(this, p_fileName, p_size)
                 if (jexc != 0) then
                     return 0
                 end
-                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_36c76afaf2a25a30")))
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_80cec00bcefc2459")))
                 if (jexc != 0) then
                     return 0
                 end
@@ -430,7 +463,7 @@ def AddFileValidationView__m_isValid_2__pSL(this, p_fileName, p_size)
                 if (jexc != 0) then
                     return 0
                 end
-                jm_appendint_1__hI(l_stringBuffer, jgetf_MAXIMAGEFILESIZE(l_fileData))
+                jm_appendint_1__hI(l_stringBuffer, jgetf_MINIMAGEFILESIZE(l_fileData))
                 if (jexc != 0) then
                     return 0
                 end
@@ -441,40 +474,7 @@ def AddFileValidationView__m_isValid_2__pSL(this, p_fileName, p_size)
             end
             return 0
         end
-        jm_processImageFiles_0(this)
-        if (jexc != 0) then
-            return 0
-        end
-    else
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            l_stringBuffer = StringMaker__new_0()
-            if (jexc != 0) then
-                return 0
-            end
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_80cec00bcefc2459")))
-            if (jexc != 0) then
-                return 0
-            end
-            jm_appendlong_1__hL(l_stringBuffer, l_size)
-            if (jexc != 0) then
-                return 0
-            end
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_60f0933a262c16b7")))
-            if (jexc != 0) then
-                return 0
-            end
-            jm_appendint_1__hI(l_stringBuffer, jgetf_MINIMAGEFILESIZE(l_fileData))
-            if (jexc != 0) then
-                return 0
-            end
-            jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)))
-            if (jexc != 0) then
-                return 0
-            end
-        end
-        return 0
-    end
-    return 1
+        return 1
     return 0
     return 0
 end
@@ -491,27 +491,76 @@ def AddFileValidationView__m_validationInfo_4__pOSSL(this, p_stringBuffer, p_fil
     l_fileName = p_fileName
     l_fileItemFieldName = p_fileItemFieldName
     l_size = p_size
-    l_fileData = FileData__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_size > jgetf_MINIMAGEFILESIZE(l_fileData)) then
-        if (jm_compareTo_1__hS(l_fileItemFieldName, jgetf_IMAGE(AddFileValidationView__uget_basicItemData(this))) == 0) then
-            if (l_size < jgetf_MAXIMAGEFILESIZE(l_fileData)) then
-                if (not (jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_fileName, jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)) != 0)) then
-                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_217f2ba95b1bcbff")))
+        l_fileData = FileData__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_size > jgetf_MINIMAGEFILESIZE(l_fileData)) then
+            if (jm_compareTo_1__hS(l_fileItemFieldName, jgetf_IMAGE(AddFileValidationView__uget_basicItemData(this))) == 0) then
+                if (l_size < jgetf_MAXIMAGEFILESIZE(l_fileData)) then
+                    if (not (jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_fileName, jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)) != 0)) then
+                        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_217f2ba95b1bcbff")))
+                        if (jexc != 0) then
+                            return 0
+                        end
+                        jm_appendint_1__hI(l_stringBuffer, jgetf_MINLEN(l_fileData))
+                        if (jexc != 0) then
+                            return 0
+                        end
+                        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_e08f40d73233365b")))
+                        if (jexc != 0) then
+                            return 0
+                        end
+                        jm_appendint_1__hI(l_stringBuffer, jgetf_MAXLEN(l_fileData))
+                        if (jexc != 0) then
+                            return 0
+                        end
+                        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_34f63e976147f4ae")))
+                        if (jexc != 0) then
+                            return 0
+                        end
+                    else
+                        l_pathData = AbPathData__s_getInstance_0()
+                        if (jexc != 0) then
+                            return 0
+                        end
+                        l_extension = jm_getExtension_1__hS(l_pathData, l_fileName)
+                        if (jexc != 0) then
+                            return 0
+                        end
+                        l_uploadMedia = UploadMediaSingleton__s_getInstance_0()
+                        if (jexc != 0) then
+                            return 0
+                        end
+                        if ((not (jm_isWriterSupported_1__hS(l_uploadMedia, l_extension) != 0)) and (not (jm_isReaderSupported_1__hS(l_uploadMedia, l_extension) != 0))) then
+                            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_e1c4f32332e4fe6d")))
+                            if (jexc != 0) then
+                                return 0
+                            end
+                            jm_append_1__hS(l_stringBuffer, l_extension)
+                            if (jexc != 0) then
+                                return 0
+                            end
+                            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_cf984e82f6124bab")))
+                            if (jexc != 0) then
+                                return 0
+                            end
+                        end
+                    end
+                else
+                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_37440b9ea841f1b4")))
                     if (jexc != 0) then
                         return 0
                     end
-                    jm_appendint_1__hI(l_stringBuffer, jgetf_MINLEN(l_fileData))
+                    jm_appendint_1__hI(l_stringBuffer, jgetf_MINIMAGEFILESIZE(l_fileData))
                     if (jexc != 0) then
                         return 0
                     end
-                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_e08f40d73233365b")))
+                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c2943838e577e8c9")))
                     if (jexc != 0) then
                         return 0
                     end
-                    jm_appendint_1__hI(l_stringBuffer, jgetf_MAXLEN(l_fileData))
+                    jm_appendint_1__hI(l_stringBuffer, jgetf_MAXIMAGEFILESIZE(l_fileData))
                     if (jexc != 0) then
                         return 0
                     end
@@ -519,84 +568,35 @@ def AddFileValidationView__m_validationInfo_4__pOSSL(this, p_stringBuffer, p_fil
                     if (jexc != 0) then
                         return 0
                     end
-                else
-                    l_pathData = AbPathData__s_getInstance_0()
-                    if (jexc != 0) then
-                        return 0
-                    end
-                    l_extension = jm_getExtension_1__hS(l_pathData, l_fileName)
-                    if (jexc != 0) then
-                        return 0
-                    end
-                    l_uploadMedia = UploadMediaSingleton__s_getInstance_0()
-                    if (jexc != 0) then
-                        return 0
-                    end
-                    if ((not (jm_isWriterSupported_1__hS(l_uploadMedia, l_extension) != 0)) and (not (jm_isReaderSupported_1__hS(l_uploadMedia, l_extension) != 0))) then
-                        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_e1c4f32332e4fe6d")))
-                        if (jexc != 0) then
-                            return 0
-                        end
-                        jm_append_1__hS(l_stringBuffer, l_extension)
-                        if (jexc != 0) then
-                            return 0
-                        end
-                        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_cf984e82f6124bab")))
-                        if (jexc != 0) then
-                            return 0
-                        end
-                    end
-                end
-            else
-                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_37440b9ea841f1b4")))
-                if (jexc != 0) then
-                    return 0
-                end
-                jm_appendint_1__hI(l_stringBuffer, jgetf_MINIMAGEFILESIZE(l_fileData))
-                if (jexc != 0) then
-                    return 0
-                end
-                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c2943838e577e8c9")))
-                if (jexc != 0) then
-                    return 0
-                end
-                jm_appendint_1__hI(l_stringBuffer, jgetf_MAXIMAGEFILESIZE(l_fileData))
-                if (jexc != 0) then
-                    return 0
-                end
-                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_34f63e976147f4ae")))
-                if (jexc != 0) then
-                    return 0
                 end
             end
+        else
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_720a3a20905a4cd1")))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_appendint_1__hI(l_stringBuffer, jgetf_MINIMAGEFILESIZE(l_fileData))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c2943838e577e8c9")))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_appendint_1__hI(l_stringBuffer, jgetf_MAXIMAGEFILESIZE(l_fileData))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_34f63e976147f4ae")))
+            if (jexc != 0) then
+                return 0
+            end
         end
-    else
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_720a3a20905a4cd1")))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_appendint_1__hI(l_stringBuffer, jgetf_MINIMAGEFILESIZE(l_fileData))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_c2943838e577e8c9")))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_appendint_1__hI(l_stringBuffer, jgetf_MAXIMAGEFILESIZE(l_fileData))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_34f63e976147f4ae")))
-        if (jexc != 0) then
-            return 0
-        end
-    end
     return 0
     return 0
 end
 def AddFileValidationView__m_getTransformInfoInterface_0(this)
-    return InventoryItemView__m_getTransformInfoInterface_0(this)
+        return InventoryItemView__m_getTransformInfoInterface_0(this)
     return 0
     return 0
 end

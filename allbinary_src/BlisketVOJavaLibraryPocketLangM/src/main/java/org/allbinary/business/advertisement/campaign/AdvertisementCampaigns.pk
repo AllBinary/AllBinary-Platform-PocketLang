@@ -38,7 +38,7 @@ def AdvertisementCampaigns__init_1(this, p_vector)
         return 0
     end
     AdvertisementCampaigns__initFields(this)
-    AdvertisementCampaigns__uset_advertisementsVector(this, AdvertisementCampaigns__uget_advertisementsVector(this))
+        AdvertisementCampaigns__uset_advertisementsVector(this, AdvertisementCampaigns__uget_advertisementsVector(this))
     return 0
     return 0
 end
@@ -56,34 +56,34 @@ end
 def AdvertisementCampaigns__m_add_1__pO(this, p_advertisementInterface)
     l_advertisementInterface = 0
     l_advertisementInterface = p_advertisementInterface
-    jm_add_1__hO(AdvertisementCampaigns__uget_advertisementsVector(this), l_advertisementInterface)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_add_1__hO__xAdvertisementInterface(AdvertisementCampaigns__uget_advertisementsVector(this), l_advertisementInterface)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def AdvertisementCampaigns__m_get_1__pI(this, p_index)
     l_index = 0
     l_index = p_index
-    return jm_get_1__hI(AdvertisementCampaigns__uget_advertisementsVector(this), l_index)
+        return jm_get_1__hI(AdvertisementCampaigns__uget_advertisementsVector(this), l_index)
     return 0
     return 0
 end
 def AdvertisementCampaigns__m_size_0(this)
-    return jm_size_0(AdvertisementCampaigns__uget_advertisementsVector(this))
+        return jm_size_0(AdvertisementCampaigns__uget_advertisementsVector(this))
     return 0
     return 0
 end
 def AdvertisementCampaigns__m_isEnabled_0(this)
-    return 1
+        return 1
     return 0
     return 0
 end
 def AdvertisementCampaigns__m_search_1__pO(this, p_advertisementSearchInterface)
     l_advertisementSearchInterface = 0
     l_advertisementSearchInterface = p_advertisementSearchInterface
-    return 0
+        return 0
     return 0
     return 0
 end

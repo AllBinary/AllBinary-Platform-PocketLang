@@ -59,19 +59,19 @@ def TestInputAutomationCaptureWorker__init_4(this, p_inputAutomationActionInterf
     l_genericProfileActions = p_genericProfileActions
     l_imageComparatorConstraintsInterface = p_imageComparatorConstraintsInterface
     l_motionRectangleConstraintsInterface = p_motionRectangleConstraintsInterface
-    AbstractInputAutomationWorker__init_1(this, l_inputAutomationActionInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    TestInputAutomationCaptureWorker__initFields(this)
-    jm_putF_3__hSOS(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_MESSAGE(this), this, jgetf_CONSTRUCTOR(TestInputAutomationCaptureWorker__uget_commonStrings(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setGenericProfileActions_1__hO(this, l_genericProfileActions)
-    if (jexc != 0) then
-        return 0
-    end
+        AbstractInputAutomationWorker__init_1(this, l_inputAutomationActionInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        TestInputAutomationCaptureWorker__initFields(this)
+        jm_putF_3__hSOS(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_MESSAGE(this), this, jgetf_CONSTRUCTOR(TestInputAutomationCaptureWorker__uget_commonStrings(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setGenericProfileActions_1__hO__xGenericProfileActions(this, l_genericProfileActions)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -99,100 +99,100 @@ def TestInputAutomationCaptureWorker__m_processDataWorkerResults_0(this)
     l_genericProfileAction = 0
     l_genericProfileActionScript = 0
     l_vector = 0
-    l_cacheInterface = CapturedBufferedImagesCacheSingleton__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_size_0(jm_keySet_0(l_cacheInterface)) > 0) then
-        jm_putF_3__hSOS(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_IMAGE_AVAILABLE_SO_PROCESSING(this), this, TestInputAutomationCaptureWorker__uget_PROCESS_DATA_WORKER_RESULTS(this))
+        l_cacheInterface = CapturedBufferedImagesCacheSingleton__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-        l_anyType = jr_aget(jm_toArray_0(jm_keySet_0(l_cacheInterface)), 0)
-        if (jexc != 0) then
-            return 0
-        end
-        l_hashMap = jm_getHashMap_0(jm_getGenericProfileActions_0(this))
-        if (jexc != 0) then
-            return 0
-        end
-        l_set = jm_keySet_0(l_hashMap)
-        if (jexc != 0) then
-            return 0
-        end
-        l_actionNameArray = jm_toArray_0(l_set)
-        if (jexc != 0) then
-            return 0
-        end
-        l_size = jr_alen(l_actionNameArray)
-        l_index = 0
-        jfirst_N71987 = 1
-        while true do
-            if (not (jfirst_N71987 != 0)) then
-                l_index = ji((l_index + 1))
-            end
-            jfirst_N71987 = 0
-            if (not (l_index < l_size)) then
-                break
-            end
-            l_actionNameString = jr_aget(l_actionNameArray, l_index)
+        if (jm_size_0(jm_keySet_0(l_cacheInterface)) > 0) then
+            jm_putF_3__hSOS(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_IMAGE_AVAILABLE_SO_PROCESSING(this), this, TestInputAutomationCaptureWorker__uget_PROCESS_DATA_WORKER_RESULTS(this))
             if (jexc != 0) then
-                break
+                return 0
             end
-            l_genericProfileAction = jm_get_1__hS(l_hashMap, l_actionNameString)
+            l_anyType = jr_aget(jm_toArray_0(jm_keySet_0(l_cacheInterface)), 0)
             if (jexc != 0) then
-                break
+                return 0
             end
-            l_genericProfileActionScript = jm_getGenericProfileActionScript_0(l_genericProfileAction)
+            l_hashMap = jm_getHashMap_0(jm_getGenericProfileActions_0(this))
             if (jexc != 0) then
-                break
+                return 0
             end
-            l_vector = jm_getProfileActionConditionInterfaceVector_0(l_genericProfileActionScript)
+            l_set = jm_keySet_0(l_hashMap)
             if (jexc != 0) then
-                break
+                return 0
+            end
+            l_actionNameArray = jm_toArray_0(l_set)
+            if (jexc != 0) then
+                return 0
+            end
+            l_size = jr_alen(l_actionNameArray)
+            l_index = 0
+            jfirst_N71987 = 1
+            while true do
+                if (not (jfirst_N71987 != 0)) then
+                    l_index = ji((l_index + 1))
+                end
+                jfirst_N71987 = 0
+                if (not (l_index < l_size)) then
+                    break
+                end
+                l_actionNameString = jr_aget(l_actionNameArray, l_index)
+                if (jexc != 0) then
+                    break
+                end
+                l_genericProfileAction = jm_get_1__hS(l_hashMap, l_actionNameString)
+                if (jexc != 0) then
+                    break
+                end
+                l_genericProfileActionScript = jm_getGenericProfileActionScript_0(l_genericProfileAction)
+                if (jexc != 0) then
+                    break
+                end
+                l_vector = jm_getProfileActionConditionInterfaceVector_0(l_genericProfileActionScript)
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (jexc != 0) then
+                return 0
+            end
+            jm_get_1__hO__xAny(l_cacheInterface, l_anyType)
+            if (jexc != 0) then
+                return 0
+            end
+        else
+            jm_putF_3__hSOS(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_IMAGE_NOT_AVAILABLE(this), this, TestInputAutomationCaptureWorker__uget_PROCESS_DATA_WORKER_RESULTS(this))
+            if (jexc != 0) then
+                return 0
             end
         end
-        if (jexc != 0) then
-            return 0
-        end
-        jm_get_1__hO(l_cacheInterface, l_anyType)
-        if (jexc != 0) then
-            return 0
-        end
-    else
-        jm_putF_3__hSOS(TestInputAutomationCaptureWorker__uget_logUtil(this), TestInputAutomationCaptureWorker__uget_IMAGE_NOT_AVAILABLE(this), this, TestInputAutomationCaptureWorker__uget_PROCESS_DATA_WORKER_RESULTS(this))
-        if (jexc != 0) then
-            return 0
-        end
-    end
     return 0
     return 0
 end
 def TestInputAutomationCaptureWorker__m_process_0(this)
-    jm_putF_3__hSOS(TestInputAutomationCaptureWorker__uget_logUtil(this), jgetf_START(TestInputAutomationCaptureWorker__uget_commonStrings(this)), this, jgetf_PROCESS(TestInputAutomationCaptureWorker__uget_commonStrings(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_startDataWorkers_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_processDataWorkerResults_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_putF_3__hSOS(TestInputAutomationCaptureWorker__uget_logUtil(this), jgetf_START(TestInputAutomationCaptureWorker__uget_commonStrings(this)), this, jgetf_PROCESS(TestInputAutomationCaptureWorker__uget_commonStrings(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_startDataWorkers_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_processDataWorkerResults_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def TestInputAutomationCaptureWorker__m_getGenericProfileActions_0(this)
-    return TestInputAutomationCaptureWorker__uget_genericProfileActions(this)
+        return TestInputAutomationCaptureWorker__uget_genericProfileActions(this)
     return 0
     return 0
 end
 def TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO(this, p_genericProfileActions)
     l_genericProfileActions = 0
     l_genericProfileActions = p_genericProfileActions
-    TestInputAutomationCaptureWorker__uset_genericProfileActions(this, l_genericProfileActions)
+        TestInputAutomationCaptureWorker__uset_genericProfileActions(this, l_genericProfileActions)
     return 0
     return 0
 end

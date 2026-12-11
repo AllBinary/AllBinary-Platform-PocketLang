@@ -144,7 +144,7 @@ def MediaDataFactory__new_0()
 end
 def MediaDataFactory__s_getInstance_0()
     MediaDataFactory__clinit()
-    return MediaDataFactory__sget_instance()
+        return MediaDataFactory__sget_instance()
     return 0
     return 0
 end

@@ -53,7 +53,7 @@ def HtmlMetaAttributesData__initFields(this)
 end
 def HtmlMetaAttributesData__s_getInstance_0()
     HtmlMetaAttributesData__clinit()
-    return HtmlMetaAttributesData__sget_instance()
+        return HtmlMetaAttributesData__sget_instance()
     return 0
     return 0
 end

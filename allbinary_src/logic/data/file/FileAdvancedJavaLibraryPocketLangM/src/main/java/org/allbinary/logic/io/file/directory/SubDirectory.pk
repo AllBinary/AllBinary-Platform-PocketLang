@@ -49,7 +49,7 @@ def SubDirectory__initFields(this)
 end
 def SubDirectory__s_getInstance_0()
     SubDirectory__clinit()
-    return SubDirectory__sget_instance()
+        return SubDirectory__sget_instance()
     return 0
     return 0
 end
@@ -78,14 +78,14 @@ def SubDirectory__m_search_2__pOO(this, p_fileFilter, p_file)
     l_file = 0
     l_fileFilter = p_fileFilter
     l_file = p_file
-    return jm_search_3__hOOZ(SubDirectory__uget_directory(this), l_fileFilter, l_file, 1)
+        return jm_search_3__hOOZ__xFileFilter_AbFile_boolean(SubDirectory__uget_directory(this), l_fileFilter, l_file, 1)
     return 0
     return 0
 end
 def SubDirectory__m_search_1__pO(this, p_file)
     l_file = 0
     l_file = p_file
-    return jm_search_2__hOZ(SubDirectory__uget_directory(this), l_file, 1)
+        return jm_search_2__hOZ__xAbFile_boolean(SubDirectory__uget_directory(this), l_file, 1)
     return 0
     return 0
 end
@@ -94,7 +94,7 @@ def SubDirectory__m_search_2__pSO(this, p_searchValue, p_file)
     l_file = 0
     l_searchValue = p_searchValue
     l_file = p_file
-    return jm_search_3__hSOZ(SubDirectory__uget_directory(this), l_searchValue, l_file, 1)
+        return jm_search_3__hSOZ__xString_AbFile_boolean(SubDirectory__uget_directory(this), l_searchValue, l_file, 1)
     return 0
     return 0
 end
@@ -103,7 +103,7 @@ def SubDirectory__m_search_2__pIO(this, p_level, p_file)
     l_file = 0
     l_level = p_level
     l_file = p_file
-    return jm_search_3__hIOZ(SubDirectory__uget_directory(this), l_level, l_file, 1)
+        return jm_search_3__hIOZ__xint_AbFile_boolean(SubDirectory__uget_directory(this), l_level, l_file, 1)
     return 0
     return 0
 end
@@ -117,45 +117,45 @@ def SubDirectory__s_toString_1__pO(p_files)
     l_file = 0
     SubDirectory__clinit()
     l_files = p_files
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_NEW_LINE = jgetf_NEW_LINE(CommonSeps__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jm_size_0(l_files)
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N68567 = 1
-    while true do
-        if (not (jfirst_N68567 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N68567 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        l_file = jm_get_1__hI(l_files, l_index)
+        l_stringBuffer = StringMaker__new_0()
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_file))
+        l_NEW_LINE = jgetf_NEW_LINE(CommonSeps__s_getInstance_0())
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_append_1__hS(l_stringBuffer, l_NEW_LINE)
+        l_size = jm_size_0(l_files)
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_toString_0(l_stringBuffer)
+        l_index = 0
+        jfirst_N68567 = 1
+        while true do
+            if (not (jfirst_N68567 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N68567 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            l_file = jm_get_1__hI(l_files, l_index)
+            if (jexc != 0) then
+                break
+            end
+            jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_file))
+            if (jexc != 0) then
+                break
+            end
+            jm_append_1__hS(l_stringBuffer, l_NEW_LINE)
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 end

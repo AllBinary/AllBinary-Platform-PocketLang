@@ -42,11 +42,11 @@ def BuildingSound__initFields(this)
     return 0
 end
 def BuildingSound__init_0(this)
-    CompositeSound__init_1(this, jr_str(jr_lit("jls_af29b959e103fa0a")))
-    if (jexc != 0) then
-        return 0
-    end
-    BuildingSound__initFields(this)
+        CompositeSound__init_1(this, jr_str(jr_lit("jls_af29b959e103fa0a")))
+        if (jexc != 0) then
+            return 0
+        end
+        BuildingSound__initFields(this)
     return 0
     return 0
 end
@@ -63,7 +63,7 @@ def BuildingSound__new_0()
 end
 def BuildingSound__s_getInstance_0()
     BuildingSound__clinit()
-    return BuildingSound__sget_soundInterface()
+        return BuildingSound__sget_soundInterface()
     return 0
     return 0
 end

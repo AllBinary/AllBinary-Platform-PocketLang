@@ -48,14 +48,14 @@ def AbContext__init_2(this, p_propertiesHashMap, p_pageContext)
         return 0
     end
     AbContext__initFields(this)
-    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-        jm_putF_3__hSOS(AbContext__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_5bf511272ab0f252")), jm_toString_0(l_propertiesHashMap)), this, jgetf_CONSTRUCTOR(AbContext__uget_commonStrings(this)))
-        if (jexc != 0) then
-            return 0
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            jm_putF_3__hSOS(AbContext__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_5bf511272ab0f252")), jm_toString_0(l_propertiesHashMap)), this, jgetf_CONSTRUCTOR(AbContext__uget_commonStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    AbContext__uset_propertiesHashMap(this, l_propertiesHashMap)
-    AbContext__uset_pageContext(this, l_pageContext)
+        AbContext__uset_propertiesHashMap(this, l_propertiesHashMap)
+        AbContext__uset_pageContext(this, l_pageContext)
     return 0
     return 0
 end
@@ -71,17 +71,17 @@ def AbContext__new_2(p_propertiesHashMap, p_pageContext)
     return 0
 end
 def AbContext__m_getWeblisketSession_0(this)
-    return WeblisketSession__new_2(AbContext__uget_propertiesHashMap(this), AbContext__uget_pageContext(this))
+        return WeblisketSession__new_2(AbContext__uget_propertiesHashMap(this), AbContext__uget_pageContext(this))
     return 0
     return 0
 end
 def AbContext__m_getPageContext_0(this)
-    return AbContext__uget_pageContext(this)
+        return AbContext__uget_pageContext(this)
     return 0
     return 0
 end
 def AbContext__m_getPropertiesHashMap_0(this)
-    return AbContext__uget_propertiesHashMap(this)
+        return AbContext__uget_propertiesHashMap(this)
     return 0
     return 0
 end

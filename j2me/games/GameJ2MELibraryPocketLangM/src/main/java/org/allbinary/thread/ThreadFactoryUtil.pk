@@ -75,14 +75,14 @@ end
 def ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO(this, p_runnable)
     l_runnable = 0
     l_runnable = p_runnable
-        return jm_getInstanceType_2__hOI(this, l_runnable, jm_getType_0(l_runnable))
+        return jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int(this, l_runnable, jm_getType_0(l_runnable))
     return 0
     return 0
 end
 def ThreadFactoryUtil__m_getInstanceForRunnable_1__pO(this, p_runnable)
     l_runnable = 0
     l_runnable = p_runnable
-        return jm_getInstanceType_2__hOI(this, l_runnable, jm_getType_0(l_runnable))
+        return jm_getInstanceType_2__hOI__xABRunnable_int(this, l_runnable, jm_getType_0(l_runnable))
     return 0
     return 0
 end
@@ -105,7 +105,7 @@ def ThreadFactoryUtil__m_getInstanceType_2__pOI(this, p_runnable, p_type)
                 if (jexc != 0) then
                     return 0
                 end
-                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_f3b8e0761c17e851"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings))
+                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_f3b8e0761c17e851"))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings))
                 if (jexc != 0) then
                     return 0
                 end
@@ -113,12 +113,12 @@ def ThreadFactoryUtil__m_getInstanceType_2__pOI(this, p_runnable, p_type)
                 if (jexc != 0) then
                     return 0
                 end
-                jm_runTask_1__hO(l_primaryThreadPool, l_demoGameSingleThreadStartRunnable)
+                jm_runTask_1__hO__xRunnableCanvasSingleThreadStartRunnable(l_primaryThreadPool, l_demoGameSingleThreadStartRunnable)
                 if (jexc != 0) then
                     return 0
                 end
             else
-                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_5d7dbc3ff0239ef0"))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings))
+                PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_5d7dbc3ff0239ef0"))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings))
                 if (jexc != 0) then
                     return 0
                 end
@@ -126,7 +126,7 @@ def ThreadFactoryUtil__m_getInstanceType_2__pOI(this, p_runnable, p_type)
                 if (jexc != 0) then
                     return 0
                 end
-                jm_runTask_1__hO(l_primaryThreadPool, l_runnable)
+                jm_runTask_1__hO__xRunnable(l_primaryThreadPool, l_runnable)
                 if (jexc != 0) then
                     return 0
                 end

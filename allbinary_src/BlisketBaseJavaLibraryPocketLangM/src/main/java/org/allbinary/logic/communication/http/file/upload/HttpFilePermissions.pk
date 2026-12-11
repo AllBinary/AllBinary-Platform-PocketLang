@@ -50,28 +50,28 @@ def HttpFilePermissions__init_1(this, p_fullPath)
         return 0
     end
     HttpFilePermissions__initFields(this)
-    HttpFilePermissions__uset_file(this, AbFile__s_createAbFileFromAbPath_1__hO(AbPath__new_2(jm_toFileSystemString_0(l_fullPath), jgetf_FILE(FileUploadData__s_getInstance_0()))))
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-        jm_putF_3__hSOS(HttpFilePermissions__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_12b42a6df9533290")), jm_toFileSystemString_0(l_fullPath)), this, jgetf_CONSTRUCTOR(HttpFilePermissions__uget_commonStrings(this)))
+        HttpFilePermissions__uset_file(this, AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(AbPath__new_2(jm_toFileSystemString_0(l_fullPath), jgetf_FILE(FileUploadData__s_getInstance_0()))))
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jm_isFile_0(this) != 0) then
-        jm_add_1__hU(HttpFilePermissions__uget_userRoles(this), jgetf_ADMINISTRATOR(BasicUserRoleFactory__s_getInstance_0()))
-        if (jexc != 0) then
-            return 0
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            jm_putF_3__hSOS(HttpFilePermissions__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_12b42a6df9533290")), jm_toFileSystemString_0(l_fullPath)), this, jgetf_CONSTRUCTOR(HttpFilePermissions__uget_commonStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-        jm_putF_3__hSOS(HttpFilePermissions__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_9c7539aeaa6206a6")), jr_strOf(HttpFilePermissions__uget_userRoles(this))), this, jgetf_CONSTRUCTOR(HttpFilePermissions__uget_commonStrings(this)))
-        if (jexc != 0) then
-            return 0
+        if (jm_isFile_0(this) != 0) then
+            jm_add_1__hU(HttpFilePermissions__uget_userRoles(this), jgetf_ADMINISTRATOR(BasicUserRoleFactory__s_getInstance_0()))
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            jm_putF_3__hSOS(HttpFilePermissions__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_9c7539aeaa6206a6")), jr_strOf(HttpFilePermissions__uget_userRoles(this))), this, jgetf_CONSTRUCTOR(HttpFilePermissions__uget_commonStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
+        end
     return 0
     return 0
 end
@@ -87,12 +87,12 @@ def HttpFilePermissions__new_1(p_fullPath)
     return 0
 end
 def HttpFilePermissions__m_isFile_0(this)
-    return jm_isFile_0(HttpFilePermissions__uget_file(this))
+        return jm_isFile_0(HttpFilePermissions__uget_file(this))
     return 0
     return 0
 end
 def HttpFilePermissions__m_getUserRoles_0(this)
-    return HttpFilePermissions__uget_userRoles(this)
+        return HttpFilePermissions__uget_userRoles(this)
     return 0
     return 0
 end

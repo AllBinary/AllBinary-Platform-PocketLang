@@ -44,7 +44,7 @@ def RTSGameLayerPositionFinder__initFields(this)
 end
 def RTSGameLayerPositionFinder__s_getInstance_0()
     RTSGameLayerPositionFinder__clinit()
-    return RTSGameLayerPositionFinder__sget_instance()
+        return RTSGameLayerPositionFinder__sget_instance()
     return 0
     return 0
 end
@@ -71,7 +71,7 @@ end
 def RTSGameLayerPositionFinder__m_getLayerInterface_1__pO(this, p_geographicMapCellPosition)
     l_geographicMapCellPosition = 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    return jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
+        return jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition)
     return 0
     return 0
 end

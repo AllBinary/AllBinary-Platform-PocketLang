@@ -96,7 +96,7 @@ def URIResolverStrings__new_0()
 end
 def URIResolverStrings__s_getInstance_0()
     URIResolverStrings__clinit()
-    return URIResolverStrings__sget_instance()
+        return URIResolverStrings__sget_instance()
     return 0
     return 0
 end

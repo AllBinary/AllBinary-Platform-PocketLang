@@ -63,7 +63,7 @@ def WaypointLogHelper__new_0()
 end
 def WaypointLogHelper__s_getInstance_0()
     WaypointLogHelper__clinit()
-    return WaypointLogHelper__sget_instance()
+        return WaypointLogHelper__sget_instance()
     return 0
     return 0
 end

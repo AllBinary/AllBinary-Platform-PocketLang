@@ -66,27 +66,27 @@ def VirtualKeyboardFactory__s_init_1__pO(p_activity)
     l_SDK_VERSION = 0
     VirtualKeyboardFactory__clinit()
     l_activity = p_activity
-    l_SDK_VERSION = jm_getVersion_0(AndroidInfoFactory__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_SDK_VERSION <= 2) then
-        VirtualKeyboardFactory__sset_virtualKeyboard(VirtualKeyboardAPI1__new_1(l_activity))
+        l_SDK_VERSION = jm_getVersion_0(AndroidInfoFactory__s_getInstance_0())
         if (jexc != 0) then
             return 0
         end
-    else
-        VirtualKeyboardFactory__sset_virtualKeyboard(VirtualKeyboardAPI3__new_1(l_activity))
-        if (jexc != 0) then
-            return 0
+        if (l_SDK_VERSION <= 2) then
+            VirtualKeyboardFactory__sset_virtualKeyboard(VirtualKeyboardAPI1__new_1(l_activity))
+            if (jexc != 0) then
+                return 0
+            end
+        else
+            VirtualKeyboardFactory__sset_virtualKeyboard(VirtualKeyboardAPI3__new_1(l_activity))
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end
 def VirtualKeyboardFactory__s_getInstance_0()
     VirtualKeyboardFactory__clinit()
-    return VirtualKeyboardFactory__sget_virtualKeyboard()
+        return VirtualKeyboardFactory__sget_virtualKeyboard()
     return 0
     return 0
 end

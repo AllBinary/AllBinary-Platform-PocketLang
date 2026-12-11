@@ -104,144 +104,144 @@ def InitializeCloud__m_initialize_5__pSZZII(this, p_cloud, p_overwriteNewer, p_o
     l_overwriteAll = p_overwriteAll
     l_current = p_current
     l_total = p_total
-    while true do
-        if (jm_isType_1__hS(AbIOSystem__s_getInstance_0(), jr_str(jr_lit("jls_25545529c6a4d72e"))) != 0) then
-            l_stringBuffer = StringMaker__new_0()
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0())
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, l_cloud)
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jgetf_DATA_PATH(PATH_GLOBALS__s_getInstance_0()))
-            if (jexc != 0) then
-                break
-            end
-            l_path = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-            if (jexc != 0) then
-                break
-            end
-            jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0())
-            if (jexc != 0) then
-                break
-            end
-            l_realPath = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-            if (jexc != 0) then
-                break
-            end
-            l_file = AbFile__s_createAbFileFromAbPath_1__hO(l_path)
-            if (jexc != 0) then
-                break
-            end
-            l_fileBasicArrayList = jm_search_2__hOZ(Directory__s_getInstance_0(), l_file, 1)
-            if (jexc != 0) then
-                break
-            end
-            l_size = jm_size_0(l_fileBasicArrayList)
-            if (jexc != 0) then
-                break
-            end
-            jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_a9f61a96f67a382e")))
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jm_toFileSystemString_0(l_path))
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_ee4c27ad4c3bf17e")))
-            if (jexc != 0) then
-                break
-            end
-            jm_appendint_1__hI(l_stringBuffer, l_size)
-            if (jexc != 0) then
-                break
-            end
-            l_portion = ji((jidiv(l_size, l_total) + 1))
-            l_start = ji(jr_imul(l_portion, l_current))
-            l_end = ji((l_start + l_portion))
-            if (l_end > l_size) then
-                l_end = l_size
-            end
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_f3c515471c7ce97c")))
-            if (jexc != 0) then
-                break
-            end
-            jm_appendint_1__hI(l_stringBuffer, l_start)
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5027a2d515f1faae")))
-            if (jexc != 0) then
-                break
-            end
-            jm_appendint_1__hI(l_stringBuffer, l_end)
-            if (jexc != 0) then
-                break
-            end
-            jm_putF_3__hSOS(InitializeCloud__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit("jls_44647d9694295fe1")))
-            if (jexc != 0) then
-                break
-            end
-            l_nextFile = 0
-            l_index = l_start
-            jfirst_N71550 = 1
-            while true do
-                if (not (jfirst_N71550 != 0)) then
-                    l_index = ji((l_index + 1))
-                end
-                jfirst_N71550 = 0
-                if (not (l_index < l_end)) then
-                    break
-                end
-                l_nextFile = jm_get_1__hI(l_fileBasicArrayList, l_index)
+        while true do
+            if (jm_isType_1__hS(AbIOSystem__s_getInstance_0(), jr_str(jr_lit("jls_25545529c6a4d72e"))) != 0) then
+                l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
                     break
                 end
-                if (jm_isDirectory_0(l_nextFile) != 0) then
-                else
-                    jm_copyToCloud_6__hOOOSZZ(FileUtil__s_getInstance_0(), l_nextFile, l_path, l_realPath, l_cloud, l_overwriteNewer, l_overwriteAll)
+                jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0())
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, l_cloud)
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, jgetf_DATA_PATH(PATH_GLOBALS__s_getInstance_0()))
+                if (jexc != 0) then
+                    break
+                end
+                l_path = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+                if (jexc != 0) then
+                    break
+                end
+                jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0())
+                if (jexc != 0) then
+                    break
+                end
+                l_realPath = AbPath__new_2(jm_toString_0(l_stringBuffer), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+                if (jexc != 0) then
+                    break
+                end
+                l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_path)
+                if (jexc != 0) then
+                    break
+                end
+                l_fileBasicArrayList = jm_search_2__hOZ__xAbFile_boolean(Directory__s_getInstance_0(), l_file, 1)
+                if (jexc != 0) then
+                    break
+                end
+                l_size = jm_size_0(l_fileBasicArrayList)
+                if (jexc != 0) then
+                    break
+                end
+                jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_a9f61a96f67a382e")))
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, jm_toFileSystemString_0(l_path))
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_ee4c27ad4c3bf17e")))
+                if (jexc != 0) then
+                    break
+                end
+                jm_appendint_1__hI(l_stringBuffer, l_size)
+                if (jexc != 0) then
+                    break
+                end
+                l_portion = ji((jidiv(l_size, l_total) + 1))
+                l_start = ji(jr_imul(l_portion, l_current))
+                l_end = ji((l_start + l_portion))
+                if (l_end > l_size) then
+                    l_end = l_size
+                end
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_f3c515471c7ce97c")))
+                if (jexc != 0) then
+                    break
+                end
+                jm_appendint_1__hI(l_stringBuffer, l_start)
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5027a2d515f1faae")))
+                if (jexc != 0) then
+                    break
+                end
+                jm_appendint_1__hI(l_stringBuffer, l_end)
+                if (jexc != 0) then
+                    break
+                end
+                jm_putF_3__hSOS(InitializeCloud__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit("jls_44647d9694295fe1")))
+                if (jexc != 0) then
+                    break
+                end
+                l_nextFile = 0
+                l_index = l_start
+                jfirst_N71550 = 1
+                while true do
+                    if (not (jfirst_N71550 != 0)) then
+                        l_index = ji((l_index + 1))
+                    end
+                    jfirst_N71550 = 0
+                    if (not (l_index < l_end)) then
+                        break
+                    end
+                    l_nextFile = jm_get_1__hI(l_fileBasicArrayList, l_index)
                     if (jexc != 0) then
                         break
                     end
+                    if (jm_isDirectory_0(l_nextFile) != 0) then
+                    else
+                        jm_copyToCloud_6__hOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean(FileUtil__s_getInstance_0(), l_nextFile, l_path, l_realPath, l_cloud, l_overwriteNewer, l_overwriteAll)
+                        if (jexc != 0) then
+                            break
+                        end
+                    end
+                end
+                if (jexc != 0) then
+                    break
+                end
+                jm_putF_3__hSOS(InitializeCloud__uget_logUtil(this), jr_str(jr_lit("jls_bd347984106c8242")), this, jr_str(jr_lit("jls_44647d9694295fe1")))
+                if (jexc != 0) then
+                    break
                 end
             end
-            if (jexc != 0) then
-                break
-            end
-            jm_putF_3__hSOS(InitializeCloud__uget_logUtil(this), jr_str(jr_lit("jls_bd347984106c8242")), this, jr_str(jr_lit("jls_44647d9694295fe1")))
-            if (jexc != 0) then
-                break
-            end
+            return 1
+            break
         end
-        return 1
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(InitializeCloud__uget_logUtil(this), jr_str(jr_lit("jls_3d06f8c3798a7a57")), this, jr_str(jr_lit("jls_44647d9694295fe1")), l_e)
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(InitializeCloud__uget_logUtil(this), jr_str(jr_lit("jls_3d06f8c3798a7a57")), this, jr_str(jr_lit("jls_44647d9694295fe1")), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+            return 0
+        end
         if (jexc != 0) then
             return 0
         end
-        return 0
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

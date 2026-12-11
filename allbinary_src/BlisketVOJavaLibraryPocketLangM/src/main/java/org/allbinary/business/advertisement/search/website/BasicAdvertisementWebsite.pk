@@ -38,7 +38,7 @@ def BasicAdvertisementWebsite__init_1(this, p_websiteId)
         return 0
     end
     BasicAdvertisementWebsite__initFields(this)
-    BasicAdvertisementWebsite__uset_websiteId(this, l_websiteId)
+        BasicAdvertisementWebsite__uset_websiteId(this, l_websiteId)
     return 0
     return 0
 end
@@ -54,7 +54,7 @@ def BasicAdvertisementWebsite__new_1(p_websiteId)
     return 0
 end
 def BasicAdvertisementWebsite__m_toString_0(this)
-    return BasicAdvertisementWebsite__uget_websiteId(this)
+        return BasicAdvertisementWebsite__uget_websiteId(this)
     return 0
     return 0
 end

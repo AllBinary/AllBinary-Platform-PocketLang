@@ -45,15 +45,15 @@ def AllBinaryAdjustedHTMLImageRotationAnimation__init_7(this, p_originalImage, p
     l_dx = p_dx
     l_dy = p_dy
     l_animationBehavior = p_animationBehavior
-    AllBinaryHTMLImageRotationAnimation__init_5(this, l_originalImage, l_image, l_angleInfo, l_totalAngle, l_animationBehavior)
-    if (jexc != 0) then
-        return 0
-    end
-    AllBinaryAdjustedHTMLImageRotationAnimation__initFields(this)
-    jm_init_2__hII(this, l_dx, l_dy)
-    if (jexc != 0) then
-        return 0
-    end
+        AllBinaryHTMLImageRotationAnimation__init_5(this, l_originalImage, l_image, l_angleInfo, l_totalAngle, l_animationBehavior)
+        if (jexc != 0) then
+            return 0
+        end
+        AllBinaryAdjustedHTMLImageRotationAnimation__initFields(this)
+        jm_init_2__hII(this, l_dx, l_dy)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -73,32 +73,32 @@ def AllBinaryAdjustedHTMLImageRotationAnimation__m_init_2__pII(this, p_dx, p_dy)
     l_dy = 0
     l_dx = p_dx
     l_dy = p_dy
-    AllBinaryAdjustedHTMLImageRotationAnimation__uset_dx(this, l_dx)
-    AllBinaryAdjustedHTMLImageRotationAnimation__uset_dy(this, l_dy)
+        AllBinaryAdjustedHTMLImageRotationAnimation__uset_dx(this, l_dx)
+        AllBinaryAdjustedHTMLImageRotationAnimation__uset_dy(this, l_dy)
     return 0
     return 0
 end
 def AllBinaryAdjustedHTMLImageRotationAnimation__m_setDx_1__pI(this, p_dx)
     l_dx = 0
     l_dx = p_dx
-    AllBinaryAdjustedHTMLImageRotationAnimation__uset_dx(this, l_dx)
+        AllBinaryAdjustedHTMLImageRotationAnimation__uset_dx(this, l_dx)
     return 0
     return 0
 end
 def AllBinaryAdjustedHTMLImageRotationAnimation__m_getDx_0(this)
-    return AllBinaryAdjustedHTMLImageRotationAnimation__uget_dx(this)
+        return AllBinaryAdjustedHTMLImageRotationAnimation__uget_dx(this)
     return 0
     return 0
 end
 def AllBinaryAdjustedHTMLImageRotationAnimation__m_setDy_1__pI(this, p_dy)
     l_dy = 0
     l_dy = p_dy
-    AllBinaryAdjustedHTMLImageRotationAnimation__uset_dy(this, l_dy)
+        AllBinaryAdjustedHTMLImageRotationAnimation__uset_dy(this, l_dy)
     return 0
     return 0
 end
 def AllBinaryAdjustedHTMLImageRotationAnimation__m_getDy_0(this)
-    return AllBinaryAdjustedHTMLImageRotationAnimation__uget_dy(this)
+        return AllBinaryAdjustedHTMLImageRotationAnimation__uget_dy(this)
     return 0
     return 0
 end
@@ -109,10 +109,10 @@ def AllBinaryAdjustedHTMLImageRotationAnimation__m_paintXY_3__pOII(this, p_graph
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-    AllBinaryHTMLImageRotationAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x + AllBinaryAdjustedHTMLImageRotationAnimation__uget_dx(this))), ji((l_y + AllBinaryAdjustedHTMLImageRotationAnimation__uget_dy(this))))
-    if (jexc != 0) then
-        return 0
-    end
+        AllBinaryHTMLImageRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ji((l_x + AllBinaryAdjustedHTMLImageRotationAnimation__uget_dx(this))), ji((l_y + AllBinaryAdjustedHTMLImageRotationAnimation__uget_dy(this))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

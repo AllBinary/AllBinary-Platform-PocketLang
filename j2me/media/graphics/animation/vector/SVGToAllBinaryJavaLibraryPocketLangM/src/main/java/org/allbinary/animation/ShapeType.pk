@@ -38,7 +38,7 @@ def ShapeType__init_1(this, p_name)
         return 0
     end
     ShapeType__initFields(this)
-    ShapeType__uset_name(this, l_name)
+        ShapeType__uset_name(this, l_name)
     return 0
     return 0
 end
@@ -54,7 +54,7 @@ def ShapeType__new_1(p_name)
     return 0
 end
 def ShapeType__m_getName_0(this)
-    return ShapeType__uget_name(this)
+        return ShapeType__uget_name(this)
     return 0
     return 0
 end

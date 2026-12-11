@@ -58,10 +58,10 @@ def TagHelperFactory__m_getInstance_2__pOO(this, p_hashMap, p_pageContext)
     l_pageContext = 0
     l_hashMap = p_hashMap
     l_pageContext = p_pageContext
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

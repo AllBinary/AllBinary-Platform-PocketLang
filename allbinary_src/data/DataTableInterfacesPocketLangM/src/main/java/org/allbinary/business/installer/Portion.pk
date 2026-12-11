@@ -38,14 +38,14 @@ def Portion__init_1(this, p_hashMap)
         return 0
     end
     Portion__initFields(this)
-    Portion__uset_current(this, jm_get_1__hS(l_hashMap, jr_str(jr_lit("jls_ce8687863a7e9163"))))
-    if (jexc != 0) then
-        return 0
-    end
-    Portion__uset_total(this, jm_get_1__hS(l_hashMap, jr_str(jr_lit("jls_83e9748d5fd7eb3d"))))
-    if (jexc != 0) then
-        return 0
-    end
+        Portion__uset_current(this, jm_get_1__hS(l_hashMap, jr_str(jr_lit("jls_ce8687863a7e9163"))))
+        if (jexc != 0) then
+            return 0
+        end
+        Portion__uset_total(this, jm_get_1__hS(l_hashMap, jr_str(jr_lit("jls_83e9748d5fd7eb3d"))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -61,12 +61,12 @@ def Portion__new_1(p_hashMap)
     return 0
 end
 def Portion__m_getCurrent_0(this)
-    return Portion__uget_current(this)
+        return Portion__uget_current(this)
     return 0
     return 0
 end
 def Portion__m_getTotal_0(this)
-    return Portion__uget_total(this)
+        return Portion__uget_total(this)
     return 0
     return 0
 end

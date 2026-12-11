@@ -42,7 +42,7 @@ def UserEmailEventListenerModule__init_1(this, p_userInterface)
         return 0
     end
     UserEmailEventListenerModule__initFields(this)
-    UserEmailEventListenerModule__uset_userInterface(this, l_userInterface)
+        UserEmailEventListenerModule__uset_userInterface(this, l_userInterface)
     return 0
     return 0
 end
@@ -62,18 +62,18 @@ def UserEmailEventListenerModule__m_onEmailSendFailure_1__pO(this, p_emailEvent)
     l_to = 0
     l_email = 0
     l_emailEvent = p_emailEvent
-    l_to = jm_getSecondaryEmail_0(UserEmailEventListenerModule__uget_userInterface(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_email = BasicEmail__new_2(jm_getEmailInfo_0(l_emailEvent), l_to)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_offer_1__hO(EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email))
-    if (jexc != 0) then
-        return 0
-    end
+        l_to = jm_getSecondaryEmail_0(UserEmailEventListenerModule__uget_userInterface(this))
+        if (jexc != 0) then
+            return 0
+        end
+        l_email = BasicEmail__new_2(jm_getEmailInfo_0(l_emailEvent), l_to)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_offer_1__hO__xEmailInterface(EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -82,24 +82,24 @@ def UserEmailEventListenerModule__m_onEmailSendRequest_1__pO(this, p_emailEvent)
     l_to = 0
     l_email = 0
     l_emailEvent = p_emailEvent
-    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-        jm_putF_3__hSOS(UserEmailEventListenerModule__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_75feff422e1fd2eb")), jm_toString_0(l_emailEvent)), this, jr_str(jr_lit("jls_129d9d02e78c3248")))
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            jm_putF_3__hSOS(UserEmailEventListenerModule__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_75feff422e1fd2eb")), jm_toString_0(l_emailEvent)), this, jr_str(jr_lit("jls_129d9d02e78c3248")))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        l_to = jm_getMainEmail_0(UserEmailEventListenerModule__uget_userInterface(this))
         if (jexc != 0) then
             return 0
         end
-    end
-    l_to = jm_getMainEmail_0(UserEmailEventListenerModule__uget_userInterface(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_email = BasicEmail__new_2(jm_getEmailInfo_0(l_emailEvent), l_to)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_offer_1__hO(EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email))
-    if (jexc != 0) then
-        return 0
-    end
+        l_email = BasicEmail__new_2(jm_getEmailInfo_0(l_emailEvent), l_to)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_offer_1__hO__xEmailInterface(EmailQueueFactory__s_getInstance_0(), jm_getEmail_0(l_email))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -51,22 +51,22 @@ def AdvertisementProduct__new_0()
     return 0
 end
 def AdvertisementProduct__m_getType_0(this)
-    return AdvertisementProduct__uget_type(this)
+        return AdvertisementProduct__uget_type(this)
     return 0
     return 0
 end
 def AdvertisementProduct__m_getLink_0(this)
-    return AdvertisementProduct__uget_link(this)
+        return AdvertisementProduct__uget_link(this)
     return 0
     return 0
 end
 def AdvertisementProduct__m_getNumber_0(this)
-    return AdvertisementProduct__uget_number(this)
+        return AdvertisementProduct__uget_number(this)
     return 0
     return 0
 end
 def AdvertisementProduct__m_getTwoDimensionalConstraint_0(this)
-    return AdvertisementProduct__uget_constraint(this)
+        return AdvertisementProduct__uget_constraint(this)
     return 0
     return 0
 end

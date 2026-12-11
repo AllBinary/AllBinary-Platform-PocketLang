@@ -71,10 +71,10 @@ def LogFactory__s_getInstance_4__pSOSO(p_specialMessage, p_anyType, p_functionNa
     l_anyType = p_anyType
     l_functionName = p_functionName
     l_exception = p_exception
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -86,10 +86,10 @@ def LogFactory__s_getInstanceF_3__pSOS(p_specialMessage, p_anyType, p_functionNa
     l_specialMessage = p_specialMessage
     l_anyType = p_anyType
     l_functionName = p_functionName
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -53,18 +53,18 @@ def InputImageIOInterfaceFactory__s_getInstance_1__pO(p_imageType)
     l_imageType = 0
     InputImageIOInterfaceFactory__clinit()
     l_imageType = p_imageType
-    if (l_imageType == InputImageType__sget_CAPTURE()) then
-        return CapturedImageInputOutput__new_0()
-    elif (l_imageType == InputImageType__sget_COMPARISON()) then
-        return ComparisonImageInputOutput__new_0()
-    elif (l_imageType == InputImageType__sget_MOTION()) then
-        return MotionRectanglesImageInputOutput__new_0()
-    else
-        jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_cc78bb857ff6416d")), jm_toString_0(l_imageType))))
-        if (jexc != 0) then
-            return 0
+        if (l_imageType == InputImageType__sget_CAPTURE()) then
+            return CapturedImageInputOutput__new_0()
+        elif (l_imageType == InputImageType__sget_COMPARISON()) then
+            return ComparisonImageInputOutput__new_0()
+        elif (l_imageType == InputImageType__sget_MOTION()) then
+            return MotionRectanglesImageInputOutput__new_0()
+        else
+            jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_cc78bb857ff6416d")), jm_toString_0(l_imageType))))
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end

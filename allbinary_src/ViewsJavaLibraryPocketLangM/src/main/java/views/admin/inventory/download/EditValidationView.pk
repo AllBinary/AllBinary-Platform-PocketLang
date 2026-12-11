@@ -33,15 +33,15 @@ end
 def EditValidationView__init_1(this, p_transformInfoInterface)
     l_transformInfoInterface = 0
     l_transformInfoInterface = p_transformInfoInterface
-    DownloadableInventoryItemView__init_2(this, l_transformInfoInterface, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-    if (jexc != 0) then
-        return 0
-    end
-    EditValidationView__initFields(this)
-    jm_getFormData_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        DownloadableInventoryItemView__init_2(this, l_transformInfoInterface, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+        if (jexc != 0) then
+            return 0
+        end
+        EditValidationView__initFields(this)
+        jm_getFormData_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -58,24 +58,24 @@ def EditValidationView__new_1(p_transformInfoInterface)
 end
 def EditValidationView__m_getFormData_0(this)
     l_hashMap = 0
-    l_hashMap = jm_toHashMap_0(RequestParams__new_1(EditValidationView__uget_request(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_hashMap == 0) then
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_704423c7acbbc636"))))
+        l_hashMap = jm_toHashMap_0(RequestParams__new_1(EditValidationView__uget_request(this)))
         if (jexc != 0) then
             return 0
         end
-    end
-    EditValidationView__uset_id(this, jm_get_1__hS(l_hashMap, jgetf_ID(EditValidationView__uget_basicItemData(this))))
-    if (jexc != 0) then
-        return 0
-    end
-    EditValidationView__uset_downloadItemId(this, jm_get_1__hS(l_hashMap, DownloadItemData__sget_ID()))
-    if (jexc != 0) then
-        return 0
-    end
+        if (l_hashMap == 0) then
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_704423c7acbbc636"))))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        EditValidationView__uset_id(this, jm_get_1__hS(l_hashMap, jgetf_ID(EditValidationView__uget_basicItemData(this))))
+        if (jexc != 0) then
+            return 0
+        end
+        EditValidationView__uset_downloadItemId(this, jm_get_1__hS(l_hashMap, DownloadItemData__sget_ID()))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -83,97 +83,97 @@ def EditValidationView__m_isValid_0(this)
     l_downloadable = 0
     l_downloadItemsEntity = 0
     l_vector = 0
-    if ((EditValidationView__uget_id(this) == 0) or (not (jm_isNumber_1__hU(StringValidationUtil__s_getInstance_0(), EditValidationView__uget_id(this)) != 0))) then
-        return 0
-    end
-    EditValidationView__uset_itemInterface(this, jm_getItem_1__hU(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), EditValidationView__uget_id(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    if (EditValidationView__uget_itemInterface(this) == 0) then
-        return 0
-    end
-    l_downloadable = Integer__s_parseInt_1__hS(jm_getDownloads_0(EditValidationView__uget_itemInterface(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_downloadable != 0) then
-        l_downloadItemsEntity = jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0())
+        if ((EditValidationView__uget_id(this) == 0) or (not (jm_isNumber_1__hU(StringValidationUtil__s_getInstance_0(), EditValidationView__uget_id(this)) != 0))) then
+            return 0
+        end
+        EditValidationView__uset_itemInterface(this, jm_getItem_1__hU(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), EditValidationView__uget_id(this)))
         if (jexc != 0) then
             return 0
         end
-        l_vector = jm_getForItem_2__hUS(l_downloadItemsEntity, EditValidationView__uget_id(this), EditValidationView__uget_downloadItemId(this))
+        if (EditValidationView__uget_itemInterface(this) == 0) then
+            return 0
+        end
+        l_downloadable = Integer__s_parseInt_1__hS(jm_getDownloads_0(EditValidationView__uget_itemInterface(this)))
         if (jexc != 0) then
             return 0
         end
-        if (jm_size_0(l_vector) != 1) then
+        if (l_downloadable != 0) then
+            l_downloadItemsEntity = jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0())
+            if (jexc != 0) then
+                return 0
+            end
+            l_vector = jm_getForItem_2__hUS(l_downloadItemsEntity, EditValidationView__uget_id(this), EditValidationView__uget_downloadItemId(this))
+            if (jexc != 0) then
+                return 0
+            end
+            if (jm_size_0(l_vector) != 1) then
+                return 0
+            end
+            EditValidationView__uset_downloadableItem(this, jm_get_1__hI(l_vector, 0))
+            if (jexc != 0) then
+                return 0
+            end
+        else
             return 0
         end
-        EditValidationView__uset_downloadableItem(this, jm_get_1__hI(l_vector, 0))
-        if (jexc != 0) then
-            return 0
-        end
-    else
-        return 0
-    end
-    return 1
+        return 1
     return 0
     return 0
 end
 def EditValidationView__m_toValidationInfoDoc_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def EditValidationView__m_toValidationInfoNode_1__pO(this, p_document)
     l_document = 0
     l_document = p_document
-    return 0
+        return 0
     return 0
     return 0
 end
 def EditValidationView__m_validationInfo_0(this)
     l_stringBuffer = 0
     l_downloadable = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    if ((EditValidationView__uget_id(this) == 0) or (not (jm_isNumber_1__hU(StringValidationUtil__s_getInstance_0(), EditValidationView__uget_id(this)) != 0))) then
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5a4fe8e98c6cc97f")))
+        l_stringBuffer = StringMaker__new_0()
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jm_getItem_1__hU(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), EditValidationView__uget_id(this)) == 0) then
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_cec479ff5852a886")))
-        if (jexc != 0) then
-            return 0
-        end
-    end
-    l_downloadable = Integer__s_parseInt_1__hS(jm_getDownloads_0(EditValidationView__uget_itemInterface(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_downloadable != 0) then
-        if (EditValidationView__uget_downloadableItem(this) == 0) then
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_156a49b1eb6c5038")))
+        if ((EditValidationView__uget_id(this) == 0) or (not (jm_isNumber_1__hU(StringValidationUtil__s_getInstance_0(), EditValidationView__uget_id(this)) != 0))) then
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5a4fe8e98c6cc97f")))
             if (jexc != 0) then
                 return 0
             end
         end
-    else
-        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_4fa3437a9bb4feaa")))
+        if (jm_getItem_1__hU(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), EditValidationView__uget_id(this)) == 0) then
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_cec479ff5852a886")))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        l_downloadable = Integer__s_parseInt_1__hS(jm_getDownloads_0(EditValidationView__uget_itemInterface(this)))
         if (jexc != 0) then
             return 0
         end
-    end
-    return jm_toString_0(l_stringBuffer)
+        if (l_downloadable != 0) then
+            if (EditValidationView__uget_downloadableItem(this) == 0) then
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_156a49b1eb6c5038")))
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+        else
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_4fa3437a9bb4feaa")))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 end
 def EditValidationView__m_getTransformInfoInterface_0(this)
-    return DownloadableInventoryItemView__m_getTransformInfoInterface_0(this)
+        return DownloadableInventoryItemView__m_getTransformInfoInterface_0(this)
     return 0
     return 0
 end

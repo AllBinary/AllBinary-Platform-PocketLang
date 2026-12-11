@@ -40,11 +40,11 @@ def MotionRectanglesResultsFrameCacheable__init_2(this, p_motionRectangles, p_fr
         return 0
     end
     MotionRectanglesResultsFrameCacheable__initFields(this)
-    MotionRectanglesResultsFrameCacheable__uset_frame(this, l_frame)
-    jm_setMotionRectangles_1__hO(this, l_motionRectangles)
-    if (jexc != 0) then
-        return 0
-    end
+        MotionRectanglesResultsFrameCacheable__uset_frame(this, l_frame)
+        jm_setMotionRectangles_1__hO__xMotionRectangles(this, l_motionRectangles)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -60,41 +60,41 @@ def MotionRectanglesResultsFrameCacheable__new_2(p_motionRectangles, p_frame)
     return 0
 end
 def MotionRectanglesResultsFrameCacheable__m_getKey_0(this)
-    return MotionRectanglesResultsFrameCacheable__uget_frame(this)
+        return MotionRectanglesResultsFrameCacheable__uget_frame(this)
     return 0
     return 0
 end
 def MotionRectanglesResultsFrameCacheable__m_getMotionRectangles_0(this)
-    return MotionRectanglesResultsFrameCacheable__uget_motionRectangles(this)
+        return MotionRectanglesResultsFrameCacheable__uget_motionRectangles(this)
     return 0
     return 0
 end
 def MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO(this, p_motionRectangles)
     l_motionRectangles = 0
     l_motionRectangles = p_motionRectangles
-    MotionRectanglesResultsFrameCacheable__uset_motionRectangles(this, l_motionRectangles)
+        MotionRectanglesResultsFrameCacheable__uset_motionRectangles(this, l_motionRectangles)
     return 0
     return 0
 end
 def MotionRectanglesResultsFrameCacheable__m_toString_0(this)
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_classNameOf(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_fba78a80810c6ddb")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getKey_0(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_classNameOf(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_fba78a80810c6ddb")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getKey_0(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 end

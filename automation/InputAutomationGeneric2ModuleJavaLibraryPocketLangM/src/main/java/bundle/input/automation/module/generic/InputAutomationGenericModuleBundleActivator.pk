@@ -51,18 +51,18 @@ def InputAutomationGenericModuleBundleActivator__new_0()
 end
 def InputAutomationGenericModuleBundleActivator__m_init_0(this)
     l_inputAutomationGenericModuleServiceFactory = 0
-    l_inputAutomationGenericModuleServiceFactory = InputAutomationGenericModuleServiceFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setInputAutomationModuleInterface_1__hU(this, jm_getInputAutomationModuleInterfaceArray_0(l_inputAutomationGenericModuleServiceFactory))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setServiceFactory_1__hO(this, l_inputAutomationGenericModuleServiceFactory)
-    if (jexc != 0) then
-        return 0
-    end
+        l_inputAutomationGenericModuleServiceFactory = InputAutomationGenericModuleServiceFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setInputAutomationModuleInterface_1__hU(this, jm_getInputAutomationModuleInterfaceArray_0(l_inputAutomationGenericModuleServiceFactory))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setServiceFactory_1__hO__xInputAutomationGenericModuleServiceFactory(this, l_inputAutomationGenericModuleServiceFactory)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

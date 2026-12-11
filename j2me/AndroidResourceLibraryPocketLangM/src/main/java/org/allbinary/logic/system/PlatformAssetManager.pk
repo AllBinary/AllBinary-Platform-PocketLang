@@ -63,7 +63,7 @@ def PlatformAssetManager__new_0()
 end
 def PlatformAssetManager__s_getInstance_0()
     PlatformAssetManager__clinit()
-    return PlatformAssetManager__sget_instance()
+        return PlatformAssetManager__sget_instance()
     return 0
     return 0
 end
@@ -72,15 +72,15 @@ def PlatformAssetManager__m_getResourceAsStream_1__pS(this, p_resource)
     l_resourceUtil = 0
     l_inputStream = 0
     l_resource = p_resource
-    l_resourceUtil = ResourceUtil__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_inputStream = jm_getResourceAsStream_1__hS(l_resourceUtil, l_resource)
-    if (jexc != 0) then
-        return 0
-    end
-    return l_inputStream
+        l_resourceUtil = ResourceUtil__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_inputStream = jm_getResourceAsStream_1__hS(l_resourceUtil, l_resource)
+        if (jexc != 0) then
+            return 0
+        end
+        return l_inputStream
     return 0
     return 0
 end

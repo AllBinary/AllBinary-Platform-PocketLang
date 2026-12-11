@@ -61,7 +61,7 @@ def LogoData__initFields(this)
 end
 def LogoData__s_getInstance_0()
     LogoData__clinit()
-    return LogoData__sget_instance()
+        return LogoData__sget_instance()
     return 0
     return 0
 end

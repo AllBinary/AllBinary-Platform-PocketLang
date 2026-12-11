@@ -89,14 +89,14 @@ def NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this, p_hashtable,
             if (not (l_index < jr_alen(l_integerArray))) then
                 break
             end
-            l_integerCanBeNull = jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index))
+            l_integerCanBeNull = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_integerArray, l_index))
             if (jexc != 0) then
                 break
             end
             if (l_integerCanBeNull == 0) then
                 break
             end
-            jm_add_1__hO(l_list, l_integerCanBeNull)
+            jm_add_1__hO__xAny(l_list, l_integerCanBeNull)
             if (jexc != 0) then
                 break
             end

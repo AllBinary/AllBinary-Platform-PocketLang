@@ -49,7 +49,7 @@ def StylesData__initFields(this)
 end
 def StylesData__s_getInstance_0()
     StylesData__clinit()
-    return StylesData__sget_instance()
+        return StylesData__sget_instance()
     return 0
     return 0
 end

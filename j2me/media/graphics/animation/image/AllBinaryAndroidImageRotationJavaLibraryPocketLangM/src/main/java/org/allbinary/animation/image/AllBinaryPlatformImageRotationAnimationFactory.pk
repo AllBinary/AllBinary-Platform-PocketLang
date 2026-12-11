@@ -42,11 +42,11 @@ def AllBinaryPlatformImageRotationAnimationFactory__init_6(this, p_image, p_widt
     l_angleIncrement = p_angleIncrement
     l_animationBehaviorFactory = p_animationBehaviorFactory
     l_resizeCanvasForRotation = p_resizeCanvasForRotation
-    AllBinaryAndroidImageRotationAnimationFactory__init_6(this, l_image, l_width, l_height, l_angleIncrement, l_animationBehaviorFactory, l_resizeCanvasForRotation)
-    if (jexc != 0) then
-        return 0
-    end
-    AllBinaryPlatformImageRotationAnimationFactory__initFields(this)
+        AllBinaryAndroidImageRotationAnimationFactory__init_6(this, l_image, l_width, l_height, l_angleIncrement, l_animationBehaviorFactory, l_resizeCanvasForRotation)
+        if (jexc != 0) then
+            return 0
+        end
+        AllBinaryPlatformImageRotationAnimationFactory__initFields(this)
     return 0
     return 0
 end

@@ -63,7 +63,7 @@ def AlphaBaseProcessor__new_0()
 end
 def AlphaBaseProcessor__s_getInstance_0()
     AlphaBaseProcessor__clinit()
-    return AlphaBaseProcessor__sget_instance()
+        return AlphaBaseProcessor__sget_instance()
     return 0
     return 0
 end

@@ -63,7 +63,7 @@ def AlphaProcessor__new_0()
 end
 def AlphaProcessor__s_getInstance_0()
     AlphaProcessor__clinit()
-    return AlphaProcessor__sget_instanceC()
+        return AlphaProcessor__sget_instanceC()
     return 0
     return 0
 end
@@ -76,10 +76,10 @@ def AlphaProcessor__m_setAlpha_4__pOOOI(this, p_imageModifierUtil, p_originalIma
     l_originalImage = p_originalImage
     l_imageToShow = p_imageToShow
     l_alpha = p_alpha
-    jm_setAlpha3_2__hOI(l_imageModifierUtil, l_imageToShow, l_alpha)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setAlpha3_2__hOI__xImage_int(l_imageModifierUtil, l_imageToShow, l_alpha)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -57,7 +57,7 @@ def StoreFrontInventoryStatisticsData__initFields(this)
 end
 def StoreFrontInventoryStatisticsData__s_getInstance_0()
     StoreFrontInventoryStatisticsData__clinit()
-    return StoreFrontInventoryStatisticsData__sget_instance()
+        return StoreFrontInventoryStatisticsData__sget_instance()
     return 0
     return 0
 end

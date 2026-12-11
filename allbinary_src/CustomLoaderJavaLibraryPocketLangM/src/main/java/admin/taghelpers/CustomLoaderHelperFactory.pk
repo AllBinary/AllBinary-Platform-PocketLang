@@ -81,18 +81,18 @@ def CustomLoaderHelperFactory__m_getInstance_2__pOO(this, p_hashMap, p_pageConte
     l_abeClientInformation = 0
     l_hashMap = p_hashMap
     l_pageContext = p_pageContext
-    l_abeClientInformation = ServiceClientInformationInterfaceFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    return HelperFactory__s_getInstance_5__hOSSOO(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this), CustomLoaderHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
+        l_abeClientInformation = ServiceClientInformationInterfaceFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        return HelperFactory__s_getInstance_5__hOSSOO__xAbeClientInformationInterface_String_String_HashMap_PageContext(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this), CustomLoaderHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext)
     return 0
     return 0
 end
 def CustomLoaderHelperFactory__m_getInstance_1__pO(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_abeClientInformation = p_abeClientInformation
-    return HelperFactory__s_getInstance_3__hOSS(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this), CustomLoaderHelperFactory__sget_CLASSNAME())
+        return HelperFactory__s_getInstance_3__hOSS__xAbeClientInformationInterface_String_String(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this), CustomLoaderHelperFactory__sget_CLASSNAME())
     return 0
     return 0
 end

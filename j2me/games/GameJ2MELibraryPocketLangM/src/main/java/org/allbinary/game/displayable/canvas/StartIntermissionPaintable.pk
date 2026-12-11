@@ -90,7 +90,7 @@ def StartIntermissionPaintable__init_4(this, p_gameCanvas, p_stringArray, p_basi
         if (jexc != 0) then
             return 0
         end
-        jm_setBasicColorP_1__hO(this, l_basicColor)
+        jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
         if (jexc != 0) then
             return 0
         end
@@ -144,7 +144,7 @@ def StartIntermissionPaintable__m_paint_1__pO(this, p_graphics)
     l_index = 0
     jfirst_N83722 = 0
     l_graphics = p_graphics
-        jm_process_1__hO(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics)
+        jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics)
         if (jexc != 0) then
             return 0
         end
@@ -194,7 +194,7 @@ def StartIntermissionPaintable__m_paint_1__pO(this, p_graphics)
             return 0
         end
         StartIntermissionPaintable__uset_hasChanged(this, 0)
-        jm_setFont_2__hOO(StartIntermissionPaintable__uget_fontDebugFactory(this), l_existingFont, l_graphics)
+        jm_setFont_2__hOO__xFont_Graphics(StartIntermissionPaintable__uget_fontDebugFactory(this), l_existingFont, l_graphics)
         if (jexc != 0) then
             return 0
         end

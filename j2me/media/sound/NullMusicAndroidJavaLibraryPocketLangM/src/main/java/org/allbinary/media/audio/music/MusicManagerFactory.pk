@@ -52,7 +52,7 @@ def MusicManagerFactory__s_createMusicManager_1__pO(p_soundList)
     l_soundList = 0
     MusicManagerFactory__clinit()
     l_soundList = p_soundList
-    return MusicManager__new_2(jr_str(jr_lit("jls_db12636f80c53785")), l_soundList)
+        return MusicManager__new_2(jr_str(jr_lit("jls_db12636f80c53785")), l_soundList)
     return 0
     return 0
 end

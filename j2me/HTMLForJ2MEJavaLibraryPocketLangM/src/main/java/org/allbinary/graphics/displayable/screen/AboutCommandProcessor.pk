@@ -63,7 +63,7 @@ def AboutCommandProcessor__new_0()
 end
 def AboutCommandProcessor__s_getInstance_0()
     AboutCommandProcessor__clinit()
-    return AboutCommandProcessor__sget_instance()
+        return AboutCommandProcessor__sget_instance()
     return 0
     return 0
 end
@@ -74,10 +74,10 @@ def AboutCommandProcessor__m_process_3__pOOO(this, p_midletCommandListener, p_co
     l_midletCommandListener = p_midletCommandListener
     l_command = p_command
     l_canvas = p_canvas
-    jm_commandAction_2__hOO(l_midletCommandListener, l_command, l_canvas)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_commandAction_2__hOO__xCommand_Canvas(l_midletCommandListener, l_command, l_canvas)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

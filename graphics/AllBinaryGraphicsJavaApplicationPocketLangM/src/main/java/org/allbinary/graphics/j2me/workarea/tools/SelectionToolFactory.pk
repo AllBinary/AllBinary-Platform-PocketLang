@@ -51,7 +51,7 @@ end
 def SelectionToolFactory__m_getInstance_1__pO(this, p_canvasJPanel)
     l_canvasJPanel = 0
     l_canvasJPanel = p_canvasJPanel
-    return SelectionTool__new_1(l_canvasJPanel)
+        return SelectionTool__new_1(l_canvasJPanel)
     return 0
     return 0
 end

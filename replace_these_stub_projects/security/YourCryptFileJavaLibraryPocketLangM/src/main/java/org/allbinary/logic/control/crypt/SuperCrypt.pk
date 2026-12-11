@@ -53,14 +53,14 @@ end
 def SuperCrypt__m_encrypt_1__pS(this, p_value)
     l_value = 0
     l_value = p_value
-    return 0
+        return 0
     return 0
     return 0
 end
 def SuperCrypt__m_decrypt_1__pS(this, p_value)
     l_value = 0
     l_value = p_value
-    return 0
+        return 0
     return 0
     return 0
 end

@@ -186,11 +186,11 @@ def JvmStatisticsData__initFields(this)
     return 0
 end
 def JvmStatisticsData__init_0(this)
-    Object__init_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    JvmStatisticsData__initFields(this)
+        Object__init_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        JvmStatisticsData__initFields(this)
     return 0
     return 0
 end

@@ -38,7 +38,7 @@ def NativeLibraryHelper__init_1(this, p_library)
         return 0
     end
     NativeLibraryHelper__initFields(this)
-    NativeLibraryHelper__uset_library(this, l_library)
+        NativeLibraryHelper__uset_library(this, l_library)
     return 0
     return 0
 end
@@ -54,10 +54,10 @@ def NativeLibraryHelper__new_1(p_library)
     return 0
 end
 def NativeLibraryHelper__m_load_0(this)
-    System__s_loadLibrary_1__hS(NativeLibraryHelper__uget_library(this))
-    if (jexc != 0) then
-        return 0
-    end
+        System__s_loadLibrary_1__hS(NativeLibraryHelper__uget_library(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

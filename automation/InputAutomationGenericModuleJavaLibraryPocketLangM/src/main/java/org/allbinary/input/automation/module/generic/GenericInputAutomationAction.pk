@@ -54,7 +54,7 @@ def GenericInputAutomationAction__m_test_0(this)
     return 0
 end
 def GenericInputAutomationAction__m_getInputRobotInterfaceArray_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end

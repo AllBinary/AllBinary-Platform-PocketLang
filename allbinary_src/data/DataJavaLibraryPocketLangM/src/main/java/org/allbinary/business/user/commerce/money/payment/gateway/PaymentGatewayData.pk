@@ -454,7 +454,7 @@ def PaymentGatewayData__init_1(this, p_value)
         return 0
     end
     PaymentGatewayData__initFields(this)
-    PaymentGatewayData__uset_key(this, l_value)
+        PaymentGatewayData__uset_key(this, l_value)
     return 0
     return 0
 end
@@ -470,7 +470,7 @@ def PaymentGatewayData__new_1(p_value)
     return 0
 end
 def PaymentGatewayData__m_toString_0(this)
-    return PaymentGatewayData__uget_key(this)
+        return PaymentGatewayData__uget_key(this)
     return 0
     return 0
 end

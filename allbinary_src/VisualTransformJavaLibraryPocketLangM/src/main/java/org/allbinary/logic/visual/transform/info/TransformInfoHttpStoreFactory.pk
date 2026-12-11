@@ -44,7 +44,7 @@ def TransformInfoHttpStoreFactory__initFields(this)
 end
 def TransformInfoHttpStoreFactory__s_getInstance_0()
     TransformInfoHttpStoreFactory__clinit()
-    return TransformInfoHttpStoreFactory__sget_instance()
+        return TransformInfoHttpStoreFactory__sget_instance()
     return 0
     return 0
 end
@@ -75,7 +75,7 @@ def TransformInfoHttpStoreFactory__m_getInstance_3__pOOO(this, p_databaseHashMap
     l_databaseHashMap = p_databaseHashMap
     l_propertiesHashMap = p_propertiesHashMap
     l_pageContext = p_pageContext
-    return TransformInfoHttpStore__new_3(l_databaseHashMap, l_propertiesHashMap, l_pageContext)
+        return TransformInfoHttpStore__new_3(l_databaseHashMap, l_propertiesHashMap, l_pageContext)
     return 0
     return 0
 end

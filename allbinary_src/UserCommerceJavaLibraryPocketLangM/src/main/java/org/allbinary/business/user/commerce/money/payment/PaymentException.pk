@@ -32,11 +32,11 @@ end
 def PaymentException__init_1(this, p_error)
     l_error = 0
     l_error = p_error
-    Exception__init_1(this, l_error)
-    if (jexc != 0) then
-        return 0
-    end
-    PaymentException__initFields(this)
+        Exception__init_1(this, l_error)
+        if (jexc != 0) then
+            return 0
+        end
+        PaymentException__initFields(this)
     return 0
     return 0
 end

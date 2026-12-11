@@ -32,15 +32,15 @@ end
 def HtmlPostForm__init_1(this, p_action)
     l_action = 0
     l_action = p_action
-    HtmlForm__init_1(this, l_action)
-    if (jexc != 0) then
-        return 0
-    end
-    HtmlPostForm__initFields(this)
-    HtmlPostForm__u_setPost_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        HtmlForm__init_1(this, l_action)
+        if (jexc != 0) then
+            return 0
+        end
+        HtmlPostForm__initFields(this)
+        HtmlPostForm__u_setPost_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -59,32 +59,32 @@ def DomSearchHelper__s_getNodeNoThrow_2__pSO(p_nodeName, p_nodeList)
     DomSearchHelper__clinit()
     l_nodeName = p_nodeName
     l_nodeList = p_nodeList
-    l_numberOfNodes = jm_getLength_0(l_nodeList)
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N67134 = 1
-    while true do
-        if (not (jfirst_N67134 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N67134 = 0
-        if (not (l_index < l_numberOfNodes)) then
-            break
-        end
-        l_node = jm_item_1__hI(l_nodeList, l_index)
+        l_numberOfNodes = jm_getLength_0(l_nodeList)
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0) then
-            return l_node
+        l_index = 0
+        jfirst_N67134 = 1
+        while true do
+            if (not (jfirst_N67134 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N67134 = 0
+            if (not (l_index < l_numberOfNodes)) then
+                break
+            end
+            l_node = jm_item_1__hI(l_nodeList, l_index)
+            if (jexc != 0) then
+                break
+            end
+            if (jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0) then
+                return l_node
+            end
         end
-    end
-    if (jexc != 0) then
+        if (jexc != 0) then
+            return 0
+        end
         return 0
-    end
-    return 0
     return 0
     return 0
 end
@@ -95,18 +95,18 @@ def DomSearchHelper__s_getNode_2__pSO(p_nodeName, p_nodeList)
     DomSearchHelper__clinit()
     l_nodeName = p_nodeName
     l_nodeList = p_nodeList
-    l_node = DomSearchHelper__s_getNodeNoThrow_2__hSO(l_nodeName, l_nodeList)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_node != 0) then
-        return l_node
-    else
-        jthrow(Exception__new_1(jr_concat(l_nodeName, jr_str(jr_lit("jls_59f866a9ea3239ed")))))
+        l_node = DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList(l_nodeName, l_nodeList)
         if (jexc != 0) then
             return 0
         end
-    end
+        if (l_node != 0) then
+            return l_node
+        else
+            jthrow(Exception__new_1(jr_concat(l_nodeName, jr_str(jr_lit("jls_59f866a9ea3239ed")))))
+            if (jexc != 0) then
+                return 0
+            end
+        end
     return 0
     return 0
 end
@@ -117,11 +117,11 @@ def DomSearchHelper__s_getChildNodeList_2__pSO(p_nodeName, p_nodeList)
     DomSearchHelper__clinit()
     l_nodeName = p_nodeName
     l_nodeList = p_nodeList
-    l_node = DomSearchHelper__s_getNode_2__hSO(l_nodeName, l_nodeList)
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_getChildNodes_0(l_node)
+        l_node = DomSearchHelper__s_getNode_2__hSO__xString_NodeList(l_nodeName, l_nodeList)
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_getChildNodes_0(l_node)
     return 0
     return 0
 end
@@ -132,18 +132,18 @@ def DomSearchHelper__s_getAllNodes_2__pSO(p_nodeName, p_nodeList)
     DomSearchHelper__clinit()
     l_nodeName = p_nodeName
     l_nodeList = p_nodeList
-    l_vector = DomSearchHelper__s_getAllNodesNoThrow_2__hSO(l_nodeName, l_nodeList)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_vector == 0) then
-        jthrow(Exception__new_1(jr_concat(l_nodeName, jr_str(jr_lit("jls_59f866a9ea3239ed")))))
+        l_vector = DomSearchHelper__s_getAllNodesNoThrow_2__hSO__xString_NodeList(l_nodeName, l_nodeList)
         if (jexc != 0) then
             return 0
         end
-    else
-        return l_vector
-    end
+        if (l_vector == 0) then
+            jthrow(Exception__new_1(jr_concat(l_nodeName, jr_str(jr_lit("jls_59f866a9ea3239ed")))))
+            if (jexc != 0) then
+                return 0
+            end
+        else
+            return l_vector
+        end
     return 0
     return 0
 end
@@ -158,39 +158,39 @@ def DomSearchHelper__s_getAllNodesNoThrow_2__pSO(p_nodeName, p_nodeList)
     DomSearchHelper__clinit()
     l_nodeName = p_nodeName
     l_nodeList = p_nodeList
-    l_nodeVector = BasicArrayListD__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_numberOfNodes = jm_getLength_0(l_nodeList)
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N68120 = 1
-    while true do
-        if (not (jfirst_N68120 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N68120 = 0
-        if (not (l_index < l_numberOfNodes)) then
-            break
-        end
-        l_node = jm_item_1__hI(l_nodeList, l_index)
+        l_nodeVector = BasicArrayListD__new_0()
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0) then
-            jm_add_1__hO(l_nodeVector, l_node)
+        l_numberOfNodes = jm_getLength_0(l_nodeList)
+        if (jexc != 0) then
+            return 0
+        end
+        l_index = 0
+        jfirst_N68120 = 1
+        while true do
+            if (not (jfirst_N68120 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N68120 = 0
+            if (not (l_index < l_numberOfNodes)) then
+                break
+            end
+            l_node = jm_item_1__hI(l_nodeList, l_index)
             if (jexc != 0) then
                 break
             end
+            if (jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0) then
+                jm_add_1__hO__xNode(l_nodeVector, l_node)
+                if (jexc != 0) then
+                    break
+                end
+            end
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return l_nodeVector
+        if (jexc != 0) then
+            return 0
+        end
+        return l_nodeVector
     return 0
     return 0
 end

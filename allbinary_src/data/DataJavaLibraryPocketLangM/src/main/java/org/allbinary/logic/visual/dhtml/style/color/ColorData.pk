@@ -49,7 +49,7 @@ def ColorData__initFields(this)
 end
 def ColorData__s_getInstance_0()
     ColorData__clinit()
-    return ColorData__sget_instance()
+        return ColorData__sget_instance()
     return 0
     return 0
 end

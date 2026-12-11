@@ -48,14 +48,14 @@ def CryptService__init_0(this)
         return 0
     end
     CryptService__initFields(this)
-    jm_init_2__hUS(Globals__s_getInstance_0(), jm_getClassLoader_0(jr_classNameOf(this)), jr_str(jr_lit("jls_75cee90185b1b7ee")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_putF_3__hSOS(CryptService__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_f8feddfcb7af80ec")), URLGLOBALS__s_getWebappPath_0()), this, jgetf_CONSTRUCTOR(CryptService__uget_commonStrings(this)))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_init_2__hUS(Globals__s_getInstance_0(), jm_getClassLoader_0(jr_classNameOf(this)), jr_str(jr_lit("jls_75cee90185b1b7ee")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_putF_3__hSOS(CryptService__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_f8feddfcb7af80ec")), URLGLOBALS__s_getWebappPath_0()), this, jgetf_CONSTRUCTOR(CryptService__uget_commonStrings(this)))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -80,37 +80,37 @@ def CryptService__m_getDecryptedInputStream_3__pOSO(this, p_abeClientInformation
     l_abeClientInformation = p_abeClientInformation
     l_name = p_name
     l_inputStream = p_inputStream
-    while true do
-        l_key = jm_getKey_2__hOS(AbKeys__s_getInstance_0(), l_abeClientInformation, l_name)
-        if (jexc != 0) then
+        while true do
+            l_key = jm_getKey_2__hOS__xAbeClientInformationInterface_String(AbKeys__s_getInstance_0(), l_abeClientInformation, l_name)
+            if (jexc != 0) then
+                break
+            end
+            l_decrypted = jm_decrypt_2__hOS__xInputStream_String(CryptService__uget_abCryptUtil(this), l_inputStream, l_key)
+            if (jexc != 0) then
+                break
+            end
+            return ByteArrayInputStream__new_1(l_decrypted)
             break
         end
-        l_decrypted = jm_decrypt_2__hOS(CryptService__uget_abCryptUtil(this), l_inputStream, l_key)
-        if (jexc != 0) then
-            break
+        if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_showLicenseDialog_2__hOU__xAbeClientInformationInterface_Exception(this, l_abeClientInformation, l_e)
+            if (jexc != 0) then
+                return 0
+            end
+        elif ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_showLicenseDialog_2__hOU__xAbeClientInformationInterface_Exception(this, l_abeClientInformation, l_e)
+            if (jexc != 0) then
+                return 0
+            end
         end
-        return ByteArrayInputStream__new_1(l_decrypted)
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_showLicenseDialog_2__hOU(this, l_abeClientInformation, l_e)
         if (jexc != 0) then
             return 0
         end
-    elif ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_showLicenseDialog_2__hOU(this, l_abeClientInformation, l_e)
-        if (jexc != 0) then
-            return 0
-        end
-    end
-    if (jexc != 0) then
         return 0
-    end
-    return 0
     return 0
     return 0
 end
@@ -123,62 +123,62 @@ def CryptService__m_showLicenseDialog_2__pOO(this, p_abeClientInformation, p_e)
     l_e3 = 0
     l_abeClientInformation = p_abeClientInformation
     l_e = p_e
-    while true do
-        jm_put_4__hSOSO(CryptService__uget_logUtil(this), jgetf_EXCEPTION(CryptService__uget_commonStrings(this)), this, jgetf_INIT(CryptService__uget_commonStrings(this)), l_e)
-        if (jexc != 0) then
-            break
-        end
-        l_basicTextJDialog = BasicTextJDialog__new_1(jm_getMessage_0(l_e))
-        if (jexc != 0) then
-            break
-        end
         while true do
-            l_abeLicenseInterface = jm_getLicenseInstance_1__hO(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation)
+            jm_put_4__hSOSO(CryptService__uget_logUtil(this), jgetf_EXCEPTION(CryptService__uget_commonStrings(this)), this, jgetf_INIT(CryptService__uget_commonStrings(this)), l_e)
             if (jexc != 0) then
                 break
             end
-            if (l_abeLicenseInterface != AbeNoLicense__s_getInstance_0()) then
-                if (jm_isValid_0(l_abeLicenseInterface) != 0) then
-                    jm_setText_1__hS(l_basicTextJDialog, jr_str(jr_lit("jls_e5701a0172f9eb75")))
-                    if (jexc != 0) then
-                        break
+            l_basicTextJDialog = BasicTextJDialog__new_1(jm_getMessage_0(l_e))
+            if (jexc != 0) then
+                break
+            end
+            while true do
+                l_abeLicenseInterface = jm_getLicenseInstance_1__hO__xAbeClientInformationInterface(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation)
+                if (jexc != 0) then
+                    break
+                end
+                if (l_abeLicenseInterface != AbeNoLicense__s_getInstance_0()) then
+                    if (jm_isValid_0(l_abeLicenseInterface) != 0) then
+                        jm_setText_1__hS(l_basicTextJDialog, jr_str(jr_lit("jls_e5701a0172f9eb75")))
+                        if (jexc != 0) then
+                            break
+                        end
                     end
                 end
+                break
             end
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
-            l_e2 = jexc
-            jexc = 0
-            jm_put_4__hSOSU(CryptService__uget_logUtil(this), jgetf_EXCEPTION(CryptService__uget_commonStrings(this)), this, jgetf_INIT(CryptService__uget_commonStrings(this)), l_e2)
+            if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
+                l_e2 = jexc
+                jexc = 0
+                jm_put_4__hSOSU(CryptService__uget_logUtil(this), jgetf_EXCEPTION(CryptService__uget_commonStrings(this)), this, jgetf_INIT(CryptService__uget_commonStrings(this)), l_e2)
+                if (jexc != 0) then
+                    break
+                end
+            end
             if (jexc != 0) then
                 break
             end
-        end
-        if (jexc != 0) then
+            jm_addCloseListener_1__hO__xExitCloseListener(l_basicTextJDialog, ExitCloseListener__new_0())
+            if (jexc != 0) then
+                break
+            end
+            jm_setVisible_1__hZ(l_basicTextJDialog, 1)
+            if (jexc != 0) then
+                break
+            end
             break
         end
-        jm_addCloseListener_1__hO(l_basicTextJDialog, ExitCloseListener__new_0())
-        if (jexc != 0) then
-            break
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e3 = jexc
+            jexc = 0
+            jm_put_4__hSOSU(CryptService__uget_logUtil(this), jgetf_EXCEPTION(CryptService__uget_commonStrings(this)), this, jgetf_INIT(CryptService__uget_commonStrings(this)), l_e3)
+            if (jexc != 0) then
+                return 0
+            end
         end
-        jm_setVisible_1__hZ(l_basicTextJDialog, 1)
-        if (jexc != 0) then
-            break
-        end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e3 = jexc
-        jexc = 0
-        jm_put_4__hSOSU(CryptService__uget_logUtil(this), jgetf_EXCEPTION(CryptService__uget_commonStrings(this)), this, jgetf_INIT(CryptService__uget_commonStrings(this)), l_e3)
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

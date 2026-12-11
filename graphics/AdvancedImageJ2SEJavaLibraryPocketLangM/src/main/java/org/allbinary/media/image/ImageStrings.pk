@@ -72,7 +72,7 @@ def ImageStrings__new_0()
 end
 def ImageStrings__s_getInstance_0()
     ImageStrings__clinit()
-    return ImageStrings__sget_instance()
+        return ImageStrings__sget_instance()
     return 0
     return 0
 end

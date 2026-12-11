@@ -85,7 +85,7 @@ def CategoryData__initFields(this)
 end
 def CategoryData__s_getInstance_0()
     CategoryData__clinit()
-    return CategoryData__sget_instance()
+        return CategoryData__sget_instance()
     return 0
     return 0
 end

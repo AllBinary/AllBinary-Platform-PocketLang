@@ -44,7 +44,7 @@ def NullShaderComposite__initFields(this)
 end
 def NullShaderComposite__s_getInstance_0()
     NullShaderComposite__clinit()
-    return NullShaderComposite__sget_instance()
+        return NullShaderComposite__sget_instance()
     return 0
     return 0
 end
@@ -65,15 +65,15 @@ def NullShaderComposite__init_8(this, p_requiresOpenGLVersion, p_shaderArray, p_
     l_colorOpenGLProcessor = p_colorOpenGLProcessor
     l_vertexOpenGLProcessor = p_vertexOpenGLProcessor
     l_disableProgramShaderOpenGLProcessor = p_disableProgramShaderOpenGLProcessor
-    ShaderComposite__init_8(this, l_requiresOpenGLVersion, l_shaderArray, l_compositeShaderUpdater, l_shaderInitializer, l_modelViewProjection, l_colorOpenGLProcessor, l_vertexOpenGLProcessor, l_disableProgramShaderOpenGLProcessor)
-    if (jexc != 0) then
-        return 0
-    end
-    NullShaderComposite__initFields(this)
-    NullShaderComposite__uset_useProgramShaderOpenGLProcessor(this, NullOpenGLProcessorFactory__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
+        ShaderComposite__init_8(this, l_requiresOpenGLVersion, l_shaderArray, l_compositeShaderUpdater, l_shaderInitializer, l_modelViewProjection, l_colorOpenGLProcessor, l_vertexOpenGLProcessor, l_disableProgramShaderOpenGLProcessor)
+        if (jexc != 0) then
+            return 0
+        end
+        NullShaderComposite__initFields(this)
+        NullShaderComposite__uset_useProgramShaderOpenGLProcessor(this, NullOpenGLProcessorFactory__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

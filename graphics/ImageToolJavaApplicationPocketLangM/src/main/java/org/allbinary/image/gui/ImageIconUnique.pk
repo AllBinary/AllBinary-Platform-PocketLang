@@ -35,15 +35,15 @@ def ImageIconUnique__init_2(this, p_bufferedImage, p_index)
     l_index = 0
     l_bufferedImage = p_bufferedImage
     l_index = p_index
-    ImageIcon__init_1(this, l_bufferedImage)
-    if (jexc != 0) then
-        return 0
-    end
-    ImageIconUnique__initFields(this)
-    jm_setId_1__hI(this, l_index)
-    if (jexc != 0) then
-        return 0
-    end
+        ImageIcon__init_1(this, l_bufferedImage)
+        if (jexc != 0) then
+            return 0
+        end
+        ImageIconUnique__initFields(this)
+        jm_setId_1__hI(this, l_index)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -59,14 +59,14 @@ def ImageIconUnique__new_2(p_bufferedImage, p_index)
     return 0
 end
 def ImageIconUnique__m_getId_0(this)
-    return ImageIconUnique__uget_id(this)
+        return ImageIconUnique__uget_id(this)
     return 0
     return 0
 end
 def ImageIconUnique__m_setId_1__pI(this, p_id)
     l_id = 0
     l_id = p_id
-    ImageIconUnique__uset_id(this, l_id)
+        ImageIconUnique__uset_id(this, l_id)
     return 0
     return 0
 end

@@ -67,11 +67,11 @@ def CryptServiceFactory__m_getService_2__pOO(this, p_bundle, p_registration)
     l_registration = 0
     l_bundle = p_bundle
     l_registration = p_registration
-    jm_putF_3__hSOS(CryptServiceFactory__uget_logUtil(this), jgetf_START(CryptServiceFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_b2fafe0bcd56c223")))
-    if (jexc != 0) then
-        return 0
-    end
-    return CryptServiceFactory__uget_cryptService(this)
+        jm_putF_3__hSOS(CryptServiceFactory__uget_logUtil(this), jgetf_START(CryptServiceFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_b2fafe0bcd56c223")))
+        if (jexc != 0) then
+            return 0
+        end
+        return CryptServiceFactory__uget_cryptService(this)
     return 0
     return 0
 end

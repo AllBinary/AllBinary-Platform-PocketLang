@@ -53,7 +53,7 @@ def AppletUtil__s_isAppletLoader_1__pO(p_anyType)
     l_anyType = 0
     AppletUtil__clinit()
     l_anyType = p_anyType
-    return 0
+        return 0
     return 0
     return 0
 end

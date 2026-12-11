@@ -73,52 +73,52 @@ def RemoteHighScoresProcessor__m_process_3__pOOO(this, p_remoteHighScores, p_abe
     l_remoteHighScores = p_remoteHighScores
     l_abeClientInformation = p_abeClientInformation
     l_gameInfo = p_gameInfo
-    jm_putF_3__hSOS(RemoteHighScoresProcessor__uget_logUtil(this), jr_str(jr_lit("jls_830ce39b01dc554c")), this, jgetf_PROCESS(RemoteHighScoresProcessor__uget_commonStrings(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    l_gameInfoData = GameInfoData__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_hashtable = jm_toHashtable_0(l_abeClientInformation)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_putAll_2__hUO(HashtableUtil__s_getInstance_0(), jm_toHashtable_0(l_gameInfo), l_hashtable)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_put_2__hSS(l_hashtable, jgetf_SOFTWARE_INFORMATION(l_gameInfoData), jm_toString_0(jm_getSoftwareInformation_0(l_remoteHighScores)))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_put_2__hSS(l_hashtable, jgetf_ASCENDING(l_remoteHighScores), jm_toString_0(jm_getAscending_0(l_remoteHighScores)))
-    if (jexc != 0) then
-        return 0
-    end
-    l_displayInfoSingleton = DisplayInfoSingleton__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_put_2__hUS(l_hashtable, jgetf_ORIENTATION(l_displayInfoSingleton), jm_toStringb_1__hZ(BooleanFactory__s_getInstance_0(), jm_isPortrait_0(l_displayInfoSingleton)))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_put_2__hSS(l_hashtable, jgetf_GAME_CONFIGURATION(RemoteHighScoresData__s_getInstance_0()), jm_toString_0(GameConfigurationCentral__s_getInstance_0()))
-    if (jexc != 0) then
-        return 0
-    end
-    if (XmlRpcAbeClient__sget_isOnline() != 0) then
-        l_resultHashtable = jm_get_2__hOO(XmlRpcRemoteHighScoresClient__new_3(l_abeClientInformation, jr_str(jr_lit("jls_f8b0040c0594cb95")), jr_str(jr_lit("jls_4e829c1ddf92c565"))), l_hashtable, RemoteHighScoresProcessor__uget_noCrypt(this))
+        jm_putF_3__hSOS(RemoteHighScoresProcessor__uget_logUtil(this), jr_str(jr_lit("jls_830ce39b01dc554c")), this, jgetf_PROCESS(RemoteHighScoresProcessor__uget_commonStrings(this)))
         if (jexc != 0) then
             return 0
         end
-        jm_update_1__hO(l_remoteHighScores, l_resultHashtable)
+        l_gameInfoData = GameInfoData__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-    end
+        l_hashtable = jm_toHashtable_0(l_abeClientInformation)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_putAll_2__hUO(HashtableUtil__s_getInstance_0(), jm_toHashtable_0(l_gameInfo), l_hashtable)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_put_2__hSS(l_hashtable, jgetf_SOFTWARE_INFORMATION(l_gameInfoData), jm_toString_0(jm_getSoftwareInformation_0(l_remoteHighScores)))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_put_2__hSS(l_hashtable, jgetf_ASCENDING(l_remoteHighScores), jm_toString_0(jm_getAscending_0(l_remoteHighScores)))
+        if (jexc != 0) then
+            return 0
+        end
+        l_displayInfoSingleton = DisplayInfoSingleton__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_put_2__hUS(l_hashtable, jgetf_ORIENTATION(l_displayInfoSingleton), jm_toStringb_1__hZ(BooleanFactory__s_getInstance_0(), jm_isPortrait_0(l_displayInfoSingleton)))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_put_2__hSS(l_hashtable, jgetf_GAME_CONFIGURATION(RemoteHighScoresData__s_getInstance_0()), jm_toString_0(GameConfigurationCentral__s_getInstance_0()))
+        if (jexc != 0) then
+            return 0
+        end
+        if (XmlRpcAbeClient__sget_isOnline() != 0) then
+            l_resultHashtable = jm_get_2__hOO(XmlRpcRemoteHighScoresClient__new_3(l_abeClientInformation, jr_str(jr_lit("jls_f8b0040c0594cb95")), jr_str(jr_lit("jls_4e829c1ddf92c565"))), l_hashtable, RemoteHighScoresProcessor__uget_noCrypt(this))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_update_1__hO__xABHashtable(l_remoteHighScores, l_resultHashtable)
+            if (jexc != 0) then
+                return 0
+            end
+        end
     return 0
     return 0
 end

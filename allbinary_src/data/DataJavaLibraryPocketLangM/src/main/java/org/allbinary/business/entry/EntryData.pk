@@ -81,7 +81,7 @@ def EntryData__initFields(this)
 end
 def EntryData__s_getInstance_0()
     EntryData__clinit()
-    return EntryData__sget_instance()
+        return EntryData__sget_instance()
     return 0
     return 0
 end

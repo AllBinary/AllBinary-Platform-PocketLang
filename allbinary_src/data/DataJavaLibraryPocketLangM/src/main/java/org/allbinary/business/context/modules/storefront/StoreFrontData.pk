@@ -200,7 +200,7 @@ def StoreFrontData__new_0()
 end
 def StoreFrontData__s_getInstance_0()
     StoreFrontData__clinit()
-    return StoreFrontData__sget_instance()
+        return StoreFrontData__sget_instance()
     return 0
     return 0
 end

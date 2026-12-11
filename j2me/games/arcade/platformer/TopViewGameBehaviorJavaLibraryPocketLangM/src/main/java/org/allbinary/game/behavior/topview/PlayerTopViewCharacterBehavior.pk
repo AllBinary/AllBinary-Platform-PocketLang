@@ -66,10 +66,10 @@ def PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO(this, p_layer, p_d
     l_y = p_y
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO(TrackingEventCircularStaticPool__s_getInstance_0(), l_layer))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO__xAllBinaryLayer(TrackingEventCircularStaticPool__s_getInstance_0(), l_layer))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -83,14 +83,14 @@ def PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII(this, p_layer, p_geog
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_x = p_x
     l_y = p_y
-    l_basicGeographicMapUtil = BasicGeographicMapUtil__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setPosition_3__hAII(l_basicGeographicMapUtil, l_geographicMapInterfaceArray, l_x, l_y)
-    if (jexc != 0) then
-        return 0
-    end
+        l_basicGeographicMapUtil = BasicGeographicMapUtil__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setPosition_3__hAII(l_basicGeographicMapUtil, l_geographicMapInterfaceArray, l_x, l_y)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -111,7 +111,7 @@ def PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII(this, p_terra
     l_terrainTiledLayer = p_terrainTiledLayer
     l_x = p_x
     l_y = p_y
-    return (((((ji((jm_getXP_0(l_terrainTiledLayer) + jm_getLastWidth_0(DisplayInfoSingleton__s_getInstance_0()))) < jm_getWidth_0(l_terrainTiledLayer)) or (l_x < 0))) and (((jm_getXP_0(l_terrainTiledLayer) > 0) or (l_x > 0)))) + 0)
+        return (((((ji((jm_getXP_0(l_terrainTiledLayer) + jm_getLastWidth_0(DisplayInfoSingleton__s_getInstance_0()))) < jm_getWidth_0(l_terrainTiledLayer)) or (l_x < 0))) and (((jm_getXP_0(l_terrainTiledLayer) > 0) or (l_x > 0)))) + 0)
     return 0
     return 0
 end

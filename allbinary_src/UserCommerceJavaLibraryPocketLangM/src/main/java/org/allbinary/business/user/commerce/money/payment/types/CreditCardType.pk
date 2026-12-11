@@ -51,7 +51,7 @@ def CreditCardType__init_1(this, p_cardType)
         return 0
     end
     CreditCardType__initFields(this)
-    CreditCardType__uset_name(this, l_cardType)
+        CreditCardType__uset_name(this, l_cardType)
     return 0
     return 0
 end
@@ -67,7 +67,7 @@ def CreditCardType__new_1(p_cardType)
     return 0
 end
 def CreditCardType__m_toString_0(this)
-    return CreditCardType__uget_name(this)
+        return CreditCardType__uget_name(this)
     return 0
     return 0
 end

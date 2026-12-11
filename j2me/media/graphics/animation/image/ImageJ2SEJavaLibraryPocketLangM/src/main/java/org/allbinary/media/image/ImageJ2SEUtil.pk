@@ -68,7 +68,7 @@ def ImageJ2SEUtil__new_0()
 end
 def ImageJ2SEUtil__s_getInstance_0()
     ImageJ2SEUtil__clinit()
-    return ImageJ2SEUtil__sget_instance()
+        return ImageJ2SEUtil__sget_instance()
     return 0
     return 0
 end

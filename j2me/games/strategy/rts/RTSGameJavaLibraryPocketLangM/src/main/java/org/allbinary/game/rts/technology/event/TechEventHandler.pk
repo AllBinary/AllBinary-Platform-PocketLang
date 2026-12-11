@@ -63,7 +63,7 @@ def TechEventHandler__new_0()
 end
 def TechEventHandler__s_getInstance_0()
     TechEventHandler__clinit()
-    return TechEventHandler__sget_eventHandler()
+        return TechEventHandler__sget_eventHandler()
     return 0
     return 0
 end
@@ -73,11 +73,11 @@ def TechEventHandler__m_process_2__pOO(this, p_eventObject, p_eventListenerInter
     l_techEventListenerInterface = 0
     l_eventObject = p_eventObject
     l_eventListenerInterface = p_eventListenerInterface
-    l_techEventListenerInterface = (l_eventListenerInterface)
-    jm_onTechEvent_1__hO(l_techEventListenerInterface, l_eventObject)
-    if (jexc != 0) then
-        return 0
-    end
+        l_techEventListenerInterface = (l_eventListenerInterface)
+        jm_onTechEvent_1__hO__xAllBinaryEventObject(l_techEventListenerInterface, l_eventObject)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

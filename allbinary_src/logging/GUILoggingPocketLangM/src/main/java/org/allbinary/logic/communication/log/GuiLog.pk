@@ -53,7 +53,7 @@ def GuiLog__initFields(this)
 end
 def GuiLog__s_getInstance_0()
     GuiLog__clinit()
-    return GuiLog__sget_instance()
+        return GuiLog__sget_instance()
     return 0
     return 0
 end
@@ -84,47 +84,47 @@ def GuiLog__m_showDialog_1__pS(this, p_msg)
     l_x = 0
     l_y = 0
     l_msg = p_msg
-    l_error = JDialog__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = ji(jr_imul(jm_length_0(l_msg), 9))
-    if (jexc != 0) then
-        return 0
-    end
-    l_x = l_size
-    if (l_x > 550) then
-        l_x = 550
-    end
-    jm_setLayout_1__hO(jm_getContentPane_0(l_error), GridLayout__new_2(1, 1))
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_size > 255) then
-        l_y = 550
-        jm_setSize_2__hII(l_error, l_x, l_y)
+        l_error = JDialog__new_0()
         if (jexc != 0) then
             return 0
         end
-        jm_add_1__hO(jm_getContentPane_0(l_error), JScrollPane__new_1(JTextArea__new_1(l_msg)))
+        l_size = ji(jr_imul(jm_length_0(l_msg), 9))
         if (jexc != 0) then
             return 0
         end
-    elif (l_size > 0) then
-        l_y = 50
-        jm_setSize_2__hII(l_error, l_x, l_y)
+        l_x = l_size
+        if (l_x > 550) then
+            l_x = 550
+        end
+        jm_setLayout_1__hO__xGridLayout(jm_getContentPane_0(l_error), GridLayout__new_2(1, 1))
         if (jexc != 0) then
             return 0
         end
-        jm_add_1__hO(jm_getContentPane_0(l_error), JScrollPane__new_1(JLabel__new_1(l_msg)))
+        if (l_size > 255) then
+            l_y = 550
+            jm_setSize_2__hII(l_error, l_x, l_y)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_add_1__hO__xJScrollPane(jm_getContentPane_0(l_error), JScrollPane__new_1(JTextArea__new_1(l_msg)))
+            if (jexc != 0) then
+                return 0
+            end
+        elif (l_size > 0) then
+            l_y = 50
+            jm_setSize_2__hII(l_error, l_x, l_y)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_add_1__hO__xJScrollPane(jm_getContentPane_0(l_error), JScrollPane__new_1(JLabel__new_1(l_msg)))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        jm_show_0(l_error)
         if (jexc != 0) then
             return 0
         end
-    end
-    jm_show_0(l_error)
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -135,7 +135,7 @@ def GuiLog__m_put_3__pSOS(this, p_specialMessage, p_anyType, p_functionName)
     l_specialMessage = p_specialMessage
     l_anyType = p_anyType
     l_functionName = p_functionName
-    return jm_put_4__hSOSN(this, l_specialMessage, l_anyType, l_functionName, 0)
+        return jm_put_4__hSOSN(this, l_specialMessage, l_anyType, l_functionName, 0)
     return 0
     return 0
 end
@@ -150,34 +150,34 @@ def GuiLog__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionName, p_
     l_anyType = p_anyType
     l_functionName = p_functionName
     l_exception = p_exception
-    while true do
-        l_data = jm_get_4__hSSSO(GuiLog__uget_logFormatUtil(this), l_specialMessage, jr_classNameOf(l_anyType), l_functionName, l_exception)
-        if (jexc != 0) then
+        while true do
+            l_data = jm_get_4__hSSSO__xString_String_String_Exception(GuiLog__uget_logFormatUtil(this), l_specialMessage, jr_classNameOf(l_anyType), l_functionName, l_exception)
+            if (jexc != 0) then
+                break
+            end
+            jm_showDialog_1__hS(this, l_data)
+            if (jexc != 0) then
+                break
+            end
+            jr_println(l_data)
+            if (jexc != 0) then
+                break
+            end
+            return l_data
             break
         end
-        jm_showDialog_1__hS(this, l_data)
-        if (jexc != 0) then
-            break
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(GuiLog__uget_commonStrings(this)), this, jr_str(jr_lit("jls_21e73cf32f5197df")), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+            return jr_str(jr_lit("jls_f4e0a506baeead91"))
         end
-        jr_println(l_data)
-        if (jexc != 0) then
-            break
-        end
-        return l_data
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(GuiLog__uget_commonStrings(this)), this, jr_str(jr_lit("jls_21e73cf32f5197df")), l_e)
         if (jexc != 0) then
             return 0
         end
-        return jr_str(jr_lit("jls_f4e0a506baeead91"))
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -188,7 +188,7 @@ def GuiLog__m_put_3__pSSS(this, p_specialMessage, p_className, p_functionName)
     l_specialMessage = p_specialMessage
     l_className = p_className
     l_functionName = p_functionName
-    return jm_put_4__hSSSN(this, l_specialMessage, l_className, l_functionName, 0)
+        return jm_put_4__hSSSN(this, l_specialMessage, l_className, l_functionName, 0)
     return 0
     return 0
 end
@@ -203,34 +203,34 @@ def GuiLog__m_put_4__pSSSO(this, p_specialMessage, p_className, p_functionName, 
     l_className = p_className
     l_functionName = p_functionName
     l_exception = p_exception
-    while true do
-        l_data = jm_get_4__hSSSO(GuiLog__uget_logFormatUtil(this), l_specialMessage, l_className, l_functionName, l_exception)
-        if (jexc != 0) then
+        while true do
+            l_data = jm_get_4__hSSSO__xString_String_String_Exception(GuiLog__uget_logFormatUtil(this), l_specialMessage, l_className, l_functionName, l_exception)
+            if (jexc != 0) then
+                break
+            end
+            jm_showDialog_1__hS(this, l_data)
+            if (jexc != 0) then
+                break
+            end
+            jr_println(l_data)
+            if (jexc != 0) then
+                break
+            end
+            return l_data
             break
         end
-        jm_showDialog_1__hS(this, l_data)
-        if (jexc != 0) then
-            break
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(GuiLog__uget_commonStrings(this)), this, jr_str(jr_lit("jls_21e73cf32f5197df")), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+            return jr_str(jr_lit("jls_f4e0a506baeead91"))
         end
-        jr_println(l_data)
-        if (jexc != 0) then
-            break
-        end
-        return l_data
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(GuiLog__uget_commonStrings(this)), this, jr_str(jr_lit("jls_21e73cf32f5197df")), l_e)
         if (jexc != 0) then
             return 0
         end
-        return jr_str(jr_lit("jls_f4e0a506baeead91"))
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

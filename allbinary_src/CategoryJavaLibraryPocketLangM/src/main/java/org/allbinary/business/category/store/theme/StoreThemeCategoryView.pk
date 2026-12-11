@@ -32,11 +32,11 @@ end
 def StoreThemeCategoryView__init_1(this, p_categoryInterface)
     l_categoryInterface = 0
     l_categoryInterface = p_categoryInterface
-    CategoryView__init_1(this, l_categoryInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    StoreThemeCategoryView__initFields(this)
+        CategoryView__init_1(this, l_categoryInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        StoreThemeCategoryView__initFields(this)
     return 0
     return 0
 end
@@ -61,46 +61,46 @@ def StoreThemeCategoryView__m_toXmlNode_1__pO(this, p_document)
     jfirst_N68743 = 0
     l_themeValidation = 0
     l_document = p_document
-    l_node = CategoryView__m_toXmlNode_1__hO(this, l_document)
-    if (jexc != 0) then
-        return 0
-    end
-    l_storeThemeCategoryInterface = jm_getCategoryInterface_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    l_themeValidationArray = jm_toArray_0(jm_getThemes_0(l_storeThemeCategoryInterface))
-    if (jexc != 0) then
-        return 0
-    end
-    Arrays__s_sort_2__hAO(l_themeValidationArray, ThemeComparator__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jr_alen(l_themeValidationArray)
-    l_index = 0
-    jfirst_N68743 = 1
-    while true do
-        if (not (jfirst_N68743 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N68743 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        l_themeValidation = jr_aget(l_themeValidationArray, l_index)
+        l_node = CategoryView__m_toXmlNode_1__hO__xDocument(this, l_document)
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_themeValidation, l_document))
+        l_storeThemeCategoryInterface = jm_getCategoryInterface_0(this)
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return l_node
+        l_themeValidationArray = jm_toArray_0(jm_getThemes_0(l_storeThemeCategoryInterface))
+        if (jexc != 0) then
+            return 0
+        end
+        Arrays__s_sort_2__hAO(l_themeValidationArray, ThemeComparator__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        l_size = jr_alen(l_themeValidationArray)
+        l_index = 0
+        jfirst_N68743 = 1
+        while true do
+            if (not (jfirst_N68743 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N68743 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            l_themeValidation = jr_aget(l_themeValidationArray, l_index)
+            if (jexc != 0) then
+                break
+            end
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_themeValidation, l_document))
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        return l_node
     return 0
     return 0
 end

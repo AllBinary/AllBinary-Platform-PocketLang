@@ -42,10 +42,10 @@ def CssPropertyView__init_1(this, p_name)
         return 0
     end
     CssPropertyView__initFields(this)
-    CssPropertyView__uset_cssProperty(this, CssProperty__new_1(l_name))
-    if (jexc != 0) then
-        return 0
-    end
+        CssPropertyView__uset_cssProperty(this, CssProperty__new_1(l_name))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -68,10 +68,10 @@ def CssPropertyView__init_b_1(this, p_node)
         return 0
     end
     CssPropertyView__initFields(this)
-    CssPropertyView__uset_cssProperty(this, CssProperty__new_1(l_node))
-    if (jexc != 0) then
-        return 0
-    end
+        CssPropertyView__uset_cssProperty(this, CssProperty__new_1(l_node))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -94,7 +94,7 @@ def CssPropertyView__init_c_1(this, p_cssProperty)
         return 0
     end
     CssPropertyView__initFields(this)
-    CssPropertyView__uset_cssProperty(this, l_cssProperty)
+        CssPropertyView__uset_cssProperty(this, l_cssProperty)
     return 0
     return 0
 end
@@ -110,14 +110,14 @@ def CssPropertyView__new_c_1(p_cssProperty)
     return 0
 end
 def CssPropertyView__m_getProperty_0(this)
-    return CssPropertyView__uget_cssProperty(this)
+        return CssPropertyView__uget_cssProperty(this)
     return 0
     return 0
 end
 def CssPropertyView__m_toXmlNode_1__pO(this, p_document)
     l_document = 0
     l_document = p_document
-    return jm_toXmlNode_1__hO(CssPropertyView__uget_cssProperty(this), l_document)
+        return jm_toXmlNode_1__hO__xDocument(CssPropertyView__uget_cssProperty(this), l_document)
     return 0
     return 0
 end

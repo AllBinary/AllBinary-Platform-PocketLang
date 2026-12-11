@@ -50,10 +50,10 @@ def Memory__new_0()
 end
 def Memory__s_getInfo_0()
     Memory__clinit()
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -51,13 +51,13 @@ def AndroidUtil__new_0()
 end
 def AndroidUtil__s_isMemoryRestrictive_0()
     AndroidUtil__clinit()
-    return 0
+        return 0
     return 0
     return 0
 end
 def AndroidUtil__s_isAndroid_0()
     AndroidUtil__clinit()
-    return 0
+        return 0
     return 0
     return 0
 end

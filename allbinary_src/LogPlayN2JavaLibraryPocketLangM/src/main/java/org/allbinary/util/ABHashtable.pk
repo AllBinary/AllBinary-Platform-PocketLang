@@ -30,11 +30,11 @@ def ABHashtable__initFields(this)
     return 0
 end
 def ABHashtable__init_0(this)
-    Hashtable__init_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    ABHashtable__initFields(this)
+        Hashtable__init_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        ABHashtable__initFields(this)
     return 0
     return 0
 end
@@ -50,75 +50,75 @@ def ABHashtable__new_0()
     return 0
 end
 def ABHashtable__m_size_0(this)
-    return Hashtable__m_size_0(this)
+        return Hashtable__m_size_0(this)
     return 0
     return 0
 end
 def ABHashtable__m_isEmpty_0(this)
-    return Hashtable__m_isEmpty_0(this)
+        return Hashtable__m_isEmpty_0(this)
     return 0
     return 0
 end
 def ABHashtable__m_elements_0(this)
-    return Hashtable__m_elements_0(this)
+        return Hashtable__m_elements_0(this)
     return 0
     return 0
 end
 def ABHashtable__m_contains_1__pO(this, p_value)
     l_value = 0
     l_value = p_value
-    return Hashtable__m_contains_1__hO(this, l_value)
+        return Hashtable__m_contains_1__hO__xAny(this, l_value)
     return 0
     return 0
 end
 def ABHashtable__m_containsValue_1__pO(this, p_value)
     l_value = 0
     l_value = p_value
-    return Hashtable__m_containsValue_1__hO(this, l_value)
+        return Hashtable__m_containsValue_1__hO__xAny(this, l_value)
     return 0
     return 0
 end
 def ABHashtable__m_containsKey_1__pO(this, p_key)
     l_key = 0
     l_key = p_key
-    return Hashtable__m_containsKey_1__hO(this, l_key)
+        return Hashtable__m_containsKey_1__hO__xAny(this, l_key)
     return 0
     return 0
 end
 def ABHashtable__m_get_1__pO(this, p_key)
     l_key = 0
     l_key = p_key
-    return Hashtable__m_get_1__hO(this, l_key)
+        return Hashtable__m_get_1__hO__xAny(this, l_key)
     return 0
     return 0
 end
 def ABHashtable__m_clear_0(this)
-    Hashtable__m_clear_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        Hashtable__m_clear_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def ABHashtable__m_clone_0(this)
-    return Hashtable__m_clone_0(this)
+        return Hashtable__m_clone_0(this)
     return 0
     return 0
 end
 def ABHashtable__m_toString_0(this)
-    return Hashtable__m_toString_0(this)
+        return Hashtable__m_toString_0(this)
     return 0
     return 0
 end
 def ABHashtable__m_equals_1__pO(this, p_obj)
     l_obj = 0
     l_obj = p_obj
-    return Hashtable__m_equals_1__hO(this, l_obj)
+        return Hashtable__m_equals_1__hO__xAny(this, l_obj)
     return 0
     return 0
 end
 def ABHashtable__m_hashCode_0(this)
-    return Hashtable__m_hashCode_0(this)
+        return Hashtable__m_hashCode_0(this)
     return 0
     return 0
 end

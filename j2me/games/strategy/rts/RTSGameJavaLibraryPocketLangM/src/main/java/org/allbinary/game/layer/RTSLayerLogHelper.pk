@@ -63,7 +63,7 @@ def RTSLayerLogHelper__new_0()
 end
 def RTSLayerLogHelper__s_getInstance_0()
     RTSLayerLogHelper__clinit()
-    return RTSLayerLogHelper__sget_instance()
+        return RTSLayerLogHelper__sget_instance()
     return 0
     return 0
 end

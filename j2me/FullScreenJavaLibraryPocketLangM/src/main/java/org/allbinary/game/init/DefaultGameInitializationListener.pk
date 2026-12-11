@@ -49,18 +49,18 @@ def DefaultGameInitializationListener__init_0(this)
         return 0
     end
     DefaultGameInitializationListener__initFields(this)
-    l_gameInitializedEventHandler = GameInitializedEventHandler__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_removeAllListeners_0(l_gameInitializedEventHandler)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addListenerInterface_1__hO(l_gameInitializedEventHandler, this)
-    if (jexc != 0) then
-        return 0
-    end
+        l_gameInitializedEventHandler = GameInitializedEventHandler__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_removeAllListeners_0(l_gameInitializedEventHandler)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addListenerInterface_1__hO__xGameInitializedListenerInterface(l_gameInitializedEventHandler, this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -78,10 +78,10 @@ end
 def DefaultGameInitializationListener__m_onEvent_1__pO(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
-    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
-    if (jexc != 0) then
-        return 0
-    end
+        ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -91,54 +91,54 @@ def DefaultGameInitializationListener__m_onGameInitialized_1__pO(this, p_gameIni
     l_commonStrings = 0
     l_e = 0
     l_gameInitializedEvent = p_gameInitializedEvent
-    l_ON_GAME_INITIALIZED = jr_str(jr_lit("jls_b86d241cc8034a80"))
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    while true do
-        jm_putF_3__hSOS(DefaultGameInitializationListener__uget_logUtil(this), jgetf_START(l_commonStrings), this, l_ON_GAME_INITIALIZED)
-        if (jexc != 0) then
-            break
-        end
-        while (not (jm_isHolderCreated_0(DefaultGameInitializationListener__uget_swtJOGLProcessor(this)) != 0)) do
-            jm_putF_3__hSOS(DefaultGameInitializationListener__uget_logUtil(this), jgetf_UPDATE(l_commonStrings), this, l_ON_GAME_INITIALIZED)
-            if (jexc != 0) then
-                break
-            end
-            Thread__s_sleep_1__hI(20)
-            if (jexc != 0) then
-                break
-            end
-        end
-        if (jexc != 0) then
-            break
-        end
-        jm_init_1__hI(FeatureResourceInitializationUtil__s_getInstance_0(), jm_getLevel_0(l_gameInitializedEvent))
-        if (jexc != 0) then
-            break
-        end
-        if (DefaultGameInitializationListener__uget_firstTime(this) != 0) then
-            DefaultGameInitializationListener__uset_firstTime(this, 0)
-        else
-            jm_onSurfaceChanged_0(DefaultGameInitializationListener__uget_swtJOGLProcessor(this))
-            if (jexc != 0) then
-                break
-            end
-        end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(DefaultGameInitializationListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, l_ON_GAME_INITIALIZED, l_e)
+        l_ON_GAME_INITIALIZED = jr_str(jr_lit("jls_b86d241cc8034a80"))
+        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        while true do
+            jm_putF_3__hSOS(DefaultGameInitializationListener__uget_logUtil(this), jgetf_START(l_commonStrings), this, l_ON_GAME_INITIALIZED)
+            if (jexc != 0) then
+                break
+            end
+            while (not (jm_isHolderCreated_0(DefaultGameInitializationListener__uget_swtJOGLProcessor(this)) != 0)) do
+                jm_putF_3__hSOS(DefaultGameInitializationListener__uget_logUtil(this), jgetf_UPDATE(l_commonStrings), this, l_ON_GAME_INITIALIZED)
+                if (jexc != 0) then
+                    break
+                end
+                Thread__s_sleep_1__hI(20)
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (jexc != 0) then
+                break
+            end
+            jm_init_1__hI(FeatureResourceInitializationUtil__s_getInstance_0(), jm_getLevel_0(l_gameInitializedEvent))
+            if (jexc != 0) then
+                break
+            end
+            if (DefaultGameInitializationListener__uget_firstTime(this) != 0) then
+                DefaultGameInitializationListener__uset_firstTime(this, 0)
+            else
+                jm_onSurfaceChanged_0(DefaultGameInitializationListener__uget_swtJOGLProcessor(this))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            break
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(DefaultGameInitializationListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, l_ON_GAME_INITIALIZED, l_e)
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

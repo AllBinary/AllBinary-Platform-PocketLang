@@ -63,7 +63,7 @@ def LicenseInterfaceSingleton__new_0()
 end
 def LicenseInterfaceSingleton__s_getInstance_0()
     LicenseInterfaceSingleton__clinit()
-    return LicenseInterfaceSingleton__sget_licenseInterface()
+        return LicenseInterfaceSingleton__sget_licenseInterface()
     return 0
     return 0
 end
@@ -71,9 +71,9 @@ def LicenseInterfaceSingleton__s_init_1__pO(p_licenseInterface)
     l_licenseInterface = 0
     LicenseInterfaceSingleton__clinit()
     l_licenseInterface = p_licenseInterface
-    if (l_licenseInterface != 0) then
-        LicenseInterfaceSingleton__sset_licenseInterface(l_licenseInterface)
-    end
+        if (l_licenseInterface != 0) then
+            LicenseInterfaceSingleton__sset_licenseInterface(l_licenseInterface)
+        end
     return 0
     return 0
 end

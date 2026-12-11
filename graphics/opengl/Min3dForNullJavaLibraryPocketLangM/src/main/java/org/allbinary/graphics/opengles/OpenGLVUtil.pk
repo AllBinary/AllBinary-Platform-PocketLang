@@ -63,7 +63,7 @@ def OpenGLVUtil__new_0()
 end
 def OpenGLVUtil__s_getInstance_0()
     OpenGLVUtil__clinit()
-    return OpenGLVUtil__sget_instance()
+        return OpenGLVUtil__sget_instance()
     return 0
     return 0
 end

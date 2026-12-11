@@ -61,7 +61,7 @@ def ImageCopyUtil__initFields(this)
 end
 def ImageCopyUtil__s_getInstance_0()
     ImageCopyUtil__clinit()
-    return ImageCopyUtil__sget_instance()
+        return ImageCopyUtil__sget_instance()
     return 0
     return 0
 end
@@ -88,7 +88,7 @@ end
 def ImageCopyUtil__m_createImageForRotation_1__pO(this, p_originalImage)
     l_originalImage = 0
     l_originalImage = p_originalImage
-    return jm_createImage_1__hO(this, l_originalImage)
+        return jm_createImage_1__hO__xImage(this, l_originalImage)
     return 0
     return 0
 end
@@ -96,22 +96,22 @@ def ImageCopyUtil__m_createImage_1__pO(this, p_originalImage)
     l_originalImage = 0
     l_image = 0
     l_originalImage = p_originalImage
-    l_image = jm_createImageWH_2__hII(ImageCopyUtil__uget_imageCreationUtil(this), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_isMutable_0(l_image) != 0) then
-        jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this))
+        l_image = jm_createImageWH_2__hII(ImageCopyUtil__uget_imageCreationUtil(this), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
         if (jexc != 0) then
             return 0
         end
-        return l_image
-    else
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_dea9fd9f3fc99b3a"))))
-        if (jexc != 0) then
-            return 0
+        if (jm_isMutable_0(l_image) != 0) then
+            jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageCopyUtil__uget_anchor(this))
+            if (jexc != 0) then
+                return 0
+            end
+            return l_image
+        else
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_dea9fd9f3fc99b3a"))))
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end
@@ -127,35 +127,35 @@ def ImageCopyUtil__m_createImageScale_3__pODZ(this, p_originalImage, p_canvasSca
     l_originalImage = p_originalImage
     l_canvasScale = p_canvasScale
     l_resize = p_resize
-    l_newWidth = jr_d2i((jr_f32((jr_f32(jm_getWidth_0(l_originalImage)) * l_canvasScale))))
-    if (jexc != 0) then
-        return 0
-    end
-    l_newHeight = jr_d2i((jr_f32((jr_f32(jm_getHeight_0(l_originalImage)) * l_canvasScale))))
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_resize != 0) then
-        if (l_newWidth < l_newHeight) then
-            l_newWidth = l_newHeight
+        l_newWidth = jr_d2i((jr_f32((jr_f32(jm_getWidth_0(l_originalImage)) * l_canvasScale))))
+        if (jexc != 0) then
+            return 0
         end
-        if (l_newHeight < l_newWidth) then
-            l_newHeight = l_newWidth
+        l_newHeight = jr_d2i((jr_f32((jr_f32(jm_getHeight_0(l_originalImage)) * l_canvasScale))))
+        if (jexc != 0) then
+            return 0
         end
-    end
-    l_originalBufferedImage = jm_getBufferedImage_1__hO(ImageCopyUtil__uget_imageUtil(this), l_originalImage)
-    if (jexc != 0) then
-        return 0
-    end
-    l_bufferedImage = jm_createBufferedImageWithLargerCanvas_3__hOII(ImageCopyUtil__uget_imageUtil(this), l_originalBufferedImage, l_newWidth, l_newHeight)
-    if (jexc != 0) then
-        return 0
-    end
-    l_image = J2SEImmutableImage__new_1(l_bufferedImage)
-    if (jexc != 0) then
-        return 0
-    end
-    return l_image
+        if (l_resize != 0) then
+            if (l_newWidth < l_newHeight) then
+                l_newWidth = l_newHeight
+            end
+            if (l_newHeight < l_newWidth) then
+                l_newHeight = l_newWidth
+            end
+        end
+        l_originalBufferedImage = jm_getBufferedImage_1__hO__xImage(ImageCopyUtil__uget_imageUtil(this), l_originalImage)
+        if (jexc != 0) then
+            return 0
+        end
+        l_bufferedImage = jm_createBufferedImageWithLargerCanvas_3__hOII__xBufferedImage_int_int(ImageCopyUtil__uget_imageUtil(this), l_originalBufferedImage, l_newWidth, l_newHeight)
+        if (jexc != 0) then
+            return 0
+        end
+        l_image = J2SEImmutableImage__new_1(l_bufferedImage)
+        if (jexc != 0) then
+            return 0
+        end
+        return l_image
     return 0
     return 0
 end

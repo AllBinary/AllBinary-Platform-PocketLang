@@ -58,22 +58,22 @@ def FtpConfiguration__init_1(this, p_hashMap)
         return 0
     end
     FtpConfiguration__initFields(this)
-    FtpConfiguration__uset_ftpServer(this, jm_get_1__hS(l_hashMap, FtpConfigurationData__sget_SERVER()))
-    if (jexc != 0) then
-        return 0
-    end
-    FtpConfiguration__uset_ftpPath(this, jm_get_1__hS(l_hashMap, FtpConfigurationData__sget_PATH()))
-    if (jexc != 0) then
-        return 0
-    end
-    FtpConfiguration__uset_ftpUserName(this, jm_get_1__hS(l_hashMap, FtpConfigurationData__sget_USERNAME()))
-    if (jexc != 0) then
-        return 0
-    end
-    FtpConfiguration__uset_ftpPassword(this, jm_get_1__hS(l_hashMap, FtpConfigurationData__sget_PASSWORD()))
-    if (jexc != 0) then
-        return 0
-    end
+        FtpConfiguration__uset_ftpServer(this, jm_get_1__hS(l_hashMap, FtpConfigurationData__sget_SERVER()))
+        if (jexc != 0) then
+            return 0
+        end
+        FtpConfiguration__uset_ftpPath(this, jm_get_1__hS(l_hashMap, FtpConfigurationData__sget_PATH()))
+        if (jexc != 0) then
+            return 0
+        end
+        FtpConfiguration__uset_ftpUserName(this, jm_get_1__hS(l_hashMap, FtpConfigurationData__sget_USERNAME()))
+        if (jexc != 0) then
+            return 0
+        end
+        FtpConfiguration__uset_ftpPassword(this, jm_get_1__hS(l_hashMap, FtpConfigurationData__sget_PASSWORD()))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -89,50 +89,50 @@ def FtpConfiguration__new_1(p_hashMap)
     return 0
 end
 def FtpConfiguration__m_getServer_0(this)
-    return FtpConfiguration__uget_ftpServer(this)
+        return FtpConfiguration__uget_ftpServer(this)
     return 0
     return 0
 end
 def FtpConfiguration__m_getPath_0(this)
-    return FtpConfiguration__uget_ftpPath(this)
+        return FtpConfiguration__uget_ftpPath(this)
     return 0
     return 0
 end
 def FtpConfiguration__m_getUserName_0(this)
-    return FtpConfiguration__uget_ftpUserName(this)
+        return FtpConfiguration__uget_ftpUserName(this)
     return 0
     return 0
 end
 def FtpConfiguration__m_getPassword_0(this)
-    return FtpConfiguration__uget_ftpPassword(this)
+        return FtpConfiguration__uget_ftpPassword(this)
     return 0
     return 0
 end
 def FtpConfiguration__m_setServer_1__pS(this, p_value)
     l_value = 0
     l_value = p_value
-    FtpConfiguration__uset_ftpServer(this, l_value)
+        FtpConfiguration__uset_ftpServer(this, l_value)
     return 0
     return 0
 end
 def FtpConfiguration__m_setPath_1__pS(this, p_value)
     l_value = 0
     l_value = p_value
-    FtpConfiguration__uset_ftpPath(this, l_value)
+        FtpConfiguration__uset_ftpPath(this, l_value)
     return 0
     return 0
 end
 def FtpConfiguration__m_setUserName_1__pS(this, p_value)
     l_value = 0
     l_value = p_value
-    FtpConfiguration__uset_ftpUserName(this, l_value)
+        FtpConfiguration__uset_ftpUserName(this, l_value)
     return 0
     return 0
 end
 def FtpConfiguration__m_setPassword_1__pS(this, p_value)
     l_value = 0
     l_value = p_value
-    FtpConfiguration__uset_ftpPassword(this, l_value)
+        FtpConfiguration__uset_ftpPassword(this, l_value)
     return 0
     return 0
 end

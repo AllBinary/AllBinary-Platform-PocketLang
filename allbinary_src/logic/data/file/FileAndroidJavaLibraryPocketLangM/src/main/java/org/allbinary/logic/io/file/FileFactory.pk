@@ -51,7 +51,7 @@ def FileFactory__init_1(this, p_context)
         return 0
     end
     FileFactory__initFields(this)
-    FileFactory__uset_context(this, l_context)
+        FileFactory__uset_context(this, l_context)
     return 0
     return 0
 end
@@ -68,7 +68,7 @@ def FileFactory__new_1(p_context)
 end
 def FileFactory__s_getInstance_0()
     FileFactory__clinit()
-    return FileFactory__sget_SINGLETON()
+        return FileFactory__sget_SINGLETON()
     return 0
     return 0
 end
@@ -76,34 +76,34 @@ def FileFactory__m_isFile_1__pS(this, p_path)
     l_path = 0
     l_e = 0
     l_path = p_path
-    while true do
-        jm_openFileInput_1__hS(FileFactory__uget_context(this), l_path)
-        if (jexc != 0) then
+        while true do
+            jm_openFileInput_1__hS(FileFactory__uget_context(this), l_path)
+            if (jexc != 0) then
+                break
+            end
+            return 1
             break
         end
-        return 1
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_FileNotFoundException)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        return 0
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if ((jexc != 0) and ((jr_catch(jcid_FileNotFoundException)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            return 0
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def FileFactory__m_getContext_0(this)
-    return FileFactory__uget_context(this)
+        return FileFactory__uget_context(this)
     return 0
     return 0
 end
 def FileFactory__m_getFile_1__pS(this, p_filePath)
     l_filePath = 0
     l_filePath = p_filePath
-    return AbFile__s_createAbFileFromRawPath_1__hS(l_filePath)
+        return AbFile__s_createAbFileFromRawPath_1__hS(l_filePath)
     return 0
     return 0
 end
@@ -112,7 +112,7 @@ def FileFactory__m_getInstance_2__pOS(this, p_file, p_childFilePath)
     l_childFilePath = 0
     l_file = p_file
     l_childFilePath = p_childFilePath
-    return AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath)
+        return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath)
     return 0
     return 0
 end

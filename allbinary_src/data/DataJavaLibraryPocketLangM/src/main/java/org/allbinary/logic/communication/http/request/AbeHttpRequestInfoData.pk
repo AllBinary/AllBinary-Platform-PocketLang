@@ -69,7 +69,7 @@ def AbeHttpRequestInfoData__initFields(this)
 end
 def AbeHttpRequestInfoData__s_getInstance_0()
     AbeHttpRequestInfoData__clinit()
-    return AbeHttpRequestInfoData__sget_instance()
+        return AbeHttpRequestInfoData__sget_instance()
     return 0
     return 0
 end

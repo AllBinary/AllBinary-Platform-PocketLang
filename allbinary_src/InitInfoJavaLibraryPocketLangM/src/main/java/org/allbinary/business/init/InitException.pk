@@ -52,11 +52,11 @@ end
 def InitException__init_1(this, p_msg)
     l_msg = 0
     l_msg = p_msg
-    Exception__init_1(this, l_msg)
-    if (jexc != 0) then
-        return 0
-    end
-    InitException__initFields(this)
+        Exception__init_1(this, l_msg)
+        if (jexc != 0) then
+            return 0
+        end
+        InitException__initFields(this)
     return 0
     return 0
 end

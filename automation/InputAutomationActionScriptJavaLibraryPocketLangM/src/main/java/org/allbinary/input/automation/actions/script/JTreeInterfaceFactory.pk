@@ -56,19 +56,19 @@ def JTreeInterfaceFactory__new_0()
 end
 def JTreeInterfaceFactory__s_getInstance_0()
     JTreeInterfaceFactory__clinit()
-    return JTreeInterfaceFactory__sget_instance()
+        return JTreeInterfaceFactory__sget_instance()
     return 0
     return 0
 end
 def JTreeInterfaceFactory__m_set_1__pO(this, p_jTreeInterface)
     l_jTreeInterface = 0
     l_jTreeInterface = p_jTreeInterface
-    JTreeInterfaceFactory__uset_jTreeInterface(this, l_jTreeInterface)
+        JTreeInterfaceFactory__uset_jTreeInterface(this, l_jTreeInterface)
     return 0
     return 0
 end
 def JTreeInterfaceFactory__m_getJTreeInterface_0(this)
-    return JTreeInterfaceFactory__uget_jTreeInterface(this)
+        return JTreeInterfaceFactory__uget_jTreeInterface(this)
     return 0
     return 0
 end

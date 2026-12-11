@@ -85,30 +85,30 @@ def TopViewCharacterBehavior__m_hasSolidBlock_2__pAA(this, p_geographicMapInterf
     jfirst_N70375 = 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
-    l_size = jr_alen(l_geographicMapInterfaceArray)
-    l_basicTopViewGeographicMapCellTypeFactory = 0
-    l_index = 0
-    jfirst_N70375 = 1
-    while true do
-        if (not (jfirst_N70375 != 0)) then
-            l_index = ji((l_index + 1))
+        l_size = jr_alen(l_geographicMapInterfaceArray)
+        l_basicTopViewGeographicMapCellTypeFactory = 0
+        l_index = 0
+        jfirst_N70375 = 1
+        while true do
+            if (not (jfirst_N70375 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N70375 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index))
+            if (jexc != 0) then
+                break
+            end
+            if (jm_isType_1__hO(jgetf_BLOCK_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory), jr_aget(l_geographicMapCellTypeArray, l_index)) != 0) then
+                return 1
+            end
         end
-        jfirst_N70375 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        l_basicTopViewGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(jr_aget(l_geographicMapInterfaceArray, l_index))
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (jm_isType_1__hO(jgetf_BLOCK_CELL_TYPE(l_basicTopViewGeographicMapCellTypeFactory), jr_aget(l_geographicMapCellTypeArray, l_index)) != 0) then
-            return 1
-        end
-    end
-    if (jexc != 0) then
         return 0
-    end
-    return 0
     return 0
     return 0
 end

@@ -52,7 +52,7 @@ end
 def BufferedImageCacheableFactory__m_getInstance_1__pO(this, p_key)
     l_key = 0
     l_key = p_key
-    return BufferedImageCacheable__new_1(l_key)
+        return BufferedImageCacheable__new_1(l_key)
     return 0
     return 0
 end

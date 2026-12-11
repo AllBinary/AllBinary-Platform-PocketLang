@@ -49,7 +49,7 @@ def CssElementData__initFields(this)
 end
 def CssElementData__s_getInstance_0()
     CssElementData__clinit()
-    return CssElementData__sget_instance()
+        return CssElementData__sget_instance()
     return 0
     return 0
 end

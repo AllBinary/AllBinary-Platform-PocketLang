@@ -53,7 +53,7 @@ def FontFamilyData__initFields(this)
 end
 def FontFamilyData__s_getInstance_0()
     FontFamilyData__clinit()
-    return FontFamilyData__sget_instance()
+        return FontFamilyData__sget_instance()
     return 0
     return 0
 end

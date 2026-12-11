@@ -73,41 +73,41 @@ def BufferedImageInfoFactory__s_getInstance_3__pIII(p_width, p_height, p_type)
     l_width = p_width
     l_height = p_height
     l_type = p_type
-    l_stringbuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendint_1__hI(l_stringbuffer, l_width)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendint_1__hI(l_stringbuffer, l_height)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendint_1__hI(l_stringbuffer, l_type)
-    if (jexc != 0) then
-        return 0
-    end
-    l_key = jm_toString_0(l_stringbuffer)
-    if (jexc != 0) then
-        return 0
-    end
-    l_bufferedImageInfo = jm_get_1__hS(BufferedImageInfoFactory__sget_hashMap(), l_key)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_bufferedImageInfo == 0) then
-        l_bufferedImageInfo = BufferedImageInfo__new_3(l_width, l_height, l_type)
+        l_stringbuffer = StringMaker__new_0()
         if (jexc != 0) then
             return 0
         end
-        jm_put_2__hSO(BufferedImageInfoFactory__sget_hashMap(), l_key, l_bufferedImageInfo)
+        jm_appendint_1__hI(l_stringbuffer, l_width)
         if (jexc != 0) then
             return 0
         end
-    end
-    return l_bufferedImageInfo
+        jm_appendint_1__hI(l_stringbuffer, l_height)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_appendint_1__hI(l_stringbuffer, l_type)
+        if (jexc != 0) then
+            return 0
+        end
+        l_key = jm_toString_0(l_stringbuffer)
+        if (jexc != 0) then
+            return 0
+        end
+        l_bufferedImageInfo = jm_get_1__hS(BufferedImageInfoFactory__sget_hashMap(), l_key)
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_bufferedImageInfo == 0) then
+            l_bufferedImageInfo = BufferedImageInfo__new_3(l_width, l_height, l_type)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_put_2__hSO__xString_BufferedImageInfo(BufferedImageInfoFactory__sget_hashMap(), l_key, l_bufferedImageInfo)
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        return l_bufferedImageInfo
     return 0
     return 0
 end

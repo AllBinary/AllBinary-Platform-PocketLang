@@ -68,15 +68,15 @@ def PointHelper__s_getCenterPoint_1__pO(p_rectangle)
     l_y = 0
     PointHelper__clinit()
     l_rectangle = p_rectangle
-    l_x = (jm_getX_0(l_rectangle) + jr_ddiv(jm_getWidth_0(l_rectangle), PointHelper__sget_two()))
-    if (jexc != 0) then
-        return 0
-    end
-    l_y = (jm_getY_0(l_rectangle) + jr_ddiv(jm_getHeight_0(l_rectangle), PointHelper__sget_two()))
-    if (jexc != 0) then
-        return 0
-    end
-    return PointFactory__s_getInstance_2__hII(jr_d2i(l_x), jr_d2i(l_y))
+        l_x = (jm_getX_0(l_rectangle) + jr_ddiv(jm_getWidth_0(l_rectangle), PointHelper__sget_two()))
+        if (jexc != 0) then
+            return 0
+        end
+        l_y = (jm_getY_0(l_rectangle) + jr_ddiv(jm_getHeight_0(l_rectangle), PointHelper__sget_two()))
+        if (jexc != 0) then
+            return 0
+        end
+        return PointFactory__s_getInstance_2__hII(jr_d2i(l_x), jr_d2i(l_y))
     return 0
     return 0
 end

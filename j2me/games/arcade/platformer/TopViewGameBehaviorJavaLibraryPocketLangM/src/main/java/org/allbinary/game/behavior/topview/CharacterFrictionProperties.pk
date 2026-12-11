@@ -42,18 +42,18 @@ def CharacterFrictionProperties__init_3(this, p_airFriction, p_waterFriction, p_
         return 0
     end
     CharacterFrictionProperties__initFields(this)
-    CharacterFrictionProperties__uset_AIR_FRICTION_NOMINATOR(this, ji((FrictionData__s_getFrictionDenominator_0() - l_airFriction)))
-    if (jexc != 0) then
-        return 0
-    end
-    CharacterFrictionProperties__uset_COLLISION_FRICTION_NOMINATOR(this, ji((FrictionData__s_getFrictionDenominator_0() - l_collisionFriction)))
-    if (jexc != 0) then
-        return 0
-    end
-    CharacterFrictionProperties__uset_WATER_FRICTION_NOMINATOR(this, ji((FrictionData__s_getFrictionDenominator_0() - l_waterFriction)))
-    if (jexc != 0) then
-        return 0
-    end
+        CharacterFrictionProperties__uset_AIR_FRICTION_NOMINATOR(this, ji((FrictionData__s_getFrictionDenominator_0() - l_airFriction)))
+        if (jexc != 0) then
+            return 0
+        end
+        CharacterFrictionProperties__uset_COLLISION_FRICTION_NOMINATOR(this, ji((FrictionData__s_getFrictionDenominator_0() - l_collisionFriction)))
+        if (jexc != 0) then
+            return 0
+        end
+        CharacterFrictionProperties__uset_WATER_FRICTION_NOMINATOR(this, ji((FrictionData__s_getFrictionDenominator_0() - l_waterFriction)))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -69,17 +69,17 @@ def CharacterFrictionProperties__new_3(p_airFriction, p_waterFriction, p_collisi
     return 0
 end
 def CharacterFrictionProperties__m_getWATER_FRICTION_NOMINATOR_0(this)
-    return CharacterFrictionProperties__uget_WATER_FRICTION_NOMINATOR(this)
+        return CharacterFrictionProperties__uget_WATER_FRICTION_NOMINATOR(this)
     return 0
     return 0
 end
 def CharacterFrictionProperties__m_getAIR_FRICTION_NOMINATOR_0(this)
-    return CharacterFrictionProperties__uget_AIR_FRICTION_NOMINATOR(this)
+        return CharacterFrictionProperties__uget_AIR_FRICTION_NOMINATOR(this)
     return 0
     return 0
 end
 def CharacterFrictionProperties__m_getCOLLISION_FRICTION_NOMINATOR_0(this)
-    return CharacterFrictionProperties__uget_COLLISION_FRICTION_NOMINATOR(this)
+        return CharacterFrictionProperties__uget_COLLISION_FRICTION_NOMINATOR(this)
     return 0
     return 0
 end

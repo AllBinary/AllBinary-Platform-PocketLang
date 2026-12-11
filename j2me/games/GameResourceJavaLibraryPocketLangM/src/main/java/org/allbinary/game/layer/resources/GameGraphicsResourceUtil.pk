@@ -137,7 +137,7 @@ def GameGraphicsResourceUtil__m_getString_0(this)
         elif (jm_isFeature_1__hU(l_features, jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory)) != 0) then
             l_graphicsFeature = jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory)
         end
-        return jm_getStringForFeature_1__hO(this, l_graphicsFeature)
+        return jm_getStringForFeature_1__hO__xGraphicsFeature(this, l_graphicsFeature)
     return 0
     return 0
 end

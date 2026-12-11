@@ -44,11 +44,11 @@ def TestModuleFactory__initFields(this)
     return 0
 end
 def TestModuleFactory__init_0(this)
-    AbstractInputAutomationFactory__init_2(this, TestModuleFactory__uget_NAME(this), BlankModuleConfigurationJPanel__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    TestModuleFactory__initFields(this)
+        AbstractInputAutomationFactory__init_2(this, TestModuleFactory__uget_NAME(this), BlankModuleConfigurationJPanel__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        TestModuleFactory__initFields(this)
     return 0
     return 0
 end
@@ -64,17 +64,17 @@ def TestModuleFactory__new_0()
     return 0
 end
 def TestModuleFactory__m_getName_0(this)
-    return TestModuleFactory__sget_NAME()
+        return TestModuleFactory__sget_NAME()
     return 0
     return 0
 end
 def TestModuleFactory__m_getConfigurationJPanel_0(this)
-    return TestModuleFactory__uget_blankModuleConfigurationJPanel(this)
+        return TestModuleFactory__uget_blankModuleConfigurationJPanel(this)
     return 0
     return 0
 end
 def TestModuleFactory__m_getInstance_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end

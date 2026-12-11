@@ -38,7 +38,7 @@ def ViewWrapper__init_1(this, p_view)
         return 0
     end
     ViewWrapper__initFields(this)
-    ViewWrapper__uset_view(this, l_view)
+        ViewWrapper__uset_view(this, l_view)
     return 0
     return 0
 end
@@ -54,18 +54,18 @@ def ViewWrapper__new_1(p_view)
     return 0
 end
 def ViewWrapper__m_invalidate_0(this)
-    jm_invalidate_0(ViewWrapper__uget_view(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_invalidate_0(ViewWrapper__uget_view(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def ViewWrapper__m_postInvalidate_0(this)
-    jm_postInvalidate_0(ViewWrapper__uget_view(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_postInvalidate_0(ViewWrapper__uget_view(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

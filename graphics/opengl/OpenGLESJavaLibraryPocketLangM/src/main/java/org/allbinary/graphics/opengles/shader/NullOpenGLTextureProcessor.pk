@@ -63,7 +63,7 @@ def NullOpenGLTextureProcessor__new_0()
 end
 def NullOpenGLTextureProcessor__s_getInstance_0()
     NullOpenGLTextureProcessor__clinit()
-    return NullOpenGLTextureProcessor__sget_instance()
+        return NullOpenGLTextureProcessor__sget_instance()
     return 0
     return 0
 end

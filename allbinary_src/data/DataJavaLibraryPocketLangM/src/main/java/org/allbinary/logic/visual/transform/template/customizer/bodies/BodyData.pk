@@ -77,7 +77,7 @@ def BodyData__new_0()
 end
 def BodyData__s_getInstance_0()
     BodyData__clinit()
-    return BodyData__sget_instance()
+        return BodyData__sget_instance()
     return 0
     return 0
 end

@@ -44,7 +44,7 @@ def HttpRequestUtil__initFields(this)
 end
 def HttpRequestUtil__s_getInstance_0()
     HttpRequestUtil__clinit()
-    return HttpRequestUtil__sget_instance()
+        return HttpRequestUtil__sget_instance()
     return 0
     return 0
 end
@@ -72,17 +72,17 @@ def HttpRequestUtil__m_getLastSeparatorIndex_1__pS(this, p_requestPath)
     l_requestPath = 0
     l_beginIndex = 0
     l_requestPath = p_requestPath
-    l_beginIndex = jm_lastIndexOf_1__hS(l_requestPath, jgetf_SEPARATOR(AbPathData__s_getInstance_0()))
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_beginIndex < 0) then
-        l_beginIndex = jm_lastIndexOf_1__hS(l_requestPath, jr_str(jr_lit("jls_d646a899ef00959c")))
+        l_beginIndex = jm_lastIndexOf_1__hS(l_requestPath, jgetf_SEPARATOR(AbPathData__s_getInstance_0()))
         if (jexc != 0) then
             return 0
         end
-    end
-    return l_beginIndex
+        if (l_beginIndex < 0) then
+            l_beginIndex = jm_lastIndexOf_1__hS(l_requestPath, jr_str(jr_lit("jls_d646a899ef00959c")))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        return l_beginIndex
     return 0
     return 0
 end
@@ -90,15 +90,15 @@ def HttpRequestUtil__m_generateFileName_1__pS(this, p_requestPath)
     l_requestPath = 0
     l_beginIndex = 0
     l_requestPath = p_requestPath
-    l_beginIndex = jm_getLastSeparatorIndex_1__hS(this, l_requestPath)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_beginIndex < 0) then
-        return l_requestPath
-    else
-        return jm_substring_1__hI(l_requestPath, ji((l_beginIndex + 1)))
-    end
+        l_beginIndex = jm_getLastSeparatorIndex_1__hS(this, l_requestPath)
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_beginIndex < 0) then
+            return l_requestPath
+        else
+            return jm_substring_1__hI(l_requestPath, ji((l_beginIndex + 1)))
+        end
     return 0
     return 0
 end

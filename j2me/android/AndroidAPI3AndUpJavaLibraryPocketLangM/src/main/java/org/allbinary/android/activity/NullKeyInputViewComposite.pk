@@ -68,18 +68,18 @@ def NullKeyInputViewComposite__m_setKeyInputView_1__pO(this, p_keyInputView)
     return 0
 end
 def NullKeyInputViewComposite__m_getRootView_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def NullKeyInputViewComposite__m_getView_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

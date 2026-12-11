@@ -44,16 +44,16 @@ def TouchButtonDowngradeResource__initFields(this)
 end
 def TouchButtonDowngradeResource__s_getInstance_0()
     TouchButtonDowngradeResource__clinit()
-    return TouchButtonDowngradeResource__sget_instance()
+        return TouchButtonDowngradeResource__sget_instance()
     return 0
     return 0
 end
 def TouchButtonDowngradeResource__init_0(this)
-    TouchButtonResource__init_2(this, jr_str(jr_lit("jls_07c5e16268b40af6")), jr_str(jr_lit("jls_984f1ad70884355c")))
-    if (jexc != 0) then
-        return 0
-    end
-    TouchButtonDowngradeResource__initFields(this)
+        TouchButtonResource__init_2(this, jr_str(jr_lit("jls_07c5e16268b40af6")), jr_str(jr_lit("jls_984f1ad70884355c")))
+        if (jexc != 0) then
+            return 0
+        end
+        TouchButtonDowngradeResource__initFields(this)
     return 0
     return 0
 end

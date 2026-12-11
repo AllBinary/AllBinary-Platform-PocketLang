@@ -68,7 +68,7 @@ def FullScreenPaintableFactory__new_0()
 end
 def FullScreenPaintableFactory__s_getInstance_0()
     FullScreenPaintableFactory__clinit()
-    return FullScreenPaintableFactory__sget_instance()
+        return FullScreenPaintableFactory__sget_instance()
     return 0
     return 0
 end

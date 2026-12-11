@@ -50,14 +50,14 @@ def MultipartRequestParamForwardHelper__init_5(this, p_parentHelperTag, p_page, 
         return 0
     end
     MultipartRequestParamForwardHelper__initFields(this)
-    MultipartRequestParamForwardHelper__uset_pageContext(this, l_pageContext)
-    MultipartRequestParamForwardHelper__uset_page(this, l_page)
-    MultipartRequestParamForwardHelper__uset_command(this, l_command)
-    MultipartRequestParamForwardHelper__uset_paramVector(this, l_paramVector)
-    MultipartRequestParamForwardHelper__uset_requestMapInterface(this, jm_getRequestMapInterface_1__hO(InventoryItemViewParentTagHelper__s_getInstance_0(), l_parentHelperTag))
-    if (jexc != 0) then
-        return 0
-    end
+        MultipartRequestParamForwardHelper__uset_pageContext(this, l_pageContext)
+        MultipartRequestParamForwardHelper__uset_page(this, l_page)
+        MultipartRequestParamForwardHelper__uset_command(this, l_command)
+        MultipartRequestParamForwardHelper__uset_paramVector(this, l_paramVector)
+        MultipartRequestParamForwardHelper__uset_requestMapInterface(this, jm_getRequestMapInterface_1__hO__xHelperTag(InventoryItemViewParentTagHelper__s_getInstance_0(), l_parentHelperTag))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -77,48 +77,48 @@ def MultipartRequestParamForwardHelper__m_forward_0(this)
     l_stringBuffer = 0
     l_e = 0
     l_commonStrings = 0
-    while true do
-        if (jm_shouldForward_0(this) != 0) then
-            l_params = jm_getParams_0(this)
-            if (jexc != 0) then
-                break
+        while true do
+            if (jm_shouldForward_0(this) != 0) then
+                l_params = jm_getParams_0(this)
+                if (jexc != 0) then
+                    break
+                end
+                l_stringBuffer = StringMaker__new_0()
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, MultipartRequestParamForwardHelper__uget_page(this))
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, l_params)
+                if (jexc != 0) then
+                    break
+                end
+                jm_forward_1__hS(MultipartRequestParamForwardHelper__uget_pageContext(this), jm_toString_0(l_stringBuffer))
+                if (jexc != 0) then
+                    break
+                end
             end
-            l_stringBuffer = StringMaker__new_0()
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, MultipartRequestParamForwardHelper__uget_page(this))
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, l_params)
-            if (jexc != 0) then
-                break
-            end
-            jm_forward_1__hS(MultipartRequestParamForwardHelper__uget_pageContext(this), jm_toString_0(l_stringBuffer))
-            if (jexc != 0) then
-                break
-            end
+            break
         end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
-        if (jexc != 0) then
-            return 0
-        end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(MultipartRequestParamForwardHelper__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_bc907e4206a2df22")), l_e)
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
             if (jexc != 0) then
                 return 0
             end
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(MultipartRequestParamForwardHelper__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_bc907e4206a2df22")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -134,89 +134,89 @@ def MultipartRequestParamForwardHelper__m_getParams_0(this)
     jfirst_N71143 = 0
     l_key = 0
     l_value = 0
-    l_commonSeps = CommonSeps__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_AMP = jgetf_AMPERSAND(l_commonSeps)
-    l_QUESTION = jgetf_QUESTION(l_commonSeps)
-    l_EQUALS = jgetf_EQUALS(l_commonSeps)
-    l_hashMap = jm_getRequestHashMap_0(MultipartRequestParamForwardHelper__uget_requestMapInterface(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jm_size_0(MultipartRequestParamForwardHelper__uget_paramVector(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N71143 = 1
-    while true do
-        if (not (jfirst_N71143 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N71143 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        l_key = jm_get_1__hI(MultipartRequestParamForwardHelper__uget_paramVector(this), l_index)
+        l_commonSeps = CommonSeps__s_getInstance_0()
         if (jexc != 0) then
-            break
+            return 0
         end
-        l_value = jm_get_1__hS(l_hashMap, l_key)
+        l_AMP = jgetf_AMPERSAND(l_commonSeps)
+        l_QUESTION = jgetf_QUESTION(l_commonSeps)
+        l_EQUALS = jgetf_EQUALS(l_commonSeps)
+        l_hashMap = jm_getRequestHashMap_0(MultipartRequestParamForwardHelper__uget_requestMapInterface(this))
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (l_index != 0) then
-            jm_append_1__hS(l_stringBuffer, l_AMP)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_size = jm_size_0(MultipartRequestParamForwardHelper__uget_paramVector(this))
+        if (jexc != 0) then
+            return 0
+        end
+        l_index = 0
+        jfirst_N71143 = 1
+        while true do
+            if (not (jfirst_N71143 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N71143 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            l_key = jm_get_1__hI(MultipartRequestParamForwardHelper__uget_paramVector(this), l_index)
             if (jexc != 0) then
                 break
             end
-        else
-            jm_append_1__hS(l_stringBuffer, l_QUESTION)
+            l_value = jm_get_1__hS(l_hashMap, l_key)
+            if (jexc != 0) then
+                break
+            end
+            if (l_index != 0) then
+                jm_append_1__hS(l_stringBuffer, l_AMP)
+                if (jexc != 0) then
+                    break
+                end
+            else
+                jm_append_1__hS(l_stringBuffer, l_QUESTION)
+                if (jexc != 0) then
+                    break
+                end
+            end
+            jm_append_1__hS(l_stringBuffer, l_key)
+            if (jexc != 0) then
+                break
+            end
+            jm_append_1__hS(l_stringBuffer, l_EQUALS)
+            if (jexc != 0) then
+                break
+            end
+            jm_append_1__hS(l_stringBuffer, l_value)
             if (jexc != 0) then
                 break
             end
         end
-        jm_append_1__hS(l_stringBuffer, l_key)
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_append_1__hS(l_stringBuffer, l_EQUALS)
-        if (jexc != 0) then
-            break
-        end
-        jm_append_1__hS(l_stringBuffer, l_value)
-        if (jexc != 0) then
-            break
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_toString_0(l_stringBuffer)
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 end
 def MultipartRequestParamForwardHelper__m_shouldForward_0(this)
     l_hashMap = 0
     l_requestCommand = 0
-    l_hashMap = jm_getRequestHashMap_0(MultipartRequestParamForwardHelper__uget_requestMapInterface(this))
-    if (jexc != 0) then
+        l_hashMap = jm_getRequestHashMap_0(MultipartRequestParamForwardHelper__uget_requestMapInterface(this))
+        if (jexc != 0) then
+            return 0
+        end
+        l_requestCommand = jm_get_1__hS(l_hashMap, GLOBALS2__sget_ADMINCOMMAND())
+        if (jexc != 0) then
+            return 0
+        end
+        if ((jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), MultipartRequestParamForwardHelper__uget_command(this)) != 0) or (((not (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_requestCommand) != 0)) and (jm_compareTo_1__hS(MultipartRequestParamForwardHelper__uget_command(this), l_requestCommand) == 0)))) then
+            return 1
+        end
         return 0
-    end
-    l_requestCommand = jm_get_1__hS(l_hashMap, GLOBALS2__sget_ADMINCOMMAND())
-    if (jexc != 0) then
-        return 0
-    end
-    if ((jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), MultipartRequestParamForwardHelper__uget_command(this)) != 0) or (((not (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_requestCommand) != 0)) and (jm_compareTo_1__hS(MultipartRequestParamForwardHelper__uget_command(this), l_requestCommand) == 0)))) then
-        return 1
-    end
-    return 0
     return 0
     return 0
 end

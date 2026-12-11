@@ -53,7 +53,7 @@ def ImageRotationUtil__initFields(this)
 end
 def ImageRotationUtil__s_getInstance_0()
     ImageRotationUtil__clinit()
-    return ImageRotationUtil__sget_instance()
+        return ImageRotationUtil__sget_instance()
     return 0
     return 0
 end
@@ -87,46 +87,46 @@ def ImageRotationUtil__m_createRotatedImage_2__pOI(this, p_originalImage, p_rota
     l_canvas = 0
     l_originalImage = p_originalImage
     l_rotationInDegrees = p_rotationInDegrees
-    l_image = jm_createImageWH_2__hII(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_isMutable_0(l_image) != 0) then
-        l_bitmap = jm_getBitmap_0((l_image))
+        l_image = jm_createImageWH_2__hII(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
         if (jexc != 0) then
             return 0
         end
-        l_width = jm_getWidth_0(l_bitmap)
-        if (jexc != 0) then
-            return 0
+        if (jm_isMutable_0(l_image) != 0) then
+            l_bitmap = jm_getBitmap_0((l_image))
+            if (jexc != 0) then
+                return 0
+            end
+            l_width = jm_getWidth_0(l_bitmap)
+            if (jexc != 0) then
+                return 0
+            end
+            l_height = jm_getHeight_0(l_bitmap)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_setRotate_3__hDDD(ImageRotationUtil__uget_matrix(this), jr_f32(l_rotationInDegrees), jr_f32((jishr(l_width, 1))), jr_f32((jishr(l_height, 1))))
+            if (jexc != 0) then
+                return 0
+            end
+            l_canvas = jm_getCanvas_0((l_image))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_concat_1__hO(l_canvas, ImageRotationUtil__uget_matrix(this))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_drawImage_4__hOIII__xImage_int_int_int(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageRotationUtil__uget_anchor(this))
+            if (jexc != 0) then
+                return 0
+            end
+            return l_image
+        else
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_dea9fd9f3fc99b3a"))))
+            if (jexc != 0) then
+                return 0
+            end
         end
-        l_height = jm_getHeight_0(l_bitmap)
-        if (jexc != 0) then
-            return 0
-        end
-        jm_setRotate_3__hDDD(ImageRotationUtil__uget_matrix(this), jr_f32(l_rotationInDegrees), jr_f32((jishr(l_width, 1))), jr_f32((jishr(l_height, 1))))
-        if (jexc != 0) then
-            return 0
-        end
-        l_canvas = jm_getCanvas_0((l_image))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_concat_1__hO(l_canvas, ImageRotationUtil__uget_matrix(this))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageRotationUtil__uget_anchor(this))
-        if (jexc != 0) then
-            return 0
-        end
-        return l_image
-    else
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_dea9fd9f3fc99b3a"))))
-        if (jexc != 0) then
-            return 0
-        end
-    end
     return 0
     return 0
 end

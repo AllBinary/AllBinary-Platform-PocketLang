@@ -51,10 +51,10 @@ end
 def OpenGLESStrings__m_set_1__pO(this, p_gl)
     l_gl = 0
     l_gl = p_gl
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -65,10 +65,10 @@ def OpenGLESStrings__m_initFont_3__pOII(this, p_gl, p_width, p_height)
     l_gl = p_gl
     l_width = p_width
     l_height = p_height
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -79,10 +79,10 @@ def OpenGLESStrings__m_update_3__pOII(this, p_gl, p_width, p_height)
     l_gl = p_gl
     l_width = p_width
     l_height = p_height
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -99,10 +99,10 @@ def OpenGLESStrings__m_drawChar_6__pOOCIII(this, p_gl, p_graphics, p_character, 
     l_x = p_x
     l_y = p_y
     l_anchor = p_anchor
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -123,10 +123,10 @@ def OpenGLESStrings__m_drawChars_8__pOOAIIIII(this, p_gl, p_graphics, p_data, p_
     l_x = p_x
     l_y = p_y
     l_anchor = p_anchor
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -143,10 +143,10 @@ def OpenGLESStrings__m_drawString_6__pOOSIII(this, p_gl, p_graphics, p_string, p
     l_x = p_x
     l_y = p_y
     l_anchor = p_anchor
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -167,20 +167,20 @@ def OpenGLESStrings__m_drawSubstring_8__pOOSIIIII(this, p_gl, p_graphics, p_stri
     l_x = p_x
     l_y = p_y
     l_anchor = p_anchor
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def OpenGLESStrings__m_charWidth_1__pC(this, p_ch)
     l_ch = 0
     l_ch = p_ch
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -191,20 +191,20 @@ def OpenGLESStrings__m_charsWidth_3__pAII(this, p_ch, p_offset, p_length)
     l_ch = p_ch
     l_offset = p_offset
     l_length = p_length
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def OpenGLESStrings__m_stringWidth_1__pS(this, p_string)
     l_string = 0
     l_string = p_string
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -215,10 +215,10 @@ def OpenGLESStrings__m_stringWidth_3__pSII(this, p_string, p_offset, p_len)
     l_string = p_string
     l_offset = p_offset
     l_len = p_len
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

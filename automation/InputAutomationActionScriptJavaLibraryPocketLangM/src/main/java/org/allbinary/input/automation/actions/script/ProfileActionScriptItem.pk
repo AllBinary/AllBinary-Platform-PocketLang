@@ -199,19 +199,19 @@ def ProfileActionScriptItem__init_2(this, p_label, p_node)
     l_node = 0
     l_label = p_label
     l_node = p_node
-    DefaultMutableTreeNode__init_1(this, l_label)
-    if (jexc != 0) then
-        return 0
-    end
-    ProfileActionScriptItem__initFields(this)
-    jm_init_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_putF_3__hSOS(ProfileActionScriptItem__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_5d91f11b4810c55f")), l_label), this, jgetf_CONSTRUCTOR(ProfileActionScriptItem__uget_commonStrings(this)))
-    if (jexc != 0) then
-        return 0
-    end
+        DefaultMutableTreeNode__init_1(this, l_label)
+        if (jexc != 0) then
+            return 0
+        end
+        ProfileActionScriptItem__initFields(this)
+        jm_init_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_putF_3__hSOS(ProfileActionScriptItem__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_5d91f11b4810c55f")), l_label), this, jgetf_CONSTRUCTOR(ProfileActionScriptItem__uget_commonStrings(this)))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -229,19 +229,19 @@ end
 def ProfileActionScriptItem__init_1(this, p_label)
     l_label = 0
     l_label = p_label
-    DefaultMutableTreeNode__init_1(this, l_label)
-    if (jexc != 0) then
-        return 0
-    end
-    ProfileActionScriptItem__initFields(this)
-    jm_init_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_putF_3__hSOS(ProfileActionScriptItem__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_5d91f11b4810c55f")), l_label), this, jgetf_CONSTRUCTOR(ProfileActionScriptItem__uget_commonStrings(this)))
-    if (jexc != 0) then
-        return 0
-    end
+        DefaultMutableTreeNode__init_1(this, l_label)
+        if (jexc != 0) then
+            return 0
+        end
+        ProfileActionScriptItem__initFields(this)
+        jm_init_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_putF_3__hSOS(ProfileActionScriptItem__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_5d91f11b4810c55f")), l_label), this, jgetf_CONSTRUCTOR(ProfileActionScriptItem__uget_commonStrings(this)))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -259,76 +259,76 @@ end
 def ProfileActionScriptItem__m_init_0(this)
     l_jMenuItemEdit = 0
     l_jMenuItemDelete = 0
-    jm_setJPopupMenu_1__hO(this, JPopupMenu__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    l_jMenuItemEdit = JMenuItem__new_1(ProfileActionScriptItem__uget_EDIT(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_jMenuItemDelete = JMenuItem__new_1(ProfileActionScriptItem__uget_DELETE(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addActionListener_1__hO(l_jMenuItemEdit, this)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addActionListener_1__hO(l_jMenuItemDelete, this)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(jm_getJPopupMenu_0(this), l_jMenuItemEdit)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(jm_getJPopupMenu_0(this), l_jMenuItemDelete)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setJPopupMenu_1__hO__xJPopupMenu(this, JPopupMenu__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        l_jMenuItemEdit = JMenuItem__new_1(ProfileActionScriptItem__uget_EDIT(this))
+        if (jexc != 0) then
+            return 0
+        end
+        l_jMenuItemDelete = JMenuItem__new_1(ProfileActionScriptItem__uget_DELETE(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addActionListener_1__hO(l_jMenuItemEdit, this)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addActionListener_1__hO(l_jMenuItemDelete, this)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO__xJMenuItem(jm_getJPopupMenu_0(this), l_jMenuItemEdit)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO__xJMenuItem(jm_getJPopupMenu_0(this), l_jMenuItemDelete)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def ProfileActionScriptItem__m_process_1__pO(this, p_frame)
     l_frame = 0
     l_frame = p_frame
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def ProfileActionScriptItem__m_getJPopupMenu_0(this)
-    return ProfileActionScriptItem__uget_jPopupMenu(this)
+        return ProfileActionScriptItem__uget_jPopupMenu(this)
     return 0
     return 0
 end
 def ProfileActionScriptItem__m_showDialog_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def ProfileActionScriptItem__m_actionPerformed_1__pO(this, p_actionEvent)
     l_actionEvent = 0
     l_actionEvent = p_actionEvent
-    if (jm_compareTo_1__hS(jm_getActionCommand_0(l_actionEvent), ProfileActionScriptItem__sget_EDIT()) == 0) then
-        jm_showDialog_0(this)
-        if (jexc != 0) then
-            return 0
+        if (jm_compareTo_1__hS(jm_getActionCommand_0(l_actionEvent), ProfileActionScriptItem__sget_EDIT()) == 0) then
+            jm_showDialog_0(this)
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end
 def ProfileActionScriptItem__m_setJPopupMenu_1__pO(this, p_jPopupMenu)
     l_jPopupMenu = 0
     l_jPopupMenu = p_jPopupMenu
-    ProfileActionScriptItem__uset_jPopupMenu(this, l_jPopupMenu)
+        ProfileActionScriptItem__uset_jPopupMenu(this, l_jPopupMenu)
     return 0
     return 0
 end

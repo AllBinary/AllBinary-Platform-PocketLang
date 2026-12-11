@@ -147,7 +147,7 @@ def CommandFormInputProcessor__m_processCommand_0(this)
                 return 0
             end
         else
-            jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command))
+            jm_runTask_1__hO__xCommandRunnable(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command))
             if (jexc != 0) then
                 return 0
             end
@@ -249,7 +249,7 @@ def CommandFormInputProcessor__m_processMotionInputs_0(this)
             if (jexc != 0) then
                 return 0
             end
-            jm_processMotionInput_1__hO(this, l_motionGestureEvent)
+            jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent)
             if (jexc != 0) then
                 return 0
             end
@@ -282,8 +282,8 @@ def CommandFormInputProcessor__m_processMotionInput_1__pO(this, p_motionGestureE
             if (jexc != 0) then
                 return 0
             end
-            if (jm_isInForm_1__hO(CommandFormInputProcessor__uget_form(this), l_point) != 0) then
-                l_index = jm_getSelectedIndexForPoint_1__hO(CommandFormInputProcessor__uget_form(this), l_point)
+            if (jm_isInForm_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point) != 0) then
+                l_index = jm_getSelectedIndexForPoint_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point)
                 if (jexc != 0) then
                     return 0
                 end

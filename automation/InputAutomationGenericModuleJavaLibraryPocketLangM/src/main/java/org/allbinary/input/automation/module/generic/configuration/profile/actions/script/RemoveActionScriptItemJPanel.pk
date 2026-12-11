@@ -44,12 +44,12 @@ def RemoveActionScriptItemJPanel__init_2(this, p_genericProfileActionJPanel, p_p
         return 0
     end
     RemoveActionScriptItemJPanel__initFields(this)
-    jm_initComponents_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    RemoveActionScriptItemJPanel__uset_genericProfileActionJPanel(this, l_genericProfileActionJPanel)
-    RemoveActionScriptItemJPanel__uset_profileActionScriptConditionInterface(this, l_profileActionScriptConditionInterface)
+        jm_initComponents_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        RemoveActionScriptItemJPanel__uset_genericProfileActionJPanel(this, l_genericProfileActionJPanel)
+        RemoveActionScriptItemJPanel__uset_profileActionScriptConditionInterface(this, l_profileActionScriptConditionInterface)
     return 0
     return 0
 end
@@ -65,26 +65,26 @@ def RemoveActionScriptItemJPanel__new_2(p_genericProfileActionJPanel, p_profileA
     return 0
 end
 def RemoveActionScriptItemJPanel__m_initComponents_0(this)
-    RemoveActionScriptItemJPanel__uset_removeJButton(this, JButton__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    RemoveActionScriptItemJPanel__u_setLayout_1__hO(this, GridLayout__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(RemoveActionScriptItemJPanel__uget_removeJButton(this), jr_str(jr_lit("jls_e9a4157a6256a29e")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addActionListener_1__hO(RemoveActionScriptItemJPanel__uget_removeJButton(this), RemoveActionScriptItemJPanel_1__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    RemoveActionScriptItemJPanel__u_add_1__hO(this, RemoveActionScriptItemJPanel__uget_removeJButton(this))
-    if (jexc != 0) then
-        return 0
-    end
+        RemoveActionScriptItemJPanel__uset_removeJButton(this, JButton__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        RemoveActionScriptItemJPanel__u_setLayout_1__hO__xGridLayout(this, GridLayout__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(RemoveActionScriptItemJPanel__uget_removeJButton(this), jr_str(jr_lit("jls_e9a4157a6256a29e")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addActionListener_1__hO__xActionListener(RemoveActionScriptItemJPanel__uget_removeJButton(this), RemoveActionScriptItemJPanel_1__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        RemoveActionScriptItemJPanel__u_add_1__hO(this, RemoveActionScriptItemJPanel__uget_removeJButton(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -92,25 +92,25 @@ def RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO(this, p_e
     l_evt = 0
     l_genericProfileAction = 0
     l_evt = p_evt
-    l_genericProfileAction = jm_getGenericProfileAction_0(RemoveActionScriptItemJPanel__uget_genericProfileActionJPanel(this))
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_genericProfileAction == 0) then
-        jm_putF_3__hSOS(RemoveActionScriptItemJPanel__uget_logUtil(this), jr_str(jr_lit("jls_0d55421521acc18b")), this, jr_str(jr_lit("jls_592386a8cd757bd9")))
+        l_genericProfileAction = jm_getGenericProfileAction_0(RemoveActionScriptItemJPanel__uget_genericProfileActionJPanel(this))
         if (jexc != 0) then
             return 0
         end
-        return 0
-    end
-    jm_removeCondition_1__hO(jm_getGenericProfileActionScript_0(l_genericProfileAction), RemoveActionScriptItemJPanel__uget_profileActionScriptConditionInterface(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_updateProfileActionUI_0(RemoveActionScriptItemJPanel__uget_genericProfileActionJPanel(this))
-    if (jexc != 0) then
-        return 0
-    end
+        if (l_genericProfileAction == 0) then
+            jm_putF_3__hSOS(RemoveActionScriptItemJPanel__uget_logUtil(this), jr_str(jr_lit("jls_0d55421521acc18b")), this, jr_str(jr_lit("jls_592386a8cd757bd9")))
+            if (jexc != 0) then
+                return 0
+            end
+            return 0
+        end
+        jm_removeCondition_1__hO(jm_getGenericProfileActionScript_0(l_genericProfileAction), RemoveActionScriptItemJPanel__uget_profileActionScriptConditionInterface(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_updateProfileActionUI_0(RemoveActionScriptItemJPanel__uget_genericProfileActionJPanel(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -143,10 +143,10 @@ end
 def RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end

@@ -38,7 +38,7 @@ def OpenGLBitmapConfig__init_1(this, p_bitmapConfig)
         return 0
     end
     OpenGLBitmapConfig__initFields(this)
-    OpenGLBitmapConfig__uset_bitmapConfig(this, l_bitmapConfig)
+        OpenGLBitmapConfig__uset_bitmapConfig(this, l_bitmapConfig)
     return 0
     return 0
 end

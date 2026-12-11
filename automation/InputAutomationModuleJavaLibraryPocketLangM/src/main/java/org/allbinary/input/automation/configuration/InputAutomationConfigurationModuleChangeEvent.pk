@@ -38,10 +38,10 @@ def InputAutomationConfigurationModuleChangeEvent__init_1(this, p_inputAutomatio
         return 0
     end
     InputAutomationConfigurationModuleChangeEvent__initFields(this)
-    jm_setInputAutomationModuleConfiguration_1__hO(this, l_inputAutomationModuleConfiguration)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setInputAutomationModuleConfiguration_1__hO__xInputAutomationModuleConfiguration(this, l_inputAutomationModuleConfiguration)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -57,14 +57,14 @@ def InputAutomationConfigurationModuleChangeEvent__new_1(p_inputAutomationModule
     return 0
 end
 def InputAutomationConfigurationModuleChangeEvent__m_getInputAutomationModuleConfiguration_0(this)
-    return InputAutomationConfigurationModuleChangeEvent__uget_inputAutomationModuleConfiguration(this)
+        return InputAutomationConfigurationModuleChangeEvent__uget_inputAutomationModuleConfiguration(this)
     return 0
     return 0
 end
 def InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO(this, p_inputAutomationModuleConfiguration)
     l_inputAutomationModuleConfiguration = 0
     l_inputAutomationModuleConfiguration = p_inputAutomationModuleConfiguration
-    InputAutomationConfigurationModuleChangeEvent__uset_inputAutomationModuleConfiguration(this, l_inputAutomationModuleConfiguration)
+        InputAutomationConfigurationModuleChangeEvent__uset_inputAutomationModuleConfiguration(this, l_inputAutomationModuleConfiguration)
     return 0
     return 0
 end

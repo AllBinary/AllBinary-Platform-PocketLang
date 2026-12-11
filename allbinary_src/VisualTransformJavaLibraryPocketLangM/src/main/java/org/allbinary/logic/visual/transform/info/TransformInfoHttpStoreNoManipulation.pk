@@ -34,11 +34,11 @@ def TransformInfoHttpStoreNoManipulation__init_2(this, p_propertiesHashMap, p_pa
     l_pageContext = 0
     l_propertiesHashMap = p_propertiesHashMap
     l_pageContext = p_pageContext
-    TransformInfoHttpStore__init_2(this, l_propertiesHashMap, l_pageContext)
-    if (jexc != 0) then
-        return 0
-    end
-    TransformInfoHttpStoreNoManipulation__initFields(this)
+        TransformInfoHttpStore__init_2(this, l_propertiesHashMap, l_pageContext)
+        if (jexc != 0) then
+            return 0
+        end
+        TransformInfoHttpStoreNoManipulation__initFields(this)
     return 0
     return 0
 end
@@ -56,24 +56,24 @@ end
 def TransformInfoHttpStoreNoManipulation__m_setObjectConfigFile_1__pS(this, p_value)
     l_value = 0
     l_value = p_value
-    jm_setObjectConfigFileName_1__hS(this, l_value)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setObjectConfigInterface_1__hU(this, jm_getInstance_2__hOU(TransformInfoObjectConfigNoManipulationFactory__s_getInstance_0(), this, jm_getObjectConfigFilePath_0(this)))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setObjectConfigFileName_1__hS(this, l_value)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setObjectConfigInterface_1__hU(this, jm_getInstance_2__hOU(TransformInfoObjectConfigNoManipulationFactory__s_getInstance_0(), this, jm_getObjectConfigFilePath_0(this)))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def TransformInfoHttpStoreNoManipulation__m_setObjectConfig_1__pS(this, p_value)
     l_value = 0
     l_value = p_value
-    jthrow(Exception__new_1(jr_str(jr_lit("jls_bcdbd559a0779632"))))
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(Exception__new_1(jr_str(jr_lit("jls_bcdbd559a0779632"))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -272,7 +272,7 @@ def CpuInfo__init_1(this, p_name)
         return 0
     end
     CpuInfo__initFields(this)
-    CpuInfo__uset_name(this, l_name)
+        CpuInfo__uset_name(this, l_name)
     return 0
     return 0
 end
@@ -288,7 +288,7 @@ def CpuInfo__new_1(p_name)
     return 0
 end
 def CpuInfo__m_toString_0(this)
-    return CpuInfo__uget_name(this)
+        return CpuInfo__uget_name(this)
     return 0
     return 0
 end

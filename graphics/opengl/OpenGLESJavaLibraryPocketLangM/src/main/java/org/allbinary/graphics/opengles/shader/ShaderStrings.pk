@@ -80,7 +80,7 @@ def ShaderStrings__new_0()
 end
 def ShaderStrings__s_getInstance_0()
     ShaderStrings__clinit()
-    return ShaderStrings__sget_instance()
+        return ShaderStrings__sget_instance()
     return 0
     return 0
 end

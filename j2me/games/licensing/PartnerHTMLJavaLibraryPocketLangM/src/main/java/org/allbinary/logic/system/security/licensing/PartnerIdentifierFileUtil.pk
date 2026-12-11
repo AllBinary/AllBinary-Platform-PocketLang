@@ -72,7 +72,7 @@ def PartnerIdentifierFileUtil__new_0()
 end
 def PartnerIdentifierFileUtil__s_getInstance_0()
     PartnerIdentifierFileUtil__clinit()
-    return PartnerIdentifierFileUtil__sget_instance()
+        return PartnerIdentifierFileUtil__sget_instance()
     return 0
     return 0
 end
@@ -81,34 +81,34 @@ def PartnerIdentifierFileUtil__m_get_0(this)
     l_partnerString = 0
     l_e = 0
     l_commonStrings = 0
-    while true do
-        l_resourceUtil = ResourceUtil__s_getInstance_0()
-        if (jexc != 0) then
+        while true do
+            l_resourceUtil = ResourceUtil__s_getInstance_0()
+            if (jexc != 0) then
+                break
+            end
+            l_partnerString = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+            if (jexc != 0) then
+                break
+            end
+            return l_partnerString
             break
         end
-        l_partnerString = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-        if (jexc != 0) then
-            break
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0) then
+                return 0
+            end
+            jm_put_4__hSOSU(PartnerIdentifierFileUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET(l_commonStrings), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+            return jgetf_NULL_STRING(StringUtil__s_getInstance_0())
         end
-        return l_partnerString
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-        jm_put_4__hSOSU(PartnerIdentifierFileUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET(l_commonStrings), l_e)
-        if (jexc != 0) then
-            return 0
-        end
-        return jgetf_NULL_STRING(StringUtil__s_getInstance_0())
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

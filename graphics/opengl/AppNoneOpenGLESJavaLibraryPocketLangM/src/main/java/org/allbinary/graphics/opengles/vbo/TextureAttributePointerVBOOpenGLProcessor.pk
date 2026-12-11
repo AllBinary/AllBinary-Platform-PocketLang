@@ -44,7 +44,7 @@ def TextureAttributePointerVBOOpenGLProcessor__initFields(this)
 end
 def TextureAttributePointerVBOOpenGLProcessor__s_getInstance_0()
     TextureAttributePointerVBOOpenGLProcessor__clinit()
-    return TextureAttributePointerVBOOpenGLProcessor__sget_instance()
+        return TextureAttributePointerVBOOpenGLProcessor__sget_instance()
     return 0
     return 0
 end
@@ -73,10 +73,10 @@ def TextureAttributePointerVBOOpenGLProcessor__m_process_2__pOO(this, p_gl, p_an
     l_anyType = 0
     l_gl = p_gl
     l_anyType = p_anyType
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

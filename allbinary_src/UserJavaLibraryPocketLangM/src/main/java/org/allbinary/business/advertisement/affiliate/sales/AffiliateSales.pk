@@ -50,7 +50,7 @@ def AffiliateSales__new_0()
     return 0
 end
 def AffiliateSales__m_isValid_0(this)
-    return 1
+        return 1
     return 0
     return 0
 end

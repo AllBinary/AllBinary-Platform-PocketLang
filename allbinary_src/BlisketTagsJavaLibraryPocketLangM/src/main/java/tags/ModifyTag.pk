@@ -37,17 +37,17 @@ end
 def ModifyTag__init_1(this, p_tagHelperFactoryInterface)
     l_tagHelperFactoryInterface = 0
     l_tagHelperFactoryInterface = p_tagHelperFactoryInterface
-    HelperTag__init_1(this, l_tagHelperFactoryInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    ModifyTag__initFields(this)
-    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-        jm_putF_3__hSOS(ModifyTag__uget_logUtil(this), jgetf_START(ModifyTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ModifyTag__uget_commonStrings(this)))
+        HelperTag__init_1(this, l_tagHelperFactoryInterface)
         if (jexc != 0) then
             return 0
         end
-    end
+        ModifyTag__initFields(this)
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            jm_putF_3__hSOS(ModifyTag__uget_logUtil(this), jgetf_START(ModifyTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ModifyTag__uget_commonStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
+        end
     return 0
     return 0
 end
@@ -68,37 +68,37 @@ def ModifyTag__m_insert_0(this)
     l_result = 0
     l_e = 0
     l_error = 0
-    while true do
-        l_helperClass = jr_classNameOf(jm_getHelper_0(this))
-        if (jexc != 0) then
-            break
-        end
-        l_method = jm_getMethod_2__hSN(l_helperClass, jr_str(jr_lit("jls_78249a5fad75b893")), 0)
-        if (jexc != 0) then
-            break
-        end
-        l_result = jm_invoke_2__hUN(l_method, jm_getHelper_0(this), 0)
-        if (jexc != 0) then
-            break
-        end
-        return l_result
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_error = jr_str(jr_lit("jls_8072b3b9b34b7f2e"))
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(ModifyTag__uget_logUtil(this), jgetf_EXCEPTION(ModifyTag__uget_commonStrings(this)), this, jr_str(jr_lit("jls_90f51d2511b08461")), l_e)
+        while true do
+            l_helperClass = jr_classNameOf(jm_getHelper_0(this))
             if (jexc != 0) then
-                return 0
+                break
             end
+            l_method = jm_getMethod_2__hSN(l_helperClass, jr_str(jr_lit("jls_78249a5fad75b893")), 0)
+            if (jexc != 0) then
+                break
+            end
+            l_result = jm_invoke_2__hUN(l_method, jm_getHelper_0(this), 0)
+            if (jexc != 0) then
+                break
+            end
+            return l_result
+            break
         end
-        return l_error
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_error = jr_str(jr_lit("jls_8072b3b9b34b7f2e"))
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(ModifyTag__uget_logUtil(this), jgetf_EXCEPTION(ModifyTag__uget_commonStrings(this)), this, jr_str(jr_lit("jls_90f51d2511b08461")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            return l_error
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -108,37 +108,37 @@ def ModifyTag__m_delete_0(this)
     l_result = 0
     l_e = 0
     l_error = 0
-    while true do
-        l_helperClass = jr_classNameOf(jm_getHelper_0(this))
-        if (jexc != 0) then
-            break
-        end
-        l_method = jm_getMethod_2__hSN(l_helperClass, jgetf_delete(ModifyTag__uget_commonStrings(this)), 0)
-        if (jexc != 0) then
-            break
-        end
-        l_result = jm_invoke_2__hUN(l_method, jm_getHelper_0(this), 0)
-        if (jexc != 0) then
-            break
-        end
-        return l_result
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_error = jr_str(jr_lit("jls_c8401f85620e5321"))
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(ModifyTag__uget_logUtil(this), jgetf_EXCEPTION(ModifyTag__uget_commonStrings(this)), this, jr_str(jr_lit("jls_ca18c6b7ff7e0bf2")), l_e)
+        while true do
+            l_helperClass = jr_classNameOf(jm_getHelper_0(this))
             if (jexc != 0) then
-                return 0
+                break
             end
+            l_method = jm_getMethod_2__hSN(l_helperClass, jgetf_delete(ModifyTag__uget_commonStrings(this)), 0)
+            if (jexc != 0) then
+                break
+            end
+            l_result = jm_invoke_2__hUN(l_method, jm_getHelper_0(this), 0)
+            if (jexc != 0) then
+                break
+            end
+            return l_result
+            break
         end
-        return l_error
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_error = jr_str(jr_lit("jls_c8401f85620e5321"))
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(ModifyTag__uget_logUtil(this), jgetf_EXCEPTION(ModifyTag__uget_commonStrings(this)), this, jr_str(jr_lit("jls_ca18c6b7ff7e0bf2")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            return l_error
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -148,37 +148,37 @@ def ModifyTag__m_update_0(this)
     l_result = 0
     l_e = 0
     l_error = 0
-    while true do
-        l_helperClass = jr_classNameOf(jm_getHelper_0(this))
-        if (jexc != 0) then
-            break
-        end
-        l_method = jm_getMethod_2__hSN(l_helperClass, jr_str(jr_lit("jls_59d9346e5db0e70c")), 0)
-        if (jexc != 0) then
-            break
-        end
-        l_result = jm_invoke_2__hUN(l_method, jm_getHelper_0(this), 0)
-        if (jexc != 0) then
-            break
-        end
-        return l_result
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_error = jr_str(jr_lit("jls_d79de11f239b3f51"))
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(ModifyTag__uget_logUtil(this), jgetf_EXCEPTION(ModifyTag__uget_commonStrings(this)), this, jr_str(jr_lit("jls_8d46c0eba03b9e90")), l_e)
+        while true do
+            l_helperClass = jr_classNameOf(jm_getHelper_0(this))
             if (jexc != 0) then
-                return 0
+                break
             end
+            l_method = jm_getMethod_2__hSN(l_helperClass, jr_str(jr_lit("jls_59d9346e5db0e70c")), 0)
+            if (jexc != 0) then
+                break
+            end
+            l_result = jm_invoke_2__hUN(l_method, jm_getHelper_0(this), 0)
+            if (jexc != 0) then
+                break
+            end
+            return l_result
+            break
         end
-        return l_error
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_error = jr_str(jr_lit("jls_d79de11f239b3f51"))
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(ModifyTag__uget_logUtil(this), jgetf_EXCEPTION(ModifyTag__uget_commonStrings(this)), this, jr_str(jr_lit("jls_8d46c0eba03b9e90")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            return l_error
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -188,106 +188,106 @@ def ModifyTag__m_doStartTag_0(this)
     l_commonStrings = 0
     l_output = 0
     l_e = 0
-    while true do
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            l_request = jm_getRequest_0(ModifyTag__uget_pageContext(this))
-            if (jexc != 0) then
-                break
-            end
-            l_stringBuffer = StringMaker__new_0()
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_39adce6ba742527c")))
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hU(l_stringBuffer, jm_getCommand_0(this))
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_47bd868a4f5fb592")))
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hU(l_stringBuffer, jm_getRequestURI_0(l_request))
-            if (jexc != 0) then
-                break
-            end
-            jm_putF_3__hSOS(ModifyTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(ModifyTag__uget_tagStrings(this)))
-            if (jexc != 0) then
-                break
-            end
-        end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-        end
-        if (jm_getCommand_0(this) != 0) then
-            jm_setHelper_0(this)
-            if (jexc != 0) then
-                break
-            end
-            l_commonStrings = CommonStrings__s_getInstance_0()
-            if (jexc != 0) then
-                break
-            end
-            if (jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(l_commonStrings)) == 0) then
-                l_output = jm_insert_0(this)
+        while true do
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                l_request = jm_getRequest_0(ModifyTag__uget_pageContext(this))
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                    jm_print_1__hS(jm_getOut_0(ModifyTag__uget_pageContext(this)), jr_concat(l_output, jr_str(jr_lit("jls_2fba14d112dde5de"))))
-                    if (jexc != 0) then
-                        break
-                    end
-                end
-            elif (jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(l_commonStrings)) == 0) then
-                l_output = jm_delete_0(this)
+                l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                    jm_print_1__hS(jm_getOut_0(ModifyTag__uget_pageContext(this)), jr_concat(l_output, jr_str(jr_lit("jls_2fba14d112dde5de"))))
-                    if (jexc != 0) then
-                        break
-                    end
-                end
-            elif (jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_UPDATE(l_commonStrings)) == 0) then
-                l_output = jm_update_0(this)
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_39adce6ba742527c")))
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                    jm_print_1__hS(jm_getOut_0(ModifyTag__uget_pageContext(this)), jr_concat(l_output, jr_str(jr_lit("jls_2fba14d112dde5de"))))
+                jm_append_1__hU(l_stringBuffer, jm_getCommand_0(this))
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_47bd868a4f5fb592")))
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hU(l_stringBuffer, jm_getRequestURI_0(l_request))
+                if (jexc != 0) then
+                    break
+                end
+                jm_putF_3__hSOS(ModifyTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(ModifyTag__uget_tagStrings(this)))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            end
+            if (jm_getCommand_0(this) != 0) then
+                jm_setHelper_0(this)
+                if (jexc != 0) then
+                    break
+                end
+                l_commonStrings = CommonStrings__s_getInstance_0()
+                if (jexc != 0) then
+                    break
+                end
+                if (jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(l_commonStrings)) == 0) then
+                    l_output = jm_insert_0(this)
                     if (jexc != 0) then
                         break
+                    end
+                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                        jm_print_1__hS(jm_getOut_0(ModifyTag__uget_pageContext(this)), jr_concat(l_output, jr_str(jr_lit("jls_2fba14d112dde5de"))))
+                        if (jexc != 0) then
+                            break
+                        end
+                    end
+                elif (jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(l_commonStrings)) == 0) then
+                    l_output = jm_delete_0(this)
+                    if (jexc != 0) then
+                        break
+                    end
+                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                        jm_print_1__hS(jm_getOut_0(ModifyTag__uget_pageContext(this)), jr_concat(l_output, jr_str(jr_lit("jls_2fba14d112dde5de"))))
+                        if (jexc != 0) then
+                            break
+                        end
+                    end
+                elif (jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_UPDATE(l_commonStrings)) == 0) then
+                    l_output = jm_update_0(this)
+                    if (jexc != 0) then
+                        break
+                    end
+                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                        jm_print_1__hS(jm_getOut_0(ModifyTag__uget_pageContext(this)), jr_concat(l_output, jr_str(jr_lit("jls_2fba14d112dde5de"))))
+                        if (jexc != 0) then
+                            break
+                        end
                     end
                 end
             end
+            return ModifyTag__uget_EVAL_BODY_INCLUDE(this)
+            break
         end
-        return ModifyTag__uget_EVAL_BODY_INCLUDE(this)
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(ModifyTag__uget_pageContext(this), l_e)
+        if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(ModifyTag__uget_pageContext(this), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+            return ModifyTag__uget_SKIP_BODY(this)
+        elif ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            AbResponseHandler__s_sendJspTagRedirect_2__hUU(ModifyTag__uget_pageContext(this), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+            return ModifyTag__uget_SKIP_BODY(this)
+        end
         if (jexc != 0) then
             return 0
         end
-        return ModifyTag__uget_SKIP_BODY(this)
-    elif ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        AbResponseHandler__s_sendJspTagRedirect_2__hUU(ModifyTag__uget_pageContext(this), l_e)
-        if (jexc != 0) then
-            return 0
-        end
-        return ModifyTag__uget_SKIP_BODY(this)
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

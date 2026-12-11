@@ -103,14 +103,14 @@ def GenericProfileDataWorkerType__init_1(this, p_name)
         return 0
     end
     GenericProfileDataWorkerType__initFields(this)
-    jm_setName_1__hS(this, l_name)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_put_2__hSO(GenericProfileDataWorkerType__sget_hashMap(), jm_getName_0(this), this)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setName_1__hS(this, l_name)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_put_2__hSO(GenericProfileDataWorkerType__sget_hashMap(), jm_getName_0(this), this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -126,14 +126,14 @@ def GenericProfileDataWorkerType__new_1(p_name)
     return 0
 end
 def GenericProfileDataWorkerType__m_getName_0(this)
-    return GenericProfileDataWorkerType__uget_name(this)
+        return GenericProfileDataWorkerType__uget_name(this)
     return 0
     return 0
 end
 def GenericProfileDataWorkerType__m_setName_1__pS(this, p_name)
     l_name = 0
     l_name = p_name
-    GenericProfileDataWorkerType__uset_name(this, l_name)
+        GenericProfileDataWorkerType__uset_name(this, l_name)
     return 0
     return 0
 end
@@ -141,16 +141,16 @@ def GenericProfileDataWorkerType__m_toXmlNode_1__pO(this, p_document)
     l_document = 0
     l_node = 0
     l_document = p_document
-    l_node = ModDomHelper__s_createTextNode_3__hOSS(l_document, GenericProfileDataWorkerData__sget_NAME(), GenericProfileDataWorkerType__uget_name(this))
-    if (jexc != 0) then
-        return 0
-    end
-    return l_node
+        l_node = ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, GenericProfileDataWorkerData__sget_NAME(), GenericProfileDataWorkerType__uget_name(this))
+        if (jexc != 0) then
+            return 0
+        end
+        return l_node
     return 0
     return 0
 end
 def GenericProfileDataWorkerType__m_toString_0(this)
-    return jr_concat(jr_str(jr_lit("jls_58ffbd99aa1b57a2")), jm_getName_0(this))
+        return jr_concat(jr_str(jr_lit("jls_58ffbd99aa1b57a2")), jm_getName_0(this))
     return 0
     return 0
 end
@@ -159,11 +159,11 @@ def GenericProfileDataWorkerType__s_getInstance_1__pO(p_node)
     l_name = 0
     GenericProfileDataWorkerType__clinit()
     l_node = p_node
-    l_name = DomNodeHelper__s_getTextNodeValue_1__hO(l_node)
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_get_1__hS(GenericProfileDataWorkerType__sget_hashMap(), l_name)
+        l_name = DomNodeHelper__s_getTextNodeValue_1__hO__xNode(l_node)
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_get_1__hS(GenericProfileDataWorkerType__sget_hashMap(), l_name)
     return 0
     return 0
 end

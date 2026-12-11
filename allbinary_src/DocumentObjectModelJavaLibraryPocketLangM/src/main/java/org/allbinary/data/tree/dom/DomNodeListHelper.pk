@@ -56,33 +56,33 @@ def DomNodeListHelper__s_getVector_1__pO(p_nodeList)
     jfirst_N67539 = 0
     DomNodeListHelper__clinit()
     l_nodeList = p_nodeList
-    l_vector = BasicArrayListD__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jm_getLength_0(l_nodeList)
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N67539 = 1
-    while true do
-        if (not (jfirst_N67539 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N67539 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        jm_add_1__hS(l_vector, DomNodeHelper__s_getTextNodeValue_1__hU(jm_item_1__hI(l_nodeList, l_index)))
+        l_vector = BasicArrayListD__new_0()
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return l_vector
+        l_size = jm_getLength_0(l_nodeList)
+        if (jexc != 0) then
+            return 0
+        end
+        l_index = 0
+        jfirst_N67539 = 1
+        while true do
+            if (not (jfirst_N67539 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N67539 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            jm_add_1__hS(l_vector, DomNodeHelper__s_getTextNodeValue_1__hU(jm_item_1__hI(l_nodeList, l_index)))
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        return l_vector
     return 0
     return 0
 end

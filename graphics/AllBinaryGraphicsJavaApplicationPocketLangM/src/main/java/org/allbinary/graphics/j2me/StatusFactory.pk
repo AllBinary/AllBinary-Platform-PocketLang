@@ -76,31 +76,31 @@ def StatusFactory__new_0()
 end
 def StatusFactory__s_getInstance_0()
     StatusFactory__clinit()
-    return StatusFactory__sget_instance()
+        return StatusFactory__sget_instance()
     return 0
     return 0
 end
 def StatusFactory__m_setStatusNoLog_1__pS(this, p_status)
     l_status = 0
     l_status = p_status
-    jm_setText_1__hS(MyFrame__sget_statusJLabel(), l_status)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setText_1__hS(MyFrame__sget_statusJLabel(), l_status)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def StatusFactory__m_setStatus_1__pS(this, p_status)
     l_status = 0
     l_status = p_status
-    jm_setStatusNoLog_1__hS(this, l_status)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_putF_3__hSOS(StatusFactory__uget_logUtil(this), jr_concat(StatusFactory__uget_STATUS_LABEL(this), l_status), this, StatusFactory__uget_SETSTATUS(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setStatusNoLog_1__hS(this, l_status)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_putF_3__hSOS(StatusFactory__uget_logUtil(this), jr_concat(StatusFactory__uget_STATUS_LABEL(this), l_status), this, StatusFactory__uget_SETSTATUS(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

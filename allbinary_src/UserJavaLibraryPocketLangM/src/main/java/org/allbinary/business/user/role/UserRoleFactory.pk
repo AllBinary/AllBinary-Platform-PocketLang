@@ -136,7 +136,7 @@ def UserRoleFactory__new_0()
 end
 def UserRoleFactory__s_getInstance_0()
     UserRoleFactory__clinit()
-    return UserRoleFactory__sget_instance()
+        return UserRoleFactory__sget_instance()
     return 0
     return 0
 end

@@ -47,45 +47,45 @@ def InputAutomationModuleFactoryFactory__init_2(this, p_inputAutomationModuleCon
         return 0
     end
     InputAutomationModuleFactoryFactory__initFields(this)
-    InputAutomationModuleFactoryFactory__uset_helpSetListenerInterface(this, l_helpSetListenerInterface)
-    InputAutomationModuleFactoryFactory__uset_defaultListModelHelper(this, DefaultListModelHelper__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    InputAutomationModuleFactoryFactory__uset_hashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()))
-    if (jexc != 0) then
-        return 0
-    end
-    l_collection = jm_values_0(jm_getHashMap_0(l_inputAutomationModuleConfigurations))
-    if (jexc != 0) then
-        return 0
-    end
-    l_iterator = jm_iterator_0(l_collection)
-    if (jexc != 0) then
-        return 0
-    end
-    l_inputAutomationModuleConfiguration = 0
-    while (jm_hasNext_0(l_iterator) != 0) do
-        l_inputAutomationModuleConfiguration = jm_next_0(l_iterator)
+        InputAutomationModuleFactoryFactory__uset_helpSetListenerInterface(this, l_helpSetListenerInterface)
+        InputAutomationModuleFactoryFactory__uset_defaultListModelHelper(this, DefaultListModelHelper__new_0())
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_add_1__hO(this, l_inputAutomationModuleConfiguration)
+        InputAutomationModuleFactoryFactory__uset_hashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()))
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    jm_initDefaultModelList_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_putF_3__hSOS(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_834f769d3ca690c6")), jr_strOfLong(jm_size_0(InputAutomationModuleFactoryFactory__uget_hashMap(this)))), jr_str(jr_lit("jls_885bf69dc0168f36"))), jr_strOf(jm_getSize_0(jm_getListModel_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this))))), jr_str(jr_lit("jls_ad1cb41808bff8e7"))), this, jr_str(jr_lit("jls_2df6bd72b229b6d4")))
-    if (jexc != 0) then
-        return 0
-    end
+        l_collection = jm_values_0(jm_getHashMap_0(l_inputAutomationModuleConfigurations))
+        if (jexc != 0) then
+            return 0
+        end
+        l_iterator = jm_iterator_0(l_collection)
+        if (jexc != 0) then
+            return 0
+        end
+        l_inputAutomationModuleConfiguration = 0
+        while (jm_hasNext_0(l_iterator) != 0) do
+            l_inputAutomationModuleConfiguration = jm_next_0(l_iterator)
+            if (jexc != 0) then
+                break
+            end
+            jm_add_1__hO__xInputAutomationModuleConfiguration(this, l_inputAutomationModuleConfiguration)
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        jm_initDefaultModelList_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_putF_3__hSOS(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_834f769d3ca690c6")), jr_strOfLong(jm_size_0(InputAutomationModuleFactoryFactory__uget_hashMap(this)))), jr_str(jr_lit("jls_885bf69dc0168f36"))), jr_strOf(jm_getSize_0(jm_getListModel_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this))))), jr_str(jr_lit("jls_ad1cb41808bff8e7"))), this, jr_str(jr_lit("jls_2df6bd72b229b6d4")))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -106,37 +106,37 @@ def InputAutomationModuleFactoryFactory__m_add_1__pO(this, p_inputAutomationModu
     l_helpSet = 0
     l_helpSetEvent = 0
     l_inputAutomationModuleConfiguration = p_inputAutomationModuleConfiguration
-    l_inputAutomationModuleInterface = jm_getInputAutomationModuleInterface_0(l_inputAutomationModuleConfiguration)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_put_2__hSO(InputAutomationModuleFactoryFactory__uget_hashMap(this), jm_getName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hS(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this), jm_getName_0(l_inputAutomationModuleConfiguration))
-    if (jexc != 0) then
-        return 0
-    end
-    l_helpSet = jm_getHelpSet_0(l_inputAutomationModuleInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    if (not (JavaHelpSetNotifier__s_isNotified_1__hO(l_helpSet) != 0)) then
-        l_helpSetEvent = HelpSetEvent__new_3(this, l_helpSet, HelpSetEvent__sget_HELPSET_ADDED())
+        l_inputAutomationModuleInterface = jm_getInputAutomationModuleInterface_0(l_inputAutomationModuleConfiguration)
         if (jexc != 0) then
             return 0
         end
-        jm_helpSetAdded_1__hO(InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface(this), l_helpSetEvent)
+        jm_put_2__hSO__xString_InputAutomationModuleFactoryInterface(InputAutomationModuleFactoryFactory__uget_hashMap(this), jm_getName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleInterface)
         if (jexc != 0) then
             return 0
         end
-    end
+        jm_add_1__hS(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this), jm_getName_0(l_inputAutomationModuleConfiguration))
+        if (jexc != 0) then
+            return 0
+        end
+        l_helpSet = jm_getHelpSet_0(l_inputAutomationModuleInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        if (not (JavaHelpSetNotifier__s_isNotified_1__hO__xHelpSet(l_helpSet) != 0)) then
+            l_helpSetEvent = HelpSetEvent__new_3(this, l_helpSet, HelpSetEvent__sget_HELPSET_ADDED())
+            if (jexc != 0) then
+                return 0
+            end
+            jm_helpSetAdded_1__hO__xHelpSetEvent(InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface(this), l_helpSetEvent)
+            if (jexc != 0) then
+                return 0
+            end
+        end
     return 0
     return 0
 end
 def InputAutomationModuleFactoryFactory__m_getListModel_0(this)
-    return jm_getListModel_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this))
+        return jm_getListModel_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this))
     return 0
     return 0
 end
@@ -145,25 +145,25 @@ def InputAutomationModuleFactoryFactory__m_getInstance_1__pS(this, p_moduleName)
     l_commonStrings = 0
     l_inputAutomationModuleFactoryInterface = 0
     l_moduleName = p_moduleName
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_putF_3__hSOS(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_c5f0e7bb8d5e486b")), l_moduleName), this, jgetf_GET_INSTANCE(l_commonStrings))
-    if (jexc != 0) then
-        return 0
-    end
-    l_inputAutomationModuleFactoryInterface = jm_get_1__hS(InputAutomationModuleFactoryFactory__uget_hashMap(this), l_moduleName)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_inputAutomationModuleFactoryInterface == 0) then
-        jm_putF_3__hSOS(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit("jls_51c80f70e8cfb028")), l_moduleName), jr_str(jr_lit("jls_e29ae0d81c13d386"))), this, jgetf_GET_INSTANCE(l_commonStrings))
+        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-    end
-    return l_inputAutomationModuleFactoryInterface
+        jm_putF_3__hSOS(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_c5f0e7bb8d5e486b")), l_moduleName), this, jgetf_GET_INSTANCE(l_commonStrings))
+        if (jexc != 0) then
+            return 0
+        end
+        l_inputAutomationModuleFactoryInterface = jm_get_1__hS(InputAutomationModuleFactoryFactory__uget_hashMap(this), l_moduleName)
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_inputAutomationModuleFactoryInterface == 0) then
+            jm_putF_3__hSOS(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit("jls_51c80f70e8cfb028")), l_moduleName), jr_str(jr_lit("jls_e29ae0d81c13d386"))), this, jgetf_GET_INSTANCE(l_commonStrings))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        return l_inputAutomationModuleFactoryInterface
     return 0
     return 0
 end

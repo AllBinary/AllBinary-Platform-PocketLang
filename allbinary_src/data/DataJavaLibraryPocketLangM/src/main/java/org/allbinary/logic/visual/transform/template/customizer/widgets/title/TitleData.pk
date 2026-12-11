@@ -61,7 +61,7 @@ def TitleData__initFields(this)
 end
 def TitleData__s_getInstance_0()
     TitleData__clinit()
-    return TitleData__sget_instance()
+        return TitleData__sget_instance()
     return 0
     return 0
 end

@@ -37,17 +37,17 @@ end
 def ActivityFractureControllerUtilFactory__s_getInstance_0()
     l_SDK_VERSION = 0
     ActivityFractureControllerUtilFactory__clinit()
-    l_SDK_VERSION = jm_getVersion_0(AndroidInfoFactory__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_SDK_VERSION <= 8) then
-        return AndroidAPI1KeyFactory__s_getInstance_0()
-    elif (l_SDK_VERSION <= 11) then
-        return AndroidAPI9KeyFactory__s_getInstance_0()
-    else
-        return AndroidAPI12KeyFactory__s_getAPI12Instance_0()
-    end
+        l_SDK_VERSION = jm_getVersion_0(AndroidInfoFactory__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_SDK_VERSION <= 8) then
+            return AndroidAPI1KeyFactory__s_getInstance_0()
+        elif (l_SDK_VERSION <= 11) then
+            return AndroidAPI9KeyFactory__s_getInstance_0()
+        else
+            return AndroidAPI12KeyFactory__s_getAPI12Instance_0()
+        end
     return 0
     return 0
 end

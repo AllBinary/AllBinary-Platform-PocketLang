@@ -35,13 +35,13 @@ def ImageProcessorInput__init_2(this, p_files, p_bufferedImageArray)
     l_bufferedImageArray = 0
     l_files = p_files
     l_bufferedImageArray = p_bufferedImageArray
-    Object__init_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    ImageProcessorInput__initFields(this)
-    ImageProcessorInput__uset_bufferedImageArray(this, l_bufferedImageArray)
-    ImageProcessorInput__uset_files(this, l_files)
+        Object__init_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        ImageProcessorInput__initFields(this)
+        ImageProcessorInput__uset_bufferedImageArray(this, l_bufferedImageArray)
+        ImageProcessorInput__uset_files(this, l_files)
     return 0
     return 0
 end
@@ -57,12 +57,12 @@ def ImageProcessorInput__new_2(p_files, p_bufferedImageArray)
     return 0
 end
 def ImageProcessorInput__m_getBufferedImageArray_0(this)
-    return ImageProcessorInput__uget_bufferedImageArray(this)
+        return ImageProcessorInput__uget_bufferedImageArray(this)
     return 0
     return 0
 end
 def ImageProcessorInput__m_getFiles_0(this)
-    return ImageProcessorInput__uget_files(this)
+        return ImageProcessorInput__uget_files(this)
     return 0
     return 0
 end

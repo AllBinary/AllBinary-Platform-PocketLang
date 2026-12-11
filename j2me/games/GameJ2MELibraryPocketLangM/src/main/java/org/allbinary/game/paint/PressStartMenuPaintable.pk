@@ -101,7 +101,7 @@ def PressStartMenuPaintable__m_updateMeasurement_1__pO(this, p_graphics)
         if (jexc != 0) then
             return 0
         end
-        PressStartMenuPaintable__uset_line(this, ji(((ji(jr_imul(4, MyFontProcessor__s_defaultCharWidth_1__hO(l_font)))) + (jishr(jm_getHeight_0(l_font), 1)))))
+        PressStartMenuPaintable__uset_line(this, ji(((ji(jr_imul(4, MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)))) + (jishr(jm_getHeight_0(l_font), 1)))))
         if (jexc != 0) then
             return 0
         end
@@ -129,7 +129,7 @@ def PressStartMenuPaintable__m_paint_1__pO(this, p_graphics)
             end
         end
         if (jm_isFlash_0(this) != 0) then
-            jm_process_1__hO(PressStartMenuPaintable__uget_myFontProcessor(this), l_graphics)
+            jm_process_1__hO__xGraphics(PressStartMenuPaintable__uget_myFontProcessor(this), l_graphics)
             if (jexc != 0) then
                 return 0
             end

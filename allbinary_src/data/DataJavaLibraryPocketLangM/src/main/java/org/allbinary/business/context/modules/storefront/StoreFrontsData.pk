@@ -92,7 +92,7 @@ def StoreFrontsData__new_0()
 end
 def StoreFrontsData__s_getInstance_0()
     StoreFrontsData__clinit()
-    return StoreFrontsData__sget_instance()
+        return StoreFrontsData__sget_instance()
     return 0
     return 0
 end

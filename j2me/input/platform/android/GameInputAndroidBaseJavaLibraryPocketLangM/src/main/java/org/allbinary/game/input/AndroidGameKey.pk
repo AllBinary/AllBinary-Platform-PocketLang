@@ -21,19 +21,19 @@ def AndroidGameKey__init_2(this, p_keyCode, p_name)
     l_inputFactory = 0
     l_keyCode = p_keyCode
     l_name = p_name
-    Input__init_2(this, l_keyCode, l_name)
-    if (jexc != 0) then
-        return 0
-    end
-    AndroidGameKey__initFields(this)
-    l_inputFactory = InputFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jr_aset(jgetf_inputIntegerArray(l_inputFactory), jm_getId_0(this), this)
-    if (jexc != 0) then
-        return 0
-    end
+        Input__init_2(this, l_keyCode, l_name)
+        if (jexc != 0) then
+            return 0
+        end
+        AndroidGameKey__initFields(this)
+        l_inputFactory = InputFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jr_aset(jgetf_inputIntegerArray(l_inputFactory), jm_getId_0(this), this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -49,7 +49,7 @@ def AndroidGameKey__new_2(p_keyCode, p_name)
     return 0
 end
 def AndroidGameKey__m_toString_0(this)
-    return jr_concat(jr_str(jr_lit("jls_ecb63699006c294c")), Input__m_toString_0(this))
+        return jr_concat(jr_str(jr_lit("jls_ecb63699006c294c")), Input__m_toString_0(this))
     return 0
     return 0
 end
@@ -58,15 +58,15 @@ def AndroidGameKey__s_getString_1__pI(p_keyCode)
     l_input = 0
     AndroidGameKey__clinit()
     l_keyCode = p_keyCode
-    l_input = jm_getInstanceById_1__hI(InputFactory__s_getInstance_0(), l_keyCode)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_input != 0) then
-        return jm_getName_0(l_input)
-    else
-        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
-    end
+        l_input = jm_getInstanceById_1__hI(InputFactory__s_getInstance_0(), l_keyCode)
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_input != 0) then
+            return jm_getName_0(l_input)
+        else
+            return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        end
     return 0
     return 0
 end

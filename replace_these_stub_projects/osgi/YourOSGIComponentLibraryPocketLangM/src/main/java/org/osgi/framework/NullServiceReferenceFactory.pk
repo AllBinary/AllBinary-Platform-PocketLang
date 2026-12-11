@@ -68,7 +68,7 @@ def NullServiceReferenceFactory__new_0()
 end
 def NullServiceReferenceFactory__s_getInstance_0()
     NullServiceReferenceFactory__clinit()
-    return NullServiceReferenceFactory__sget_instance()
+        return NullServiceReferenceFactory__sget_instance()
     return 0
     return 0
 end

@@ -57,7 +57,7 @@ def HtmlMetaAttributeDataFactory__initFields(this)
 end
 def HtmlMetaAttributeDataFactory__s_getInstance_0()
     HtmlMetaAttributeDataFactory__clinit()
-    return HtmlMetaAttributeDataFactory__sget_instance()
+        return HtmlMetaAttributeDataFactory__sget_instance()
     return 0
     return 0
 end

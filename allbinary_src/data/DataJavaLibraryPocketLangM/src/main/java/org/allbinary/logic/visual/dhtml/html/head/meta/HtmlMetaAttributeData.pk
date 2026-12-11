@@ -40,8 +40,8 @@ def HtmlMetaAttributeData__init_2(this, p_id, p_value)
         return 0
     end
     HtmlMetaAttributeData__initFields(this)
-    HtmlMetaAttributeData__uset_name(this, l_value)
-    HtmlMetaAttributeData__uset_id(this, l_id)
+        HtmlMetaAttributeData__uset_name(this, l_value)
+        HtmlMetaAttributeData__uset_id(this, l_id)
     return 0
     return 0
 end
@@ -59,16 +59,16 @@ end
 def HtmlMetaAttributeData__m_equals_1__pO(this, p_htmlMetaAttributeData)
     l_htmlMetaAttributeData = 0
     l_htmlMetaAttributeData = p_htmlMetaAttributeData
-    if (jgetf_id(l_htmlMetaAttributeData) == HtmlMetaAttributeData__uget_id(this)) then
-        return 1
-    else
-        return 0
-    end
+        if (jgetf_id(l_htmlMetaAttributeData) == HtmlMetaAttributeData__uget_id(this)) then
+            return 1
+        else
+            return 0
+        end
     return 0
     return 0
 end
 def HtmlMetaAttributeData__m_toString_0(this)
-    return HtmlMetaAttributeData__uget_name(this)
+        return HtmlMetaAttributeData__uget_name(this)
     return 0
     return 0
 end

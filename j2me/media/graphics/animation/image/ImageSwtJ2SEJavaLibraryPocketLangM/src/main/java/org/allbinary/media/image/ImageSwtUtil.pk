@@ -63,7 +63,7 @@ def ImageSwtUtil__new_0()
 end
 def ImageSwtUtil__s_getInstance_0()
     ImageSwtUtil__clinit()
-    return ImageSwtUtil__sget_instance()
+        return ImageSwtUtil__sget_instance()
     return 0
     return 0
 end

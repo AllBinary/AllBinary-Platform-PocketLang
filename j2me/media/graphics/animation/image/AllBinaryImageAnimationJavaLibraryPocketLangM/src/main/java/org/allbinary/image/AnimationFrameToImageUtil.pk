@@ -92,7 +92,7 @@ def AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this, p_width, p_h
         if (jexc != 0) then
             return 0
         end
-        jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0)
+        jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0)
         if (jexc != 0) then
             return 0
         end
@@ -121,7 +121,7 @@ def AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(this, p_width, p_height, 
         if (jexc != 0) then
             return 0
         end
-        jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0, 0)
+        jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, 0, 0)
         if (jexc != 0) then
             return 0
         end

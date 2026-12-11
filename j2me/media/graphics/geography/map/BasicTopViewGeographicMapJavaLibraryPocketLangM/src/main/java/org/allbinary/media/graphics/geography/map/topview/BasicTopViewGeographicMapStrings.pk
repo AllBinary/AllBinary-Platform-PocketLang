@@ -96,7 +96,7 @@ def BasicTopViewGeographicMapStrings__new_0()
 end
 def BasicTopViewGeographicMapStrings__s_getInstance_0()
     BasicTopViewGeographicMapStrings__clinit()
-    return BasicTopViewGeographicMapStrings__sget_instance()
+        return BasicTopViewGeographicMapStrings__sget_instance()
     return 0
     return 0
 end

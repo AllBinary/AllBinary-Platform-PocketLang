@@ -38,7 +38,7 @@ def SensorAction__init_1(this, p_name)
         return 0
     end
     SensorAction__initFields(this)
-    SensorAction__uset_name(this, l_name)
+        SensorAction__uset_name(this, l_name)
     return 0
     return 0
 end

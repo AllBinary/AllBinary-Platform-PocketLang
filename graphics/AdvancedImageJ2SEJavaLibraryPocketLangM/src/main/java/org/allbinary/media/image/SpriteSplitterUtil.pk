@@ -100,7 +100,7 @@ def SpriteSplitterUtil__new_0()
 end
 def SpriteSplitterUtil__s_getInstance_0()
     SpriteSplitterUtil__clinit()
-    return SpriteSplitterUtil__sget_instance()
+        return SpriteSplitterUtil__sget_instance()
     return 0
     return 0
 end
@@ -151,97 +151,101 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
     l_increaseHeight = p_increaseHeight
     l_spriteType = p_spriteType
     l_visitor = p_visitor
-    l_bufferedImage = 0
-    l_generatedBufferedImageArray = 0
-    l_bufferedImageArray = jm_getBufferedImageArray_0(l_imageProcessorInput)
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N70170 = 1
-    while true do
-        if (not (jfirst_N70170 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N70170 = 0
-        if (not (l_index < jr_alen(l_bufferedImageArray))) then
-            break
-        end
-        l_bufferedImage = jr_aget(l_bufferedImageArray, l_index)
+        l_bufferedImage = 0
+        l_generatedBufferedImageArray = 0
+        l_bufferedImageArray = jm_getBufferedImageArray_0(l_imageProcessorInput)
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), l_spriteType, this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this)))
-        if (jexc != 0) then
-            break
-        end
-        if (l_spriteType == SpriteSplitterUtil__uget_HORIZONTAL_SPRITE(this)) then
-            l_cellHeight = jidiv(jm_getHeight_0(l_bufferedImage), l_totalAnimations)
+        l_index = 0
+        jfirst_N70170 = 1
+        while true do
+            if (not (jfirst_N70170 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N70170 = 0
+            if (not (l_index < jr_alen(l_bufferedImageArray))) then
+                break
+            end
+            l_bufferedImage = jr_aget(l_bufferedImageArray, l_index)
             if (jexc != 0) then
                 break
             end
-            l_cellWidth = jidiv(jm_getWidth_0(l_bufferedImage), l_totalFrames)
+            jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), l_spriteType, this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this)))
             if (jexc != 0) then
                 break
             end
-            l_columns = l_totalFrames
-            l_rows = l_totalAnimations
-            l_generatedBufferedImageArray = jr_newArray2(l_rows, l_columns)
-            if (jexc != 0) then
-                break
-            end
-            jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_ebf6494107884ad2")), jr_strOfLong(l_columns)), jr_str(jr_lit("jls_d4442b5167763a74"))), jr_strOfLong(l_rows)), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this)))
-            if (jexc != 0) then
-                break
-            end
-            jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_be30dcaeb8f45e62")), jr_strOfLong(l_cellHeight)), jr_str(jr_lit("jls_d765739cd3f18a51"))), jr_strOfLong(l_cellWidth)), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this)))
-            if (jexc != 0) then
-                break
-            end
-            l_imageUtil = ImageUtil__s_getInstance_0()
-            if (jexc != 0) then
-                break
-            end
-            l_nameEnding = 0
-            l_x = 0
-            l_y = 0
-            l_index2 = 0
-            jfirst_N73134 = 1
-            while true do
-                if (not (jfirst_N73134 != 0)) then
-                    l_index2 = ji((l_index2 + 1))
-                end
-                jfirst_N73134 = 0
-                if (not (l_index2 < l_rows)) then
+            if (l_spriteType == SpriteSplitterUtil__uget_HORIZONTAL_SPRITE(this)) then
+                l_cellHeight = jidiv(jm_getHeight_0(l_bufferedImage), l_totalAnimations)
+                if (jexc != 0) then
                     break
                 end
-                l_y = ji(jr_imul(l_cellHeight, l_index2))
-                l_index3 = 0
-                jfirst_N73180 = 1
+                l_cellWidth = jidiv(jm_getWidth_0(l_bufferedImage), l_totalFrames)
+                if (jexc != 0) then
+                    break
+                end
+                l_columns = l_totalFrames
+                l_rows = l_totalAnimations
+                l_generatedBufferedImageArray = jr_newArray2(l_rows, l_columns)
+                if (jexc != 0) then
+                    break
+                end
+                jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_ebf6494107884ad2")), jr_strOfLong(l_columns)), jr_str(jr_lit("jls_d4442b5167763a74"))), jr_strOfLong(l_rows)), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this)))
+                if (jexc != 0) then
+                    break
+                end
+                jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_be30dcaeb8f45e62")), jr_strOfLong(l_cellHeight)), jr_str(jr_lit("jls_d765739cd3f18a51"))), jr_strOfLong(l_cellWidth)), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this)))
+                if (jexc != 0) then
+                    break
+                end
+                l_imageUtil = ImageUtil__s_getInstance_0()
+                if (jexc != 0) then
+                    break
+                end
+                l_nameEnding = 0
+                l_x = 0
+                l_y = 0
+                l_index2 = 0
+                jfirst_N73134 = 1
                 while true do
-                    if (not (jfirst_N73180 != 0)) then
-                        l_index3 = ji((l_index3 + 1))
+                    if (not (jfirst_N73134 != 0)) then
+                        l_index2 = ji((l_index2 + 1))
                     end
-                    jfirst_N73180 = 0
-                    if (not (l_index3 < l_columns)) then
+                    jfirst_N73134 = 0
+                    if (not (l_index2 < l_rows)) then
                         break
                     end
-                    l_x = ji(jr_imul(l_cellWidth, l_index3))
-                    jr_aset(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3, jm_getSubimage_4__hIIII(l_bufferedImage, ji((l_x + l_widthReduction)), ji((l_y + l_heightReduction)), ji((l_cellWidth - (ji(jr_imul(l_widthReduction, 2))))), ji((l_cellHeight - (ji(jr_imul(l_heightReduction, 2)))))))
-                    if (jexc != 0) then
-                        break
-                    end
-                    if ((l_increaseWidth != 0) or (l_increaseHeight != 0)) then
-                        jr_aset(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3, jm_createBufferedImageAllowTranslate_5__hUIIZZ(l_imageUtil, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), ji((l_cellWidth + l_increaseWidth)), ji((l_cellHeight + l_increaseHeight)), 0, 1))
+                    l_y = ji(jr_imul(l_cellHeight, l_index2))
+                    l_index3 = 0
+                    jfirst_N73180 = 1
+                    while true do
+                        if (not (jfirst_N73180 != 0)) then
+                            l_index3 = ji((l_index3 + 1))
+                        end
+                        jfirst_N73180 = 0
+                        if (not (l_index3 < l_columns)) then
+                            break
+                        end
+                        l_x = ji(jr_imul(l_cellWidth, l_index3))
+                        jr_aset(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3, jm_getSubimage_4__hIIII(l_bufferedImage, ji((l_x + l_widthReduction)), ji((l_y + l_heightReduction)), ji((l_cellWidth - (ji(jr_imul(l_widthReduction, 2))))), ji((l_cellHeight - (ji(jr_imul(l_heightReduction, 2)))))))
+                        if (jexc != 0) then
+                            break
+                        end
+                        if ((l_increaseWidth != 0) or (l_increaseHeight != 0)) then
+                            jr_aset(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3, jm_createBufferedImageAllowTranslate_5__hUIIZZ(l_imageUtil, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), ji((l_cellWidth + l_increaseWidth)), ji((l_cellHeight + l_increaseHeight)), 0, 1))
+                            if (jexc != 0) then
+                                break
+                            end
+                        end
+                        l_nameEnding = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(StringMaker__new_0(), l_index2), jgetf_UNDERSCORE(SpriteSplitterUtil__uget_commonSeps(this))), l_index3))
+                        if (jexc != 0) then
+                            break
+                        end
+                        jm_visit_3__hUSI(l_visitor, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), l_nameEnding, l_index)
                         if (jexc != 0) then
                             break
                         end
                     end
-                    l_nameEnding = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(StringMaker__new_0(), l_index2), jgetf_UNDERSCORE(SpriteSplitterUtil__uget_commonSeps(this))), l_index3))
-                    if (jexc != 0) then
-                        break
-                    end
-                    jm_visit_3__hUSI(l_visitor, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), l_nameEnding, l_index)
                     if (jexc != 0) then
                         break
                     end
@@ -249,144 +253,72 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
                 if (jexc != 0) then
                     break
                 end
-            end
-            if (jexc != 0) then
-                break
-            end
-            jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), jr_str(jr_lit("jls_23e038f39876c562")), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this)))
-            if (jexc != 0) then
-                break
-            end
-            l_imageUnifierProperties = ImageUnifierProperties__new_0()
-            if (jexc != 0) then
-                break
-            end
-            jm_setRows_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(1))
-            if (jexc != 0) then
-                break
-            end
-            jm_setColumns_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(l_columns))
-            if (jexc != 0) then
-                break
-            end
-            l_imageUnifierCell = ImageUnifierCell__new_2(Integer__s_valueOf_1__hI(ji((l_cellWidth - (ji(jr_imul(2, l_widthReduction)))))), Integer__s_valueOf_1__hI(ji((l_cellHeight - (ji(jr_imul(2, l_heightReduction)))))))
-            if (jexc != 0) then
-                break
-            end
-            jm_setImageUnifierCell_1__hO(l_imageUnifierProperties, l_imageUnifierCell)
-            if (jexc != 0) then
-                break
-            end
-            l_index2 = 0
-            jfirst_N74276 = 1
-            while true do
-                if (not (jfirst_N74276 != 0)) then
-                    l_index2 = ji((l_index2 + 1))
-                end
-                jfirst_N74276 = 0
-                if (not (l_index2 < l_rows)) then
-                    break
-                end
-                l_y = ji(jr_imul(l_cellHeight, l_index2))
-                l_tempBufferedImageArray = jr_newArray(l_columns)
+                jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), jr_str(jr_lit("jls_23e038f39876c562")), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
                 end
-                l_index3 = 0
-                jfirst_N74388 = 1
+                l_imageUnifierProperties = ImageUnifierProperties__new_0()
+                if (jexc != 0) then
+                    break
+                end
+                jm_setRows_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(1))
+                if (jexc != 0) then
+                    break
+                end
+                jm_setColumns_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(l_columns))
+                if (jexc != 0) then
+                    break
+                end
+                l_imageUnifierCell = ImageUnifierCell__new_2(Integer__s_valueOf_1__hI(ji((l_cellWidth - (ji(jr_imul(2, l_widthReduction)))))), Integer__s_valueOf_1__hI(ji((l_cellHeight - (ji(jr_imul(2, l_heightReduction)))))))
+                if (jexc != 0) then
+                    break
+                end
+                jm_setImageUnifierCell_1__hO__xImageUnifierCell(l_imageUnifierProperties, l_imageUnifierCell)
+                if (jexc != 0) then
+                    break
+                end
+                l_index2 = 0
+                jfirst_N74276 = 1
                 while true do
-                    if (not (jfirst_N74388 != 0)) then
-                        l_index3 = ji((l_index3 + 1))
+                    if (not (jfirst_N74276 != 0)) then
+                        l_index2 = ji((l_index2 + 1))
                     end
-                    jfirst_N74388 = 0
-                    if (not (l_index3 < l_columns)) then
+                    jfirst_N74276 = 0
+                    if (not (l_index2 < l_rows)) then
                         break
                     end
-                    jr_aset(l_tempBufferedImageArray, l_index3, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3))
+                    l_y = ji(jr_imul(l_cellHeight, l_index2))
+                    l_tempBufferedImageArray = jr_newArray(l_columns)
                     if (jexc != 0) then
                         break
                     end
-                    l_nameEnding = jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(StringMaker__new_0(), l_index2), jgetf_UNDERSCORE(SpriteSplitterUtil__uget_commonSeps(this))), 1), SpriteSplitterUtil__uget__ROW(this)))
-                    if (jexc != 0) then
-                        break
-                    end
-                end
-                if (jexc != 0) then
-                    break
-                end
-                l_generatedBufferedImage = jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties)
-                if (jexc != 0) then
-                    break
-                end
-                jm_visit_3__hOSI(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index)
-                if (jexc != 0) then
-                    break
-                end
-            end
-            if (jexc != 0) then
-                break
-            end
-        elif (l_spriteType == SpriteSplitterUtil__uget_HORIZONTAL_ANIMATIONS(this)) then
-        elif (l_spriteType == SpriteSplitterUtil__uget_DIRECTIONAL_ANIMATIONS(this)) then
-            l_totalFrames2 = 4
-            l_cellHeight = jidiv(jm_getHeight_0(l_bufferedImage), l_totalFrames2)
-            if (jexc != 0) then
-                break
-            end
-            l_cellWidth = jidiv(jm_getWidth_0(l_bufferedImage), l_totalAnimations)
-            if (jexc != 0) then
-                break
-            end
-            l_columns = l_totalAnimations
-            l_rows = l_totalFrames2
-            l_generatedBufferedImageArray = jr_newArray2(l_rows, l_columns)
-            if (jexc != 0) then
-                break
-            end
-            jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), jr_str(jr_lit("jls_5d7bcc60cde0adbe")), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this)))
-            if (jexc != 0) then
-                break
-            end
-            l_nameEnding = 0
-            l_x = 0
-            l_y = 0
-            l_index2 = 0
-            jfirst_N70774 = 1
-            while true do
-                if (not (jfirst_N70774 != 0)) then
-                    l_index2 = ji((l_index2 + 1))
-                end
-                jfirst_N70774 = 0
-                if (not (l_index2 < l_rows)) then
-                    break
-                end
-                l_y = ji(jr_imul(l_cellHeight, l_index2))
-                l_index3 = 0
-                jfirst_N70820 = 1
-                while true do
-                    if (not (jfirst_N70820 != 0)) then
-                        l_index3 = ji((l_index3 + 1))
-                    end
-                    jfirst_N70820 = 0
-                    if (not (l_index3 < l_columns)) then
-                        break
-                    end
-                    l_x = ji(jr_imul(l_cellWidth, l_index3))
-                    jr_aset(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3, jm_getSubimage_4__hIIII(l_bufferedImage, ji((l_x + l_widthReduction)), ji((l_y + l_heightReduction)), ji((l_cellWidth - (ji(jr_imul(l_widthReduction, 2))))), ji((l_cellHeight - (ji(jr_imul(l_heightReduction, 2)))))))
-                    if (jexc != 0) then
-                        break
-                    end
-                    if ((l_increaseWidth != 0) or (l_increaseHeight != 0)) then
-                        jr_aset(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3, jm_createBufferedImageAllowTranslate_5__hUIIZZ(ImageUtil__s_getInstance_0(), jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), ji((l_cellWidth + l_increaseWidth)), ji((l_cellHeight + l_increaseHeight)), 0, 1))
+                    l_index3 = 0
+                    jfirst_N74388 = 1
+                    while true do
+                        if (not (jfirst_N74388 != 0)) then
+                            l_index3 = ji((l_index3 + 1))
+                        end
+                        jfirst_N74388 = 0
+                        if (not (l_index3 < l_columns)) then
+                            break
+                        end
+                        jr_aset(l_tempBufferedImageArray, l_index3, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3))
+                        if (jexc != 0) then
+                            break
+                        end
+                        l_nameEnding = jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(StringMaker__new_0(), l_index2), jgetf_UNDERSCORE(SpriteSplitterUtil__uget_commonSeps(this))), 1), SpriteSplitterUtil__uget__ROW(this)))
                         if (jexc != 0) then
                             break
                         end
                     end
-                    l_nameEnding = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU(StringMaker__new_0(), jr_aget(jgetf_DIRECTION_NAME(SpriteSplitterUtil__uget_commonStrings(this)), l_index2)), jgetf_UNDERSCORE(SpriteSplitterUtil__uget_commonSeps(this))), l_index3))
                     if (jexc != 0) then
                         break
                     end
-                    jm_visit_3__hUSI(l_visitor, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), l_nameEnding, l_index)
+                    l_generatedBufferedImage = jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties)
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_visit_3__hOSI__xBufferedImage_String_int(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index)
                     if (jexc != 0) then
                         break
                     end
@@ -394,64 +326,144 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
                 if (jexc != 0) then
                     break
                 end
-            end
-            if (jexc != 0) then
-                break
-            end
-            l_imageUnifierProperties = ImageUnifierProperties__new_0()
-            if (jexc != 0) then
-                break
-            end
-            jm_setRows_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(1))
-            if (jexc != 0) then
-                break
-            end
-            jm_setColumns_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(l_columns))
-            if (jexc != 0) then
-                break
-            end
-            l_imageUnifierCell = ImageUnifierCell__new_2(ji((Integer__s_valueOf_1__hI(ji((l_cellWidth - (ji(jr_imul(2, l_widthReduction)))))) + l_increaseWidth)), Integer__s_valueOf_1__hI(ji((ji((l_cellHeight - (ji(jr_imul(2, l_heightReduction))))) + l_increaseHeight))))
-            if (jexc != 0) then
-                break
-            end
-            jm_setImageUnifierCell_1__hO(l_imageUnifierProperties, l_imageUnifierCell)
-            if (jexc != 0) then
-                break
-            end
-            jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), jr_str(jr_lit("jls_4c1e84d884797b8c")), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this)))
-            if (jexc != 0) then
-                break
-            end
-            l_index2 = 0
-            jfirst_N71973 = 1
-            while true do
-                if (not (jfirst_N71973 != 0)) then
-                    l_index2 = ji((l_index2 + 1))
-                end
-                jfirst_N71973 = 0
-                if (not (l_index2 < l_rows)) then
-                    break
-                end
-                l_y = ji(jr_imul(l_cellHeight, l_index2))
-                l_tempBufferedImageArray = jr_newArray(l_columns)
+            elif (l_spriteType == SpriteSplitterUtil__uget_HORIZONTAL_ANIMATIONS(this)) then
+            elif (l_spriteType == SpriteSplitterUtil__uget_DIRECTIONAL_ANIMATIONS(this)) then
+                l_totalFrames2 = 4
+                l_cellHeight = jidiv(jm_getHeight_0(l_bufferedImage), l_totalFrames2)
                 if (jexc != 0) then
                     break
                 end
-                l_index3 = 0
-                jfirst_N72085 = 1
+                l_cellWidth = jidiv(jm_getWidth_0(l_bufferedImage), l_totalAnimations)
+                if (jexc != 0) then
+                    break
+                end
+                l_columns = l_totalAnimations
+                l_rows = l_totalFrames2
+                l_generatedBufferedImageArray = jr_newArray2(l_rows, l_columns)
+                if (jexc != 0) then
+                    break
+                end
+                jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), jr_str(jr_lit("jls_5d7bcc60cde0adbe")), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this)))
+                if (jexc != 0) then
+                    break
+                end
+                l_nameEnding = 0
+                l_x = 0
+                l_y = 0
+                l_index2 = 0
+                jfirst_N70774 = 1
                 while true do
-                    if (not (jfirst_N72085 != 0)) then
-                        l_index3 = ji((l_index3 + 1))
+                    if (not (jfirst_N70774 != 0)) then
+                        l_index2 = ji((l_index2 + 1))
                     end
-                    jfirst_N72085 = 0
-                    if (not (l_index3 < l_columns)) then
+                    jfirst_N70774 = 0
+                    if (not (l_index2 < l_rows)) then
                         break
                     end
-                    jr_aset(l_tempBufferedImageArray, l_index3, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3))
+                    l_y = ji(jr_imul(l_cellHeight, l_index2))
+                    l_index3 = 0
+                    jfirst_N70820 = 1
+                    while true do
+                        if (not (jfirst_N70820 != 0)) then
+                            l_index3 = ji((l_index3 + 1))
+                        end
+                        jfirst_N70820 = 0
+                        if (not (l_index3 < l_columns)) then
+                            break
+                        end
+                        l_x = ji(jr_imul(l_cellWidth, l_index3))
+                        jr_aset(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3, jm_getSubimage_4__hIIII(l_bufferedImage, ji((l_x + l_widthReduction)), ji((l_y + l_heightReduction)), ji((l_cellWidth - (ji(jr_imul(l_widthReduction, 2))))), ji((l_cellHeight - (ji(jr_imul(l_heightReduction, 2)))))))
+                        if (jexc != 0) then
+                            break
+                        end
+                        if ((l_increaseWidth != 0) or (l_increaseHeight != 0)) then
+                            jr_aset(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3, jm_createBufferedImageAllowTranslate_5__hUIIZZ(ImageUtil__s_getInstance_0(), jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), ji((l_cellWidth + l_increaseWidth)), ji((l_cellHeight + l_increaseHeight)), 0, 1))
+                            if (jexc != 0) then
+                                break
+                            end
+                        end
+                        l_nameEnding = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU(StringMaker__new_0(), jr_aget(jgetf_DIRECTION_NAME(SpriteSplitterUtil__uget_commonStrings(this)), l_index2)), jgetf_UNDERSCORE(SpriteSplitterUtil__uget_commonSeps(this))), l_index3))
+                        if (jexc != 0) then
+                            break
+                        end
+                        jm_visit_3__hUSI(l_visitor, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), l_nameEnding, l_index)
+                        if (jexc != 0) then
+                            break
+                        end
+                    end
                     if (jexc != 0) then
                         break
                     end
-                    l_nameEnding = jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU(StringMaker__new_0(), jr_aget(jgetf_DIRECTION_NAME(SpriteSplitterUtil__uget_commonStrings(this)), l_index2)), jgetf_UNDERSCORE(SpriteSplitterUtil__uget_commonSeps(this))), 1), SpriteSplitterUtil__uget__ROW(this)))
+                end
+                if (jexc != 0) then
+                    break
+                end
+                l_imageUnifierProperties = ImageUnifierProperties__new_0()
+                if (jexc != 0) then
+                    break
+                end
+                jm_setRows_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(1))
+                if (jexc != 0) then
+                    break
+                end
+                jm_setColumns_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(l_columns))
+                if (jexc != 0) then
+                    break
+                end
+                l_imageUnifierCell = ImageUnifierCell__new_2(ji((Integer__s_valueOf_1__hI(ji((l_cellWidth - (ji(jr_imul(2, l_widthReduction)))))) + l_increaseWidth)), Integer__s_valueOf_1__hI(ji((ji((l_cellHeight - (ji(jr_imul(2, l_heightReduction))))) + l_increaseHeight))))
+                if (jexc != 0) then
+                    break
+                end
+                jm_setImageUnifierCell_1__hO__xImageUnifierCell(l_imageUnifierProperties, l_imageUnifierCell)
+                if (jexc != 0) then
+                    break
+                end
+                jm_putF_3__hSOS(SpriteSplitterUtil__uget_logUtil(this), jr_str(jr_lit("jls_4c1e84d884797b8c")), this, jgetf_RUN(SpriteSplitterUtil__uget_commonStrings(this)))
+                if (jexc != 0) then
+                    break
+                end
+                l_index2 = 0
+                jfirst_N71973 = 1
+                while true do
+                    if (not (jfirst_N71973 != 0)) then
+                        l_index2 = ji((l_index2 + 1))
+                    end
+                    jfirst_N71973 = 0
+                    if (not (l_index2 < l_rows)) then
+                        break
+                    end
+                    l_y = ji(jr_imul(l_cellHeight, l_index2))
+                    l_tempBufferedImageArray = jr_newArray(l_columns)
+                    if (jexc != 0) then
+                        break
+                    end
+                    l_index3 = 0
+                    jfirst_N72085 = 1
+                    while true do
+                        if (not (jfirst_N72085 != 0)) then
+                            l_index3 = ji((l_index3 + 1))
+                        end
+                        jfirst_N72085 = 0
+                        if (not (l_index3 < l_columns)) then
+                            break
+                        end
+                        jr_aset(l_tempBufferedImageArray, l_index3, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3))
+                        if (jexc != 0) then
+                            break
+                        end
+                        l_nameEnding = jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU(StringMaker__new_0(), jr_aget(jgetf_DIRECTION_NAME(SpriteSplitterUtil__uget_commonStrings(this)), l_index2)), jgetf_UNDERSCORE(SpriteSplitterUtil__uget_commonSeps(this))), 1), SpriteSplitterUtil__uget__ROW(this)))
+                        if (jexc != 0) then
+                            break
+                        end
+                    end
+                    if (jexc != 0) then
+                        break
+                    end
+                    l_generatedBufferedImage = jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties)
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_visit_3__hOSI__xBufferedImage_String_int(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index)
                     if (jexc != 0) then
                         break
                     end
@@ -459,23 +471,11 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
                 if (jexc != 0) then
                     break
                 end
-                l_generatedBufferedImage = jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties)
-                if (jexc != 0) then
-                    break
-                end
-                jm_visit_3__hOSI(l_visitor, l_generatedBufferedImage, l_nameEnding, l_index)
-                if (jexc != 0) then
-                    break
-                end
-            end
-            if (jexc != 0) then
-                break
             end
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

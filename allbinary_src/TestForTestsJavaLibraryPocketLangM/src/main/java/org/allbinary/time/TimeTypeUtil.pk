@@ -58,38 +58,38 @@ def TimeTypeUtil__new_0()
 end
 def TimeTypeUtil__s_getInstance_0()
     TimeTypeUtil__clinit()
-    return TimeTypeUtil__sget_instance()
+        return TimeTypeUtil__sget_instance()
     return 0
     return 0
 end
 def TimeTypeUtil__m_isNight_0(this)
     l_hoursOfDay = 0
-    l_hoursOfDay = jm_getHourOfDay_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    return (((l_hoursOfDay < 6) or (l_hoursOfDay > 18)) + 0)
+        l_hoursOfDay = jm_getHourOfDay_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        return (((l_hoursOfDay < 6) or (l_hoursOfDay > 18)) + 0)
     return 0
     return 0
 end
 def TimeTypeUtil__m_getHourOfDay_0(this)
     l_calendar = 0
-    l_calendar = Calendar__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_get_1__hI(l_calendar, Calendar__sget_HOUR_OF_DAY())
+        l_calendar = Calendar__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_get_1__hI(l_calendar, Calendar__sget_HOUR_OF_DAY())
     return 0
     return 0
 end
 def TimeTypeUtil__m_getNightOrDay_0(this)
-    jtmp_1 = 0
-    if (jm_isNight_0(this) != 0) then
-        jtmp_1 = TimeTypeUtil__uget_NIGHT(this)
-    else
-        jtmp_1 = TimeTypeUtil__uget_DAY(this)
-    end
-    return jtmp_1
+    jtmp_N66815 = 0
+        if (jm_isNight_0(this) != 0) then
+            jtmp_N66815 = TimeTypeUtil__uget_NIGHT(this)
+        else
+            jtmp_N66815 = TimeTypeUtil__uget_DAY(this)
+        end
+        return jtmp_N66815
     return 0
     return 0
 end
@@ -97,15 +97,15 @@ def TimeTypeUtil__m_getHourOfDay_1__pL(this, p_timeInMillis)
     l_timeInMillis = 0
     l_calendar = 0
     l_timeInMillis = p_timeInMillis
-    l_calendar = Calendar__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setTimeInMillis_1__hL(l_calendar, l_timeInMillis)
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_get_1__hI(l_calendar, Calendar__sget_HOUR_OF_DAY())
+        l_calendar = Calendar__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setTimeInMillis_1__hL(l_calendar, l_timeInMillis)
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_get_1__hI(l_calendar, Calendar__sget_HOUR_OF_DAY())
     return 0
     return 0
 end
@@ -113,24 +113,24 @@ def TimeTypeUtil__m_isNight_1__pL(this, p_timeInMillis)
     l_timeInMillis = 0
     l_hoursOfDay = 0
     l_timeInMillis = p_timeInMillis
-    l_hoursOfDay = jm_getHourOfDay_1__hL(this, l_timeInMillis)
-    if (jexc != 0) then
-        return 0
-    end
-    return (((l_hoursOfDay < 6) or (l_hoursOfDay > 18)) + 0)
+        l_hoursOfDay = jm_getHourOfDay_1__hL(this, l_timeInMillis)
+        if (jexc != 0) then
+            return 0
+        end
+        return (((l_hoursOfDay < 6) or (l_hoursOfDay > 18)) + 0)
     return 0
     return 0
 end
 def TimeTypeUtil__m_getNightOrDay_1__pL(this, p_timeInMillis)
     l_timeInMillis = 0
-    jtmp_1 = 0
+    jtmp_N67189 = 0
     l_timeInMillis = p_timeInMillis
-    if (jm_isNight_1__hL(this, l_timeInMillis) != 0) then
-        jtmp_1 = TimeTypeUtil__uget_NIGHT(this)
-    else
-        jtmp_1 = TimeTypeUtil__uget_DAY(this)
-    end
-    return jtmp_1
+        if (jm_isNight_1__hL(this, l_timeInMillis) != 0) then
+            jtmp_N67189 = TimeTypeUtil__uget_NIGHT(this)
+        else
+            jtmp_N67189 = TimeTypeUtil__uget_DAY(this)
+        end
+        return jtmp_N67189
     return 0
     return 0
 end

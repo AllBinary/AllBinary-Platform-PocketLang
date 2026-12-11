@@ -53,7 +53,7 @@ def TransformInfoTemplateData__initFields(this)
 end
 def TransformInfoTemplateData__s_getInstance_0()
     TransformInfoTemplateData__clinit()
-    return TransformInfoTemplateData__sget_instance()
+        return TransformInfoTemplateData__sget_instance()
     return 0
     return 0
 end

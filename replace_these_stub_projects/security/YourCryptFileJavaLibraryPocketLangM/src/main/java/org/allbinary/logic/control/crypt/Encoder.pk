@@ -39,7 +39,7 @@ def Encoder__s_encode_1__pA(p_value)
     l_value = 0
     Encoder__clinit()
     l_value = p_value
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -47,7 +47,7 @@ def Encoder__s_decode_1__pS(p_value)
     l_value = 0
     Encoder__clinit()
     l_value = p_value
-    return 0
+        return 0
     return 0
     return 0
 end

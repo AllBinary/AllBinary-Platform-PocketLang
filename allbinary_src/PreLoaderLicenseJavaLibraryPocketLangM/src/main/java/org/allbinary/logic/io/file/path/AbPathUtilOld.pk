@@ -70,7 +70,7 @@ def AbPathUtilOld__initFields(this)
 end
 def AbPathUtilOld__s_getInstance_0()
     AbPathUtilOld__clinit()
-    return AbPathUtilOld__sget_instance()
+        return AbPathUtilOld__sget_instance()
     return 0
     return 0
 end
@@ -94,17 +94,17 @@ def AbPathUtilOld__new_0()
     return this
     return 0
 end
-def AbPathUtilOld__m_getExtension_1__pO(this, p_abFilePath)
+def AbPathUtilOld__m_getExtension_1__pO__xAbFilePath(this, p_abFilePath)
     l_abFilePath = 0
     l_abFilePath = p_abFilePath
-    return jm_getExtension_1__hS(this, jm_toString_0(l_abFilePath))
+        return jm_getExtension_1__hS(this, jm_toString_0(l_abFilePath))
     return 0
     return 0
 end
-def AbPathUtilOld__m_getExtension_1__pO(this, p_abPath)
+def AbPathUtilOld__m_getExtension_1__pO__xAbPath(this, p_abPath)
     l_abPath = 0
     l_abPath = p_abPath
-    return jm_getExtension_1__hS(this, jm_toString_0(l_abPath))
+        return jm_getExtension_1__hS(this, jm_toString_0(l_abPath))
     return 0
     return 0
 end
@@ -113,41 +113,41 @@ def AbPathUtilOld__m_getExtension_1__pS(this, p_filePath)
     l_beginIndex = 0
     l_extension = 0
     l_filePath = p_filePath
-    if (jm_length_0(l_filePath) < AbPathUtilOld__sget_MIN()) then
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_556636c84362ebd9"))))
+        if (jm_length_0(l_filePath) < AbPathUtilOld__sget_MIN()) then
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_556636c84362ebd9"))))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        l_beginIndex = ji((jm_length_0(l_filePath) - AbPathUtilOld__sget_MIN()))
         if (jexc != 0) then
             return 0
         end
-    end
-    l_beginIndex = ji((jm_length_0(l_filePath) - AbPathUtilOld__sget_MIN()))
-    if (jexc != 0) then
-        return 0
-    end
-    l_extension = jm_substring_1__hI(l_filePath, ji((l_beginIndex + 1)))
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-        jm_putF_3__hSOS(AbPathUtilOld__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_c4677b7a102d157c")), l_extension), this, jr_str(jr_lit("jls_b74a550046542f13")))
+        l_extension = jm_substring_1__hI(l_filePath, ji((l_beginIndex + 1)))
         if (jexc != 0) then
             return 0
         end
-    end
-    return l_extension
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            jm_putF_3__hSOS(AbPathUtilOld__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_c4677b7a102d157c")), l_extension), this, jr_str(jr_lit("jls_b74a550046542f13")))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        return l_extension
     return 0
     return 0
 end
-def AbPathUtilOld__m_getWithoutExtension_1__pO(this, p_abFilePath)
+def AbPathUtilOld__m_getWithoutExtension_1__pO__xAbFilePath(this, p_abFilePath)
     l_abFilePath = 0
     l_abFilePath = p_abFilePath
-    return jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abFilePath))
+        return jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abFilePath))
     return 0
     return 0
 end
-def AbPathUtilOld__m_getWithoutExtension_1__pO(this, p_abPath)
+def AbPathUtilOld__m_getWithoutExtension_1__pO__xAbPath(this, p_abPath)
     l_abPath = 0
     l_abPath = p_abPath
-    return jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abPath))
+        return jm_getWithoutExtension_1__hS(this, jm_toString_0(l_abPath))
     return 0
     return 0
 end
@@ -156,100 +156,100 @@ def AbPathUtilOld__m_getWithoutExtension_1__pS(this, p_filePath)
     l_endIndex = 0
     l_pathWithoutExtension = 0
     l_filePath = p_filePath
-    if (jm_length_0(l_filePath) < AbPathUtilOld__sget_MIN()) then
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_556636c84362ebd9"))))
+        if (jm_length_0(l_filePath) < AbPathUtilOld__sget_MIN()) then
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_556636c84362ebd9"))))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        l_endIndex = ji((jm_length_0(l_filePath) - AbPathUtilOld__sget_MIN()))
         if (jexc != 0) then
             return 0
         end
-    end
-    l_endIndex = ji((jm_length_0(l_filePath) - AbPathUtilOld__sget_MIN()))
-    if (jexc != 0) then
-        return 0
-    end
-    l_pathWithoutExtension = jm_substring_2__hII(l_filePath, 0, l_endIndex)
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-        jm_putF_3__hSOS(AbPathUtilOld__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_a1f7a3a00d41d933")), l_pathWithoutExtension), this, jr_str(jr_lit("jls_238cb5beaa336721")))
+        l_pathWithoutExtension = jm_substring_2__hII(l_filePath, 0, l_endIndex)
         if (jexc != 0) then
             return 0
         end
-    end
-    return l_pathWithoutExtension
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            jm_putF_3__hSOS(AbPathUtilOld__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_a1f7a3a00d41d933")), l_pathWithoutExtension), this, jr_str(jr_lit("jls_238cb5beaa336721")))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        return l_pathWithoutExtension
     return 0
     return 0
 end
 def AbPathUtilOld__m_isValid_1__pS(this, p_path)
     l_path = 0
     l_path = p_path
-    if (jm_isValidStart_1__hS(this, l_path) != 0) then
-        if (jm_isValidEnd_1__hS(this, l_path) != 0) then
-            return 1
+        if (jm_isValidStart_1__hS(this, l_path) != 0) then
+            if (jm_isValidEnd_1__hS(this, l_path) != 0) then
+                return 1
+            end
         end
-    end
-    return 0
+        return 0
     return 0
     return 0
 end
 def AbPathUtilOld__m_isValidStart_1__pS(this, p_path)
     l_path = 0
     l_path = p_path
-    if (jm_charAt_1__hI(l_path, 0) == jgetf_SEPARATORCHAR(AbPathUtilOld__uget_abPathData(this))) then
-        return 1
-    else
-        return 0
-    end
+        if (jm_charAt_1__hI(l_path, 0) == jgetf_SEPARATORCHAR(AbPathUtilOld__uget_abPathData(this))) then
+            return 1
+        else
+            return 0
+        end
     return 0
     return 0
 end
 def AbPathUtilOld__m_isValidEnd_1__pS(this, p_path)
     l_path = 0
     l_path = p_path
-    if (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_path) != 0) then
-        return 0
-    end
-    if (jm_charAt_1__hI(l_path, ji((jm_length_0(l_path) - 1))) == jgetf_SEPARATORCHAR(AbPathUtilOld__uget_abPathData(this))) then
-        return 1
-    else
-        return 0
-    end
+        if (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_path) != 0) then
+            return 0
+        end
+        if (jm_charAt_1__hI(l_path, ji((jm_length_0(l_path) - 1))) == jgetf_SEPARATORCHAR(AbPathUtilOld__uget_abPathData(this))) then
+            return 1
+        else
+            return 0
+        end
     return 0
     return 0
 end
 def AbPathUtilOld__m_adjustStart_1__pS(this, p_path)
     l_path = 0
     l_path = p_path
-    if (not (jm_isValidStart_1__hS(this, l_path) != 0)) then
-        l_path = jr_concat(jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)), l_path)
-    end
-    return l_path
+        if (not (jm_isValidStart_1__hS(this, l_path) != 0)) then
+            l_path = jr_concat(jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)), l_path)
+        end
+        return l_path
     return 0
     return 0
 end
 def AbPathUtilOld__m_adjustEnd_1__pS(this, p_path)
     l_path = 0
     l_path = p_path
-    if (not (jm_isValidEnd_1__hS(this, l_path) != 0)) then
-        l_path = jr_concat(l_path, jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)))
-    end
-    return l_path
+        if (not (jm_isValidEnd_1__hS(this, l_path) != 0)) then
+            l_path = jr_concat(l_path, jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)))
+        end
+        return l_path
     return 0
     return 0
 end
 def AbPathUtilOld__m_adjust_1__pS(this, p_path)
     l_path = 0
     l_path = p_path
-    if (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_path) != 0) then
-        return jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this))
-    end
-    if (jm_indexOf_1__hS(l_path, jr_str(jr_lit("jls_d646a899ef00959c"))) >= 0) then
-        l_path = String__m_replaceChar_2(l_path, 92, jgetf_SEPARATORCHAR(AbPathUtilOld__uget_abPathData(this)))
-        if (jexc != 0) then
-            return 0
+        if (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_path) != 0) then
+            return jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this))
         end
-    end
-    return l_path
+        if (jm_indexOf_1__hS(l_path, jr_str(jr_lit("jls_d646a899ef00959c"))) >= 0) then
+            l_path = String__m_replaceChar_2(l_path, 92, jgetf_SEPARATORCHAR(AbPathUtilOld__uget_abPathData(this)))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        return l_path
     return 0
     return 0
 end
@@ -258,32 +258,32 @@ def AbPathUtilOld__m_getNameFromPath_1__pS(this, p_categoryPath)
     l_endIndex = 0
     l_categoryName = 0
     l_categoryPath = p_categoryPath
-    l_endIndex = jm_lastIndexOf_1__hS(l_categoryPath, jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_endIndex < 0) then
-        l_endIndex = String__m_lastIndexOfChar_1(l_categoryPath, jgetf_SEPARATORCHAR(AbPathUtilOld__uget_filePathData(this)))
+        l_endIndex = jm_lastIndexOf_1__hS(l_categoryPath, jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)))
         if (jexc != 0) then
             return 0
         end
-    end
-    if (l_endIndex < 0) then
-        return l_categoryPath
-    end
-    if (jm_length_0(l_categoryPath) == ji((l_endIndex + 1))) then
-        l_categoryName = jm_substring_2__hII(l_categoryPath, 0, l_endIndex)
-        if (jexc != 0) then
-            return 0
+        if (l_endIndex < 0) then
+            l_endIndex = String__m_lastIndexOfChar_1(l_categoryPath, jgetf_SEPARATORCHAR(AbPathUtilOld__uget_filePathData(this)))
+            if (jexc != 0) then
+                return 0
+            end
         end
-        return jm_getNameFromPath_1__hS(this, l_categoryName)
-    else
-        l_categoryName = jm_substring_1__hI(l_categoryPath, ji((l_endIndex + 1)))
-        if (jexc != 0) then
-            return 0
+        if (l_endIndex < 0) then
+            return l_categoryPath
         end
-        return l_categoryName
-    end
+        if (jm_length_0(l_categoryPath) == ji((l_endIndex + 1))) then
+            l_categoryName = jm_substring_2__hII(l_categoryPath, 0, l_endIndex)
+            if (jexc != 0) then
+                return 0
+            end
+            return jm_getNameFromPath_1__hS(this, l_categoryName)
+        else
+            l_categoryName = jm_substring_1__hI(l_categoryPath, ji((l_endIndex + 1)))
+            if (jexc != 0) then
+                return 0
+            end
+            return l_categoryName
+        end
     return 0
     return 0
 end
@@ -292,28 +292,28 @@ def AbPathUtilOld__m_removeNameFromPath_1__pS(this, p_categoryPath)
     l_endIndex = 0
     l_categoryName = 0
     l_categoryPath = p_categoryPath
-    l_endIndex = jm_lastIndexOf_1__hS(l_categoryPath, jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_endIndex < 0) then
-        l_endIndex = String__m_lastIndexOfChar_1(l_categoryPath, jgetf_SEPARATORCHAR(AbPathUtilOld__uget_filePathData(this)))
+        l_endIndex = jm_lastIndexOf_1__hS(l_categoryPath, jgetf_SEPARATOR(AbPathUtilOld__uget_abPathData(this)))
         if (jexc != 0) then
             return 0
         end
-    end
-    if (l_endIndex < 0) then
-        return AbPath__s_createAbPath_0()
-    end
-    if (jm_length_0(l_categoryPath) == ji((l_endIndex + 1))) then
-        return jm_removeNameFromPath_1__hS(this, jm_substring_2__hII(l_categoryPath, 0, ji((l_endIndex - 1))))
-    else
-        l_categoryName = jm_substring_2__hII(l_categoryPath, 0, l_endIndex)
-        if (jexc != 0) then
-            return 0
+        if (l_endIndex < 0) then
+            l_endIndex = String__m_lastIndexOfChar_1(l_categoryPath, jgetf_SEPARATORCHAR(AbPathUtilOld__uget_filePathData(this)))
+            if (jexc != 0) then
+                return 0
+            end
         end
-        return AbPath__new_2(l_categoryName, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-    end
+        if (l_endIndex < 0) then
+            return AbPath__s_createAbPath_0()
+        end
+        if (jm_length_0(l_categoryPath) == ji((l_endIndex + 1))) then
+            return jm_removeNameFromPath_1__hS(this, jm_substring_2__hII(l_categoryPath, 0, ji((l_endIndex - 1))))
+        else
+            l_categoryName = jm_substring_2__hII(l_categoryPath, 0, l_endIndex)
+            if (jexc != 0) then
+                return 0
+            end
+            return AbPath__new_2(l_categoryName, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+        end
     return 0
     return 0
 end

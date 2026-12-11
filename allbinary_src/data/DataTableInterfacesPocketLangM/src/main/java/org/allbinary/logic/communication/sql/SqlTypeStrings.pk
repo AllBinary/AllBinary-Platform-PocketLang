@@ -174,7 +174,7 @@ def SqlTypeStrings__new_0()
 end
 def SqlTypeStrings__s_getInstance_0()
     SqlTypeStrings__clinit()
-    return SqlTypeStrings__sget_instance()
+        return SqlTypeStrings__sget_instance()
     return 0
     return 0
 end

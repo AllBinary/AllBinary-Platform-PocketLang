@@ -53,7 +53,7 @@ def XslData__initFields(this)
 end
 def XslData__s_getInstance_0()
     XslData__clinit()
-    return XslData__sget_instance()
+        return XslData__sget_instance()
     return 0
     return 0
 end

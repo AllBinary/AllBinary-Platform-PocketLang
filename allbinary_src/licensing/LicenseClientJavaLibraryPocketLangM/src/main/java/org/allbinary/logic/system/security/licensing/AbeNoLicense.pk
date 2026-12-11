@@ -69,44 +69,44 @@ def AbeNoLicense__new_0()
 end
 def AbeNoLicense__s_getInstance_0()
     AbeNoLicense__clinit()
-    return AbeNoLicense__sget_abeNoLicense()
+        return AbeNoLicense__sget_abeNoLicense()
     return 0
     return 0
 end
 def AbeNoLicense__m_hasKey_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def AbeNoLicense__m_getKey_1__pS(this, p_keyName)
     l_keyName = 0
     l_keyName = p_keyName
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end
 def AbeNoLicense__m_getLicenseId_0(this)
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end
 def AbeNoLicense__m_getSpecial_0(this)
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end
 def AbeNoLicense__m_getServers_0(this)
-    return AbeNoLicense__uget_serverVector(this)
+        return AbeNoLicense__uget_serverVector(this)
     return 0
     return 0
 end
 def AbeNoLicense__m_isValid_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def AbeNoLicense__m_getLicenseType_0(this)
-    return jgetf_UNKNOWN(LicenseTypeFactory__s_getInstance_0())
+        return jgetf_UNKNOWN(LicenseTypeFactory__s_getInstance_0())
     return 0
     return 0
 end

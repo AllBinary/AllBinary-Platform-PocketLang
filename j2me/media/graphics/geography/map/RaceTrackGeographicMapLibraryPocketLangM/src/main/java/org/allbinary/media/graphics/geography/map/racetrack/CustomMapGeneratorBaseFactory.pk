@@ -44,7 +44,7 @@ def CustomMapGeneratorBaseFactory__initFields(this)
 end
 def CustomMapGeneratorBaseFactory__s_getInstance_0()
     CustomMapGeneratorBaseFactory__clinit()
-    return CustomMapGeneratorBaseFactory__sget_instance()
+        return CustomMapGeneratorBaseFactory__sget_instance()
     return 0
     return 0
 end
@@ -71,7 +71,7 @@ end
 def CustomMapGeneratorBaseFactory__m_create_1__pO(this, p_raceTrackGeographicMap)
     l_raceTrackGeographicMap = 0
     l_raceTrackGeographicMap = p_raceTrackGeographicMap
-    return CustomMapGeneratorBase__new_0()
+        return CustomMapGeneratorBase__new_0()
     return 0
     return 0
 end

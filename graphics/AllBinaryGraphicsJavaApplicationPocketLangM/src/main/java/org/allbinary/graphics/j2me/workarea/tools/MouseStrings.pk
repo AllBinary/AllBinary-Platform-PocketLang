@@ -104,7 +104,7 @@ def MouseStrings__new_0()
 end
 def MouseStrings__s_getInstance_0()
     MouseStrings__clinit()
-    return MouseStrings__sget_instance()
+        return MouseStrings__sget_instance()
     return 0
     return 0
 end

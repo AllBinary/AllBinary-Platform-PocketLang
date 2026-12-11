@@ -63,7 +63,7 @@ def ActivityFractureUtilAPI30__new_0()
 end
 def ActivityFractureUtilAPI30__s_getInstance_0()
     ActivityFractureUtilAPI30__clinit()
-    return ActivityFractureUtilAPI30__sget_instance30()
+        return ActivityFractureUtilAPI30__sget_instance30()
     return 0
     return 0
 end
@@ -72,22 +72,22 @@ def ActivityFractureUtilAPI30__m_setFullScreen_1__pO(this, p_activity)
     l_window = 0
     l_windowInsetsController = 0
     l_activity = p_activity
-    l_window = jm_getWindow_0(l_activity)
-    if (jexc != 0) then
-        return 0
-    end
-    l_windowInsetsController = WindowCompat__s_getInsetsController_2__hOU(l_window, jm_getDecorView_0(l_window))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_hide_1__hU(l_windowInsetsController, jm_systemBars_0(WindowInsetsCompat__sget_Type()))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setSystemBarsBehavior_1__hU(l_windowInsetsController, WindowInsetsControllerCompat__sget_BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE())
-    if (jexc != 0) then
-        return 0
-    end
+        l_window = jm_getWindow_0(l_activity)
+        if (jexc != 0) then
+            return 0
+        end
+        l_windowInsetsController = WindowCompat__s_getInsetsController_2__hOU(l_window, jm_getDecorView_0(l_window))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_hide_1__hU(l_windowInsetsController, jm_systemBars_0(WindowInsetsCompat__sget_Type()))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setSystemBarsBehavior_1__hU(l_windowInsetsController, WindowInsetsControllerCompat__sget_BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

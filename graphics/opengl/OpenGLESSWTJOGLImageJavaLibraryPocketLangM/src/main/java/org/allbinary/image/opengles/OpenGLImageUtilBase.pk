@@ -55,10 +55,10 @@ def OpenGLImageUtilBase__m_paint_3__pOOI(this, p_alphaBitmap, p_originalBitmap, 
     l_alphaBitmap = p_alphaBitmap
     l_originalBitmap = p_originalBitmap
     l_index = p_index
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -71,30 +71,30 @@ def OpenGLImageUtilBase__m_paint_4__pOOIO(this, p_colorBitmap, p_originalBitmap,
     l_originalBitmap = p_originalBitmap
     l_alpha = p_alpha
     l_basicColor = p_basicColor
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def OpenGLImageUtilBase__m_createImage_1__pS(this, p_name)
     l_name = 0
     l_name = p_name
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def OpenGLImageUtilBase__m_createImageFromInputStream_1__pO(this, p_inputStream)
     l_inputStream = 0
     l_inputStream = p_inputStream
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

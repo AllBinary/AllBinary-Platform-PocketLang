@@ -33,12 +33,12 @@ end
 def DirectoryOrIncludeFileExtensionBooleanFileVisitor__init_1(this, p_filterStringBasicArrayList)
     l_filterStringBasicArrayList = 0
     l_filterStringBasicArrayList = p_filterStringBasicArrayList
-    IncludeFileExtensionsBooleanFileVisitor__init_1(this, l_filterStringBasicArrayList)
-    if (jexc != 0) then
-        return 0
-    end
-    DirectoryOrIncludeFileExtensionBooleanFileVisitor__initFields(this)
-    DirectoryOrIncludeFileExtensionBooleanFileVisitor__uset_includesString(this, 0)
+        IncludeFileExtensionsBooleanFileVisitor__init_1(this, l_filterStringBasicArrayList)
+        if (jexc != 0) then
+            return 0
+        end
+        DirectoryOrIncludeFileExtensionBooleanFileVisitor__initFields(this)
+        DirectoryOrIncludeFileExtensionBooleanFileVisitor__uset_includesString(this, 0)
     return 0
     return 0
 end
@@ -58,12 +58,12 @@ def DirectoryOrIncludeFileExtensionBooleanFileVisitor__init_2(this, p_filterStri
     l_includesString = 0
     l_filterStringBasicArrayList = p_filterStringBasicArrayList
     l_includesString = p_includesString
-    IncludeFileExtensionsBooleanFileVisitor__init_1(this, l_filterStringBasicArrayList)
-    if (jexc != 0) then
-        return 0
-    end
-    DirectoryOrIncludeFileExtensionBooleanFileVisitor__initFields(this)
-    DirectoryOrIncludeFileExtensionBooleanFileVisitor__uset_includesString(this, l_includesString)
+        IncludeFileExtensionsBooleanFileVisitor__init_1(this, l_filterStringBasicArrayList)
+        if (jexc != 0) then
+            return 0
+        end
+        DirectoryOrIncludeFileExtensionBooleanFileVisitor__initFields(this)
+        DirectoryOrIncludeFileExtensionBooleanFileVisitor__uset_includesString(this, l_includesString)
     return 0
     return 0
 end
@@ -81,14 +81,14 @@ end
 def DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO(this, p_file)
     l_file = 0
     l_file = p_file
-    if (jm_isDirectory_0(l_file) != 0) then
-        return 1
-    end
-    if ((DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString(this) == 0) or (jm_indexOf_1__hS(jm_getAbsolutePath_0(l_file), DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString(this)) >= 0)) then
-        return IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO(this, l_file)
-    else
-        return 0
-    end
+        if (jm_isDirectory_0(l_file) != 0) then
+            return 1
+        end
+        if ((DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString(this) == 0) or (jm_indexOf_1__hS(jm_getAbsolutePath_0(l_file), DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString(this)) >= 0)) then
+            return IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO__xAbFile(this, l_file)
+        else
+            return 0
+        end
     return 0
     return 0
 end

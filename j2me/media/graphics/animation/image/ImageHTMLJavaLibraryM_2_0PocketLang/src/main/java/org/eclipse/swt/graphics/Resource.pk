@@ -39,7 +39,7 @@ def Resource__m_dispose_0(this)
     return 0
 end
 def Resource__m_isDisposed_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end

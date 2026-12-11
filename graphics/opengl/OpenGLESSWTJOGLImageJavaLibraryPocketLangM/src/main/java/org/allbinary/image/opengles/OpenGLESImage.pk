@@ -96,24 +96,24 @@ def OpenGLESImage__init_3(this, p_image, p_bitmapFactory, p_textureFactory)
     l_image = p_image
     l_bitmapFactory = p_bitmapFactory
     l_textureFactory = p_textureFactory
-    Image__init_2(this, jm_getName_0(l_image), PostLoadImageProcessor__sget_NULL_POST_LOAD_IMAGE_PROCESSOR())
-    if (jexc != 0) then
-        return 0
-    end
-    OpenGLESImage__initFields(this)
-    OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO(l_bitmapFactory, l_image))
-    if (jexc != 0) then
-        return 0
-    end
-    OpenGLESImage__uset_textureFactory(this, l_textureFactory)
-    jm_init_1__hO(OpenGLImageCacheFactory__s_getInstance_0(), this)
-    if (jexc != 0) then
-        return 0
-    end
-    OpenGLESImage__uset_platformImage(this, OpenGLESPostLoadPlatformImage__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
+        Image__init_2(this, jm_getName_0(l_image), PostLoadImageProcessor__sget_NULL_POST_LOAD_IMAGE_PROCESSOR())
+        if (jexc != 0) then
+            return 0
+        end
+        OpenGLESImage__initFields(this)
+        OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO__xImage(l_bitmapFactory, l_image))
+        if (jexc != 0) then
+            return 0
+        end
+        OpenGLESImage__uset_textureFactory(this, l_textureFactory)
+        jm_init_1__hO(OpenGLImageCacheFactory__s_getInstance_0(), this)
+        if (jexc != 0) then
+            return 0
+        end
+        OpenGLESImage__uset_platformImage(this, OpenGLESPostLoadPlatformImage__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -129,22 +129,22 @@ def OpenGLESImage__new_3(p_image, p_bitmapFactory, p_textureFactory)
     return 0
 end
 def OpenGLESImage__m_getHeight_0(this)
-    return ji((jr_f32((jm_getHeight_0(OpenGLESImage__uget_openGLBitmap(this)) * jgetf_scaleY2(OpenGLESImage__uget_openGLESImageProperties(this))))))
+        return ji((jr_f32((jm_getHeight_0(OpenGLESImage__uget_openGLBitmap(this)) * jgetf_scaleY2(OpenGLESImage__uget_openGLESImageProperties(this))))))
     return 0
     return 0
 end
 def OpenGLESImage__m_getWidth_0(this)
-    return ji((jr_f32((jm_getWidth_0(OpenGLESImage__uget_openGLBitmap(this)) * jgetf_scaleX2(OpenGLESImage__uget_openGLESImageProperties(this))))))
+        return ji((jr_f32((jm_getWidth_0(OpenGLESImage__uget_openGLBitmap(this)) * jgetf_scaleX2(OpenGLESImage__uget_openGLESImageProperties(this))))))
     return 0
     return 0
 end
 def OpenGLESImage__m_set_1__pO(this, p_gl)
     l_gl = 0
     l_gl = p_gl
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(OpenGLESImage__uget_commonStrings(this))))
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(OpenGLESImage__uget_commonStrings(this))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -152,56 +152,56 @@ def OpenGLESImage__m_initTexture_1__pO(this, p_gl)
     l_gl = 0
     l_textures = 0
     l_gl = p_gl
-    if (not (jm_contains_1__hO(OpenGLESImage__sget_texture2dList(), this) != 0)) then
-        jm_add_1__hO(OpenGLESImage__sget_texture2dList(), this)
-        if (jexc != 0) then
-            return 0
-        end
-        l_textures = jr_newArray(1)
-        if (jexc != 0) then
-            return 0
-        end
-        jm_glEnable_1__hI(l_gl, GL10__sget_GL_TEXTURE_2D())
-        if (jexc != 0) then
-            return 0
-        end
-        if (jgetf_textureID(OpenGLESImage__uget_openGLESImageProperties(this)) != ((-1))) then
-            jr_aset(l_textures, 0, jgetf_textureID(OpenGLESImage__uget_openGLESImageProperties(this)))
+        if (not (jm_contains_1__hO(OpenGLESImage__sget_texture2dList(), this) != 0)) then
+            jm_add_1__hO(OpenGLESImage__sget_texture2dList(), this)
             if (jexc != 0) then
                 return 0
             end
-            jm_glDeleteTextures_3__hIAI(l_gl, 1, l_textures, 0)
+            l_textures = jr_newArray(1)
             if (jexc != 0) then
                 return 0
             end
+            jm_glEnable_1__hI(l_gl, GL10__sget_GL_TEXTURE_2D())
+            if (jexc != 0) then
+                return 0
+            end
+            if (jgetf_textureID(OpenGLESImage__uget_openGLESImageProperties(this)) != ((-1))) then
+                jr_aset(l_textures, 0, jgetf_textureID(OpenGLESImage__uget_openGLESImageProperties(this)))
+                if (jexc != 0) then
+                    return 0
+                end
+                jm_glDeleteTextures_3__hIAI(l_gl, 1, l_textures, 0)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            jm_glGenTextures_3__hIAI(l_gl, 1, l_textures, 0)
+            if (jexc != 0) then
+                return 0
+            end
+            jsetf_textureID(OpenGLESImage__uget_openGLESImageProperties(this), jr_aget(l_textures, 0))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_glBindTexture_2__hII(l_gl, GL10__sget_GL_TEXTURE_2D(), jgetf_textureID(OpenGLESImage__uget_openGLESImageProperties(this)))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_glTexParameterf_3__hIII(l_gl, GL10__sget_GL_TEXTURE_2D(), GL10__sget_GL_TEXTURE_MIN_FILTER(), GL10__sget_GL_NEAREST())
+            if (jexc != 0) then
+                return 0
+            end
+            jm_glTexParameterf_3__hIII(l_gl, GL10__sget_GL_TEXTURE_2D(), GL10__sget_GL_TEXTURE_WRAP_S(), GL10__sget_GL_CLAMP_TO_EDGE())
+            if (jexc != 0) then
+                return 0
+            end
+            jm_glTexParameterf_3__hIII(l_gl, GL10__sget_GL_TEXTURE_2D(), GL10__sget_GL_TEXTURE_WRAP_T(), GL10__sget_GL_CLAMP_TO_EDGE())
+            if (jexc != 0) then
+                return 0
+            end
+            return 1
         end
-        jm_glGenTextures_3__hIAI(l_gl, 1, l_textures, 0)
-        if (jexc != 0) then
-            return 0
-        end
-        jsetf_textureID(OpenGLESImage__uget_openGLESImageProperties(this), jr_aget(l_textures, 0))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_glBindTexture_2__hII(l_gl, GL10__sget_GL_TEXTURE_2D(), jgetf_textureID(OpenGLESImage__uget_openGLESImageProperties(this)))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_glTexParameterf_3__hIII(l_gl, GL10__sget_GL_TEXTURE_2D(), GL10__sget_GL_TEXTURE_MIN_FILTER(), GL10__sget_GL_NEAREST())
-        if (jexc != 0) then
-            return 0
-        end
-        jm_glTexParameterf_3__hIII(l_gl, GL10__sget_GL_TEXTURE_2D(), GL10__sget_GL_TEXTURE_WRAP_S(), GL10__sget_GL_CLAMP_TO_EDGE())
-        if (jexc != 0) then
-            return 0
-        end
-        jm_glTexParameterf_3__hIII(l_gl, GL10__sget_GL_TEXTURE_2D(), GL10__sget_GL_TEXTURE_WRAP_T(), GL10__sget_GL_CLAMP_TO_EDGE())
-        if (jexc != 0) then
-            return 0
-        end
-        return 1
-    end
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -240,17 +240,17 @@ def OpenGLESImage__m_draw_4__pOIII(this, p_gl, p_x, p_y, p_z)
     return 0
 end
 def OpenGLESImage__m_getType_0(this)
-    return OpenGLESImage__sget_TYPE()
+        return OpenGLESImage__sget_TYPE()
     return 0
     return 0
 end
 def OpenGLESImage__m_toString_0(this)
     l_graphicsStrings = 0
-    l_graphicsStrings = GraphicsStrings__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(this)), Image__m_toString_0(this)), jgetf_OPACITY(l_graphicsStrings)), jgetf_alphaf(OpenGLESImage__uget_openGLESImageProperties(this))))
+        l_graphicsStrings = GraphicsStrings__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(this)), Image__m_toString_0(this)), jgetf_OPACITY(l_graphicsStrings)), jgetf_alphaf(OpenGLESImage__uget_openGLESImageProperties(this))))
     return 0
     return 0
 end

@@ -388,7 +388,7 @@ def PaymentTransactionKeysFactory__new_0()
 end
 def PaymentTransactionKeysFactory__s_getInstance_0()
     PaymentTransactionKeysFactory__clinit()
-    return PaymentTransactionKeysFactory__sget_instance()
+        return PaymentTransactionKeysFactory__sget_instance()
     return 0
     return 0
 end

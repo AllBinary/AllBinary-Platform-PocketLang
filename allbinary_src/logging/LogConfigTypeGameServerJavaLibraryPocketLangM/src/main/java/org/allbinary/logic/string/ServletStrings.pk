@@ -76,7 +76,7 @@ def ServletStrings__new_0()
 end
 def ServletStrings__s_getInstance_0()
     ServletStrings__clinit()
-    return ServletStrings__sget_instance()
+        return ServletStrings__sget_instance()
     return 0
     return 0
 end

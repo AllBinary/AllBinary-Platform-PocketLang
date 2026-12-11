@@ -49,7 +49,7 @@ def OpenGLResources__new_0()
 end
 def OpenGLResources__s_getInstance_0()
     OpenGLResources__clinit()
-    return OpenGLResources__sget_instance()
+        return OpenGLResources__sget_instance()
     return 0
     return 0
 end
@@ -60,10 +60,10 @@ end
 def OpenGLResources__m_isExcluded_1__pS(this, p_name)
     l_name = 0
     l_name = p_name
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -74,48 +74,48 @@ def OpenGLResources__m_getIdentifier_3__pSSS(this, p_name, p_defType, p_defPacka
     l_name = p_name
     l_defType = p_defType
     l_defPackage = p_defPackage
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def OpenGLResources__m_openRawResource_1__pI(this, p_id)
     l_id = 0
     l_id = p_id
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def OpenGLResources__m_openRawResourceFromName_1__pS(this, p_resourceName)
     l_resourceName = 0
     l_resourceName = p_resourceName
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def OpenGLResources__m_getResourceAsStream_1__pS(this, p_resourceName)
     l_resourceName = 0
     l_resourceName = p_resourceName
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def OpenGLResources__m_getPackageName_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

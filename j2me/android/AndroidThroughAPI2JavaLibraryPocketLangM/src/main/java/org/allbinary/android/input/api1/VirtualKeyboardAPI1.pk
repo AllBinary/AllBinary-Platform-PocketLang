@@ -80,20 +80,20 @@ end
 def VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO(this, p_virtualKeyboardEvent)
     l_virtualKeyboardEvent = 0
     l_virtualKeyboardEvent = p_virtualKeyboardEvent
-    VirtualKeyboard__m_onVirtualKeyboardEvent_1__hO(this, l_virtualKeyboardEvent)
-    if (jexc != 0) then
-        return 0
-    end
+        VirtualKeyboard__m_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent(this, l_virtualKeyboardEvent)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def VirtualKeyboardAPI1__m_onEvent_1__pO(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
-    VirtualKeyboard__m_onEvent_1__hO(this, l_eventObject)
-    if (jexc != 0) then
-        return 0
-    end
+        VirtualKeyboard__m_onEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

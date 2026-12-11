@@ -44,7 +44,7 @@ def EmptyRaceRaceTrackGeographicMapCellTypeFactory__initFields(this)
 end
 def EmptyRaceRaceTrackGeographicMapCellTypeFactory__s_getInstance_0()
     EmptyRaceRaceTrackGeographicMapCellTypeFactory__clinit()
-    return EmptyRaceRaceTrackGeographicMapCellTypeFactory__sget_instanceC()
+        return EmptyRaceRaceTrackGeographicMapCellTypeFactory__sget_instanceC()
     return 0
     return 0
 end
@@ -55,19 +55,19 @@ def EmptyRaceRaceTrackGeographicMapCellTypeFactory__init_0(this)
         return 0
     end
     EmptyRaceRaceTrackGeographicMapCellTypeFactory__initFields(this)
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    EmptyRaceRaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE(this, RaceTrackGeographicMapCellType__new_4(jgetf_EMPTY(l_commonStrings), 0, jgetf_MAX_NODE_COST(PathFindingNodeCostInfoData__s_getInstance_0()), 1))
-    if (jexc != 0) then
-        return 0
-    end
-    EmptyRaceRaceTrackGeographicMapCellTypeFactory__uset_EASY_CELL_TYPE(this, RaceTrackGeographicMapCellType__new_4(jr_str(jr_lit("jls_fa72c2cb6011c89f")), 19, 1, 0))
-    if (jexc != 0) then
-        return 0
-    end
-    EmptyRaceRaceTrackGeographicMapCellTypeFactory__uset_FINISH_LINE_ROAD_CELL_TYPE(this, EmptyRaceRaceTrackGeographicMapCellTypeFactory__uget_DEFAULT_FINISH_LINE_ROAD_CELL_TYPE(this))
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        EmptyRaceRaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE(this, RaceTrackGeographicMapCellType__new_4(jgetf_EMPTY(l_commonStrings), 0, jgetf_MAX_NODE_COST(PathFindingNodeCostInfoData__s_getInstance_0()), 1))
+        if (jexc != 0) then
+            return 0
+        end
+        EmptyRaceRaceTrackGeographicMapCellTypeFactory__uset_EASY_CELL_TYPE(this, RaceTrackGeographicMapCellType__new_4(jr_str(jr_lit("jls_fa72c2cb6011c89f")), 19, 1, 0))
+        if (jexc != 0) then
+            return 0
+        end
+        EmptyRaceRaceTrackGeographicMapCellTypeFactory__uset_FINISH_LINE_ROAD_CELL_TYPE(this, EmptyRaceRaceTrackGeographicMapCellTypeFactory__uget_DEFAULT_FINISH_LINE_ROAD_CELL_TYPE(this))
     return 0
     return 0
 end

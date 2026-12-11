@@ -72,10 +72,10 @@ def PathFindingNodeCostInfoFactoryBase__m_create_5__pOOOLL(this, p_geographicMap
     l_geographicMapCellPosition = p_geographicMapCellPosition
     l_costFromStart = p_costFromStart
     l_costToEnd = p_costToEnd
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -86,10 +86,10 @@ def PathFindingNodeCostInfoFactoryBase__m_getTotalCost_3__pOOO(this, p_geographi
     l_geographicMapInterface = p_geographicMapInterface
     l_comingFromGeographicMapCellPosition = p_comingFromGeographicMapCellPosition
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

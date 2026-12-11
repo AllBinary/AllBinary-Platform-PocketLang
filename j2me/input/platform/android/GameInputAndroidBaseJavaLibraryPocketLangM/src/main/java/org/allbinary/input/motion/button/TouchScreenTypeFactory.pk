@@ -63,7 +63,7 @@ def TouchScreenTypeFactory__new_0()
 end
 def TouchScreenTypeFactory__s_getInstance_0()
     TouchScreenTypeFactory__clinit()
-    return TouchScreenTypeFactory__sget_instance()
+        return TouchScreenTypeFactory__sget_instance()
     return 0
     return 0
 end
@@ -75,64 +75,64 @@ def TouchScreenTypeFactory__m_update_1__pO(this, p_activity)
     l_configuration = 0
     l_touchScreen = 0
     l_activity = p_activity
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_touchScreenFactory = TouchScreenFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_touchScreenTypesFactory = TouchScreenTypesFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_configuration = jm_getConfiguration_0(jm_getResources_0(l_activity))
-    if (jexc != 0) then
-        return 0
-    end
-    l_touchScreen = jgetf_touchscreen(l_configuration)
-    if (l_touchScreen == Configuration__sget_TOUCHSCREEN_FINGER()) then
-        jm_setTouchScreenType_1__hU(l_touchScreenFactory, jgetf_FINGER(l_touchScreenTypesFactory))
+        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-        if (not (jm_isTouch_0(l_touchScreenFactory) != 0)) then
-            PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_d32391d80e2718f5")), this, jgetf_PROCESS(l_commonStrings))
-            if (jexc != 0) then
-                return 0
-            end
-            jm_setTouch_1__hZ(l_touchScreenFactory, 1)
-            if (jexc != 0) then
-                return 0
-            end
-        end
-    elif (l_touchScreen == Configuration__sget_TOUCHSCREEN_STYLUS()) then
-        jm_setTouchScreenType_1__hU(l_touchScreenFactory, jgetf_STYLUS(l_touchScreenTypesFactory))
+        l_touchScreenFactory = TouchScreenFactory__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-        if (not (jm_isTouch_0(l_touchScreenFactory) != 0)) then
-            PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_d32391d80e2718f5")), this, jgetf_PROCESS(l_commonStrings))
-            if (jexc != 0) then
-                return 0
-            end
-            jm_setTouch_1__hZ(l_touchScreenFactory, 1)
-            if (jexc != 0) then
-                return 0
-            end
-        end
-    elif (l_touchScreen == Configuration__sget_TOUCHSCREEN_NOTOUCH()) then
-        jm_setTouchScreenType_1__hU(l_touchScreenFactory, jgetf_NOTOUCH(l_touchScreenTypesFactory))
+        l_touchScreenTypesFactory = TouchScreenTypesFactory__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-    elif (l_touchScreen == Configuration__sget_TOUCHSCREEN_UNDEFINED()) then
-        jm_setTouchScreenType_1__hU(l_touchScreenFactory, jgetf_UNDEFINED(l_touchScreenTypesFactory))
+        l_configuration = jm_getConfiguration_0(jm_getResources_0(l_activity))
         if (jexc != 0) then
             return 0
         end
-    end
+        l_touchScreen = jgetf_touchscreen(l_configuration)
+        if (l_touchScreen == Configuration__sget_TOUCHSCREEN_FINGER()) then
+            jm_setTouchScreenType_1__hU(l_touchScreenFactory, jgetf_FINGER(l_touchScreenTypesFactory))
+            if (jexc != 0) then
+                return 0
+            end
+            if (not (jm_isTouch_0(l_touchScreenFactory) != 0)) then
+                PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_d32391d80e2718f5")), this, jgetf_PROCESS(l_commonStrings))
+                if (jexc != 0) then
+                    return 0
+                end
+                jm_setTouch_1__hZ(l_touchScreenFactory, 1)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+        elif (l_touchScreen == Configuration__sget_TOUCHSCREEN_STYLUS()) then
+            jm_setTouchScreenType_1__hU(l_touchScreenFactory, jgetf_STYLUS(l_touchScreenTypesFactory))
+            if (jexc != 0) then
+                return 0
+            end
+            if (not (jm_isTouch_0(l_touchScreenFactory) != 0)) then
+                PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_d32391d80e2718f5")), this, jgetf_PROCESS(l_commonStrings))
+                if (jexc != 0) then
+                    return 0
+                end
+                jm_setTouch_1__hZ(l_touchScreenFactory, 1)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+        elif (l_touchScreen == Configuration__sget_TOUCHSCREEN_NOTOUCH()) then
+            jm_setTouchScreenType_1__hU(l_touchScreenFactory, jgetf_NOTOUCH(l_touchScreenTypesFactory))
+            if (jexc != 0) then
+                return 0
+            end
+        elif (l_touchScreen == Configuration__sget_TOUCHSCREEN_UNDEFINED()) then
+            jm_setTouchScreenType_1__hU(l_touchScreenFactory, jgetf_UNDEFINED(l_touchScreenTypesFactory))
+            if (jexc != 0) then
+                return 0
+            end
+        end
     return 0
     return 0
 end

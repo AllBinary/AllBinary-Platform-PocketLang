@@ -50,35 +50,35 @@ end
 def SetLicenseInitInfo__init_1(this, p_options)
     l_options = 0
     l_index = 0
-    jfirst_N68804 = 0
+    jfirst_N68790 = 0
     l_options = p_options
     Object__init_0(this)
     if (jexc != 0) then
         return 0
     end
     SetLicenseInitInfo__initFields(this)
-    jm_setFilePath_1__hS(LicenseInitInfoUtil__s_getInstance_0(), jr_concat(PrintLicenseInitInfo__sget_PATH(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())))
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 1
-    jfirst_N68804 = 1
-    while true do
-        if (not (jfirst_N68804 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N68804 = 0
-        if (not (l_index < jr_alen(l_options))) then
-            break
-        end
-        jm_add_1__hS(SetLicenseInitInfo__uget_vector(this), jr_aget(l_options, l_index))
+        jm_setFilePath_1__hS(LicenseInitInfoUtil__s_getInstance_0(), jr_concat(PrintLicenseInitInfo__sget_PATH(), jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())))
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        l_index = 1
+        jfirst_N68790 = 1
+        while true do
+            if (not (jfirst_N68790 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N68790 = 0
+            if (not (l_index < jr_alen(l_options))) then
+                break
+            end
+            jm_add_1__hS(SetLicenseInitInfo__uget_vector(this), jr_aget(l_options, l_index))
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -95,15 +95,15 @@ def SetLicenseInitInfo__new_1(p_options)
 end
 def SetLicenseInitInfo__m_getLicenseInitInfo_0(this)
     l_licenseInitInfoUtil = 0
-    l_licenseInitInfoUtil = LicenseInitInfoUtil__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_isFile_1__hS(FileFactory__s_getInstance_0(), jgetf_INITFILENAME(l_licenseInitInfoUtil)) != 0) then
-        return jm_read_0(l_licenseInitInfoUtil)
-    else
-        return LicenseInitInfo__new_0()
-    end
+        l_licenseInitInfoUtil = LicenseInitInfoUtil__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        if (jm_isFile_1__hS(FileFactory__s_getInstance_0(), jgetf_INITFILENAME(l_licenseInitInfoUtil)) != 0) then
+            return jm_read_0(l_licenseInitInfoUtil)
+        else
+            return LicenseInitInfo__new_0()
+        end
     return 0
     return 0
 end
@@ -115,71 +115,71 @@ def SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO(this, p_licenceServerVe
     l_lineNumberReader = 0
     l_e = 0
     l_licenceServerVector = p_licenceServerVector
-    while true do
-        if (l_licenceServerVector == 0) then
-            jthrow(Exception__new_1(jr_str(jr_lit("jls_6b7f8a9ea4fbfae4"))))
+        while true do
+            if (l_licenceServerVector == 0) then
+                jthrow(Exception__new_1(jr_str(jr_lit("jls_6b7f8a9ea4fbfae4"))))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            l_licenseInitInfo = jm_getLicenseInitInfo_0(this)
             if (jexc != 0) then
                 break
             end
-        end
-        l_licenseInitInfo = jm_getLicenseInitInfo_0(this)
-        if (jexc != 0) then
-            break
-        end
-        jr_println(jr_str(jr_lit("jls_f699091ff346bf4b")))
-        if (jexc != 0) then
-            break
-        end
-        jm_clearServers_0(l_licenseInitInfo)
-        if (jexc != 0) then
-            break
-        end
-        l_file = File__new_1(jr_concat(PrintLicenseInitInfo__sget_PATH(), jr_str(jr_lit("jls_3421cc3bd2f46b6c"))))
-        if (jexc != 0) then
-            break
-        end
-        l_reader = FileReader__new_1(l_file)
-        if (jexc != 0) then
-            break
-        end
-        l_lineNumberReader = LineNumberReader__new_1(l_reader)
-        if (jexc != 0) then
-            break
-        end
-        while (jm_ready_0(l_lineNumberReader) != 0) do
-            jm_addServer_1__hU(l_licenseInitInfo, jm_readLine_0(l_lineNumberReader))
+            jr_println(jr_str(jr_lit("jls_f699091ff346bf4b")))
             if (jexc != 0) then
                 break
             end
-        end
-        if (jexc != 0) then
+            jm_clearServers_0(l_licenseInitInfo)
+            if (jexc != 0) then
+                break
+            end
+            l_file = File__new_1(jr_concat(PrintLicenseInitInfo__sget_PATH(), jr_str(jr_lit("jls_3421cc3bd2f46b6c"))))
+            if (jexc != 0) then
+                break
+            end
+            l_reader = FileReader__new_1(l_file)
+            if (jexc != 0) then
+                break
+            end
+            l_lineNumberReader = LineNumberReader__new_1(l_reader)
+            if (jexc != 0) then
+                break
+            end
+            while (jm_ready_0(l_lineNumberReader) != 0) do
+                jm_addServer_1__hU(l_licenseInitInfo, jm_readLine_0(l_lineNumberReader))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (jexc != 0) then
+                break
+            end
+            jm_write_1__hO__xLicenseInitInfo(LicenseInitInfoUtil__s_getInstance_0(), l_licenseInitInfo)
+            if (jexc != 0) then
+                break
+            end
+            jm_read_0(LicenseInitInfoUtil__s_getInstance_0())
+            if (jexc != 0) then
+                break
+            end
             break
         end
-        jm_write_1__hO(LicenseInitInfoUtil__s_getInstance_0(), l_licenseInitInfo)
-        if (jexc != 0) then
-            break
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jr_print(jr_concat(jr_str(jr_lit("jls_8dfdd94fc8cfef0e")), jr_strOf(l_e)))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_printStackTrace_0(l_e)
+            if (jexc != 0) then
+                return 0
+            end
         end
-        jm_read_0(LicenseInitInfoUtil__s_getInstance_0())
-        if (jexc != 0) then
-            break
-        end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jr_print(jr_concat(jr_str(jr_lit("jls_8dfdd94fc8cfef0e")), jr_strOf(l_e)))
         if (jexc != 0) then
             return 0
         end
-        jm_printStackTrace_0(l_e)
-        if (jexc != 0) then
-            return 0
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -188,14 +188,14 @@ def SetLicenseInitInfo__s_main_1__pA(p_args)
     l_initInfo = 0
     SetLicenseInitInfo__clinit()
     l_args = p_args
-    l_initInfo = SetLicenseInitInfo__new_1(l_args)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_createNewLicenseInitInfo_1__hO(l_initInfo, BasicArrayListD__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        l_initInfo = SetLicenseInitInfo__new_1(l_args)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_createNewLicenseInitInfo_1__hO__xBasicArrayListD(l_initInfo, BasicArrayListD__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

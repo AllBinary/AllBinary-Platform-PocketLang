@@ -49,19 +49,19 @@ def ItemFactoryUnused__new_0()
     return this
     return 0
 end
-def ItemFactoryUnused__s_getInstance_1__pO(p_hashMap)
+def ItemFactoryUnused__s_getInstance_1__pO__xHashMap(p_hashMap)
     l_hashMap = 0
     ItemFactoryUnused__clinit()
     l_hashMap = p_hashMap
-    return Item__new_1(l_hashMap)
+        return Item__new_1(l_hashMap)
     return 0
     return 0
 end
-def ItemFactoryUnused__s_getInstance_1__pO(p_request)
+def ItemFactoryUnused__s_getInstance_1__pO__xHttpServletRequest(p_request)
     l_request = 0
     ItemFactoryUnused__clinit()
     l_request = p_request
-    return Item__new_1(jm_toHashMap_0(RequestParams__new_1(l_request)))
+        return Item__new_1(jm_toHashMap_0(RequestParams__new_1(l_request)))
     return 0
     return 0
 end

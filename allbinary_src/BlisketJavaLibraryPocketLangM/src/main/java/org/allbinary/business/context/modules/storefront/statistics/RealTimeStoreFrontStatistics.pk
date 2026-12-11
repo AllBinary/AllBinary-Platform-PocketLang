@@ -38,22 +38,22 @@ def RealTimeStoreFrontStatistics__init_1(this, p_storeFrontInterface)
         return 0
     end
     RealTimeStoreFrontStatistics__initFields(this)
-    RealTimeStoreFrontStatistics__uset_storeFrontAdvertisementsStatisticsInterface(this, StoreFrontAdvertisementsStatistics__new_1(l_storeFrontInterface))
-    if (jexc != 0) then
-        return 0
-    end
-    RealTimeStoreFrontStatistics__uset_storeFrontUsersStatisticsInterface(this, StoreFrontUsersStatistics__new_1(l_storeFrontInterface))
-    if (jexc != 0) then
-        return 0
-    end
-    RealTimeStoreFrontStatistics__uset_storeFrontInventoryStatisticsInterface(this, StoreFrontInventoryStatistics__new_1(l_storeFrontInterface))
-    if (jexc != 0) then
-        return 0
-    end
-    RealTimeStoreFrontStatistics__uset_storeFrontOrderHistoryStatisticsInterface(this, StoreFrontOrdersHistoryStatistics__new_1(l_storeFrontInterface))
-    if (jexc != 0) then
-        return 0
-    end
+        RealTimeStoreFrontStatistics__uset_storeFrontAdvertisementsStatisticsInterface(this, StoreFrontAdvertisementsStatistics__new_1(l_storeFrontInterface))
+        if (jexc != 0) then
+            return 0
+        end
+        RealTimeStoreFrontStatistics__uset_storeFrontUsersStatisticsInterface(this, StoreFrontUsersStatistics__new_1(l_storeFrontInterface))
+        if (jexc != 0) then
+            return 0
+        end
+        RealTimeStoreFrontStatistics__uset_storeFrontInventoryStatisticsInterface(this, StoreFrontInventoryStatistics__new_1(l_storeFrontInterface))
+        if (jexc != 0) then
+            return 0
+        end
+        RealTimeStoreFrontStatistics__uset_storeFrontOrderHistoryStatisticsInterface(this, StoreFrontOrdersHistoryStatistics__new_1(l_storeFrontInterface))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -69,22 +69,22 @@ def RealTimeStoreFrontStatistics__new_1(p_storeFrontInterface)
     return 0
 end
 def RealTimeStoreFrontStatistics__m_getAdvertisements_0(this)
-    return RealTimeStoreFrontStatistics__uget_storeFrontAdvertisementsStatisticsInterface(this)
+        return RealTimeStoreFrontStatistics__uget_storeFrontAdvertisementsStatisticsInterface(this)
     return 0
     return 0
 end
 def RealTimeStoreFrontStatistics__m_getUsers_0(this)
-    return RealTimeStoreFrontStatistics__uget_storeFrontUsersStatisticsInterface(this)
+        return RealTimeStoreFrontStatistics__uget_storeFrontUsersStatisticsInterface(this)
     return 0
     return 0
 end
 def RealTimeStoreFrontStatistics__m_getInventory_0(this)
-    return RealTimeStoreFrontStatistics__uget_storeFrontInventoryStatisticsInterface(this)
+        return RealTimeStoreFrontStatistics__uget_storeFrontInventoryStatisticsInterface(this)
     return 0
     return 0
 end
 def RealTimeStoreFrontStatistics__m_getOrders_0(this)
-    return RealTimeStoreFrontStatistics__uget_storeFrontOrderHistoryStatisticsInterface(this)
+        return RealTimeStoreFrontStatistics__uget_storeFrontOrderHistoryStatisticsInterface(this)
     return 0
     return 0
 end

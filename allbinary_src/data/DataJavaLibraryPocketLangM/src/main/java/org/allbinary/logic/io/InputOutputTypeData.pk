@@ -89,7 +89,7 @@ def InputOutputTypeData__initFields(this)
 end
 def InputOutputTypeData__s_getInstance_0()
     InputOutputTypeData__clinit()
-    return InputOutputTypeData__sget_instance()
+        return InputOutputTypeData__sget_instance()
     return 0
     return 0
 end

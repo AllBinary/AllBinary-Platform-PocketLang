@@ -85,7 +85,7 @@ def FrameLog__init_1(this, p_frame)
         return 0
     end
     FrameLog__initFields(this)
-    FrameLog__uset_frame(this, l_frame)
+        FrameLog__uset_frame(this, l_frame)
     return 0
     return 0
 end
@@ -103,10 +103,10 @@ end
 def FrameLog__m_addInfo_1__pS(this, p_infoString)
     l_infoString = 0
     l_infoString = p_infoString
-    jm_append_1__hS(FrameLog__uget_infoStringBuffer(this), l_infoString)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_append_1__hS(FrameLog__uget_infoStringBuffer(this), l_infoString)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -116,42 +116,42 @@ def FrameLog__m_addActions_1__pO(this, p_vectorOfStrings)
     l_index = 0
     jfirst_N67990 = 0
     l_vectorOfStrings = p_vectorOfStrings
-    l_size = jm_size_0(l_vectorOfStrings)
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N67990 = 1
-    while true do
-        if (not (jfirst_N67990 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N67990 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        jm_addAction_1__hO(this, jm_get_1__hI(l_vectorOfStrings, l_index))
+        l_size = jm_size_0(l_vectorOfStrings)
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        l_index = 0
+        jfirst_N67990 = 1
+        while true do
+            if (not (jfirst_N67990 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N67990 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            jm_addAction_1__hO__xString(this, jm_get_1__hI(l_vectorOfStrings, l_index))
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def FrameLog__m_addAction_1__pS(this, p_action)
     l_action = 0
     l_action = p_action
-    jm_append_1__hS(FrameLog__uget_actionsStringBuffer(this), l_action)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(FrameLog__uget_actionsStringBuffer(this), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_append_1__hS(FrameLog__uget_actionsStringBuffer(this), l_action)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(FrameLog__uget_actionsStringBuffer(this), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -159,71 +159,71 @@ def FrameLog__m_write_0(this)
     l_filePathStringBuffer = 0
     l_filePath = 0
     l_fileOutputStream = 0
-    l_filePathStringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_filePathStringBuffer, ImageOutputData__sget_SAVE_PATH())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_filePathStringBuffer, LongUtil__s_fillIn_1__hS(jm_toString_0(FrameLog__uget_frame(this))))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_filePathStringBuffer, jr_str(jr_lit("jls_36f5dcd36574f072")))
-    if (jexc != 0) then
-        return 0
-    end
-    l_filePath = jm_toString_0(l_filePathStringBuffer)
-    if (jexc != 0) then
-        return 0
-    end
-    l_fileOutputStream = FileOutputStream__new_1(File__new_1(l_filePath))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_write_1__hA(l_fileOutputStream, FrameLog__sget_frameBytes())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_write_1__hU(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__u_getFrame_0(this))))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_write_1__hC(l_fileOutputStream, 10)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_write_1__hA(l_fileOutputStream, FrameLog__sget_info())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_write_1__hU(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_infoStringBuffer(this))))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_write_1__hC(l_fileOutputStream, 10)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_write_1__hA(l_fileOutputStream, FrameLog__sget_actions())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_write_1__hU(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_actionsStringBuffer(this))))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_close_0(l_fileOutputStream)
-    if (jexc != 0) then
-        return 0
-    end
+        l_filePathStringBuffer = StringMaker__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_filePathStringBuffer, ImageOutputData__sget_SAVE_PATH())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_filePathStringBuffer, LongUtil__s_fillIn_1__hS(jm_toString_0(FrameLog__uget_frame(this))))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_filePathStringBuffer, jr_str(jr_lit("jls_36f5dcd36574f072")))
+        if (jexc != 0) then
+            return 0
+        end
+        l_filePath = jm_toString_0(l_filePathStringBuffer)
+        if (jexc != 0) then
+            return 0
+        end
+        l_fileOutputStream = FileOutputStream__new_1(File__new_1(l_filePath))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_write_1__hA(l_fileOutputStream, FrameLog__sget_frameBytes())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_write_1__hU(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__u_getFrame_0(this))))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_write_1__hC(l_fileOutputStream, 10)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_write_1__hA(l_fileOutputStream, FrameLog__sget_info())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_write_1__hU(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_infoStringBuffer(this))))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_write_1__hC(l_fileOutputStream, 10)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_write_1__hA(l_fileOutputStream, FrameLog__sget_actions())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_write_1__hU(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_actionsStringBuffer(this))))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_close_0(l_fileOutputStream)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def FrameLog__m_getFrame_0(this)
-    return FrameLog__uget_frame(this)
+        return FrameLog__uget_frame(this)
     return 0
     return 0
 end

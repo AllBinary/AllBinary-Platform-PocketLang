@@ -273,7 +273,7 @@ def ApplicationConfiguration__m_write_0(this)
         end
         jsave_N73076 = jexc
         jexc = 0
-            jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable)
+            jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable)
             if (jexc != 0) then
                 return 0
             end
@@ -295,7 +295,7 @@ def ApplicationConfiguration__m_update_1__pO(this, p_gameFeature)
             if (jexc != 0) then
                 return 0
             end
-            if (jm_isFeature_1__hO(l_features, l_gameFeature) != 0) then
+            if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature) != 0) then
                 if (not (jm_isFullscreen_0(this) != 0)) then
                     jm_setFullscreen_1__hZ(this, 1)
                     if (jexc != 0) then

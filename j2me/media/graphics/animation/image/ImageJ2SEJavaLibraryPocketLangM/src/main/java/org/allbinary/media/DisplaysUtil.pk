@@ -63,17 +63,17 @@ def DisplaysUtil__new_0()
 end
 def DisplaysUtil__s_getInstance_0()
     DisplaysUtil__clinit()
-    return DisplaysUtil__sget_instance()
+        return DisplaysUtil__sget_instance()
     return 0
     return 0
 end
 def DisplaysUtil__m_getPrimaryScreenSize_0(this)
     l_dimension = 0
-    l_dimension = jm_getScreenSize_0(Toolkit__s_getDefaultToolkit_0())
-    if (jexc != 0) then
-        return 0
-    end
-    return Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jgetf_width(l_dimension), jgetf_height(l_dimension))
+        l_dimension = jm_getScreenSize_0(Toolkit__s_getDefaultToolkit_0())
+        if (jexc != 0) then
+            return 0
+        end
+        return Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jgetf_width(l_dimension), jgetf_height(l_dimension))
     return 0
     return 0
 end
@@ -87,53 +87,53 @@ def DisplaysUtil__m_getScreenSizesAsRectangleArray_0(this)
     l_rectangleArray = 0
     l_index = 0
     jfirst_N67116 = 0
-    l_graphicsEnvironment = GraphicsEnvironment__s_getLocalGraphicsEnvironment_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_graphicsDeviceArray = jm_getScreenDevices_0(l_graphicsEnvironment)
-    if (jexc != 0) then
-        return 0
-    end
-    l_graphicsDevice = 0
-    l_displayMode = 0
-    l_rectangle = 0
-    l_size = jr_alen(l_graphicsDeviceArray)
-    l_rectangleArray = jr_newArray(l_size)
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N67116 = 1
-    while true do
-        if (not (jfirst_N67116 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N67116 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        l_graphicsDevice = jr_aget(l_graphicsDeviceArray, l_index)
+        l_graphicsEnvironment = GraphicsEnvironment__s_getLocalGraphicsEnvironment_0()
         if (jexc != 0) then
-            break
+            return 0
         end
-        l_displayMode = jm_getDisplayMode_0(l_graphicsDevice)
+        l_graphicsDeviceArray = jm_getScreenDevices_0(l_graphicsEnvironment)
         if (jexc != 0) then
-            break
+            return 0
         end
-        l_rectangle = Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jm_getWidth_0(l_displayMode), jm_getHeight_0(l_displayMode))
+        l_graphicsDevice = 0
+        l_displayMode = 0
+        l_rectangle = 0
+        l_size = jr_alen(l_graphicsDeviceArray)
+        l_rectangleArray = jr_newArray(l_size)
         if (jexc != 0) then
-            break
+            return 0
         end
-        jr_aset(l_rectangleArray, l_index, l_rectangle)
+        l_index = 0
+        jfirst_N67116 = 1
+        while true do
+            if (not (jfirst_N67116 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N67116 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            l_graphicsDevice = jr_aget(l_graphicsDeviceArray, l_index)
+            if (jexc != 0) then
+                break
+            end
+            l_displayMode = jm_getDisplayMode_0(l_graphicsDevice)
+            if (jexc != 0) then
+                break
+            end
+            l_rectangle = Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jm_getWidth_0(l_displayMode), jm_getHeight_0(l_displayMode))
+            if (jexc != 0) then
+                break
+            end
+            jr_aset(l_rectangleArray, l_index, l_rectangle)
+            if (jexc != 0) then
+                break
+            end
+        end
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return l_rectangleArray
+        return l_rectangleArray
     return 0
     return 0
 end

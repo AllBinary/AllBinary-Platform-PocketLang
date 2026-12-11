@@ -141,34 +141,34 @@ def MyFrame__init_0(this)
         return 0
     end
     MyFrame__initFields(this)
-    jm_initComponents_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setSize_1__hO(this, Dimension__new_2(550, 400))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setSize_1__hO(MyFrame__uget_mainJPanel(this), Dimension__new_2(550, 400))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setSize_1__hO(MyFrame__uget_jTabbedPane(this), Dimension__new_2(550, 400))
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_fileJDialog(this, FileJDialog__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addFinishedListener_1__hO(MyFrame__uget_fileJDialog(this), this)
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_rotateJDialog(this, RotateJDialog__new_2(this, 0))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_initComponents_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setSize_1__hO__xDimension(this, Dimension__new_2(550, 400))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setSize_1__hO__xDimension(MyFrame__uget_mainJPanel(this), Dimension__new_2(550, 400))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setSize_1__hO__xDimension(MyFrame__uget_jTabbedPane(this), Dimension__new_2(550, 400))
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_fileJDialog(this, FileJDialog__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addFinishedListener_1__hO(MyFrame__uget_fileJDialog(this), this)
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_rotateJDialog(this, RotateJDialog__new_2(this, 0))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -184,654 +184,654 @@ def MyFrame__new_0()
     return 0
 end
 def MyFrame__m_initComponents_0(this)
-    MyFrame__uset_jToolBar1(this, JToolBar__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_jButton2(this, JButton__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_saveJButton(this, JButton__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_jButton1(this, JButton__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_openJButton(this, JButton__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_jButton3(this, JButton__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_jButton4(this, JButton__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_jButton41(this, JButton__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_jButton5(this, JButton__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_animateJButton(this, JButton__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_playJButton(this, JButton__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_stopJjButton(this, JButton__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_jPanel1(this, JPanel__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_mainJPanel(this, JPanel__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_jTabbedPane(this, JTabbedPane__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_statusJPanel(this, JPanel__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__sset_statusJLabel(JLabel__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_menuJMenuBar(this, JMenuBar__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_fileJMenu(this, JMenu__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_newJMenuItem(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_openJMenuItem(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_saveJMenuItem(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_saveAsJMenuItem(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_exportJMenuItem1(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_exitJMenuItem(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_viewJMenu(this, JMenu__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_zoomInJMenuItem(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_zoomOutJMenuItem(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_objectJMenu(this, JMenu__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_explodeAllJMenuItem(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_frameJMenu(this, JMenu__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_previousFrameJMenuItem(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_nextFrameJMenuItem(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_removeJMenuItem(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_copyJMenuItem1(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_insertAfterJMenuItem(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_insertBeforeJMenuItem(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_generateJMenu(this, JMenu__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_centerJMenuItem(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_autoDamageJMenuItem(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_autoExplodeJMenuItem(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_autoGrowJMenuItem(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_jMenuItem1(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_autoRotateGenerationJMenuItem(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_autoSheildMenuItem(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_autoShrinkJMenuItem(this, JMenuItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__uset_jMenu1(this, JMenu__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__u_addWindowListener_1__hO(this, MyFrame_1__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_jButton2(this), jr_str(jr_lit("jls_9cb5b7fc1038ce26")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addActionListener_1__hO(MyFrame__uget_jButton2(this), MyFrame_2__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton2(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_saveJButton(this), jr_str(jr_lit("jls_fb33eb5a48019085")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addActionListener_1__hO(MyFrame__uget_saveJButton(this), MyFrame_3__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_saveJButton(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_jButton1(this), jr_str(jr_lit("jls_528e7d786e9e60b1")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addActionListener_1__hO(MyFrame__uget_jButton1(this), MyFrame_4__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_openJButton(this), jr_str(jr_lit("jls_3f3e650713c6053a")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addActionListener_1__hO(MyFrame__uget_openJButton(this), MyFrame_5__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_openJButton(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_jButton3(this), jr_str(jr_lit("jls_7884f1e38461ef51")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton3(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_jButton4(this), jr_str(jr_lit("jls_d6428e8e346b81ee")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton4(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_jButton41(this), jr_str(jr_lit("jls_8be9419fd1c5afa9")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton41(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_jButton5(this), jr_str(jr_lit("jls_c4e50c49ffe8a0da")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton5(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_animateJButton(this), jr_str(jr_lit("jls_0d8a76587e9bc4b8")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_animateJButton(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_playJButton(this), jr_str(jr_lit("jls_59ef9590e2ab4f4b")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addMouseListener_1__hO(MyFrame__uget_playJButton(this), MyFrame_6__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_playJButton(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_stopJjButton(this), jr_str(jr_lit("jls_c08517d2de686fb9")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addMouseListener_1__hO(MyFrame__uget_stopJjButton(this), MyFrame_7__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_stopJjButton(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_2__hOU(MyFrame__u_getContentPane_0(this), MyFrame__uget_jToolBar1(this), BorderLayout__sget_NORTH())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setLayout_1__hO(MyFrame__uget_jPanel1(this), GridLayout__new_2(1, 0))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setLayout_1__hO(MyFrame__uget_mainJPanel(this), GridLayout__new_2(1, 0))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setMinimumSize_1__hO(MyFrame__uget_jTabbedPane(this), Dimension__new_2(550, 400))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addChangeListener_1__hO(MyFrame__uget_jTabbedPane(this), MyFrame_8__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_mainJPanel(this), MyFrame__uget_jTabbedPane(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_jPanel1(this), MyFrame__uget_mainJPanel(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_2__hOU(MyFrame__u_getContentPane_0(this), MyFrame__uget_jPanel1(this), BorderLayout__sget_CENTER())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setLayout_1__hO(MyFrame__uget_statusJPanel(this), GridLayout__new_2(1, 0))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__sget_statusJLabel(), jr_str(jr_lit("jls_c8b69f11d21bbba7")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_statusJPanel(this), MyFrame__sget_statusJLabel())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_2__hOU(MyFrame__u_getContentPane_0(this), MyFrame__uget_statusJPanel(this), BorderLayout__sget_SOUTH())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_fileJMenu(this), jr_str(jr_lit("jls_adc549d00c267f13")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addActionListener_1__hO(MyFrame__uget_fileJMenu(this), MyFrame_9__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_newJMenuItem(this), jr_str(jr_lit("jls_9cb5b7fc1038ce26")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addActionListener_1__hO(MyFrame__uget_newJMenuItem(this), MyFrame_10__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_newJMenuItem(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_openJMenuItem(this), jr_str(jr_lit("jls_3f3e650713c6053a")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addActionListener_1__hO(MyFrame__uget_openJMenuItem(this), MyFrame_11__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_openJMenuItem(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_saveJMenuItem(this), jr_str(jr_lit("jls_fb33eb5a48019085")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addMouseListener_1__hO(MyFrame__uget_saveJMenuItem(this), MyFrame_12__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_saveJMenuItem(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_saveAsJMenuItem(this), jr_str(jr_lit("jls_e8c56e4237d0a186")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_saveAsJMenuItem(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_exportJMenuItem1(this), jr_str(jr_lit("jls_528e7d786e9e60b1")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addActionListener_1__hO(MyFrame__uget_exportJMenuItem1(this), MyFrame_13__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_exportJMenuItem1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_exitJMenuItem(this), jr_str(jr_lit("jls_c071fd8f0b1b0caf")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addActionListener_1__hO(MyFrame__uget_exitJMenuItem(this), MyFrame_14__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_exitJMenuItem(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_fileJMenu(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_viewJMenu(this), jr_str(jr_lit("jls_93821a63eb0bedee")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_zoomInJMenuItem(this), jr_str(jr_lit("jls_b398ffca1db85f0c")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addMouseListener_1__hO(MyFrame__uget_zoomInJMenuItem(this), MyFrame_15__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_viewJMenu(this), MyFrame__uget_zoomInJMenuItem(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_zoomOutJMenuItem(this), jr_str(jr_lit("jls_c4a0a94d5fe3faa7")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addMouseListener_1__hO(MyFrame__uget_zoomOutJMenuItem(this), MyFrame_16__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_viewJMenu(this), MyFrame__uget_zoomOutJMenuItem(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_viewJMenu(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_objectJMenu(this), jr_str(jr_lit("jls_85754e010b708a9d")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_explodeAllJMenuItem(this), jr_str(jr_lit("jls_d2b87cd4f83083aa")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addMouseListener_1__hO(MyFrame__uget_explodeAllJMenuItem(this), MyFrame_17__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_objectJMenu(this), MyFrame__uget_explodeAllJMenuItem(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_objectJMenu(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_frameJMenu(this), jr_str(jr_lit("jls_b65c8d5c82fbd799")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addActionListener_1__hO(MyFrame__uget_frameJMenu(this), MyFrame_18__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_previousFrameJMenuItem(this), jr_str(jr_lit("jls_c69a1dec575f99ed")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_previousFrameJMenuItem(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_nextFrameJMenuItem(this), jgetf_NEXT(CommonLabels__s_getInstance_0()))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_nextFrameJMenuItem(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_removeJMenuItem(this), jr_str(jr_lit("jls_e9a4157a6256a29e")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_removeJMenuItem(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_copyJMenuItem1(this), jr_str(jr_lit("jls_7884f1e38461ef51")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_copyJMenuItem1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_insertAfterJMenuItem(this), jr_str(jr_lit("jls_c51ee9267e880a3d")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_insertAfterJMenuItem(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_insertBeforeJMenuItem(this), jr_str(jr_lit("jls_f05404a2374273c9")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_insertBeforeJMenuItem(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_frameJMenu(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_generateJMenu(this), jr_str(jr_lit("jls_1bd515f525c215f7")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_centerJMenuItem(this), jr_str(jr_lit("jls_3e135f82824ed744")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addActionListener_1__hO(MyFrame__uget_centerJMenuItem(this), MyFrame_19__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_centerJMenuItem(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_autoDamageJMenuItem(this), jr_str(jr_lit("jls_695796ae11b1667f")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoDamageJMenuItem(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_autoExplodeJMenuItem(this), jr_str(jr_lit("jls_030d657896c4a2b0")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addMouseListener_1__hO(MyFrame__uget_autoExplodeJMenuItem(this), MyFrame_20__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoExplodeJMenuItem(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_autoGrowJMenuItem(this), jr_str(jr_lit("jls_07ea54de8ea7491f")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoGrowJMenuItem(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_jMenuItem1(this), jr_str(jr_lit("jls_d1e5b05c79645ec9")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addActionListener_1__hO(MyFrame__uget_jMenuItem1(this), MyFrame_21__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_jMenuItem1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_autoRotateGenerationJMenuItem(this), jr_str(jr_lit("jls_56cbdf4b2554e2a1")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addMouseListener_1__hO(MyFrame__uget_autoRotateGenerationJMenuItem(this), MyFrame_22__new_1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoRotateGenerationJMenuItem(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_autoSheildMenuItem(this), jr_str(jr_lit("jls_15ab3c940025d9d4")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoSheildMenuItem(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_autoShrinkJMenuItem(this), jr_str(jr_lit("jls_a1045c71811a3f9f")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoShrinkJMenuItem(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_generateJMenu(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setText_1__hS(MyFrame__uget_jMenu1(this), jr_str(jr_lit("jls_6c774be7dae6cd53")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_jMenu1(this))
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__u_setJMenuBar_1__hO(this, MyFrame__uget_menuJMenuBar(this))
-    if (jexc != 0) then
-        return 0
-    end
-    MyFrame__u_pack_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        MyFrame__uset_jToolBar1(this, JToolBar__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_jButton2(this, JButton__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_saveJButton(this, JButton__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_jButton1(this, JButton__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_openJButton(this, JButton__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_jButton3(this, JButton__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_jButton4(this, JButton__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_jButton41(this, JButton__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_jButton5(this, JButton__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_animateJButton(this, JButton__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_playJButton(this, JButton__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_stopJjButton(this, JButton__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_jPanel1(this, JPanel__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_mainJPanel(this, JPanel__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_jTabbedPane(this, JTabbedPane__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_statusJPanel(this, JPanel__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__sset_statusJLabel(JLabel__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_menuJMenuBar(this, JMenuBar__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_fileJMenu(this, JMenu__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_newJMenuItem(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_openJMenuItem(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_saveJMenuItem(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_saveAsJMenuItem(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_exportJMenuItem1(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_exitJMenuItem(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_viewJMenu(this, JMenu__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_zoomInJMenuItem(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_zoomOutJMenuItem(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_objectJMenu(this, JMenu__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_explodeAllJMenuItem(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_frameJMenu(this, JMenu__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_previousFrameJMenuItem(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_nextFrameJMenuItem(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_removeJMenuItem(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_copyJMenuItem1(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_insertAfterJMenuItem(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_insertBeforeJMenuItem(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_generateJMenu(this, JMenu__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_centerJMenuItem(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_autoDamageJMenuItem(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_autoExplodeJMenuItem(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_autoGrowJMenuItem(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_jMenuItem1(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_autoRotateGenerationJMenuItem(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_autoSheildMenuItem(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_autoShrinkJMenuItem(this, JMenuItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__uset_jMenu1(this, JMenu__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__u_addWindowListener_1__hO__xWindowAdapter(this, MyFrame_1__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_jButton2(this), jr_str(jr_lit("jls_9cb5b7fc1038ce26")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_jButton2(this), MyFrame_2__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton2(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_saveJButton(this), jr_str(jr_lit("jls_fb33eb5a48019085")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_saveJButton(this), MyFrame_3__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_saveJButton(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_jButton1(this), jr_str(jr_lit("jls_528e7d786e9e60b1")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_jButton1(this), MyFrame_4__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_openJButton(this), jr_str(jr_lit("jls_3f3e650713c6053a")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_openJButton(this), MyFrame_5__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_openJButton(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_jButton3(this), jr_str(jr_lit("jls_7884f1e38461ef51")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton3(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_jButton4(this), jr_str(jr_lit("jls_d6428e8e346b81ee")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton4(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_jButton41(this), jr_str(jr_lit("jls_8be9419fd1c5afa9")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton41(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_jButton5(this), jr_str(jr_lit("jls_c4e50c49ffe8a0da")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_jButton5(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_animateJButton(this), jr_str(jr_lit("jls_0d8a76587e9bc4b8")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_animateJButton(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_playJButton(this), jr_str(jr_lit("jls_59ef9590e2ab4f4b")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_playJButton(this), MyFrame_6__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_playJButton(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_stopJjButton(this), jr_str(jr_lit("jls_c08517d2de686fb9")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_stopJjButton(this), MyFrame_7__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_jToolBar1(this), MyFrame__uget_stopJjButton(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_2__hOU(MyFrame__u_getContentPane_0(this), MyFrame__uget_jToolBar1(this), BorderLayout__sget_NORTH())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setLayout_1__hO__xGridLayout(MyFrame__uget_jPanel1(this), GridLayout__new_2(1, 0))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setLayout_1__hO__xGridLayout(MyFrame__uget_mainJPanel(this), GridLayout__new_2(1, 0))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setMinimumSize_1__hO__xDimension(MyFrame__uget_jTabbedPane(this), Dimension__new_2(550, 400))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addChangeListener_1__hO__xChangeListener(MyFrame__uget_jTabbedPane(this), MyFrame_8__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_mainJPanel(this), MyFrame__uget_jTabbedPane(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_jPanel1(this), MyFrame__uget_mainJPanel(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_2__hOU(MyFrame__u_getContentPane_0(this), MyFrame__uget_jPanel1(this), BorderLayout__sget_CENTER())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setLayout_1__hO__xGridLayout(MyFrame__uget_statusJPanel(this), GridLayout__new_2(1, 0))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__sget_statusJLabel(), jr_str(jr_lit("jls_c8b69f11d21bbba7")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_statusJPanel(this), MyFrame__sget_statusJLabel())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_2__hOU(MyFrame__u_getContentPane_0(this), MyFrame__uget_statusJPanel(this), BorderLayout__sget_SOUTH())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_fileJMenu(this), jr_str(jr_lit("jls_adc549d00c267f13")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_fileJMenu(this), MyFrame_9__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_newJMenuItem(this), jr_str(jr_lit("jls_9cb5b7fc1038ce26")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_newJMenuItem(this), MyFrame_10__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_newJMenuItem(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_openJMenuItem(this), jr_str(jr_lit("jls_3f3e650713c6053a")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_openJMenuItem(this), MyFrame_11__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_openJMenuItem(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_saveJMenuItem(this), jr_str(jr_lit("jls_fb33eb5a48019085")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_saveJMenuItem(this), MyFrame_12__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_saveJMenuItem(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_saveAsJMenuItem(this), jr_str(jr_lit("jls_e8c56e4237d0a186")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_saveAsJMenuItem(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_exportJMenuItem1(this), jr_str(jr_lit("jls_528e7d786e9e60b1")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_exportJMenuItem1(this), MyFrame_13__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_exportJMenuItem1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_exitJMenuItem(this), jr_str(jr_lit("jls_c071fd8f0b1b0caf")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_exitJMenuItem(this), MyFrame_14__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_fileJMenu(this), MyFrame__uget_exitJMenuItem(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_fileJMenu(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_viewJMenu(this), jr_str(jr_lit("jls_93821a63eb0bedee")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_zoomInJMenuItem(this), jr_str(jr_lit("jls_b398ffca1db85f0c")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_zoomInJMenuItem(this), MyFrame_15__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_viewJMenu(this), MyFrame__uget_zoomInJMenuItem(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_zoomOutJMenuItem(this), jr_str(jr_lit("jls_c4a0a94d5fe3faa7")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_zoomOutJMenuItem(this), MyFrame_16__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_viewJMenu(this), MyFrame__uget_zoomOutJMenuItem(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_viewJMenu(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_objectJMenu(this), jr_str(jr_lit("jls_85754e010b708a9d")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_explodeAllJMenuItem(this), jr_str(jr_lit("jls_d2b87cd4f83083aa")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_explodeAllJMenuItem(this), MyFrame_17__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_objectJMenu(this), MyFrame__uget_explodeAllJMenuItem(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_objectJMenu(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_frameJMenu(this), jr_str(jr_lit("jls_b65c8d5c82fbd799")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_frameJMenu(this), MyFrame_18__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_previousFrameJMenuItem(this), jr_str(jr_lit("jls_c69a1dec575f99ed")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_previousFrameJMenuItem(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_nextFrameJMenuItem(this), jgetf_NEXT(CommonLabels__s_getInstance_0()))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_nextFrameJMenuItem(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_removeJMenuItem(this), jr_str(jr_lit("jls_e9a4157a6256a29e")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_removeJMenuItem(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_copyJMenuItem1(this), jr_str(jr_lit("jls_7884f1e38461ef51")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_copyJMenuItem1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_insertAfterJMenuItem(this), jr_str(jr_lit("jls_c51ee9267e880a3d")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_insertAfterJMenuItem(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_insertBeforeJMenuItem(this), jr_str(jr_lit("jls_f05404a2374273c9")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_frameJMenu(this), MyFrame__uget_insertBeforeJMenuItem(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_frameJMenu(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_generateJMenu(this), jr_str(jr_lit("jls_1bd515f525c215f7")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_centerJMenuItem(this), jr_str(jr_lit("jls_3e135f82824ed744")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_centerJMenuItem(this), MyFrame_19__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_centerJMenuItem(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_autoDamageJMenuItem(this), jr_str(jr_lit("jls_695796ae11b1667f")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoDamageJMenuItem(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_autoExplodeJMenuItem(this), jr_str(jr_lit("jls_030d657896c4a2b0")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_autoExplodeJMenuItem(this), MyFrame_20__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoExplodeJMenuItem(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_autoGrowJMenuItem(this), jr_str(jr_lit("jls_07ea54de8ea7491f")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoGrowJMenuItem(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_jMenuItem1(this), jr_str(jr_lit("jls_d1e5b05c79645ec9")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addActionListener_1__hO__xActionListener(MyFrame__uget_jMenuItem1(this), MyFrame_21__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_jMenuItem1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_autoRotateGenerationJMenuItem(this), jr_str(jr_lit("jls_56cbdf4b2554e2a1")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addMouseListener_1__hO__xMouseAdapter(MyFrame__uget_autoRotateGenerationJMenuItem(this), MyFrame_22__new_1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoRotateGenerationJMenuItem(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_autoSheildMenuItem(this), jr_str(jr_lit("jls_15ab3c940025d9d4")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoSheildMenuItem(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_autoShrinkJMenuItem(this), jr_str(jr_lit("jls_a1045c71811a3f9f")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_generateJMenu(this), MyFrame__uget_autoShrinkJMenuItem(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_generateJMenu(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setText_1__hS(MyFrame__uget_jMenu1(this), jr_str(jr_lit("jls_6c774be7dae6cd53")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO(MyFrame__uget_menuJMenuBar(this), MyFrame__uget_jMenu1(this))
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__u_setJMenuBar_1__hO(this, MyFrame__uget_menuJMenuBar(this))
+        if (jexc != 0) then
+            return 0
+        end
+        MyFrame__u_pack_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -839,24 +839,24 @@ def MyFrame__m_explodeAllJMenuItemMousePressed_1__pO(this, p_evt)
     l_evt = 0
     l_e = 0
     l_evt = p_evt
-    while true do
-        MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_EXPLODE(), 0)))
-        if (jexc != 0) then
+        while true do
+            MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_EXPLODE(), 0)))
+            if (jexc != 0) then
+                break
+            end
             break
         end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(MyFrame__uget_logUtil(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit("jls_d74f190d635eb189")), l_e)
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(MyFrame__uget_logUtil(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit("jls_d74f190d635eb189")), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+        end
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -864,114 +864,114 @@ def MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO(this, p_evt)
     l_evt = 0
     l_e = 0
     l_evt = p_evt
-    while true do
-        MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_AUTOEXPLODE(), 0)))
-        if (jexc != 0) then
+        while true do
+            MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_AUTOEXPLODE(), 0)))
+            if (jexc != 0) then
+                break
+            end
             break
         end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(MyFrame__uget_logUtil(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit("jls_12d39531f3cbc3e0")), l_e)
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(MyFrame__uget_logUtil(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit("jls_12d39531f3cbc3e0")), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+        end
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
 def MyFrame__m_stopJjButtonMousePressed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    jm_stop_0(jm_getSelectedWorkArea_0(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_stop_0(jm_getSelectedWorkArea_0(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def MyFrame__m_playJButtonMousePressed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    jm_play_0(jm_getSelectedWorkArea_0(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_play_0(jm_getSelectedWorkArea_0(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    jm_setVisible_1__hZ(MyFrame__uget_rotateJDialog(this), 1)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setVisible_1__hZ(MyFrame__uget_rotateJDialog(this), 1)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def MyFrame__m_zoomOutJMenuItemMousePressed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    jm_changeZoom_1__hI(jm_getSelectedWorkArea_0(this), ((-1)))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_changeZoom_1__hI(jm_getSelectedWorkArea_0(this), ((-1)))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def MyFrame__m_zoomInJMenuItemMousePressed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    jm_changeZoom_1__hI(jm_getSelectedWorkArea_0(this), 1)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_changeZoom_1__hI(jm_getSelectedWorkArea_0(this), 1)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def MyFrame__m_openJMenuItemActionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    jm_openGraphics_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_openGraphics_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def MyFrame__m_exportJMenuItem1ActionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    jm_export_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_export_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def MyFrame__m_saveJMenuItemMousePressed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    jm_save_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_save_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def MyFrame__m_jTabbedPaneStateChanged_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    jm_updateSelectedWorkArea_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_updateSelectedWorkArea_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -984,20 +984,20 @@ end
 def MyFrame__m_exitJMenuItemActionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    System__s_exit_1__hI(0)
-    if (jexc != 0) then
-        return 0
-    end
+        System__s_exit_1__hI(0)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def MyFrame__m_newJMenuItemActionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    jm_newGraphics_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_newGraphics_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -1010,30 +1010,30 @@ end
 def MyFrame__m_exitForm_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    System__s_exit_1__hI(0)
-    if (jexc != 0) then
-        return 0
-    end
+        System__s_exit_1__hI(0)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def MyFrame__m_openJButtonActionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    jm_openGraphics_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_openGraphics_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def MyFrame__m_jButton2ActionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    jm_newGraphics_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_newGraphics_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -1041,44 +1041,44 @@ def MyFrame__m_centerJMenuItemActionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_e = 0
     l_evt = p_evt
-    while true do
-        MyCanvasEventService__s_fire_1__hO(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_CENTER(), 0)))
-        if (jexc != 0) then
+        while true do
+            MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_CENTER(), 0)))
+            if (jexc != 0) then
+                break
+            end
             break
         end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(MyFrame__uget_logUtil(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit("jls_647ffa73bb55adc8")), l_e)
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(MyFrame__uget_logUtil(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit("jls_647ffa73bb55adc8")), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+        end
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
 def MyFrame__m_saveJButtonActionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    jm_save_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_save_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def MyFrame__m_jButton1ActionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    jm_export_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_export_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -1086,87 +1086,87 @@ def MyFrame__m_jMenuItem1ActionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_e = 0
     l_evt = p_evt
-    while true do
-        jm_autoMirror_0(jm_getSelectedWorkArea_0(this))
-        if (jexc != 0) then
+        while true do
+            jm_autoMirror_0(jm_getSelectedWorkArea_0(this))
+            if (jexc != 0) then
+                break
+            end
             break
         end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(MyFrame__uget_logUtil(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit("jls_647ffa73bb55adc8")), l_e)
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(MyFrame__uget_logUtil(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit("jls_647ffa73bb55adc8")), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+        end
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
 def MyFrame__m_onFiles_1__pA(this, p_files)
     l_files = 0
     l_index = 0
-    jfirst_N92153 = 0
+    jfirst_N89124 = 0
     l_document = 0
     l_workAreaJPanel = 0
     l_e = 0
     l_files = p_files
-    while true do
-        jm_putF_3__hSOS(MyFrame__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_181bc4ec2608d079")), jr_strOf(l_files)), this, jr_str(jr_lit("jls_ffa9ee3828a1071e")))
-        if (jexc != 0) then
-            break
-        end
-        l_index = 0
-        jfirst_N92153 = 1
         while true do
-            if (not (jfirst_N92153 != 0)) then
-                l_index = ji((l_index + 1))
-            end
-            jfirst_N92153 = 0
-            if (not (l_index < jr_alen(l_files))) then
-                break
-            end
-            l_document = jm_createDocument_1__hO(DomHelper__s_getInstance_0(), jr_aget(l_files, l_index))
+            jm_putF_3__hSOS(MyFrame__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_181bc4ec2608d079")), jr_strOf(l_files)), this, jr_str(jr_lit("jls_ffa9ee3828a1071e")))
             if (jexc != 0) then
                 break
             end
-            l_workAreaJPanel = WorkAreaJPanel__new_2(WorkAreaDom__new_1(l_document), jm_getSize_0(this))
+            l_index = 0
+            jfirst_N89124 = 1
+            while true do
+                if (not (jfirst_N89124 != 0)) then
+                    l_index = ji((l_index + 1))
+                end
+                jfirst_N89124 = 0
+                if (not (l_index < jr_alen(l_files))) then
+                    break
+                end
+                l_document = jm_createDocument_1__hO(DomHelper__s_getInstance_0(), jr_aget(l_files, l_index))
+                if (jexc != 0) then
+                    break
+                end
+                l_workAreaJPanel = WorkAreaJPanel__new_2(WorkAreaDom__new_1(l_document), jm_getSize_0(this))
+                if (jexc != 0) then
+                    break
+                end
+                jm_setLayout_1__hO__xGridLayout(l_workAreaJPanel, GridLayout__new_2(1, 1))
+                if (jexc != 0) then
+                    break
+                end
+                jm_add_1__hO__xWorkAreaJPanelInterface(this, l_workAreaJPanel)
+                if (jexc != 0) then
+                    break
+                end
+            end
             if (jexc != 0) then
                 break
             end
-            jm_setLayout_1__hO(l_workAreaJPanel, GridLayout__new_2(1, 1))
+            jm_setVisible_1__hZ(MyFrame__uget_fileJDialog(this), 0)
             if (jexc != 0) then
                 break
             end
-            jm_add_1__hO(this, l_workAreaJPanel)
-            if (jexc != 0) then
-                break
-            end
-        end
-        if (jexc != 0) then
             break
         end
-        jm_setVisible_1__hZ(MyFrame__uget_fileJDialog(this), 0)
-        if (jexc != 0) then
-            break
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(MyFrame__uget_logUtil(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit("jls_ffa9ee3828a1071e")), l_e)
+            if (jexc != 0) then
+                return 0
+            end
         end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(MyFrame__uget_logUtil(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit("jls_ffa9ee3828a1071e")), l_e)
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -1175,60 +1175,60 @@ def MyFrame__m_newGraphics_0(this)
     l_dim = 0
     l_newDialog = 0
     l_e = 0
-    while true do
-        l_newName = jr_concat(jr_str(jr_lit("jls_5215e5b4520b27e7")), jr_strOfLong(MyFrame__sget_numberOfWorkAreas()))
-        l_dim = jm_getSize_0(this)
-        if (jexc != 0) then
-            break
-        end
-        l_newDialog = NewWorkAreaJDialog__new_4(this, 0, l_dim, l_newName)
-        if (jexc != 0) then
-            break
-        end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT()) != 0) then
-            jm_put_4__hSOSU(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit("jls_3c0fe3603e5f6b5d")), l_e)
+        while true do
+            l_newName = jr_concat(jr_str(jr_lit("jls_5215e5b4520b27e7")), jr_strOfLong(MyFrame__sget_numberOfWorkAreas()))
+            l_dim = jm_getSize_0(this)
             if (jexc != 0) then
-                return 0
+                break
+            end
+            l_newDialog = NewWorkAreaJDialog__new_4(this, 0, l_dim, l_newName)
+            if (jexc != 0) then
+                break
+            end
+            break
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT()) != 0) then
+                jm_put_4__hSOSU(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit("jls_3c0fe3603e5f6b5d")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
             end
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def MyFrame__m_openGraphics_0(this)
     l_e = 0
-    while true do
-        jm_putF_3__hSOS(MyFrame__uget_logUtil(this), jr_str(jr_lit("jls_1a53ceb7b7995044")), this, jr_str(jr_lit("jls_8132cb0d24692136")))
-        if (jexc != 0) then
-            break
-        end
-        jm_setVisible_1__hZ(MyFrame__uget_fileJDialog(this), 1)
-        if (jexc != 0) then
-            break
-        end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT()) != 0) then
-            jm_put_4__hSOSU(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit("jls_1c1d7a6e7ed6109b")), l_e)
+        while true do
+            jm_putF_3__hSOS(MyFrame__uget_logUtil(this), jr_str(jr_lit("jls_1a53ceb7b7995044")), this, jr_str(jr_lit("jls_8132cb0d24692136")))
             if (jexc != 0) then
-                return 0
+                break
+            end
+            jm_setVisible_1__hZ(MyFrame__uget_fileJDialog(this), 1)
+            if (jexc != 0) then
+                break
+            end
+            break
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT()) != 0) then
+                jm_put_4__hSOSU(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit("jls_1c1d7a6e7ed6109b")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
             end
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -1237,72 +1237,72 @@ def MyFrame__m_export_0(this)
     l_file = 0
     l_document = 0
     l_e = 0
-    while true do
-        l_workAreaJPanel = jm_getSelectedComponent_0(MyFrame__uget_jTabbedPane(this))
-        if (jexc != 0) then
-            break
-        end
-        l_file = File__new_1(jr_concat(jr_concat(jr_concat(MyFrame__uget_SAVE_PATH(this), jr_str(jr_lit("jls_885bf69dc0168f36"))), jm_getName_0(l_workAreaJPanel)), MyFrame__uget_JAVAEXTENSION(this)))
-        if (jexc != 0) then
-            break
-        end
-        l_document = jm_toDocument_0(l_workAreaJPanel)
-        if (jexc != 0) then
-            break
-        end
-        jm_putF_3__hSOS(MyFrame__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_3d3913f7e19622e8")), jm_toString_1__hO(DomHelper__s_getInstance_0(), l_document)), this, jr_str(jr_lit("jls_298f1e0ccd0e62a2")))
-        if (jexc != 0) then
-            break
-        end
-        jm_export_3__hOSO(MyFrame__uget_xslHelper(this), l_file, jr_concat(jr_concat(MyFrame__sget_TEMPLATE_EXPORT_PATH(), jr_str(jr_lit("jls_885bf69dc0168f36"))), MyFrame__uget_JAVA_TEMPLATE(this)), l_document)
-        if (jexc != 0) then
-            break
-        end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT()) != 0) then
-            jm_put_4__hSOSU(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit("jls_e2d68f5240c76ff7")), l_e)
+        while true do
+            l_workAreaJPanel = jm_getSelectedComponent_0(MyFrame__uget_jTabbedPane(this))
             if (jexc != 0) then
-                return 0
+                break
+            end
+            l_file = File__new_1(jr_concat(jr_concat(jr_concat(MyFrame__uget_SAVE_PATH(this), jr_str(jr_lit("jls_885bf69dc0168f36"))), jm_getName_0(l_workAreaJPanel)), MyFrame__uget_JAVAEXTENSION(this)))
+            if (jexc != 0) then
+                break
+            end
+            l_document = jm_toDocument_0(l_workAreaJPanel)
+            if (jexc != 0) then
+                break
+            end
+            jm_putF_3__hSOS(MyFrame__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_3d3913f7e19622e8")), jm_toString_1__hO__xDocument(DomHelper__s_getInstance_0(), l_document)), this, jr_str(jr_lit("jls_298f1e0ccd0e62a2")))
+            if (jexc != 0) then
+                break
+            end
+            jm_export_3__hOSO__xFile_String_Document(MyFrame__uget_xslHelper(this), l_file, jr_concat(jr_concat(MyFrame__sget_TEMPLATE_EXPORT_PATH(), jr_str(jr_lit("jls_885bf69dc0168f36"))), MyFrame__uget_JAVA_TEMPLATE(this)), l_document)
+            if (jexc != 0) then
+                break
+            end
+            break
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT()) != 0) then
+                jm_put_4__hSOSU(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit("jls_e2d68f5240c76ff7")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
             end
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def MyFrame__m_save_0(this)
     l_workAreaJPanel = 0
     l_e = 0
-    while true do
-        l_workAreaJPanel = jm_getSelectedComponent_0(MyFrame__uget_jTabbedPane(this))
-        if (jexc != 0) then
-            break
-        end
-        jm_save_2__hOU(DomHelper__s_getInstance_0(), File__new_1(jr_concat(jr_concat(jr_concat(MyFrame__uget_SAVE_PATH(this), jr_str(jr_lit("jls_885bf69dc0168f36"))), jm_getName_0(l_workAreaJPanel)), MyFrame__uget_SAVEEXTENSION(this))), jm_toDocument_0(l_workAreaJPanel))
-        if (jexc != 0) then
-            break
-        end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT()) != 0) then
-            jm_put_4__hSOSU(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jgetf_SAVE(MyFrame__uget_commonStrings(this)), l_e)
+        while true do
+            l_workAreaJPanel = jm_getSelectedComponent_0(MyFrame__uget_jTabbedPane(this))
             if (jexc != 0) then
-                return 0
+                break
+            end
+            jm_save_2__hOU(DomHelper__s_getInstance_0(), File__new_1(jr_concat(jr_concat(jr_concat(MyFrame__uget_SAVE_PATH(this), jr_str(jr_lit("jls_885bf69dc0168f36"))), jm_getName_0(l_workAreaJPanel)), MyFrame__uget_SAVEEXTENSION(this))), jm_toDocument_0(l_workAreaJPanel))
+            if (jexc != 0) then
+                break
+            end
+            break
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT()) != 0) then
+                jm_put_4__hSOSU(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jgetf_SAVE(MyFrame__uget_commonStrings(this)), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
             end
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -1311,67 +1311,67 @@ def MyFrame__m_onHashMap_1__pO(this, p_hashMap)
     l_angleIncrementInteger = 0
     l_totalRotationInteger = 0
     l_hashMap = p_hashMap
-    l_angleIncrementInteger = jm_get_1__hU(l_hashMap, Integer__s_valueOf_1__hI(0))
-    if (jexc != 0) then
-        return 0
-    end
-    l_totalRotationInteger = jm_get_1__hU(l_hashMap, Integer__s_valueOf_1__hI(1))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_autoRotate_2__hII(jm_getSelectedWorkArea_0(this), jm_intValue_0(l_angleIncrementInteger), jm_intValue_0(l_totalRotationInteger))
-    if (jexc != 0) then
-        return 0
-    end
+        l_angleIncrementInteger = jm_get_1__hU(l_hashMap, Integer__s_valueOf_1__hI(0))
+        if (jexc != 0) then
+            return 0
+        end
+        l_totalRotationInteger = jm_get_1__hU(l_hashMap, Integer__s_valueOf_1__hI(1))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_autoRotate_2__hII(jm_getSelectedWorkArea_0(this), jm_intValue_0(l_angleIncrementInteger), jm_intValue_0(l_totalRotationInteger))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def MyFrame__m_getSelectedWorkArea_0(this)
-    return jm_getSelectedComponent_0(MyFrame__uget_jTabbedPane(this))
+        return jm_getSelectedComponent_0(MyFrame__uget_jTabbedPane(this))
     return 0
     return 0
 end
 def MyFrame__m_updateSelectedWorkArea_0(this)
     l_numberOfTabs = 0
     l_index = 0
-    jfirst_N94496 = 0
+    jfirst_N91467 = 0
     l_workAreaJPanel = 0
-    l_numberOfTabs = jm_getTabCount_0(MyFrame__uget_jTabbedPane(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N94496 = 1
-    while true do
-        if (not (jfirst_N94496 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N94496 = 0
-        if (not (l_index < l_numberOfTabs)) then
-            break
-        end
-        l_workAreaJPanel = jm_getComponentAt_1__hI(MyFrame__uget_jTabbedPane(this), l_index)
-        if (jexc != 0) then
-            break
-        end
-        jm_deselect_0(l_workAreaJPanel)
-        if (jexc != 0) then
-            break
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    l_workAreaJPanel = jm_getSelectedComponent_0(MyFrame__uget_jTabbedPane(this))
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_workAreaJPanel != 0) then
-        jm_select_0(l_workAreaJPanel)
+        l_numberOfTabs = jm_getTabCount_0(MyFrame__uget_jTabbedPane(this))
         if (jexc != 0) then
             return 0
         end
-    end
+        l_index = 0
+        jfirst_N91467 = 1
+        while true do
+            if (not (jfirst_N91467 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N91467 = 0
+            if (not (l_index < l_numberOfTabs)) then
+                break
+            end
+            l_workAreaJPanel = jm_getComponentAt_1__hI(MyFrame__uget_jTabbedPane(this), l_index)
+            if (jexc != 0) then
+                break
+            end
+            jm_deselect_0(l_workAreaJPanel)
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        l_workAreaJPanel = jm_getSelectedComponent_0(MyFrame__uget_jTabbedPane(this))
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_workAreaJPanel != 0) then
+            jm_select_0(l_workAreaJPanel)
+            if (jexc != 0) then
+                return 0
+            end
+        end
     return 0
     return 0
 end
@@ -1380,59 +1380,59 @@ def MyFrame__m_add_1__pO(this, p_newCanvasInterface)
     l_animationThread = 0
     l_e = 0
     l_newCanvasInterface = p_newCanvasInterface
-    while true do
-        MyFrame__uset_numberOfWorkAreas(this, ji((MyFrame__uget_numberOfWorkAreas(this) + 1)))
-        if (MyFrame__uget_numberOfWorkAreas(this) == MyFrame__sget_MAXWORKAREAS()) then
-            jthrow(Exception__new_0())
+        while true do
+            MyFrame__uset_numberOfWorkAreas(this, ji((MyFrame__uget_numberOfWorkAreas(this) + 1)))
+            if (MyFrame__uget_numberOfWorkAreas(this) == MyFrame__sget_MAXWORKAREAS()) then
+                jthrow(Exception__new_0())
+                if (jexc != 0) then
+                    break
+                end
+            end
+            jm_addTab_2__hSO__xString_JPanel(MyFrame__uget_jTabbedPane(this), jm_getName_0(l_newCanvasInterface), l_newCanvasInterface)
             if (jexc != 0) then
                 break
             end
-        end
-        jm_addTab_2__hSO(MyFrame__uget_jTabbedPane(this), jm_getName_0(l_newCanvasInterface), l_newCanvasInterface)
-        if (jexc != 0) then
-            break
-        end
-        jm_setSelectedComponent_1__hO(MyFrame__uget_jTabbedPane(this), l_newCanvasInterface)
-        if (jexc != 0) then
-            break
-        end
-        l_animationThread = Thread__new_1(l_newCanvasInterface)
-        if (jexc != 0) then
-            break
-        end
-        jm_start_0(l_animationThread)
-        if (jexc != 0) then
-            break
-        end
-        jm_updateSelectedWorkArea_0(this)
-        if (jexc != 0) then
-            break
-        end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (LOGGING__s_contains_1__hU(LOGGING__sget_GRAPHICSCREATION()) != 0) then
-            jm_put_4__hSOSU(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit("jls_e2dab58c3ebb48b4")), l_e)
+            jm_setSelectedComponent_1__hO__xJPanel(MyFrame__uget_jTabbedPane(this), l_newCanvasInterface)
             if (jexc != 0) then
-                return 0
+                break
+            end
+            l_animationThread = Thread__new_1(l_newCanvasInterface)
+            if (jexc != 0) then
+                break
+            end
+            jm_start_0(l_animationThread)
+            if (jexc != 0) then
+                break
+            end
+            jm_updateSelectedWorkArea_0(this)
+            if (jexc != 0) then
+                break
+            end
+            break
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (LOGGING__s_contains_1__hU(LOGGING__sget_GRAPHICSCREATION()) != 0) then
+                jm_put_4__hSOSU(MyFrame__uget_guiLog(this), jgetf_EXCEPTION(MyFrame__uget_commonStrings(this)), this, jr_str(jr_lit("jls_e2dab58c3ebb48b4")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
             end
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def MyFrame__m_keyPressed_1__pO(this, p_keyEvent)
     l_keyEvent = 0
     l_keyEvent = p_keyEvent
-    jm_keyPressed_1__hO(jm_getSelectedWorkArea_0(this), l_keyEvent)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_keyPressed_1__hO__xAwtKeyEvent(jm_getSelectedWorkArea_0(this), l_keyEvent)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -1454,36 +1454,36 @@ def MyFrame__s_main_1__pA(p_args)
     l_logUtil = 0
     MyFrame__clinit()
     l_args = p_args
-    while true do
-        AngleFactory__s_getInstance_0()
-        if (jexc != 0) then
+        while true do
+            AngleFactory__s_getInstance_0()
+            if (jexc != 0) then
+                break
+            end
+            jm_init_0(SmallIntegerSingletonFactory__s_getInstance_0())
+            if (jexc != 0) then
+                break
+            end
+            jm_show_0(MyFrame__new_0())
+            if (jexc != 0) then
+                break
+            end
             break
         end
-        jm_init_0(SmallIntegerSingletonFactory__s_getInstance_0())
-        if (jexc != 0) then
-            break
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_logUtil = LogUtil__s_getInstance_0()
+            if (jexc != 0) then
+                return 0
+            end
+            jm_put_4__hSNSU(l_logUtil, jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), 0, jr_str(jr_lit("jls_99c1c6f91bb9262d")), l_e)
+            if (jexc != 0) then
+                return 0
+            end
         end
-        jm_show_0(MyFrame__new_0())
-        if (jexc != 0) then
-            break
-        end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_logUtil = LogUtil__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-        jm_put_4__hSNSU(l_logUtil, jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), 0, jr_str(jr_lit("jls_99c1c6f91bb9262d")), l_e)
-        if (jexc != 0) then
-            return 0
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -1516,10 +1516,10 @@ end
 def MyFrame_1__m_windowClosing_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_1__u_exitForm_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_1__u_exitForm_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -1552,10 +1552,10 @@ end
 def MyFrame_2__m_actionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_2__u_jButton2ActionPerformed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_2__u_jButton2ActionPerformed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -1588,10 +1588,10 @@ end
 def MyFrame_3__m_actionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_3__u_saveJButtonActionPerformed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_3__u_saveJButtonActionPerformed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -1624,10 +1624,10 @@ end
 def MyFrame_4__m_actionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_4__u_jButton1ActionPerformed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_4__u_jButton1ActionPerformed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -1660,10 +1660,10 @@ end
 def MyFrame_5__m_actionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_5__u_openJButtonActionPerformed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_5__u_openJButtonActionPerformed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -1696,10 +1696,10 @@ end
 def MyFrame_6__m_mousePressed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_6__u_playJButtonMousePressed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_6__u_playJButtonMousePressed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -1732,10 +1732,10 @@ end
 def MyFrame_7__m_mousePressed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_7__u_stopJjButtonMousePressed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_7__u_stopJjButtonMousePressed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -1768,10 +1768,10 @@ end
 def MyFrame_8__m_stateChanged_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_8__u_jTabbedPaneStateChanged_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_8__u_jTabbedPaneStateChanged_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -1804,10 +1804,10 @@ end
 def MyFrame_9__m_actionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_9__u_fileJMenuActionPerformed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_9__u_fileJMenuActionPerformed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -1840,10 +1840,10 @@ end
 def MyFrame_10__m_actionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_10__u_newJMenuItemActionPerformed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_10__u_newJMenuItemActionPerformed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -1876,10 +1876,10 @@ end
 def MyFrame_11__m_actionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_11__u_openJMenuItemActionPerformed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_11__u_openJMenuItemActionPerformed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -1912,10 +1912,10 @@ end
 def MyFrame_12__m_mousePressed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_12__u_saveJMenuItemMousePressed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_12__u_saveJMenuItemMousePressed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -1948,10 +1948,10 @@ end
 def MyFrame_13__m_actionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_13__u_exportJMenuItem1ActionPerformed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_13__u_exportJMenuItem1ActionPerformed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -1984,10 +1984,10 @@ end
 def MyFrame_14__m_actionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_14__u_exitJMenuItemActionPerformed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_14__u_exitJMenuItemActionPerformed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -2020,10 +2020,10 @@ end
 def MyFrame_15__m_mousePressed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_15__u_zoomInJMenuItemMousePressed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_15__u_zoomInJMenuItemMousePressed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -2056,10 +2056,10 @@ end
 def MyFrame_16__m_mousePressed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_16__u_zoomOutJMenuItemMousePressed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_16__u_zoomOutJMenuItemMousePressed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -2092,10 +2092,10 @@ end
 def MyFrame_17__m_mousePressed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_17__u_explodeAllJMenuItemMousePressed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_17__u_explodeAllJMenuItemMousePressed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -2128,10 +2128,10 @@ end
 def MyFrame_18__m_actionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_18__u_frameJMenuActionPerformed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_18__u_frameJMenuActionPerformed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -2164,10 +2164,10 @@ end
 def MyFrame_19__m_actionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_19__u_centerJMenuItemActionPerformed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_19__u_centerJMenuItemActionPerformed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -2200,10 +2200,10 @@ end
 def MyFrame_20__m_mousePressed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_20__u_autoExplodeJMenuItemMousePressed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_20__u_autoExplodeJMenuItemMousePressed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -2236,10 +2236,10 @@ end
 def MyFrame_21__m_actionPerformed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_21__u_jMenuItem1ActionPerformed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_21__u_jMenuItem1ActionPerformed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end
@@ -2272,10 +2272,10 @@ end
 def MyFrame_22__m_mousePressed_1__pO(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-    MyFrame_22__u_autoRotateGenerationJMenuItemMousePressed_1__hU(this, l_evt)
-    if (jexc != 0) then
-        return 0
-    end
+                MyFrame_22__u_autoRotateGenerationJMenuItemMousePressed_1__hU(this, l_evt)
+                if (jexc != 0) then
+                    return 0
+                end
     return 0
     return 0
 end

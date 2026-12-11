@@ -38,7 +38,7 @@ def MidletExitProcessor__init_1(this, p_midlet)
         return 0
     end
     MidletExitProcessor__initFields(this)
-    MidletExitProcessor__uset_midlet(this, l_midlet)
+        MidletExitProcessor__uset_midlet(this, l_midlet)
     return 0
     return 0
 end

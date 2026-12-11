@@ -63,7 +63,7 @@ def NullRTSFormInputFactory__new_0()
 end
 def NullRTSFormInputFactory__s_getInstance_0()
     NullRTSFormInputFactory__clinit()
-    return NullRTSFormInputFactory__sget_SINGLETON()
+        return NullRTSFormInputFactory__sget_SINGLETON()
     return 0
     return 0
 end

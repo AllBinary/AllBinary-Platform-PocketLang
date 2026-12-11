@@ -32,15 +32,15 @@ end
 def NewValidationView__init_1(this, p_transformInfoInterface)
     l_transformInfoInterface = 0
     l_transformInfoInterface = p_transformInfoInterface
-    InventoryItemView__init_2(this, l_transformInfoInterface, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
-    if (jexc != 0) then
-        return 0
-    end
-    NewValidationView__initFields(this)
-    NewValidationView__uset_itemInterface(this, BasicItem__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        InventoryItemView__init_2(this, l_transformInfoInterface, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+        if (jexc != 0) then
+            return 0
+        end
+        NewValidationView__initFields(this)
+        NewValidationView__uset_itemInterface(this, BasicItem__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -57,37 +57,37 @@ def NewValidationView__new_1(p_transformInfoInterface)
 end
 def NewValidationView__m_isValid_0(this)
     l_e = 0
-    while true do
-        return 1
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        return 0
-    end
+        while true do
+            return 1
+            break
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            return 0
+        end
     return 0
     return 0
 end
 def NewValidationView__m_toValidationInfoDoc_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def NewValidationView__m_toValidationInfoNode_1__pO(this, p_document)
     l_document = 0
     l_document = p_document
-    return 0
+        return 0
     return 0
     return 0
 end
 def NewValidationView__m_validationInfo_0(this)
-    return jr_str(jr_lit("jls_5e5ff87e37b49a16"))
+        return jr_str(jr_lit("jls_5e5ff87e37b49a16"))
     return 0
     return 0
 end
 def NewValidationView__m_getTransformInfoInterface_0(this)
-    return InventoryItemView__m_getTransformInfoInterface_0(this)
+        return InventoryItemView__m_getTransformInfoInterface_0(this)
     return 0
     return 0
 end

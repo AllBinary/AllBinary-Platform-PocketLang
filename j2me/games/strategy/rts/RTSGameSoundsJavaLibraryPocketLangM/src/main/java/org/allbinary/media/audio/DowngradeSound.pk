@@ -42,11 +42,11 @@ def DowngradeSound__initFields(this)
     return 0
 end
 def DowngradeSound__init_0(this)
-    CompositeSound__init_1(this, jr_str(jr_lit("jls_ba620d3d064255b7")))
-    if (jexc != 0) then
-        return 0
-    end
-    DowngradeSound__initFields(this)
+        CompositeSound__init_1(this, jr_str(jr_lit("jls_ba620d3d064255b7")))
+        if (jexc != 0) then
+            return 0
+        end
+        DowngradeSound__initFields(this)
     return 0
     return 0
 end
@@ -63,7 +63,7 @@ def DowngradeSound__new_0()
 end
 def DowngradeSound__s_getInstance_0()
     DowngradeSound__clinit()
-    return DowngradeSound__sget_soundInterface()
+        return DowngradeSound__sget_soundInterface()
     return 0
     return 0
 end

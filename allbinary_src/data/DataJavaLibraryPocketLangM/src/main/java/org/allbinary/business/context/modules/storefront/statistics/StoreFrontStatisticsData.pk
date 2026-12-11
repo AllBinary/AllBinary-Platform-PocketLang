@@ -49,7 +49,7 @@ def StoreFrontStatisticsData__initFields(this)
 end
 def StoreFrontStatisticsData__s_getInstance_0()
     StoreFrontStatisticsData__clinit()
-    return StoreFrontStatisticsData__sget_instance()
+        return StoreFrontStatisticsData__sget_instance()
     return 0
     return 0
 end

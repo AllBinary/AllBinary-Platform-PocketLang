@@ -53,7 +53,7 @@ def ImagesRatioUtil__initFields(this)
 end
 def ImagesRatioUtil__s_getInstance_0()
     ImagesRatioUtil__clinit()
-    return ImagesRatioUtil__sget_instance()
+        return ImagesRatioUtil__sget_instance()
     return 0
     return 0
 end
@@ -86,32 +86,32 @@ def ImagesRatioUtil__m_isEqual_2__pAI(this, p_bufferedImageArray, p_totalImages)
     jfirst_N69540 = 0
     l_bufferedImageArray = p_bufferedImageArray
     l_totalImages = p_totalImages
-    l_end = l_totalImages
-    if (jr_alen(l_bufferedImageArray) < l_totalImages) then
-        l_end = jr_alen(l_bufferedImageArray)
-    end
-    l_ratio = (jr_ddiv(jm_getWidth_0(jr_aget(l_bufferedImageArray, 0)), jm_getHeight_0(jr_aget(l_bufferedImageArray, 0))))
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 1
-    jfirst_N69540 = 1
-    while true do
-        if (not (jfirst_N69540 != 0)) then
-            l_index = ji((l_index + 1))
+        l_end = l_totalImages
+        if (jr_alen(l_bufferedImageArray) < l_totalImages) then
+            l_end = jr_alen(l_bufferedImageArray)
         end
-        jfirst_N69540 = 0
-        if (not (l_index < l_end)) then
-            break
-        end
-        if (not jr_dceq(l_ratio, (jr_ddiv(jm_getWidth_0(jr_aget(l_bufferedImageArray, l_index)), jm_getHeight_0(jr_aget(l_bufferedImageArray, l_index)))))) then
+        l_ratio = (jr_ddiv(jm_getWidth_0(jr_aget(l_bufferedImageArray, 0)), jm_getHeight_0(jr_aget(l_bufferedImageArray, 0))))
+        if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return 1
+        l_index = 1
+        jfirst_N69540 = 1
+        while true do
+            if (not (jfirst_N69540 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N69540 = 0
+            if (not (l_index < l_end)) then
+                break
+            end
+            if (not jr_dceq(l_ratio, (jr_ddiv(jm_getWidth_0(jr_aget(l_bufferedImageArray, l_index)), jm_getHeight_0(jr_aget(l_bufferedImageArray, l_index)))))) then
+                return 0
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        return 1
     return 0
     return 0
 end
@@ -124,30 +124,30 @@ def ImagesRatioUtil__m_getAverage_2__pAI(this, p_bufferedImageArray, p_totalImag
     jfirst_N69929 = 0
     l_bufferedImageArray = p_bufferedImageArray
     l_totalImages = p_totalImages
-    l_ratio = 0.0
-    l_end = l_totalImages
-    if (jr_alen(l_bufferedImageArray) < l_totalImages) then
-        l_end = jr_alen(l_bufferedImageArray)
-    end
-    l_index = 0
-    jfirst_N69929 = 1
-    while true do
-        if (not (jfirst_N69929 != 0)) then
-            l_index = ji((l_index + 1))
+        l_ratio = 0.0
+        l_end = l_totalImages
+        if (jr_alen(l_bufferedImageArray) < l_totalImages) then
+            l_end = jr_alen(l_bufferedImageArray)
         end
-        jfirst_N69929 = 0
-        if (not (l_index < l_end)) then
-            break
+        l_index = 0
+        jfirst_N69929 = 1
+        while true do
+            if (not (jfirst_N69929 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N69929 = 0
+            if (not (l_index < l_end)) then
+                break
+            end
+            l_ratio = (l_ratio + (jr_ddiv(jm_getWidth_0(jr_aget(l_bufferedImageArray, l_index)), jm_getHeight_0(jr_aget(l_bufferedImageArray, l_index)))))
+            if (jexc != 0) then
+                break
+            end
         end
-        l_ratio = (l_ratio + (jr_ddiv(jm_getWidth_0(jr_aget(l_bufferedImageArray, l_index)), jm_getHeight_0(jr_aget(l_bufferedImageArray, l_index)))))
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return (jr_ddiv(l_ratio, l_end))
+        return (jr_ddiv(l_ratio, l_end))
     return 0
     return 0
 end
@@ -170,134 +170,134 @@ def ImagesRatioUtil__m_fudge_2__pOD(this, p_bufferedImage, p_ratio)
     jfirst_N71759 = 0
     l_bufferedImage = p_bufferedImage
     l_ratio = p_ratio
-    l_imageRatio = (jr_ddiv(jm_getWidth_0(l_bufferedImage), jm_getHeight_0(l_bufferedImage)))
-    if (jexc != 0) then
-        return 0
-    end
-    l_point = Point__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_newHeight = jm_getHeight_0(l_bufferedImage)
-    if (jexc != 0) then
-        return 0
-    end
-    l_newWidth = jm_getWidth_0(l_bufferedImage)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_ratio > l_imageRatio) then
-        l_newWidth = jr_d2i(((jm_getHeight_0(l_bufferedImage) * l_ratio)))
+        l_imageRatio = (jr_ddiv(jm_getWidth_0(l_bufferedImage), jm_getHeight_0(l_bufferedImage)))
         if (jexc != 0) then
             return 0
         end
-        jsetf_x(l_point, jidiv((ji((l_newWidth - jm_getWidth_0(l_bufferedImage)))), 2))
+        l_point = Point__new_0()
         if (jexc != 0) then
             return 0
         end
-    else
-        l_newHeight = jr_d2i((jr_ddiv(jm_getWidth_0(l_bufferedImage), l_ratio)))
+        l_newHeight = jm_getHeight_0(l_bufferedImage)
         if (jexc != 0) then
             return 0
         end
-        jsetf_y(l_point, jidiv((ji((l_newHeight - jm_getHeight_0(l_bufferedImage)))), 2))
+        l_newWidth = jm_getWidth_0(l_bufferedImage)
         if (jexc != 0) then
             return 0
         end
-    end
-    l_commonLabels = CommonLabels__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_putF_3__hSOS(ImagesRatioUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jgetf_WIDTH_LABEL(l_commonLabels), jr_strOfLong(jm_getWidth_0(l_bufferedImage))), jr_str(jr_lit("jls_fa623a2328c3816b"))), jr_strOfLong(l_newWidth)), jgetf_HEIGHT_LABEL(l_commonLabels)), jr_strOfLong(jm_getHeight_0(l_bufferedImage))), jr_str(jr_lit("jls_c6a52f6af287820c"))), jr_strOfLong(l_newHeight)), jr_str(jr_lit("jls_8c2d6b4b5907e732"))), jr_strOfDouble((jr_ddiv(l_newWidth, l_newHeight)))), this, jr_str(jr_lit("jls_7f421387a24aab4b")))
-    if (jexc != 0) then
-        return 0
-    end
-    l_newBufferedImage = jm_create_2__hII(ImagesRatioUtil__uget_imageUtil(this), l_newWidth, l_newHeight)
-    if (jexc != 0) then
-        return 0
-    end
-    l_g = jm_createGraphics_0(l_newBufferedImage)
-    if (jexc != 0) then
-        return 0
-    end
-    if (jgetf_x(l_point) > 0) then
-        l_firstColumnBufferedImage = jm_getSubimage_4__hIIII(l_bufferedImage, 0, 0, 1, jm_getHeight_0(l_bufferedImage))
-        if (jexc != 0) then
-            return 0
-        end
-        l_lastColumnBufferedImage = jm_getSubimage_4__hIIII(l_bufferedImage, ji((jm_getWidth_0(l_bufferedImage) - 1)), 0, 1, jm_getHeight_0(l_bufferedImage))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_putF_3__hSOS(ImagesRatioUtil__uget_logUtil(this), jr_str(jr_lit("jls_e6ac97d71bcabab7")), this, jr_str(jr_lit("jls_7f421387a24aab4b")))
-        if (jexc != 0) then
-            return 0
-        end
-        l_index = 0
-        jfirst_N71318 = 1
-        while true do
-            if (not (jfirst_N71318 != 0)) then
-                l_index = ji((l_index + 1))
-            end
-            jfirst_N71318 = 0
-            if (not (l_index < jgetf_x(l_point))) then
-                break
-            end
-            jm_drawImage_4__hOIIN(l_g, l_firstColumnBufferedImage, l_index, 0, 0)
+        if (l_ratio > l_imageRatio) then
+            l_newWidth = jr_d2i(((jm_getHeight_0(l_bufferedImage) * l_ratio)))
             if (jexc != 0) then
-                break
+                return 0
             end
-            jm_drawImage_4__hOIIN(l_g, l_lastColumnBufferedImage, ji((l_newWidth - l_index)), 0, 0)
+            jsetf_x(l_point, jidiv((ji((l_newWidth - jm_getWidth_0(l_bufferedImage)))), 2))
             if (jexc != 0) then
-                break
+                return 0
             end
-        end
-        if (jexc != 0) then
-            return 0
-        end
-    end
-    if (jgetf_y(l_point) > 0) then
-        l_firstRowBufferedImage = jm_getSubimage_4__hIIII(l_bufferedImage, 0, 0, jm_getWidth_0(l_bufferedImage), 1)
-        if (jexc != 0) then
-            return 0
-        end
-        l_lastRowBufferedImage = jm_getSubimage_4__hIIII(l_bufferedImage, 0, ji((jm_getHeight_0(l_bufferedImage) - 1)), jm_getWidth_0(l_bufferedImage), 1)
-        if (jexc != 0) then
-            return 0
-        end
-        jm_putF_3__hSOS(ImagesRatioUtil__uget_logUtil(this), jr_str(jr_lit("jls_01a1171ed9d8c150")), this, jr_str(jr_lit("jls_7f421387a24aab4b")))
-        if (jexc != 0) then
-            return 0
-        end
-        l_index = 0
-        jfirst_N71759 = 1
-        while true do
-            if (not (jfirst_N71759 != 0)) then
-                l_index = ji((l_index + 1))
-            end
-            jfirst_N71759 = 0
-            if (not (l_index < jgetf_y(l_point))) then
-                break
-            end
-            jm_drawImage_4__hOIIN(l_g, l_firstRowBufferedImage, 0, l_index, 0)
+        else
+            l_newHeight = jr_d2i((jr_ddiv(jm_getWidth_0(l_bufferedImage), l_ratio)))
             if (jexc != 0) then
-                break
+                return 0
             end
-            jm_drawImage_4__hOIIN(l_g, l_lastRowBufferedImage, 0, ji((l_newHeight - l_index)), 0)
+            jsetf_y(l_point, jidiv((ji((l_newHeight - jm_getHeight_0(l_bufferedImage)))), 2))
             if (jexc != 0) then
-                break
+                return 0
             end
         end
+        l_commonLabels = CommonLabels__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-    end
-    jm_drawImage_6__hOIIIIN(l_g, l_bufferedImage, jgetf_x(l_point), jgetf_y(l_point), jm_getWidth_0(l_bufferedImage), jm_getHeight_0(l_bufferedImage), 0)
-    if (jexc != 0) then
-        return 0
-    end
-    return l_newBufferedImage
+        jm_putF_3__hSOS(ImagesRatioUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jgetf_WIDTH_LABEL(l_commonLabels), jr_strOfLong(jm_getWidth_0(l_bufferedImage))), jr_str(jr_lit("jls_fa623a2328c3816b"))), jr_strOfLong(l_newWidth)), jgetf_HEIGHT_LABEL(l_commonLabels)), jr_strOfLong(jm_getHeight_0(l_bufferedImage))), jr_str(jr_lit("jls_c6a52f6af287820c"))), jr_strOfLong(l_newHeight)), jr_str(jr_lit("jls_8c2d6b4b5907e732"))), jr_strOfDouble((jr_ddiv(l_newWidth, l_newHeight)))), this, jr_str(jr_lit("jls_7f421387a24aab4b")))
+        if (jexc != 0) then
+            return 0
+        end
+        l_newBufferedImage = jm_create_2__hII(ImagesRatioUtil__uget_imageUtil(this), l_newWidth, l_newHeight)
+        if (jexc != 0) then
+            return 0
+        end
+        l_g = jm_createGraphics_0(l_newBufferedImage)
+        if (jexc != 0) then
+            return 0
+        end
+        if (jgetf_x(l_point) > 0) then
+            l_firstColumnBufferedImage = jm_getSubimage_4__hIIII(l_bufferedImage, 0, 0, 1, jm_getHeight_0(l_bufferedImage))
+            if (jexc != 0) then
+                return 0
+            end
+            l_lastColumnBufferedImage = jm_getSubimage_4__hIIII(l_bufferedImage, ji((jm_getWidth_0(l_bufferedImage) - 1)), 0, 1, jm_getHeight_0(l_bufferedImage))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_putF_3__hSOS(ImagesRatioUtil__uget_logUtil(this), jr_str(jr_lit("jls_e6ac97d71bcabab7")), this, jr_str(jr_lit("jls_7f421387a24aab4b")))
+            if (jexc != 0) then
+                return 0
+            end
+            l_index = 0
+            jfirst_N71318 = 1
+            while true do
+                if (not (jfirst_N71318 != 0)) then
+                    l_index = ji((l_index + 1))
+                end
+                jfirst_N71318 = 0
+                if (not (l_index < jgetf_x(l_point))) then
+                    break
+                end
+                jm_drawImage_4__hOIIN(l_g, l_firstColumnBufferedImage, l_index, 0, 0)
+                if (jexc != 0) then
+                    break
+                end
+                jm_drawImage_4__hOIIN(l_g, l_lastColumnBufferedImage, ji((l_newWidth - l_index)), 0, 0)
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        if (jgetf_y(l_point) > 0) then
+            l_firstRowBufferedImage = jm_getSubimage_4__hIIII(l_bufferedImage, 0, 0, jm_getWidth_0(l_bufferedImage), 1)
+            if (jexc != 0) then
+                return 0
+            end
+            l_lastRowBufferedImage = jm_getSubimage_4__hIIII(l_bufferedImage, 0, ji((jm_getHeight_0(l_bufferedImage) - 1)), jm_getWidth_0(l_bufferedImage), 1)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_putF_3__hSOS(ImagesRatioUtil__uget_logUtil(this), jr_str(jr_lit("jls_01a1171ed9d8c150")), this, jr_str(jr_lit("jls_7f421387a24aab4b")))
+            if (jexc != 0) then
+                return 0
+            end
+            l_index = 0
+            jfirst_N71759 = 1
+            while true do
+                if (not (jfirst_N71759 != 0)) then
+                    l_index = ji((l_index + 1))
+                end
+                jfirst_N71759 = 0
+                if (not (l_index < jgetf_y(l_point))) then
+                    break
+                end
+                jm_drawImage_4__hOIIN(l_g, l_firstRowBufferedImage, 0, l_index, 0)
+                if (jexc != 0) then
+                    break
+                end
+                jm_drawImage_4__hOIIN(l_g, l_lastRowBufferedImage, 0, ji((l_newHeight - l_index)), 0)
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        jm_drawImage_6__hOIIIIN(l_g, l_bufferedImage, jgetf_x(l_point), jgetf_y(l_point), jm_getWidth_0(l_bufferedImage), jm_getHeight_0(l_bufferedImage), 0)
+        if (jexc != 0) then
+            return 0
+        end
+        return l_newBufferedImage
     return 0
     return 0
 end
@@ -312,33 +312,33 @@ def ImagesRatioUtil__m_fudge_3__pAID(this, p_bufferedImageArray, p_totalImages, 
     l_bufferedImageArray = p_bufferedImageArray
     l_totalImages = p_totalImages
     l_ratio = p_ratio
-    l_end = l_totalImages
-    if (jr_alen(l_bufferedImageArray) < l_totalImages) then
-        l_end = jr_alen(l_bufferedImageArray)
-    end
-    l_fudgedBufferedImageArray = jr_newArray(l_end)
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N72304 = 1
-    while true do
-        if (not (jfirst_N72304 != 0)) then
-            l_index = ji((l_index + 1))
+        l_end = l_totalImages
+        if (jr_alen(l_bufferedImageArray) < l_totalImages) then
+            l_end = jr_alen(l_bufferedImageArray)
         end
-        jfirst_N72304 = 0
-        if (not (l_index < l_end)) then
-            break
-        end
-        jr_aset(l_fudgedBufferedImageArray, l_index, ImagesRatioUtil__u_fudge_2__hOD(this, jr_aget(l_bufferedImageArray, l_index), l_ratio))
+        l_fudgedBufferedImageArray = jr_newArray(l_end)
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return l_fudgedBufferedImageArray
+        l_index = 0
+        jfirst_N72304 = 1
+        while true do
+            if (not (jfirst_N72304 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N72304 = 0
+            if (not (l_index < l_end)) then
+                break
+            end
+            jr_aset(l_fudgedBufferedImageArray, l_index, ImagesRatioUtil__u_fudge_2__hOD(this, jr_aget(l_bufferedImageArray, l_index), l_ratio))
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        return l_fudgedBufferedImageArray
     return 0
     return 0
 end

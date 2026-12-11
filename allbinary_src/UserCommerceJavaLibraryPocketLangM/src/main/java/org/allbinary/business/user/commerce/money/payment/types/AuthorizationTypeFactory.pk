@@ -92,7 +92,7 @@ def AuthorizationTypeFactory__new_0()
 end
 def AuthorizationTypeFactory__s_getInstance_0()
     AuthorizationTypeFactory__clinit()
-    return AuthorizationTypeFactory__sget_instance()
+        return AuthorizationTypeFactory__sget_instance()
     return 0
     return 0
 end

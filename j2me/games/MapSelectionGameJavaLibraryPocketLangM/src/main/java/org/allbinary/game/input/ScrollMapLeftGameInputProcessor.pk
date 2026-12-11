@@ -32,11 +32,11 @@ end
 def ScrollMapLeftGameInputProcessor__init_1(this, p_scrollMapPlayerGameInput)
     l_scrollMapPlayerGameInput = 0
     l_scrollMapPlayerGameInput = p_scrollMapPlayerGameInput
-    ScrollMapGameInputProcessor__init_1(this, l_scrollMapPlayerGameInput)
-    if (jexc != 0) then
-        return 0
-    end
-    ScrollMapLeftGameInputProcessor__initFields(this)
+        ScrollMapGameInputProcessor__init_1(this, l_scrollMapPlayerGameInput)
+        if (jexc != 0) then
+            return 0
+        end
+        ScrollMapLeftGameInputProcessor__initFields(this)
     return 0
     return 0
 end
@@ -56,10 +56,10 @@ def ScrollMapLeftGameInputProcessor__m_processEvent_2__pOO(this, p_allbinaryLaye
     l_gameKeyEvent = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_gameKeyEvent = p_gameKeyEvent
-    jm_left_0(ScrollMapLeftGameInputProcessor__uget_scrollMapPlayerGameInput(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_left_0(ScrollMapLeftGameInputProcessor__uget_scrollMapPlayerGameInput(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

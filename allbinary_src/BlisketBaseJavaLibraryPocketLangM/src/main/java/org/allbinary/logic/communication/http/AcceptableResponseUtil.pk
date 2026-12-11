@@ -36,10 +36,10 @@ def AcceptableResponseUtil__clinit()
     AcceptableResponseUtil__sinit = 1
     Object__clinit()
     AcceptableResponseUtil__sv_instance = AcceptableResponseUtil__new_0()
-    jm_hashCode_1__hU(TsUtil__s_getInstance_0(), jgetf_HTML(AcceptableResponseFactory__s_getInstance_0()))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_hashCode_1__hU(TsUtil__s_getInstance_0(), jgetf_HTML(AcceptableResponseFactory__s_getInstance_0()))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -76,26 +76,26 @@ def AcceptableResponseUtil__new_0()
 end
 def AcceptableResponseUtil__s_getInstance_0()
     AcceptableResponseUtil__clinit()
-    return AcceptableResponseUtil__sget_instance()
+        return AcceptableResponseUtil__sget_instance()
     return 0
     return 0
 end
 def AcceptableResponseUtil__m_get_1__pI(this, p_index)
     l_index = 0
     l_index = p_index
-    return jm_get_1__hI(AcceptableResponseUtil__uget_candidateVector(this), l_index)
+        return jm_get_1__hI(AcceptableResponseUtil__uget_candidateVector(this), l_index)
     return 0
     return 0
 end
 def AcceptableResponseUtil__m_getTagName_1__pI(this, p_index)
     l_index = 0
     l_index = p_index
-    return jm_get_1__hI(AcceptableResponseUtil__uget_tagNameVector(this), l_index)
+        return jm_get_1__hI(AcceptableResponseUtil__uget_tagNameVector(this), l_index)
     return 0
     return 0
 end
 def AcceptableResponseUtil__m_size_0(this)
-    return jm_size_0(AcceptableResponseUtil__uget_candidateVector(this))
+        return jm_size_0(AcceptableResponseUtil__uget_candidateVector(this))
     return 0
     return 0
 end

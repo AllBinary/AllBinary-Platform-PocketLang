@@ -52,7 +52,7 @@ def ExceptionFactory__s_createThrowable_1__pS(p_message)
     l_message = 0
     ExceptionFactory__clinit()
     l_message = p_message
-    return Throwable__new_1(l_message)
+        return Throwable__new_1(l_message)
     return 0
     return 0
 end

@@ -57,7 +57,7 @@ def ContextConfigurationData__initFields(this)
 end
 def ContextConfigurationData__s_getInstance_0()
     ContextConfigurationData__clinit()
-    return ContextConfigurationData__sget_instance()
+        return ContextConfigurationData__sget_instance()
     return 0
     return 0
 end

@@ -40,14 +40,14 @@ def ImageUnifierCell__init_2(this, p_width, p_height)
         return 0
     end
     ImageUnifierCell__initFields(this)
-    jm_setWidth_1__hO(this, l_width)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setHeight_1__hO(this, l_height)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setWidth_1__hO__xInteger(this, l_width)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setHeight_1__hO__xInteger(this, l_height)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -63,26 +63,26 @@ def ImageUnifierCell__new_2(p_width, p_height)
     return 0
 end
 def ImageUnifierCell__m_getWidth_0(this)
-    return ImageUnifierCell__uget_width(this)
+        return ImageUnifierCell__uget_width(this)
     return 0
     return 0
 end
 def ImageUnifierCell__m_setWidth_1__pO(this, p_width)
     l_width = 0
     l_width = p_width
-    ImageUnifierCell__uset_width(this, l_width)
+        ImageUnifierCell__uset_width(this, l_width)
     return 0
     return 0
 end
 def ImageUnifierCell__m_getHeight_0(this)
-    return ImageUnifierCell__uget_height(this)
+        return ImageUnifierCell__uget_height(this)
     return 0
     return 0
 end
 def ImageUnifierCell__m_setHeight_1__pO(this, p_height)
     l_height = 0
     l_height = p_height
-    ImageUnifierCell__uset_height(this, l_height)
+        ImageUnifierCell__uset_height(this, l_height)
     return 0
     return 0
 end

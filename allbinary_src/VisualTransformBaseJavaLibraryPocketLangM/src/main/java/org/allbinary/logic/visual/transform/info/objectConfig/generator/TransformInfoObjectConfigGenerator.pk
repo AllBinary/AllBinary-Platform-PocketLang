@@ -56,10 +56,10 @@ end
 def TransformInfoObjectConfigGenerator__m_process_1__pS(this, p_input)
     l_input = 0
     l_input = p_input
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

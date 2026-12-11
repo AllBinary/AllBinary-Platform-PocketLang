@@ -38,7 +38,7 @@ def SelectAdvancedRTSLayerVisitor__init_1(this, p_selectedRTSLayersPlayerGameInp
         return 0
     end
     SelectAdvancedRTSLayerVisitor__initFields(this)
-    SelectAdvancedRTSLayerVisitor__uset_selectedRTSLayersPlayerGameInput(this, l_selectedRTSLayersPlayerGameInput)
+        SelectAdvancedRTSLayerVisitor__uset_selectedRTSLayersPlayerGameInput(this, l_selectedRTSLayersPlayerGameInput)
     return 0
     return 0
 end
@@ -64,50 +64,50 @@ def SelectAdvancedRTSLayerVisitor__m_visit_1__pO(this, p_anyType)
     l_index = 0
     jfirst_N78922 = 0
     l_anyType = p_anyType
-    l_selectedLayer = l_anyType
-    if ((l_selectedLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0()) and (jm_getType_0(l_selectedLayer) == BuildingLayer__s_getStaticType_0())) then
-        l_rtsGameLayer = l_selectedLayer
-        l_assignWaypointsUtil = AssignWaypointsUtil__s_getInstance_0()
-        if (jexc != 0) then
-            return 0
-        end
-        l_list = jm_getSelectedBasicArrayList_0(SelectAdvancedRTSLayerVisitor__uget_selectedRTSLayersPlayerGameInput(this))
-        if (jexc != 0) then
-            return 0
-        end
-        l_currentRTSLayer = 0
-        l_unitLayer = 0
-        l_index = ji((jm_size_0(l_list) - 1))
-        jfirst_N78922 = 1
-        while true do
-            if (not (jfirst_N78922 != 0)) then
-                l_index = ji((l_index - 1))
-            end
-            jfirst_N78922 = 0
-            if (not (l_index >= 0)) then
-                break
-            end
-            l_currentRTSLayer = jm_get_1__hI(l_list, l_index)
+        l_selectedLayer = l_anyType
+        if ((l_selectedLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0()) and (jm_getType_0(l_selectedLayer) == BuildingLayer__s_getStaticType_0())) then
+            l_rtsGameLayer = l_selectedLayer
+            l_assignWaypointsUtil = AssignWaypointsUtil__s_getInstance_0()
             if (jexc != 0) then
-                break
+                return 0
             end
-            if (jm_getType_0(l_currentRTSLayer) == UnitLayer__s_getStaticType_0()) then
-                l_unitLayer = l_currentRTSLayer
-                jm_setParentLayer_1__hO(l_unitLayer, l_rtsGameLayer)
+            l_list = jm_getSelectedBasicArrayList_0(SelectAdvancedRTSLayerVisitor__uget_selectedRTSLayersPlayerGameInput(this))
+            if (jexc != 0) then
+                return 0
+            end
+            l_currentRTSLayer = 0
+            l_unitLayer = 0
+            l_index = ji((jm_size_0(l_list) - 1))
+            jfirst_N78922 = 1
+            while true do
+                if (not (jfirst_N78922 != 0)) then
+                    l_index = ji((l_index - 1))
+                end
+                jfirst_N78922 = 0
+                if (not (l_index >= 0)) then
+                    break
+                end
+                l_currentRTSLayer = jm_get_1__hI(l_list, l_index)
                 if (jexc != 0) then
                     break
                 end
-                jm_set_2__hOO(l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer)
-                if (jexc != 0) then
-                    break
+                if (jm_getType_0(l_currentRTSLayer) == UnitLayer__s_getStaticType_0()) then
+                    l_unitLayer = l_currentRTSLayer
+                    jm_setParentLayer_1__hO__xAdvancedRTSGameLayer(l_unitLayer, l_rtsGameLayer)
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer(l_assignWaypointsUtil, l_unitLayer, l_rtsGameLayer)
+                    if (jexc != 0) then
+                        break
+                    end
                 end
             end
+            if (jexc != 0) then
+                return 0
+            end
         end
-        if (jexc != 0) then
-            return 0
-        end
-    end
-    return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+        return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
     return 0
     return 0
 end

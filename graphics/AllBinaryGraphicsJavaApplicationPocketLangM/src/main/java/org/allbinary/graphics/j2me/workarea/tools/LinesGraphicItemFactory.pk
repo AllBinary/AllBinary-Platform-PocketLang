@@ -51,7 +51,7 @@ end
 def LinesGraphicItemFactory__m_getInstance_1__pO(this, p_canvasJPanel)
     l_canvasJPanel = 0
     l_canvasJPanel = p_canvasJPanel
-    return LinesGraphicItem__new_0()
+        return LinesGraphicItem__new_0()
     return 0
     return 0
 end

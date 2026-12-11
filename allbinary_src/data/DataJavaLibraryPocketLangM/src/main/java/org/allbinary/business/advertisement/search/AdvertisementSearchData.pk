@@ -61,7 +61,7 @@ def AdvertisementSearchData__initFields(this)
 end
 def AdvertisementSearchData__s_getInstance_0()
     AdvertisementSearchData__clinit()
-    return AdvertisementSearchData__sget_instance()
+        return AdvertisementSearchData__sget_instance()
     return 0
     return 0
 end

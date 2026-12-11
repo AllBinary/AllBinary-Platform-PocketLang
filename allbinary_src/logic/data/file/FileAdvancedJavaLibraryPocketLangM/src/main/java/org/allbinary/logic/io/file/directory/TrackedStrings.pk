@@ -108,7 +108,7 @@ def TrackedStrings__new_0()
 end
 def TrackedStrings__s_getInstance_0()
     TrackedStrings__clinit()
-    return TrackedStrings__sget_instance()
+        return TrackedStrings__sget_instance()
     return 0
     return 0
 end

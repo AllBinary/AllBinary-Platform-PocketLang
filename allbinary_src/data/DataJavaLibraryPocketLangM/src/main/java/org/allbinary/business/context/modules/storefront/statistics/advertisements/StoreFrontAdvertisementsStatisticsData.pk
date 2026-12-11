@@ -49,7 +49,7 @@ def StoreFrontAdvertisementsStatisticsData__initFields(this)
 end
 def StoreFrontAdvertisementsStatisticsData__s_getInstance_0()
     StoreFrontAdvertisementsStatisticsData__clinit()
-    return StoreFrontAdvertisementsStatisticsData__sget_instance()
+        return StoreFrontAdvertisementsStatisticsData__sget_instance()
     return 0
     return 0
 end

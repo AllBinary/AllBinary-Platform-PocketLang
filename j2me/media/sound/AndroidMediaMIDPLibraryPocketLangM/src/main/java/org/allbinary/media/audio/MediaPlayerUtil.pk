@@ -68,7 +68,7 @@ def MediaPlayerUtil__new_0()
 end
 def MediaPlayerUtil__s_getInstance_0()
     MediaPlayerUtil__clinit()
-    return MediaPlayerUtil__sget_instance()
+        return MediaPlayerUtil__sget_instance()
     return 0
     return 0
 end
@@ -78,23 +78,23 @@ def MediaPlayerUtil__m_waitForMediaPlayer_1__pO(this, p_mediaPlayer)
     l_METHOD_NAME = 0
     l_index = 0
     l_mediaPlayer = p_mediaPlayer
-    l_MESSAGE = jr_str(jr_lit("jls_d340786e39727fd2"))
-    l_METHOD_NAME = jr_str(jr_lit("jls_489d9a42ff4d9e11"))
-    l_index = 0
-    while ((jm_isPlaying_0(l_mediaPlayer) != 0) and (l_index < 50)) do
-        jm_putF_3__hSOS(MediaPlayerUtil__uget_logUtil(this), l_MESSAGE, this, l_METHOD_NAME)
-        if (jexc != 0) then
-            break
+        l_MESSAGE = jr_str(jr_lit("jls_d340786e39727fd2"))
+        l_METHOD_NAME = jr_str(jr_lit("jls_489d9a42ff4d9e11"))
+        l_index = 0
+        while ((jm_isPlaying_0(l_mediaPlayer) != 0) and (l_index < 50)) do
+            jm_putF_3__hSOS(MediaPlayerUtil__uget_logUtil(this), l_MESSAGE, this, l_METHOD_NAME)
+            if (jexc != 0) then
+                break
+            end
+            Thread__s_sleep_1__hI(100)
+            if (jexc != 0) then
+                break
+            end
+            l_index = ji((l_index + 1))
         end
-        Thread__s_sleep_1__hI(100)
         if (jexc != 0) then
-            break
+            return 0
         end
-        l_index = ji((l_index + 1))
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

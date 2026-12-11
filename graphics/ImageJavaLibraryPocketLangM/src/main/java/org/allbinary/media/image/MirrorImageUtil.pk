@@ -53,7 +53,7 @@ def MirrorImageUtil__initFields(this)
 end
 def MirrorImageUtil__s_getInstance_0()
     MirrorImageUtil__clinit()
-    return MirrorImageUtil__sget_instance()
+        return MirrorImageUtil__sget_instance()
     return 0
     return 0
 end
@@ -88,63 +88,63 @@ def MirrorImageUtil__m_getImage_3__pOZZ(this, p_bufferedImage, p_verticle, p_hor
     l_bufferedImage = p_bufferedImage
     l_verticle = p_verticle
     l_horizontal = p_horizontal
-    jm_putF_3__hSOS(MirrorImageUtil__uget_logUtil(this), jr_str(jr_lit("jls_1a53ceb7b7995044")), this, jr_str(jr_lit("jls_93edcb91e5cd29a7")))
-    if (jexc != 0) then
-        return 0
-    end
-    l_newBufferedImage = jm_create_2__hUU(MirrorImageUtil__uget_imageUtil(this), jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0))
-    if (jexc != 0) then
-        return 0
-    end
-    l_g = jm_createGraphics_0(l_newBufferedImage)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_verticle != 0) then
-        l_tx = AffineTransform__s_getScaleInstance_2__hII(1, ((-1)))
+        jm_putF_3__hSOS(MirrorImageUtil__uget_logUtil(this), jr_str(jr_lit("jls_1a53ceb7b7995044")), this, jr_str(jr_lit("jls_93edcb91e5cd29a7")))
         if (jexc != 0) then
             return 0
         end
-        jm_translate_2__hIU(l_tx, 0, ji((0 - jm_getHeight_1__hN(l_bufferedImage, 0))))
+        l_newBufferedImage = jm_create_2__hUU(MirrorImageUtil__uget_imageUtil(this), jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0))
         if (jexc != 0) then
             return 0
         end
-        l_op = AffineTransformOp__new_2(l_tx, AffineTransformOp__sget_TYPE_NEAREST_NEIGHBOR())
+        l_g = jm_createGraphics_0(l_newBufferedImage)
         if (jexc != 0) then
             return 0
         end
-        l_bufferedImage = jm_filter_2__hON(l_op, l_bufferedImage, 0)
+        if (l_verticle != 0) then
+            l_tx = AffineTransform__s_getScaleInstance_2__hII(1, ((-1)))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_translate_2__hIU(l_tx, 0, ji((0 - jm_getHeight_1__hN(l_bufferedImage, 0))))
+            if (jexc != 0) then
+                return 0
+            end
+            l_op = AffineTransformOp__new_2(l_tx, AffineTransformOp__sget_TYPE_NEAREST_NEIGHBOR())
+            if (jexc != 0) then
+                return 0
+            end
+            l_bufferedImage = jm_filter_2__hON(l_op, l_bufferedImage, 0)
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        if (l_horizontal != 0) then
+            l_tx = AffineTransform__s_getScaleInstance_2__hII(((-1)), 1)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_translate_2__hUI(l_tx, ji((0 - jm_getWidth_1__hN(l_bufferedImage, 0))), 0)
+            if (jexc != 0) then
+                return 0
+            end
+            l_op = AffineTransformOp__new_2(l_tx, AffineTransformOp__sget_TYPE_NEAREST_NEIGHBOR())
+            if (jexc != 0) then
+                return 0
+            end
+            l_bufferedImage = jm_filter_2__hON(l_op, l_bufferedImage, 0)
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        jm_drawImage_6__hOIIUUN(l_g, l_bufferedImage, 0, 0, jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0), 0)
         if (jexc != 0) then
             return 0
         end
-    end
-    if (l_horizontal != 0) then
-        l_tx = AffineTransform__s_getScaleInstance_2__hII(((-1)), 1)
+        jm_dispose_0(l_g)
         if (jexc != 0) then
             return 0
         end
-        jm_translate_2__hUI(l_tx, ji((0 - jm_getWidth_1__hN(l_bufferedImage, 0))), 0)
-        if (jexc != 0) then
-            return 0
-        end
-        l_op = AffineTransformOp__new_2(l_tx, AffineTransformOp__sget_TYPE_NEAREST_NEIGHBOR())
-        if (jexc != 0) then
-            return 0
-        end
-        l_bufferedImage = jm_filter_2__hON(l_op, l_bufferedImage, 0)
-        if (jexc != 0) then
-            return 0
-        end
-    end
-    jm_drawImage_6__hOIIUUN(l_g, l_bufferedImage, 0, 0, jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0), 0)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_dispose_0(l_g)
-    if (jexc != 0) then
-        return 0
-    end
-    return l_newBufferedImage
+        return l_newBufferedImage
     return 0
     return 0
 end
@@ -167,71 +167,71 @@ def MirrorImageUtil__m_getImages_3__pOZZ(this, p_bufferedImage, p_verticle, p_ho
     l_bufferedImage = p_bufferedImage
     l_verticle = p_verticle
     l_horizontal = p_horizontal
-    l_width = jm_getWidth_0(l_bufferedImage)
-    if (jexc != 0) then
-        return 0
-    end
-    l_height = jm_getHeight_0(l_bufferedImage)
-    if (jexc != 0) then
-        return 0
-    end
-    l_cellHeight = l_height
-    l_cellWidth = l_height
-    l_numberOfFramesPerOrientation = jidiv(l_width, l_cellWidth)
-    l_numberOfFrames = l_numberOfFramesPerOrientation
-    if (l_verticle != 0) then
-        l_numberOfFrames = ji(jr_imul(l_numberOfFrames, 2))
-    end
-    if (l_horizontal != 0) then
-        l_numberOfFrames = ji(jr_imul(l_numberOfFrames, 2))
-    end
-    jm_putF_3__hSOS(MirrorImageUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_57a6754d3dfa569c")), jr_strOfLong(l_numberOfFramesPerOrientation)), jr_str(jr_lit("jls_cc30f55cf654a1c9"))), jr_strOfLong(l_numberOfFrames)), this, jr_str(jr_lit("jls_a4bc01ca1c08fff8")))
-    if (jexc != 0) then
-        return 0
-    end
-    l_bufferedImageArray = jr_newArray(l_numberOfFrames)
-    if (jexc != 0) then
-        return 0
-    end
-    l_y = 0
-    l_index = 0
-    jfirst_N70448 = 1
-    while true do
-        if (not (jfirst_N70448 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N70448 = 0
-        if (not (l_index < l_numberOfFramesPerOrientation)) then
-            break
-        end
-        l_x = ji(jr_imul(l_index, l_cellWidth))
-        jr_aset(l_bufferedImageArray, l_index, jm_getSubimage_4__hIIII(l_bufferedImage, l_x, l_y, l_cellWidth, l_cellHeight))
+        l_width = jm_getWidth_0(l_bufferedImage)
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N70646 = 1
-    while true do
-        if (not (jfirst_N70646 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N70646 = 0
-        if (not (l_index < l_numberOfFramesPerOrientation)) then
-            break
-        end
-        jr_aset(l_bufferedImageArray, ji((l_index + l_numberOfFramesPerOrientation)), jm_getImage_3__hOZZ(this, jr_aget(l_bufferedImageArray, l_index), l_verticle, l_horizontal))
+        l_height = jm_getHeight_0(l_bufferedImage)
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return l_bufferedImageArray
+        l_cellHeight = l_height
+        l_cellWidth = l_height
+        l_numberOfFramesPerOrientation = jidiv(l_width, l_cellWidth)
+        l_numberOfFrames = l_numberOfFramesPerOrientation
+        if (l_verticle != 0) then
+            l_numberOfFrames = ji(jr_imul(l_numberOfFrames, 2))
+        end
+        if (l_horizontal != 0) then
+            l_numberOfFrames = ji(jr_imul(l_numberOfFrames, 2))
+        end
+        jm_putF_3__hSOS(MirrorImageUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_57a6754d3dfa569c")), jr_strOfLong(l_numberOfFramesPerOrientation)), jr_str(jr_lit("jls_cc30f55cf654a1c9"))), jr_strOfLong(l_numberOfFrames)), this, jr_str(jr_lit("jls_a4bc01ca1c08fff8")))
+        if (jexc != 0) then
+            return 0
+        end
+        l_bufferedImageArray = jr_newArray(l_numberOfFrames)
+        if (jexc != 0) then
+            return 0
+        end
+        l_y = 0
+        l_index = 0
+        jfirst_N70448 = 1
+        while true do
+            if (not (jfirst_N70448 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N70448 = 0
+            if (not (l_index < l_numberOfFramesPerOrientation)) then
+                break
+            end
+            l_x = ji(jr_imul(l_index, l_cellWidth))
+            jr_aset(l_bufferedImageArray, l_index, jm_getSubimage_4__hIIII(l_bufferedImage, l_x, l_y, l_cellWidth, l_cellHeight))
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        l_index = 0
+        jfirst_N70646 = 1
+        while true do
+            if (not (jfirst_N70646 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N70646 = 0
+            if (not (l_index < l_numberOfFramesPerOrientation)) then
+                break
+            end
+            jr_aset(l_bufferedImageArray, ji((l_index + l_numberOfFramesPerOrientation)), jm_getImage_3__hOZZ(this, jr_aget(l_bufferedImageArray, l_index), l_verticle, l_horizontal))
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        return l_bufferedImageArray
     return 0
     return 0
 end

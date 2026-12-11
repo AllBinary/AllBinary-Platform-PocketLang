@@ -55,19 +55,19 @@ def BasicFileFilterUtil__s_getInstance_1__pS(p_extension)
     l_includeFileExtensionsBooleanFileVisitor = 0
     BasicFileFilterUtil__clinit()
     l_extension = p_extension
-    l_vector = BasicArrayListD__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hS(l_vector, l_extension)
-    if (jexc != 0) then
-        return 0
-    end
-    l_includeFileExtensionsBooleanFileVisitor = IncludeFileExtensionsBooleanFileVisitor__new_1(l_vector)
-    if (jexc != 0) then
-        return 0
-    end
-    return VisitorFileFilter__new_1(l_includeFileExtensionsBooleanFileVisitor)
+        l_vector = BasicArrayListD__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hS(l_vector, l_extension)
+        if (jexc != 0) then
+            return 0
+        end
+        l_includeFileExtensionsBooleanFileVisitor = IncludeFileExtensionsBooleanFileVisitor__new_1(l_vector)
+        if (jexc != 0) then
+            return 0
+        end
+        return VisitorFileFilter__new_1(l_includeFileExtensionsBooleanFileVisitor)
     return 0
     return 0
 end

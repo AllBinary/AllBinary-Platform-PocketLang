@@ -53,7 +53,7 @@ def AdvertisementData__initFields(this)
 end
 def AdvertisementData__s_getInstance_0()
     AdvertisementData__clinit()
-    return AdvertisementData__sget_instance()
+        return AdvertisementData__sget_instance()
     return 0
     return 0
 end

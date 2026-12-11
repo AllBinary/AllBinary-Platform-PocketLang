@@ -191,7 +191,7 @@ def DrawStringUtil__m_drawCenterStrings_6__pOAIIII(this, p_graphics, p_stringArr
                     end
                     jtmp_N69927 = l_extraLines
                     l_extraLines = ji(l_extraLines + 1)
-                    jm_drawCenterString_6__hOSIIII(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(jr_imul((ji((l_index + jtmp_N69927))), l_charHeight))))))
+                    jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(jr_imul((ji((l_index + jtmp_N69927))), l_charHeight))))))
                     if (jexc != 0) then
                         break
                     end

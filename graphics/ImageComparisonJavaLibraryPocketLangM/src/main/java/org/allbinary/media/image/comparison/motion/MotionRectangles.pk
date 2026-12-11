@@ -44,15 +44,15 @@ def MotionRectangles__init_2(this, p_name, p_imageComparisonResult)
         return 0
     end
     MotionRectangles__initFields(this)
-    MotionRectangles__uset_name(this, l_name)
-    jm_setImageComparisonResult_1__hO(this, l_imageComparisonResult)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setVector_1__hO(this, BasicArrayListD__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        MotionRectangles__uset_name(this, l_name)
+        jm_setImageComparisonResult_1__hO__xImageComparisonResult(this, l_imageComparisonResult)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setVector_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -68,31 +68,31 @@ def MotionRectangles__new_2(p_name, p_imageComparisonResult)
     return 0
 end
 def MotionRectangles__m_getVector_0(this)
-    return MotionRectangles__uget_rectangleVector(this)
+        return MotionRectangles__uget_rectangleVector(this)
     return 0
     return 0
 end
 def MotionRectangles__m_setVector_1__pO(this, p_rectangleVector)
     l_rectangleVector = 0
     l_rectangleVector = p_rectangleVector
-    MotionRectangles__uset_rectangleVector(this, l_rectangleVector)
+        MotionRectangles__uset_rectangleVector(this, l_rectangleVector)
     return 0
     return 0
 end
 def MotionRectangles__m_getName_0(this)
-    return MotionRectangles__uget_name(this)
+        return MotionRectangles__uget_name(this)
     return 0
     return 0
 end
 def MotionRectangles__m_getImageComparisonResult_0(this)
-    return MotionRectangles__uget_imageComparisonResult(this)
+        return MotionRectangles__uget_imageComparisonResult(this)
     return 0
     return 0
 end
 def MotionRectangles__m_setImageComparisonResult_1__pO(this, p_imageComparisonResult)
     l_imageComparisonResult = 0
     l_imageComparisonResult = p_imageComparisonResult
-    MotionRectangles__uset_imageComparisonResult(this, l_imageComparisonResult)
+        MotionRectangles__uset_imageComparisonResult(this, l_imageComparisonResult)
     return 0
     return 0
 end

@@ -56,37 +56,37 @@ def KeyNameDefaultComboBoxModelFactory__s_getInstance_0()
     jfirst_N66702 = 0
     l_keyAsString = 0
     KeyNameDefaultComboBoxModelFactory__clinit()
-    l_defaultComboBoxModel = DefaultComboBoxModel__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_keyArray = KeySingletonFactory__s_getArray_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N66702 = 1
-    while true do
-        if (not (jfirst_N66702 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N66702 = 0
-        if (not (l_index < jr_alen(l_keyArray))) then
-            break
-        end
-        l_keyAsString = AwtKeyEvent__s_getKeyText_1__hO(jr_aget(l_keyArray, l_index))
+        l_defaultComboBoxModel = DefaultComboBoxModel__new_0()
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_addElement_1__hS(l_defaultComboBoxModel, l_keyAsString)
+        l_keyArray = KeySingletonFactory__s_getArray_0()
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return l_defaultComboBoxModel
+        l_index = 0
+        jfirst_N66702 = 1
+        while true do
+            if (not (jfirst_N66702 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N66702 = 0
+            if (not (l_index < jr_alen(l_keyArray))) then
+                break
+            end
+            l_keyAsString = AwtKeyEvent__s_getKeyText_1__hO(jr_aget(l_keyArray, l_index))
+            if (jexc != 0) then
+                break
+            end
+            jm_addElement_1__hS(l_defaultComboBoxModel, l_keyAsString)
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        return l_defaultComboBoxModel
     return 0
     return 0
 end

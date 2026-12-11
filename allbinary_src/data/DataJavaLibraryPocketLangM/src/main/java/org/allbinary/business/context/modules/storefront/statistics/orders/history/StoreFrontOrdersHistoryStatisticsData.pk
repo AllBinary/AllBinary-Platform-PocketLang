@@ -69,7 +69,7 @@ def StoreFrontOrdersHistoryStatisticsData__initFields(this)
 end
 def StoreFrontOrdersHistoryStatisticsData__s_getInstance_0()
     StoreFrontOrdersHistoryStatisticsData__clinit()
-    return StoreFrontOrdersHistoryStatisticsData__sget_instance()
+        return StoreFrontOrdersHistoryStatisticsData__sget_instance()
     return 0
     return 0
 end

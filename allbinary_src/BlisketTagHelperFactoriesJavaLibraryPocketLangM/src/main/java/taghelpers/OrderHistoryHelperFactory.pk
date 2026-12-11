@@ -61,28 +61,28 @@ def OrderHistoryHelperFactory__m_getInstance_2__pOO(this, p_hashMap, p_pageConte
     l_commonStrings = 0
     l_hashMap = p_hashMap
     l_pageContext = p_pageContext
-    while true do
-        return OrderHistoryHelper__new_2(l_hashMap, l_pageContext)
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            l_commonStrings = CommonStrings__s_getInstance_0()
-            if (jexc != 0) then
-                return 0
-            end
-            jm_put_4__hSOSU(OrderHistoryHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
-            if (jexc != 0) then
-                return 0
-            end
+        while true do
+            return OrderHistoryHelper__new_2(l_hashMap, l_pageContext)
+            break
         end
-        return 0
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                l_commonStrings = CommonStrings__s_getInstance_0()
+                if (jexc != 0) then
+                    return 0
+                end
+                jm_put_4__hSOSU(OrderHistoryHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            return 0
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

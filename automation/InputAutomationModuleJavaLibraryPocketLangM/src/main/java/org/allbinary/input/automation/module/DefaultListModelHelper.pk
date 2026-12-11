@@ -36,14 +36,14 @@ def DefaultListModelHelper__init_0(this)
         return 0
     end
     DefaultListModelHelper__initFields(this)
-    DefaultListModelHelper__uset_vector(this, BasicArrayListD__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    DefaultListModelHelper__uset_defaultListModel(this, DefaultListModel__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        DefaultListModelHelper__uset_vector(this, BasicArrayListD__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        DefaultListModelHelper__uset_defaultListModel(this, DefaultListModel__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -63,61 +63,61 @@ def DefaultListModelHelper__m_initDefaultModelList_0(this)
     l_index = 0
     jfirst_N67593 = 0
     l_moduleName = 0
-    DefaultListModelHelper__uset_defaultListModel(this, DefaultListModel__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jm_size_0(DefaultListModelHelper__uget_vector(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N67593 = 1
-    while true do
-        if (not (jfirst_N67593 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N67593 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        l_moduleName = jm_get_1__hI(DefaultListModelHelper__uget_vector(this), l_index)
+        DefaultListModelHelper__uset_defaultListModel(this, DefaultListModel__new_0())
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_addElement_1__hS(DefaultListModelHelper__uget_defaultListModel(this), l_moduleName)
+        l_size = jm_size_0(DefaultListModelHelper__uget_vector(this))
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        l_index = 0
+        jfirst_N67593 = 1
+        while true do
+            if (not (jfirst_N67593 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N67593 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            l_moduleName = jm_get_1__hI(DefaultListModelHelper__uget_vector(this), l_index)
+            if (jexc != 0) then
+                break
+            end
+            jm_addElement_1__hS(DefaultListModelHelper__uget_defaultListModel(this), l_moduleName)
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def DefaultListModelHelper__m_getListModel_0(this)
-    return DefaultListModelHelper__uget_defaultListModel(this)
+        return DefaultListModelHelper__uget_defaultListModel(this)
     return 0
     return 0
 end
 def DefaultListModelHelper__m_add_1__pS(this, p_string)
     l_string = 0
     l_string = p_string
-    jm_add_1__hS(DefaultListModelHelper__uget_vector(this), l_string)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_add_1__hS(DefaultListModelHelper__uget_vector(this), l_string)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def DefaultListModelHelper__m_remove_1__pS(this, p_string)
     l_string = 0
     l_string = p_string
-    jm_remove_1__hS(DefaultListModelHelper__uget_vector(this), l_string)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_remove_1__hS(DefaultListModelHelper__uget_vector(this), l_string)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

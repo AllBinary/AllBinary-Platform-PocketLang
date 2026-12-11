@@ -63,19 +63,19 @@ def DisposalUtil__new_0()
 end
 def DisposalUtil__s_getInstance_0()
     DisposalUtil__clinit()
-    return DisposalUtil__sget_instance()
+        return DisposalUtil__sget_instance()
     return 0
     return 0
 end
 def DisposalUtil__m_dispose_1__pO(this, p_resource)
     l_resource = 0
     l_resource = p_resource
-    if (not (jm_isDisposed_0(l_resource) != 0)) then
-        jm_dispose_0(l_resource)
-        if (jexc != 0) then
-            return 0
+        if (not (jm_isDisposed_0(l_resource) != 0)) then
+            jm_dispose_0(l_resource)
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end

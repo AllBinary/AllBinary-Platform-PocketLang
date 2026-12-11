@@ -72,7 +72,7 @@ def InventoryColumnUtil__new_0()
 end
 def InventoryColumnUtil__s_getInstance_0()
     InventoryColumnUtil__clinit()
-    return InventoryColumnUtil__sget_instance()
+        return InventoryColumnUtil__sget_instance()
     return 0
     return 0
 end
@@ -90,51 +90,51 @@ def InventoryColumnUtil__m_getColumnWhereLike_3__pOSS(this, p_inventoryEntity, p
     l_inventoryEntity = p_inventoryEntity
     l_category = p_category
     l_column = p_column
-    jm_putF_3__hSOS(InventoryColumnUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_ea1d2fa6552b171e")), l_category), this, jr_str(jr_lit("jls_b1d13cd5d90ef3da")))
-    if (jexc != 0) then
-        return 0
-    end
-    l_keywords = BasicArrayListD__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_vectorOfHashMaps = jm_getAllRows_0(l_inventoryEntity)
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jm_size_0(l_vectorOfHashMaps)
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N71716 = 1
-    while true do
-        if (not (jfirst_N71716 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N71716 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        l_hashMap = jm_get_1__hI(l_vectorOfHashMaps, l_index)
+        jm_putF_3__hSOS(InventoryColumnUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_ea1d2fa6552b171e")), l_category), this, jr_str(jr_lit("jls_b1d13cd5d90ef3da")))
         if (jexc != 0) then
-            break
+            return 0
         end
-        l_categoryName = jm_get_1__hS(l_hashMap, jgetf_CATEGORY(InventoryColumnUtil__uget_basicItemData(this)))
+        l_keywords = BasicArrayListD__new_0()
         if (jexc != 0) then
-            break
+            return 0
         end
-        if ((not (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_categoryName) != 0)) and (jm_startsWith_1__hS(l_categoryName, l_category) != 0)) then
-            jm_add_1__hU(l_keywords, jm_get_1__hS(l_hashMap, l_column))
+        l_vectorOfHashMaps = jm_getAllRows_0(l_inventoryEntity)
+        if (jexc != 0) then
+            return 0
+        end
+        l_size = jm_size_0(l_vectorOfHashMaps)
+        if (jexc != 0) then
+            return 0
+        end
+        l_index = 0
+        jfirst_N71716 = 1
+        while true do
+            if (not (jfirst_N71716 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N71716 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            l_hashMap = jm_get_1__hI(l_vectorOfHashMaps, l_index)
             if (jexc != 0) then
                 break
             end
+            l_categoryName = jm_get_1__hS(l_hashMap, jgetf_CATEGORY(InventoryColumnUtil__uget_basicItemData(this)))
+            if (jexc != 0) then
+                break
+            end
+            if ((not (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_categoryName) != 0)) and (jm_startsWith_1__hS(l_categoryName, l_category) != 0)) then
+                jm_add_1__hU(l_keywords, jm_get_1__hS(l_hashMap, l_column))
+                if (jexc != 0) then
+                    break
+                end
+            end
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return l_keywords
+        if (jexc != 0) then
+            return 0
+        end
+        return l_keywords
     return 0
     return 0
 end

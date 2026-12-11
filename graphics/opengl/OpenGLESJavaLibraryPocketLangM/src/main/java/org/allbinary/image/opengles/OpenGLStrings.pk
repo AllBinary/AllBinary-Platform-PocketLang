@@ -58,7 +58,7 @@ def OpenGLStrings__new_0()
 end
 def OpenGLStrings__s_getInstance_0()
     OpenGLStrings__clinit()
-    return OpenGLStrings__sget_instance()
+        return OpenGLStrings__sget_instance()
     return 0
     return 0
 end

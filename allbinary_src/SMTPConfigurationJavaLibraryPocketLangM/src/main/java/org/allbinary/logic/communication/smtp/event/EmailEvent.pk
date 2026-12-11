@@ -39,13 +39,13 @@ def EmailEvent__init_4(this, p_emailEventHandler, p_userEmailEventNameData, p_em
     l_userEmailEventNameData = p_userEmailEventNameData
     l_emailInfo = p_emailInfo
     l_attempts = p_attempts
-    EventObject__init_1(this, l_emailEventHandler)
-    if (jexc != 0) then
-        return 0
-    end
-    EmailEvent__initFields(this)
-    EmailEvent__uset_userEmailEventNameData(this, l_userEmailEventNameData)
-    EmailEvent__uset_emailInfo(this, l_emailInfo)
+        EventObject__init_1(this, l_emailEventHandler)
+        if (jexc != 0) then
+            return 0
+        end
+        EmailEvent__initFields(this)
+        EmailEvent__uset_userEmailEventNameData(this, l_userEmailEventNameData)
+        EmailEvent__uset_emailInfo(this, l_emailInfo)
     return 0
     return 0
 end
@@ -61,53 +61,53 @@ def EmailEvent__new_4(p_emailEventHandler, p_userEmailEventNameData, p_emailInfo
     return 0
 end
 def EmailEvent__m_getEmailInfo_0(this)
-    return EmailEvent__uget_emailInfo(this)
+        return EmailEvent__uget_emailInfo(this)
     return 0
     return 0
 end
 def EmailEvent__m_getAttempts_0(this)
-    return EmailEvent__uget_attempts(this)
+        return EmailEvent__uget_attempts(this)
     return 0
     return 0
 end
 def EmailEvent__m_setAttempts_1__pI(this, p_attempts)
     l_attempts = 0
     l_attempts = p_attempts
-    EmailEvent__uset_attempts(this, l_attempts)
+        EmailEvent__uset_attempts(this, l_attempts)
     return 0
     return 0
 end
 def EmailEvent__m_toString_0(this)
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_dda2241035201de9")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_9b60ddc52e1e70c7")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jm_toString_0(EmailEvent__uget_userEmailEventNameData(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getEmailInfo_0(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_daa9c7837feb6a1a")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendint_1__hI(l_stringBuffer, jm_getAttempts_0(this))
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_dda2241035201de9")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_9b60ddc52e1e70c7")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(EmailEvent__uget_userEmailEventNameData(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getEmailInfo_0(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_daa9c7837feb6a1a")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_appendint_1__hI(l_stringBuffer, jm_getAttempts_0(this))
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 end

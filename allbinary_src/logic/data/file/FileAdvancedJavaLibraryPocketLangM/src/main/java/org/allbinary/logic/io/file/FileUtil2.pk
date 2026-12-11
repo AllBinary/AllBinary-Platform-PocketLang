@@ -57,7 +57,7 @@ def FileUtil2__initFields(this)
 end
 def FileUtil2__s_getInstance_0()
     FileUtil2__clinit()
-    return FileUtil2__sget_instance()
+        return FileUtil2__sget_instance()
     return 0
     return 0
 end
@@ -90,26 +90,26 @@ def FileUtil2__m_loadFileAsList_3__pOIA(this, p_file, p_max, p_byteArray1)
     l_file = p_file
     l_max = p_max
     l_byteArray1 = p_byteArray1
-    l_inputStream = 0
-    while true do
-        l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO(l_file)
-        if (jexc != 0) then
+        l_inputStream = 0
+        while true do
+            l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO__xAbFile(l_file)
+            if (jexc != 0) then
+                break
+            end
             break
         end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(FileUtil2__uget_logUtil(this), jgetf_EXCEPTION(FileUtil2__uget_commonStrings(this)), this, jgetf_ADD(FileUtil2__uget_commonStrings(this)), l_e)
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(FileUtil2__uget_logUtil(this), jgetf_EXCEPTION(FileUtil2__uget_commonStrings(this)), this, jgetf_ADD(FileUtil2__uget_commonStrings(this)), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+        end
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_loadFileAsList_3__hOIA(SimpleFileUtil__s_getInstance_0(), l_inputStream, l_max, l_byteArray1)
+        return jm_loadFileAsList_3__hOIA(SimpleFileUtil__s_getInstance_0(), l_inputStream, l_max, l_byteArray1)
     return 0
     return 0
 end

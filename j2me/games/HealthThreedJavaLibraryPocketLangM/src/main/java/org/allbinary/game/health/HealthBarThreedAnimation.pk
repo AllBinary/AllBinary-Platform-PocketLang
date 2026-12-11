@@ -43,32 +43,32 @@ def HealthBarThreedAnimation__init_2(this, p_layerInterface, p_location)
     l_location = 0
     l_layerInterface = p_layerInterface
     l_location = p_location
-    HealthBarAnimation__init_2(this, l_layerInterface, l_location)
-    if (jexc != 0) then
-        return 0
-    end
-    HealthBarThreedAnimation__initFields(this)
-    HealthBarThreedAnimation__uset_basicColor(this, jgetf_GREEN(HealthBarThreedAnimation__uget_basicColorFactory(this)))
-    HealthBarThreedAnimation__uset_colorP(this, jm_intValue_0(HealthBarThreedAnimation__uget_basicColor(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    HealthBarThreedAnimation__uset_rectangle(this, Rectangle__new_5(0, 0, 1, 1, HealthBarThreedAnimation__uget_basicColor(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setDoubleSidedEnabled_1__hZ(HealthBarThreedAnimation__uget_rectangle(this), 1)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setNormalsEnabled_1__hZ(HealthBarThreedAnimation__uget_rectangle(this), 0)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setTexturesEnabled_1__hZ(HealthBarThreedAnimation__uget_rectangle(this), 0)
-    if (jexc != 0) then
-        return 0
-    end
+        HealthBarAnimation__init_2(this, l_layerInterface, l_location)
+        if (jexc != 0) then
+            return 0
+        end
+        HealthBarThreedAnimation__initFields(this)
+        HealthBarThreedAnimation__uset_basicColor(this, jgetf_GREEN(HealthBarThreedAnimation__uget_basicColorFactory(this)))
+        HealthBarThreedAnimation__uset_colorP(this, jm_intValue_0(HealthBarThreedAnimation__uget_basicColor(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        HealthBarThreedAnimation__uset_rectangle(this, Rectangle__new_5(0, 0, 1, 1, HealthBarThreedAnimation__uget_basicColor(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setDoubleSidedEnabled_1__hZ(HealthBarThreedAnimation__uget_rectangle(this), 1)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setNormalsEnabled_1__hZ(HealthBarThreedAnimation__uget_rectangle(this), 0)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setTexturesEnabled_1__hZ(HealthBarThreedAnimation__uget_rectangle(this), 0)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -88,30 +88,30 @@ def HealthBarThreedAnimation__m_updateColor_0(this)
     l_size = 0
     l_index = 0
     jfirst_N73483 = 0
-    l_colorBufferList = jm_getColor4BufferList_0(jm_getVertices_0(HealthBarThreedAnimation__uget_rectangle(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jm_size_0(l_colorBufferList)
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = l_size
-    jfirst_N73483 = 1
-    while true do
-        jfirst_N73483 = 0
-        l_index = ji(l_index - 1)
-        if (not (l_index >= 0)) then
-            break
-        end
-        jm_set_2__hIU(l_colorBufferList, l_index, HealthBarThreedAnimation__uget_basicColor(this))
+        l_colorBufferList = jm_getColor4BufferList_0(jm_getVertices_0(HealthBarThreedAnimation__uget_rectangle(this)))
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        l_size = jm_size_0(l_colorBufferList)
+        if (jexc != 0) then
+            return 0
+        end
+        l_index = l_size
+        jfirst_N73483 = 1
+        while true do
+            jfirst_N73483 = 0
+            l_index = ji(l_index - 1)
+            if (not (l_index >= 0)) then
+                break
+            end
+            jm_set_2__hIU(l_colorBufferList, l_index, HealthBarThreedAnimation__uget_basicColor(this))
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -130,74 +130,74 @@ def HealthBarThreedAnimation__m_updateSize_0(this)
     l_index = 0
     jfirst_N74046 = 0
     jfirst_N74054 = 0
-    jtmp_1 = 0
-    l_number3dBufferList = jm_getPointsOnFacesNumber3dBufferList_0(jm_getVertices_0(HealthBarThreedAnimation__uget_rectangle(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    l_width = HealthBarThreedAnimation__uget_x2(this)
-    l_height = ji(jr_imul(HealthBarThreedAnimation__uget_thickness(this), 2))
-    l_segsH = 1
-    l_segsW = 1
-    l_row = 0
-    l_col = 0
-    l_w = jr_f32(jidiv(l_width, l_segsW))
-    l_h = jr_f32(jidiv(l_height, l_segsH))
-    l_width5 = jr_f32(jr_ddiv(jr_f32(l_width), 2.0))
-    l_height5 = jr_f32(jr_ddiv(jr_f32(l_height), 2.0))
-    l_index = 0
-    l_row = 0
-    jfirst_N74046 = 1
-    while true do
-        if (not (jfirst_N74046 != 0)) then
-            l_row = ji((l_row + 1))
+    jtmp_N74082 = 0
+        l_number3dBufferList = jm_getPointsOnFacesNumber3dBufferList_0(jm_getVertices_0(HealthBarThreedAnimation__uget_rectangle(this)))
+        if (jexc != 0) then
+            return 0
         end
-        jfirst_N74046 = 0
-        if (not (l_row <= l_segsH)) then
-            break
-        end
+        l_width = HealthBarThreedAnimation__uget_x2(this)
+        l_height = ji(jr_imul(HealthBarThreedAnimation__uget_thickness(this), 2))
+        l_segsH = 1
+        l_segsW = 1
+        l_row = 0
         l_col = 0
-        jfirst_N74054 = 1
+        l_w = jr_f32(jidiv(l_width, l_segsW))
+        l_h = jr_f32(jidiv(l_height, l_segsH))
+        l_width5 = jr_f32(jr_ddiv(jr_f32(l_width), 2.0))
+        l_height5 = jr_f32(jr_ddiv(jr_f32(l_height), 2.0))
+        l_index = 0
+        l_row = 0
+        jfirst_N74046 = 1
         while true do
-            if (not (jfirst_N74054 != 0)) then
-                l_col = ji((l_col + 1))
+            if (not (jfirst_N74046 != 0)) then
+                l_row = ji((l_row + 1))
             end
-            jfirst_N74054 = 0
-            if (not (l_col <= l_segsW)) then
+            jfirst_N74046 = 0
+            if (not (l_row <= l_segsH)) then
                 break
             end
-            jtmp_1 = l_index
-            l_index = ji(l_index + 1)
-            jm_set_4__hIDDD(l_number3dBufferList, jtmp_1, jr_f32((jr_f32((jr_f32(l_col) * l_w)) - l_width5)), jr_f32((jr_f32((jr_f32(l_row) * l_h)) - l_height5)), 0.0)
+            l_col = 0
+            jfirst_N74054 = 1
+            while true do
+                if (not (jfirst_N74054 != 0)) then
+                    l_col = ji((l_col + 1))
+                end
+                jfirst_N74054 = 0
+                if (not (l_col <= l_segsW)) then
+                    break
+                end
+                jtmp_N74082 = l_index
+                l_index = ji(l_index + 1)
+                jm_set_4__hIDDD(l_number3dBufferList, jtmp_N74082, jr_f32((jr_f32((jr_f32(l_col) * l_w)) - l_width5)), jr_f32((jr_f32((jr_f32(l_row) * l_h)) - l_height5)), 0.0)
+                if (jexc != 0) then
+                    break
+                end
+            end
             if (jexc != 0) then
                 break
             end
         end
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
 def HealthBarThreedAnimation__m_onHealthChange_1__pI(this, p_newX2)
     l_newX2 = 0
     l_newX2 = p_newX2
-    HealthBarAnimation__m_onHealthChange_1__hI(this, l_newX2)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_updateColor_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_updateSize_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        HealthBarAnimation__m_onHealthChange_1__hI(this, l_newX2)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_updateColor_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_updateSize_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -214,35 +214,35 @@ def HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII(this, p_graphics, p_x, p
     l_x = p_x
     l_y = p_y
     l_z = p_z
-    l_openGLESGraphics = l_graphics
-    l_gl = jm_getGl10_0(l_openGLESGraphics)
-    if (jexc != 0) then
-        return 0
-    end
-    l_viewPosition = jm_getViewPosition_0(HealthBarThreedAnimation__uget_allbinaryLayer(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_positionNumber3d = jm_getPosition_0(HealthBarThreedAnimation__uget_rectangle(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jsetf_x(l_positionNumber3d, (0.0 - (jr_f32(jm_getX_0(l_viewPosition)))))
-    if (jexc != 0) then
-        return 0
-    end
-    jsetf_z(l_positionNumber3d, (0.0 - (jr_f32(jm_getY_0(l_viewPosition)))))
-    if (jexc != 0) then
-        return 0
-    end
-    jsetf_y(l_positionNumber3d, jr_f32(ji((jm_getZ_0(l_viewPosition) + jm_getHeight_0(HealthBarThreedAnimation__uget_allbinaryLayer(this))))))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_drawObject_2__hOO(HealthBarThreedAnimation__uget_object3dProcessor(this), l_gl, HealthBarThreedAnimation__uget_rectangle(this))
-    if (jexc != 0) then
-        return 0
-    end
+        l_openGLESGraphics = l_graphics
+        l_gl = jm_getGl10_0(l_openGLESGraphics)
+        if (jexc != 0) then
+            return 0
+        end
+        l_viewPosition = jm_getViewPosition_0(HealthBarThreedAnimation__uget_allbinaryLayer(this))
+        if (jexc != 0) then
+            return 0
+        end
+        l_positionNumber3d = jm_getPosition_0(HealthBarThreedAnimation__uget_rectangle(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jsetf_x(l_positionNumber3d, (0.0 - (jr_f32(jm_getX_0(l_viewPosition)))))
+        if (jexc != 0) then
+            return 0
+        end
+        jsetf_z(l_positionNumber3d, (0.0 - (jr_f32(jm_getY_0(l_viewPosition)))))
+        if (jexc != 0) then
+            return 0
+        end
+        jsetf_y(l_positionNumber3d, jr_f32(ji((jm_getZ_0(l_viewPosition) + jm_getHeight_0(HealthBarThreedAnimation__uget_allbinaryLayer(this))))))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_drawObject_2__hOO(HealthBarThreedAnimation__uget_object3dProcessor(this), l_gl, HealthBarThreedAnimation__uget_rectangle(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

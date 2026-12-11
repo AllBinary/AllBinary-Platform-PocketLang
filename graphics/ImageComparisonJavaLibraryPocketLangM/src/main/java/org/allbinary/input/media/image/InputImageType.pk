@@ -105,16 +105,16 @@ def InputImageType__init_2(this, p_name, p_index)
         return 0
     end
     InputImageType__initFields(this)
-    InputImageType__uset_name(this, l_name)
-    InputImageType__uset_index(this, l_index)
-    jm_add_1__hO(InputImageType__sget_TYPE_VECTOR(), this)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_put_2__hSO(InputImageType__sget_hashMap(), jm_getName_0(this), this)
-    if (jexc != 0) then
-        return 0
-    end
+        InputImageType__uset_name(this, l_name)
+        InputImageType__uset_index(this, l_index)
+        jm_add_1__hO(InputImageType__sget_TYPE_VECTOR(), this)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_put_2__hSO(InputImageType__sget_hashMap(), jm_getName_0(this), this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -130,12 +130,12 @@ def InputImageType__new_2(p_name, p_index)
     return 0
 end
 def InputImageType__m_toString_0(this)
-    return jr_concat(jr_str(jr_lit("jls_ee9b05754f35b259")), jm_getName_0(this))
+        return jr_concat(jr_str(jr_lit("jls_ee9b05754f35b259")), jm_getName_0(this))
     return 0
     return 0
 end
 def InputImageType__m_getName_0(this)
-    return InputImageType__uget_name(this)
+        return InputImageType__uget_name(this)
     return 0
     return 0
 end
@@ -143,18 +143,18 @@ def InputImageType__s_getInstance_1__pS(p_imageTypeString)
     l_imageTypeString = 0
     InputImageType__clinit()
     l_imageTypeString = p_imageTypeString
-    return jm_get_1__hS(InputImageType__sget_hashMap(), l_imageTypeString)
+        return jm_get_1__hS(InputImageType__sget_hashMap(), l_imageTypeString)
     return 0
     return 0
 end
 def InputImageType__s_getAllAsVector_0()
     InputImageType__clinit()
-    return InputImageType__sget_TYPE_VECTOR()
+        return InputImageType__sget_TYPE_VECTOR()
     return 0
     return 0
 end
 def InputImageType__m_getIndex_0(this)
-    return InputImageType__uget_index(this)
+        return InputImageType__uget_index(this)
     return 0
     return 0
 end

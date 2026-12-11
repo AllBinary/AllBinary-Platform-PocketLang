@@ -44,7 +44,7 @@ def ImageRotationUtil__initFields(this)
 end
 def ImageRotationUtil__s_getInstance_0()
     ImageRotationUtil__clinit()
-    return ImageRotationUtil__sget_instance()
+        return ImageRotationUtil__sget_instance()
     return 0
     return 0
 end
@@ -79,53 +79,53 @@ def ImageRotationUtil__m_createRotatedImage_2__pOI(this, p_originalImage, p_rota
     l_canvasSurface = 0
     l_originalImage = p_originalImage
     l_rotationInDegrees = p_rotationInDegrees
-    l_image = jm_getInstance_2__hII(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_isMutable_0(l_image) != 0) then
-        l_originalPlayNImage = 0
-        if (jm_isMutable_0(l_originalImage) != 0) then
-            l_originalHTMLImage = l_originalImage
-            l_originalPlayNImage = jm_getImage_0(l_originalHTMLImage)
+        l_image = jm_getInstance_2__hII(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
+        if (jexc != 0) then
+            return 0
+        end
+        if (jm_isMutable_0(l_image) != 0) then
+            l_originalPlayNImage = 0
+            if (jm_isMutable_0(l_originalImage) != 0) then
+                l_originalHTMLImage = l_originalImage
+                l_originalPlayNImage = jm_getImage_0(l_originalHTMLImage)
+                if (jexc != 0) then
+                    return 0
+                end
+            else
+                l_originalHTMLImage = l_originalImage
+                l_originalPlayNImage = jm_getImage_0(l_originalHTMLImage)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            l_htmlImage = l_image
+            l_canvasImage = jm_getImage_0(l_htmlImage)
             if (jexc != 0) then
                 return 0
             end
+            l_canvasSurface = jm_getCanvasSurface_1__hO__xCanvasImage(l_htmlImage, l_canvasImage)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_translate_2__hUU(l_canvasSurface, jidiv(jm_width_0(l_originalPlayNImage), 2), jidiv(jm_height_0(l_originalPlayNImage), 2))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_rotate_1__hD(l_canvasSurface, jr_f32(Math__s_toRadians_1(l_rotationInDegrees)))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_drawImage_3__hOUU(l_canvasSurface, l_originalPlayNImage, jidiv(ji((0 - jm_width_0(l_originalPlayNImage))), 2), jidiv(ji((0 - jm_height_0(l_originalPlayNImage))), 2))
+            if (jexc != 0) then
+                return 0
+            end
+            return l_image
         else
-            l_originalHTMLImage = l_originalImage
-            l_originalPlayNImage = jm_getImage_0(l_originalHTMLImage)
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_dea9fd9f3fc99b3a"))))
             if (jexc != 0) then
                 return 0
             end
         end
-        l_htmlImage = l_image
-        l_canvasImage = jm_getImage_0(l_htmlImage)
-        if (jexc != 0) then
-            return 0
-        end
-        l_canvasSurface = jm_getCanvasSurface_1__hO(l_htmlImage, l_canvasImage)
-        if (jexc != 0) then
-            return 0
-        end
-        jm_translate_2__hUU(l_canvasSurface, jidiv(jm_width_0(l_originalPlayNImage), 2), jidiv(jm_height_0(l_originalPlayNImage), 2))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_rotate_1__hD(l_canvasSurface, jr_f32(Math__s_toRadians_1(l_rotationInDegrees)))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_drawImage_3__hOUU(l_canvasSurface, l_originalPlayNImage, jidiv(ji((0 - jm_width_0(l_originalPlayNImage))), 2), jidiv(ji((0 - jm_height_0(l_originalPlayNImage))), 2))
-        if (jexc != 0) then
-            return 0
-        end
-        return l_image
-    else
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_dea9fd9f3fc99b3a"))))
-        if (jexc != 0) then
-            return 0
-        end
-    end
     return 0
     return 0
 end

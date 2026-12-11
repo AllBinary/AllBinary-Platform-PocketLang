@@ -38,7 +38,7 @@ def BasicAdvertisementCategory__init_1(this, p_categoryId)
         return 0
     end
     BasicAdvertisementCategory__initFields(this)
-    BasicAdvertisementCategory__uset_categoryId(this, l_categoryId)
+        BasicAdvertisementCategory__uset_categoryId(this, l_categoryId)
     return 0
     return 0
 end
@@ -54,7 +54,7 @@ def BasicAdvertisementCategory__new_1(p_categoryId)
     return 0
 end
 def BasicAdvertisementCategory__m_toString_0(this)
-    return BasicAdvertisementCategory__uget_categoryId(this)
+        return BasicAdvertisementCategory__uget_categoryId(this)
     return 0
     return 0
 end

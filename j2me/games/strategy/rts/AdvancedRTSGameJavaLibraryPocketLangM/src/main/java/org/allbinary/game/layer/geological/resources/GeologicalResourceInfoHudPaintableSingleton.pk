@@ -63,7 +63,7 @@ def GeologicalResourceInfoHudPaintableSingleton__new_0()
 end
 def GeologicalResourceInfoHudPaintableSingleton__s_getInstance_0()
     GeologicalResourceInfoHudPaintableSingleton__clinit()
-    return GeologicalResourceInfoHudPaintableSingleton__sget_instance()
+        return GeologicalResourceInfoHudPaintableSingleton__sget_instance()
     return 0
     return 0
 end

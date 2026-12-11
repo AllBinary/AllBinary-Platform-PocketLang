@@ -72,31 +72,31 @@ def RendererStateFactory__new_0()
 end
 def RendererStateFactory__s_getInstance_0()
     RendererStateFactory__clinit()
-    return RendererStateFactory__sget_instance()
+        return RendererStateFactory__sget_instance()
     return 0
     return 0
 end
 def RendererStateFactory__m_setLoaded_1__pZ(this, p_loaded)
     l_loaded = 0
     l_loaded = p_loaded
-    RendererStateFactory__uset_loaded(this, l_loaded)
+        RendererStateFactory__uset_loaded(this, l_loaded)
     return 0
     return 0
 end
 def RendererStateFactory__m_isLoaded_0(this)
-    return RendererStateFactory__uget_loaded(this)
+        return RendererStateFactory__uget_loaded(this)
     return 0
     return 0
 end
 def RendererStateFactory__m_setSurfaceChanged_1__pZ(this, p_initialized)
     l_initialized = 0
     l_initialized = p_initialized
-    RendererStateFactory__uset_surfaceChanged(this, l_initialized)
+        RendererStateFactory__uset_surfaceChanged(this, l_initialized)
     return 0
     return 0
 end
 def RendererStateFactory__m_isSurfaceChanged_0(this)
-    return RendererStateFactory__uget_surfaceChanged(this)
+        return RendererStateFactory__uget_surfaceChanged(this)
     return 0
     return 0
 end

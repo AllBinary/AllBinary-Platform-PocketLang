@@ -37,15 +37,15 @@ end
 def BillingAddressView__init_1(this, p_transformInfoInterface)
     l_transformInfoInterface = 0
     l_transformInfoInterface = p_transformInfoInterface
-    HttpStoreComponentView__init_1(this, l_transformInfoInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    BillingAddressView__initFields(this)
-    BillingAddressView__uset_request(this, jm_getRequest_0(jm_getPageContext_0(this)))
-    if (jexc != 0) then
-        return 0
-    end
+        HttpStoreComponentView__init_1(this, l_transformInfoInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        BillingAddressView__initFields(this)
+        BillingAddressView__uset_request(this, jm_getRequest_0(jm_getPageContext_0(this)))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -61,7 +61,7 @@ def BillingAddressView__new_1(p_transformInfoInterface)
     return 0
 end
 def BillingAddressView__m_getRequest_0(this)
-    return BillingAddressView__uget_request(this)
+        return BillingAddressView__uget_request(this)
     return 0
     return 0
 end
@@ -70,77 +70,77 @@ def BillingAddressView__m_toXmlNode_1__pO(this, p_document)
     l_formNode = 0
     l_e = 0
     l_document = p_document
-    while true do
-        l_formNode = jm_createElement_1__hS(l_document, StreetAddressData__sget_FORM())
-        if (jexc != 0) then
+        while true do
+            l_formNode = jm_createElement_1__hS(l_document, StreetAddressData__sget_FORM())
+            if (jexc != 0) then
+                break
+            end
+            jm_appendChild_1__hU(l_formNode, jm_toXmlNode_1__hO__xDocument(BillingAddressView__uget_streetAddress(this), l_document))
+            if (jexc != 0) then
+                break
+            end
+            return l_formNode
             break
         end
-        jm_appendChild_1__hU(l_formNode, jm_toXmlNode_1__hO(BillingAddressView__uget_streetAddress(this), l_document))
-        if (jexc != 0) then
-            break
-        end
-        return l_formNode
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(BillingAddressView__uget_logUtil(this), jgetf_FAILURE(BillingAddressView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_54c2c814e0bd60a8")), l_e)
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(BillingAddressView__uget_logUtil(this), jgetf_FAILURE(BillingAddressView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_54c2c814e0bd60a8")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            jthrow(l_e)
             if (jexc != 0) then
                 return 0
             end
         end
-        jthrow(l_e)
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
 def BillingAddressView__m_addDomNodeInterfaces_0(this)
-    jm_addDomNodeInterface_1__hO(this, this)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addDomNodeInterface_1__hO(this, StatesView__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, StatesView__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def BillingAddressView__m_view_0(this)
     l_e = 0
-    while true do
-        jm_addDomNodeInterfaces_0(this)
-        if (jexc != 0) then
+        while true do
+            jm_addDomNodeInterfaces_0(this)
+            if (jexc != 0) then
+                break
+            end
+            return HttpStoreComponentView__m_view_0(this)
             break
         end
-        return HttpStoreComponentView__m_view_0(this)
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(BillingAddressView__uget_logUtil(this), jgetf_EXCEPTION(BillingAddressView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(BillingAddressView__uget_logUtil(this), jgetf_EXCEPTION(BillingAddressView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            jthrow(l_e)
             if (jexc != 0) then
                 return 0
             end
         end
-        jthrow(l_e)
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

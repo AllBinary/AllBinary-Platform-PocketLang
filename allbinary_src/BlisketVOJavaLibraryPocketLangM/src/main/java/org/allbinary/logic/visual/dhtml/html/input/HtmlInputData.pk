@@ -100,7 +100,7 @@ def HtmlInputData__new_0()
 end
 def HtmlInputData__s_getInstance_0()
     HtmlInputData__clinit()
-    return HtmlInputData__sget_instance()
+        return HtmlInputData__sget_instance()
     return 0
     return 0
 end

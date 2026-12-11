@@ -38,7 +38,7 @@ def TenderType__init_1(this, p_name)
         return 0
     end
     TenderType__initFields(this)
-    TenderType__uset_name(this, l_name)
+        TenderType__uset_name(this, l_name)
     return 0
     return 0
 end
@@ -56,16 +56,16 @@ end
 def TenderType__m_isEqual_1__pO(this, p_tenderType)
     l_tenderType = 0
     l_tenderType = p_tenderType
-    if (jm_compareTo_1__hS(jm_toString_0(this), jm_toString_0(l_tenderType)) == 0) then
-        return 1
-    else
-        return 0
-    end
+        if (jm_compareTo_1__hS(jm_toString_0(this), jm_toString_0(l_tenderType)) == 0) then
+            return 1
+        else
+            return 0
+        end
     return 0
     return 0
 end
 def TenderType__m_toString_0(this)
-    return TenderType__uget_name(this)
+        return TenderType__uget_name(this)
     return 0
     return 0
 end

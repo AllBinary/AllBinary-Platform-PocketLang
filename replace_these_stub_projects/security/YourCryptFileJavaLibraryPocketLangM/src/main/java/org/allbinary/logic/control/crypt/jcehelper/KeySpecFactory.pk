@@ -81,7 +81,7 @@ def KeySpecFactory__s_getInstance_2__pSA(p_algorithm, p_keyData)
     KeySpecFactory__clinit()
     l_algorithm = p_algorithm
     l_keyData = p_keyData
-    return 0
+        return 0
     return 0
     return 0
 end

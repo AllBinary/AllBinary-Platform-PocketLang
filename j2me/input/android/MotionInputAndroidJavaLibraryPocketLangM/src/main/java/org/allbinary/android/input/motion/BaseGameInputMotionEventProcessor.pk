@@ -40,14 +40,14 @@ def BaseGameInputMotionEventProcessor__init_0(this)
         return 0
     end
     BaseGameInputMotionEventProcessor__initFields(this)
-    BaseGameInputMotionEventProcessor__uset_gameMotionGestureListener(this, GameMotionGestureListener__new_1(MotionGestureReceiveInterfaceFactory__s_getInstance_0()))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addListener_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        BaseGameInputMotionEventProcessor__uset_gameMotionGestureListener(this, GameMotionGestureListener__new_1(MotionGestureReceiveInterfaceFactory__s_getInstance_0()))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addListener_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -70,14 +70,14 @@ def BaseGameInputMotionEventProcessor__m_process_1__pO(this, p_motionEvent)
 end
 def BaseGameInputMotionEventProcessor__m_addListener_0(this)
     l_motionGesturesHandler = 0
-    l_motionGesturesHandler = BasicMotionGesturesHandler__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addListenerInterface_1__hO(l_motionGesturesHandler, BaseGameInputMotionEventProcessor__uget_gameMotionGestureListener(this))
-    if (jexc != 0) then
-        return 0
-    end
+        l_motionGesturesHandler = BasicMotionGesturesHandler__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addListenerInterface_1__hO(l_motionGesturesHandler, BaseGameInputMotionEventProcessor__uget_gameMotionGestureListener(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

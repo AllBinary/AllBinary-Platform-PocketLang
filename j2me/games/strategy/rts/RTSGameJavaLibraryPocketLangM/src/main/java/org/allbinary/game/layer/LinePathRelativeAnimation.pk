@@ -63,7 +63,7 @@ def LinePathRelativeAnimation__new_0()
 end
 def LinePathRelativeAnimation__s_getInstance_0()
     LinePathRelativeAnimation__clinit()
-    return LinePathRelativeAnimation__sget_instanceC()
+        return LinePathRelativeAnimation__sget_instanceC()
     return 0
     return 0
 end
@@ -76,10 +76,10 @@ def LinePathRelativeAnimation__m_paint_4__pOOOO(this, p_graphics, p_point, p_nex
     l_point = p_point
     l_nextPoint = p_nextPoint
     l_tiledLayer = p_tiledLayer
-    jm_drawLine_4__hIIII(l_graphics, ji((jm_getX_0(l_nextPoint) - jm_getXP_0(l_tiledLayer))), ji((jm_getY_0(l_nextPoint) - jm_getYP_0(l_tiledLayer))), ji((jm_getX_0(l_point) - jm_getXP_0(l_tiledLayer))), ji((jm_getY_0(l_point) - jm_getYP_0(l_tiledLayer))))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_drawLine_4__hIIII(l_graphics, ji((jm_getX_0(l_nextPoint) - jm_getXP_0(l_tiledLayer))), ji((jm_getY_0(l_nextPoint) - jm_getYP_0(l_tiledLayer))), ji((jm_getX_0(l_point) - jm_getXP_0(l_tiledLayer))), ji((jm_getY_0(l_point) - jm_getYP_0(l_tiledLayer))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

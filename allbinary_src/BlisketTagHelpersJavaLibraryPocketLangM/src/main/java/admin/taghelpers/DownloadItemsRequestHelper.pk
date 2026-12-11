@@ -47,22 +47,22 @@ def DownloadItemsRequestHelper__init_2(this, p_hashMap, p_pageContext)
         return 0
     end
     DownloadItemsRequestHelper__initFields(this)
-    l_inventoryTag = jm_get_1__hS(l_hashMap, AbTagData__sget_PARENT())
-    if (jexc != 0) then
-        return 0
-    end
-    l_inventoryItemViewParentTagHelper = InventoryItemViewParentTagHelper__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_downloadableInventoryItemView = jm_getDownloadableInventoryItemView_1__hO(l_inventoryItemViewParentTagHelper, l_inventoryTag)
-    if (jexc != 0) then
-        return 0
-    end
-    DownloadItemsRequestHelper__uset_downloadableItem(this, jm_getDownloadableItem_0(l_downloadableInventoryItemView))
-    if (jexc != 0) then
-        return 0
-    end
+        l_inventoryTag = jm_get_1__hS(l_hashMap, AbTagData__sget_PARENT())
+        if (jexc != 0) then
+            return 0
+        end
+        l_inventoryItemViewParentTagHelper = InventoryItemViewParentTagHelper__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_downloadableInventoryItemView = jm_getDownloadableInventoryItemView_1__hO__xHelperTag(l_inventoryItemViewParentTagHelper, l_inventoryTag)
+        if (jexc != 0) then
+            return 0
+        end
+        DownloadItemsRequestHelper__uset_downloadableItem(this, jm_getDownloadableItem_0(l_downloadableInventoryItemView))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -82,46 +82,46 @@ def DownloadItemsRequestHelper__m_insert_0(this)
     l_success = 0
     l_e = 0
     l_error = 0
-    while true do
-        l_vector = jm_toVector_0(DownloadItemsRequestHelper__uget_downloadableItem(this))
-        if (jexc != 0) then
-            break
-        end
-        jm_insert_1__hO(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_vector)
-        if (jexc != 0) then
-            break
-        end
-        l_success = jr_concat(jr_concat(jr_str(jr_lit("jls_f235eccd5bc59fa5")), jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this))), jr_str(jr_lit("jls_043418fc30790cb8")))
-        if (jexc != 0) then
-            break
-        end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_putF_3__hSOS(DownloadItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_90f51d2511b08461")))
+        while true do
+            l_vector = jm_toVector_0(DownloadItemsRequestHelper__uget_downloadableItem(this))
             if (jexc != 0) then
                 break
             end
+            jm_insert_1__hO__xBasicArrayList(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_vector)
+            if (jexc != 0) then
+                break
+            end
+            l_success = jr_concat(jr_concat(jr_str(jr_lit("jls_f235eccd5bc59fa5")), jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this))), jr_str(jr_lit("jls_043418fc30790cb8")))
+            if (jexc != 0) then
+                break
+            end
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_putF_3__hSOS(DownloadItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_90f51d2511b08461")))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            return l_success
+            break
         end
-        return l_success
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_error = jr_concat(jr_concat(jr_str(jr_lit("jls_30f8764552b70b11")), jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this))), jr_str(jr_lit("jls_043418fc30790cb8")))
-        if (jexc != 0) then
-            return 0
-        end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(DownloadItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(DownloadItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_db224780db715752")), l_e)
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_error = jr_concat(jr_concat(jr_str(jr_lit("jls_30f8764552b70b11")), jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this))), jr_str(jr_lit("jls_043418fc30790cb8")))
             if (jexc != 0) then
                 return 0
             end
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(DownloadItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(DownloadItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_db224780db715752")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            return l_error
         end
-        return l_error
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -129,36 +129,36 @@ def DownloadItemsRequestHelper__m_delete_0(this)
     l_success = 0
     l_e = 0
     l_error = 0
-    while true do
-        jm_delete_1__hS(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this)))
-        if (jexc != 0) then
-            break
-        end
-        l_success = jr_str(jr_lit("jls_9450281c91ac8895"))
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_putF_3__hSOS(DownloadItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_ca18c6b7ff7e0bf2")))
+        while true do
+            jm_delete_1__hS(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this)))
             if (jexc != 0) then
                 break
             end
-        end
-        return l_success
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_error = jr_str(jr_lit("jls_c8401f85620e5321"))
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(DownloadItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(DownloadItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_ca18c6b7ff7e0bf2")), l_e)
-            if (jexc != 0) then
-                return 0
+            l_success = jr_str(jr_lit("jls_9450281c91ac8895"))
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_putF_3__hSOS(DownloadItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_ca18c6b7ff7e0bf2")))
+                if (jexc != 0) then
+                    break
+                end
             end
+            return l_success
+            break
         end
-        return l_error
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_error = jr_str(jr_lit("jls_c8401f85620e5321"))
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(DownloadItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(DownloadItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_ca18c6b7ff7e0bf2")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            return l_error
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -167,43 +167,43 @@ def DownloadItemsRequestHelper__m_update_0(this)
     l_values = 0
     l_e = 0
     l_error = 0
-    while true do
-        l_success = jr_str(jr_lit("jls_ebd8bea368deccdf"))
-        l_values = jm_toHashMap_0(DownloadItemsRequestHelper__uget_downloadableItem(this))
-        if (jexc != 0) then
-            break
-        end
-        jm_update_1__hO(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_values)
-        if (jexc != 0) then
-            break
-        end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_putF_3__hSOS(DownloadItemsRequestHelper__uget_logUtil(this), jr_concat(jr_concat(jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success), this, jr_str(jr_lit("jls_8d46c0eba03b9e90")))
+        while true do
+            l_success = jr_str(jr_lit("jls_ebd8bea368deccdf"))
+            l_values = jm_toHashMap_0(DownloadItemsRequestHelper__uget_downloadableItem(this))
             if (jexc != 0) then
                 break
             end
+            jm_update_1__hO__xHashMap(jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0()), l_values)
+            if (jexc != 0) then
+                break
+            end
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_putF_3__hSOS(DownloadItemsRequestHelper__uget_logUtil(this), jr_concat(jr_concat(jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success), this, jr_str(jr_lit("jls_8d46c0eba03b9e90")))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            return l_success
+            break
         end
-        return l_success
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_error = jr_concat(jr_str(jr_lit("jls_88ec6e7b5b9c2b1f")), jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this)))
-        if (jexc != 0) then
-            return 0
-        end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(DownloadItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(DownloadItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_8d46c0eba03b9e90")), l_e)
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_error = jr_concat(jr_str(jr_lit("jls_88ec6e7b5b9c2b1f")), jm_getId_0(DownloadItemsRequestHelper__uget_downloadableItem(this)))
             if (jexc != 0) then
                 return 0
             end
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(DownloadItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(DownloadItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_8d46c0eba03b9e90")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            return l_error
         end
-        return l_error
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -50,10 +50,10 @@ def ExitCloseListener__new_0()
     return 0
 end
 def ExitCloseListener__m_onClose_0(this)
-    System__s_exit_1__hI(((-1)))
-    if (jexc != 0) then
-        return 0
-    end
+        System__s_exit_1__hI(((-1)))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -38,7 +38,7 @@ def ServiceReferenceMap__init_1(this, p_serviceReference)
         return 0
     end
     ServiceReferenceMap__initFields(this)
-    ServiceReferenceMap__uset_serviceReference(this, l_serviceReference)
+        ServiceReferenceMap__uset_serviceReference(this, l_serviceReference)
     return 0
     return 0
 end
@@ -54,33 +54,33 @@ def ServiceReferenceMap__new_1(p_serviceReference)
     return 0
 end
 def ServiceReferenceMap__m_size_0(this)
-    return ((-1))
+        return ((-1))
     return 0
     return 0
 end
 def ServiceReferenceMap__m_isEmpty_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def ServiceReferenceMap__m_containsKey_1__pO(this, p_key)
     l_key = 0
     l_key = p_key
-    return 0
+        return 0
     return 0
     return 0
 end
 def ServiceReferenceMap__m_containsValue_1__pO(this, p_value)
     l_value = 0
     l_value = p_value
-    return 0
+        return 0
     return 0
     return 0
 end
 def ServiceReferenceMap__m_get_1__pO(this, p_key)
     l_key = 0
     l_key = p_key
-    return jm_getProperty_1__hO(ServiceReferenceMap__uget_serviceReference(this), l_key)
+        return jm_getProperty_1__hO__xString(ServiceReferenceMap__uget_serviceReference(this), l_key)
     return 0
     return 0
 end
@@ -89,14 +89,14 @@ def ServiceReferenceMap__m_put_2__pOO(this, p_key, p_value)
     l_value = 0
     l_key = p_key
     l_value = p_value
-    return 0
+        return 0
     return 0
     return 0
 end
 def ServiceReferenceMap__m_remove_1__pO(this, p_key)
     l_key = 0
     l_key = p_key
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -112,21 +112,21 @@ def ServiceReferenceMap__m_clear_0(this)
 end
 def ServiceReferenceMap__m_keySet_0(this)
     l_keyStringArray = 0
-    l_keyStringArray = jm_getPropertyKeys_0(ServiceReferenceMap__uget_serviceReference(this))
-    if (jexc != 0) then
+        l_keyStringArray = jm_getPropertyKeys_0(ServiceReferenceMap__uget_serviceReference(this))
+        if (jexc != 0) then
+            return 0
+        end
         return 0
-    end
-    return 0
     return 0
     return 0
 end
 def ServiceReferenceMap__m_values_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def ServiceReferenceMap__m_entrySet_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -135,11 +135,11 @@ def ServiceReferenceMap__s_toString_1__pO(p_map)
     l_stringBuffer = 0
     ServiceReferenceMap__clinit()
     l_map = p_map
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 end

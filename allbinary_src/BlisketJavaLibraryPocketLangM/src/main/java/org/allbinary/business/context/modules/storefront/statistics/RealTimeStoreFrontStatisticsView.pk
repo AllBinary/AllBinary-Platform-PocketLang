@@ -40,8 +40,8 @@ def RealTimeStoreFrontStatisticsView__init_2(this, p_storeFrontStatisticsInterfa
         return 0
     end
     RealTimeStoreFrontStatisticsView__initFields(this)
-    RealTimeStoreFrontStatisticsView__uset_storeFrontStatisticsInterface(this, l_storeFrontStatisticsInterface)
-    RealTimeStoreFrontStatisticsView__uset_userRole(this, l_userRole)
+        RealTimeStoreFrontStatisticsView__uset_storeFrontStatisticsInterface(this, l_storeFrontStatisticsInterface)
+        RealTimeStoreFrontStatisticsView__uset_userRole(this, l_userRole)
     return 0
     return 0
 end
@@ -68,61 +68,61 @@ def RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO(this, p_document)
     l_storeFrontUsersStatisticsInterface = 0
     l_storeFrontUsersStatisticsDomNodeInterface = 0
     l_document = p_document
-    l_node = jm_createElement_1__hS(l_document, jgetf_NAME(StoreFrontStatisticsData__s_getInstance_0()))
-    if (jexc != 0) then
-        return 0
-    end
-    l_storeFrontAdvertisementsStatisticsInterface = jm_getAdvertisements_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_storeFrontAdvertisementsStatisticsDomNodeInterface = StoreFrontAdvertisementsStatisticsView__new_1(l_storeFrontAdvertisementsStatisticsInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontAdvertisementsStatisticsDomNodeInterface, l_document))
-    if (jexc != 0) then
-        return 0
-    end
-    l_storeFrontInventoryStatisticsInterface = jm_getInventory_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_storeFrontInventoryStatisticsDomNodeInterface = StoreFrontInventoryStatisticsView__new_1(l_storeFrontInventoryStatisticsInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontInventoryStatisticsDomNodeInterface, l_document))
-    if (jexc != 0) then
-        return 0
-    end
-    l_storeFrontOrdersHistoryStatisticsInterface = jm_getOrders_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_storeFrontOrdersHistoryStatisticsDomNodeInterface = StoreFrontOrdersHistoryStatisticsView__new_1(l_storeFrontOrdersHistoryStatisticsInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontOrdersHistoryStatisticsDomNodeInterface, l_document))
-    if (jexc != 0) then
-        return 0
-    end
-    if (RealTimeStoreFrontStatisticsView__uget_userRole(this) == jgetf_ADMINISTRATOR(UserRoleFactory__s_getInstance_0())) then
-        l_storeFrontUsersStatisticsInterface = jm_getUsers_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this))
+        l_node = jm_createElement_1__hS(l_document, jgetf_NAME(StoreFrontStatisticsData__s_getInstance_0()))
         if (jexc != 0) then
             return 0
         end
-        l_storeFrontUsersStatisticsDomNodeInterface = StoreFrontUsersStatisticsView__new_1(l_storeFrontUsersStatisticsInterface)
+        l_storeFrontAdvertisementsStatisticsInterface = jm_getAdvertisements_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this))
         if (jexc != 0) then
             return 0
         end
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontUsersStatisticsDomNodeInterface, l_document))
+        l_storeFrontAdvertisementsStatisticsDomNodeInterface = StoreFrontAdvertisementsStatisticsView__new_1(l_storeFrontAdvertisementsStatisticsInterface)
         if (jexc != 0) then
             return 0
         end
-    end
-    return l_node
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_storeFrontAdvertisementsStatisticsDomNodeInterface, l_document))
+        if (jexc != 0) then
+            return 0
+        end
+        l_storeFrontInventoryStatisticsInterface = jm_getInventory_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this))
+        if (jexc != 0) then
+            return 0
+        end
+        l_storeFrontInventoryStatisticsDomNodeInterface = StoreFrontInventoryStatisticsView__new_1(l_storeFrontInventoryStatisticsInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_storeFrontInventoryStatisticsDomNodeInterface, l_document))
+        if (jexc != 0) then
+            return 0
+        end
+        l_storeFrontOrdersHistoryStatisticsInterface = jm_getOrders_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this))
+        if (jexc != 0) then
+            return 0
+        end
+        l_storeFrontOrdersHistoryStatisticsDomNodeInterface = StoreFrontOrdersHistoryStatisticsView__new_1(l_storeFrontOrdersHistoryStatisticsInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_storeFrontOrdersHistoryStatisticsDomNodeInterface, l_document))
+        if (jexc != 0) then
+            return 0
+        end
+        if (RealTimeStoreFrontStatisticsView__uget_userRole(this) == jgetf_ADMINISTRATOR(UserRoleFactory__s_getInstance_0())) then
+            l_storeFrontUsersStatisticsInterface = jm_getUsers_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this))
+            if (jexc != 0) then
+                return 0
+            end
+            l_storeFrontUsersStatisticsDomNodeInterface = StoreFrontUsersStatisticsView__new_1(l_storeFrontUsersStatisticsInterface)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_storeFrontUsersStatisticsDomNodeInterface, l_document))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        return l_node
     return 0
     return 0
 end

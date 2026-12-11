@@ -72,7 +72,7 @@ def ShaderUpdater__new_0()
 end
 def ShaderUpdater__s_getInstance_0()
     ShaderUpdater__clinit()
-    return ShaderUpdater__sget_instance()
+        return ShaderUpdater__sget_instance()
     return 0
     return 0
 end

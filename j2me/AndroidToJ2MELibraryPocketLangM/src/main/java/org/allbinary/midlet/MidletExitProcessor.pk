@@ -38,7 +38,7 @@ def MidletExitProcessor__init_1(this, p_midlet)
         return 0
     end
     MidletExitProcessor__initFields(this)
-    MidletExitProcessor__uset_midlet(this, l_midlet)
+        MidletExitProcessor__uset_midlet(this, l_midlet)
     return 0
     return 0
 end
@@ -54,10 +54,10 @@ def MidletExitProcessor__new_1(p_midlet)
     return 0
 end
 def MidletExitProcessor__m_process_0(this)
-    jm_exit_0(MidletExitProcessor__uget_midlet(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_exit_0(MidletExitProcessor__uget_midlet(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

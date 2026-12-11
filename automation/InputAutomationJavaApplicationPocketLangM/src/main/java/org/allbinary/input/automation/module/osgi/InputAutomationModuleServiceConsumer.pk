@@ -32,11 +32,11 @@ end
 def InputAutomationModuleServiceConsumer__init_1(this, p_bundleContext)
     l_bundleContext = 0
     l_bundleContext = p_bundleContext
-    InputAutomationServiceConsumer__init_3(this, jm_getName_0(jr_str(jr_lit("jls_19a3e0313bafdc4f"))), l_bundleContext, InputAutomationModuleOSGIServiceVisitor__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    InputAutomationModuleServiceConsumer__initFields(this)
+        InputAutomationServiceConsumer__init_3(this, jm_getName_0(jr_str(jr_lit("jls_19a3e0313bafdc4f"))), l_bundleContext, InputAutomationModuleOSGIServiceVisitor__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        InputAutomationModuleServiceConsumer__initFields(this)
     return 0
     return 0
 end

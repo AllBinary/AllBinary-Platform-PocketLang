@@ -68,19 +68,19 @@ def OpenGLVersionValidator__new_0()
 end
 def OpenGLVersionValidator__s_getInstance_0()
     OpenGLVersionValidator__clinit()
-    return OpenGLVersionValidator__sget_instance()
+        return OpenGLVersionValidator__sget_instance()
     return 0
     return 0
 end
 def OpenGLVersionValidator__m_isGL31OrHigher_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def OpenGLVersionValidator__m_isAvailable_1__pS(this, p_glVersionRequired)
     l_glVersionRequired = 0
     l_glVersionRequired = p_glVersionRequired
-    return 0
+        return 0
     return 0
     return 0
 end

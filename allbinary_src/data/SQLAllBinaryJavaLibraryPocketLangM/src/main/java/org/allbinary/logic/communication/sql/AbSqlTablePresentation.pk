@@ -32,11 +32,11 @@ end
 def AbSqlTablePresentation__init_1(this, p_databaseConnectionInfoInterface)
     l_databaseConnectionInfoInterface = 0
     l_databaseConnectionInfoInterface = p_databaseConnectionInfoInterface
-    AbSqlBasic__init_1(this, l_databaseConnectionInfoInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    AbSqlTablePresentation__initFields(this)
+        AbSqlBasic__init_1(this, l_databaseConnectionInfoInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        AbSqlTablePresentation__initFields(this)
     return 0
     return 0
 end

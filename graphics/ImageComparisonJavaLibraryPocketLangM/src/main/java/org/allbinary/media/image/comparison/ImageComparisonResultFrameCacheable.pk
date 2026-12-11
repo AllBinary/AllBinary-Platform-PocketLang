@@ -40,11 +40,11 @@ def ImageComparisonResultFrameCacheable__init_2(this, p_imageComparisonResult, p
         return 0
     end
     ImageComparisonResultFrameCacheable__initFields(this)
-    jm_setImageComparisonResult_1__hO(this, l_imageComparisonResult)
-    if (jexc != 0) then
-        return 0
-    end
-    ImageComparisonResultFrameCacheable__uset_frame(this, l_frame)
+        jm_setImageComparisonResult_1__hO__xImageComparisonResult(this, l_imageComparisonResult)
+        if (jexc != 0) then
+            return 0
+        end
+        ImageComparisonResultFrameCacheable__uset_frame(this, l_frame)
     return 0
     return 0
 end
@@ -60,53 +60,53 @@ def ImageComparisonResultFrameCacheable__new_2(p_imageComparisonResult, p_frame)
     return 0
 end
 def ImageComparisonResultFrameCacheable__m_getKey_0(this)
-    return ImageComparisonResultFrameCacheable__uget_frame(this)
+        return ImageComparisonResultFrameCacheable__uget_frame(this)
     return 0
     return 0
 end
 def ImageComparisonResultFrameCacheable__m_getFrame_0(this)
-    return ImageComparisonResultFrameCacheable__uget_frame(this)
+        return ImageComparisonResultFrameCacheable__uget_frame(this)
     return 0
     return 0
 end
 def ImageComparisonResultFrameCacheable__m_setFrame_1__pO(this, p_frame)
     l_frame = 0
     l_frame = p_frame
-    ImageComparisonResultFrameCacheable__uset_frame(this, l_frame)
+        ImageComparisonResultFrameCacheable__uset_frame(this, l_frame)
     return 0
     return 0
 end
 def ImageComparisonResultFrameCacheable__m_getImageComparisonResult_0(this)
-    return ImageComparisonResultFrameCacheable__uget_imageComparisonResult(this)
+        return ImageComparisonResultFrameCacheable__uget_imageComparisonResult(this)
     return 0
     return 0
 end
 def ImageComparisonResultFrameCacheable__m_setImageComparisonResult_1__pO(this, p_imageComparisonResult)
     l_imageComparisonResult = 0
     l_imageComparisonResult = p_imageComparisonResult
-    ImageComparisonResultFrameCacheable__uset_imageComparisonResult(this, l_imageComparisonResult)
+        ImageComparisonResultFrameCacheable__uset_imageComparisonResult(this, l_imageComparisonResult)
     return 0
     return 0
 end
 def ImageComparisonResultFrameCacheable__m_toString_0(this)
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_classNameOf(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_fba78a80810c6ddb")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendlong_1__hO(l_stringBuffer, jm_getFrame_0(this))
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_classNameOf(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_fba78a80810c6ddb")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_appendlong_1__hO(l_stringBuffer, jm_getFrame_0(this))
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 end

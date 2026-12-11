@@ -321,7 +321,7 @@ def LogConfigTypeFactory__initFields(this)
 end
 def LogConfigTypeFactory__s_getInstance_0()
     LogConfigTypeFactory__clinit()
-    return LogConfigTypeFactory__sget_instance()
+        return LogConfigTypeFactory__sget_instance()
     return 0
     return 0
 end
@@ -331,10 +331,10 @@ def LogConfigTypeFactory__init_0(this)
         return 0
     end
     LogConfigTypeFactory__initFields(this)
-    PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_d84d2c660908e734")), this, jgetf_CONSTRUCTOR(CommonStrings__s_getInstance_0()))
-    if (jexc != 0) then
-        return 0
-    end
+        PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_d84d2c660908e734")), this, jgetf_CONSTRUCTOR(CommonStrings__s_getInstance_0()))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -38,7 +38,7 @@ def SelectedRTSLayersPlayerGameInputProcessor__init_1(this, p_selectedRTSLayersP
         return 0
     end
     SelectedRTSLayersPlayerGameInputProcessor__initFields(this)
-    SelectedRTSLayersPlayerGameInputProcessor__uset_selectedRTSLayersPlayerGameInput(this, l_selectedRTSLayersPlayerGameInput)
+        SelectedRTSLayersPlayerGameInputProcessor__uset_selectedRTSLayersPlayerGameInput(this, l_selectedRTSLayersPlayerGameInput)
     return 0
     return 0
 end

@@ -80,12 +80,12 @@ def NullClip__m_open_1__pO(this, p_stream)
     return 0
 end
 def NullClip__m_getFrameLength_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def NullClip__m_getMicrosecondLength_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -132,52 +132,52 @@ def NullClip__m_stop_0(this)
     return 0
 end
 def NullClip__m_isRunning_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def NullClip__m_isActive_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def NullClip__m_getFormat_0(this)
-    return NullAudioFormat__sget_NULL_AUDIO_FORMAT()
+        return NullAudioFormat__sget_NULL_AUDIO_FORMAT()
     return 0
     return 0
 end
 def NullClip__m_getBufferSize_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def NullClip__m_available_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def NullClip__m_getFramePosition_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def NullClip__m_getLongFramePosition_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def NullClip__m_getMicrosecondPosition_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def NullClip__m_getLevel_0(this)
-    return 0.0
+        return 0.0
     return 0
     return 0
 end
 def NullClip__m_getLineInfo_0(this)
-    return Info__new_2(jr_classNameOf(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
+        return Info__new_2(jr_classNameOf(this), NullAudioFormat__sget_NULL_AUDIO_FORMAT())
     return 0
     return 0
 end
@@ -190,26 +190,26 @@ def NullClip__m_close_0(this)
     return 0
 end
 def NullClip__m_isOpen_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def NullClip__m_getControls_0(this)
-    return jr_newArray(0)
+        return jr_newArray(0)
     return 0
     return 0
 end
 def NullClip__m_isControlSupported_1__pO(this, p_control)
     l_control = 0
     l_control = p_control
-    return 0
+        return 0
     return 0
     return 0
 end
 def NullClip__m_getControl_1__pO(this, p_control)
     l_control = 0
     l_control = p_control
-    return NullClip__sget_NULL_CONTROL()
+        return NullClip__sget_NULL_CONTROL()
     return 0
     return 0
 end

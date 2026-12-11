@@ -68,19 +68,19 @@ def OpenGLESGraphicsCompositeFactory__new_0()
 end
 def OpenGLESGraphicsCompositeFactory__s_getInstance_0()
     OpenGLESGraphicsCompositeFactory__clinit()
-    return OpenGLESGraphicsCompositeFactory__sget_instance()
+        return OpenGLESGraphicsCompositeFactory__sget_instance()
     return 0
     return 0
 end
 def OpenGLESGraphicsCompositeFactory__m_set_1__pO(this, p_openGLESGraphicsFactory)
     l_openGLESGraphicsFactory = 0
     l_openGLESGraphicsFactory = p_openGLESGraphicsFactory
-    OpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory(this, l_openGLESGraphicsFactory)
+        OpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory(this, l_openGLESGraphicsFactory)
     return 0
     return 0
 end
 def OpenGLESGraphicsCompositeFactory__m_get_0(this)
-    return OpenGLESGraphicsCompositeFactory__uget_openGLESGraphicsFactory(this)
+        return OpenGLESGraphicsCompositeFactory__uget_openGLESGraphicsFactory(this)
     return 0
     return 0
 end

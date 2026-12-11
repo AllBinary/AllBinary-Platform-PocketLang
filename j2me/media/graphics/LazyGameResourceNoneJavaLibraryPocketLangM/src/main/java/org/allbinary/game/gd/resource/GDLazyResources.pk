@@ -76,7 +76,7 @@ def GDLazyResources__new_0()
 end
 def GDLazyResources__s_getInstance_0()
     GDLazyResources__clinit()
-    return GDLazyResources__sget_instance()
+        return GDLazyResources__sget_instance()
     return 0
     return 0
 end

@@ -49,27 +49,27 @@ def RectangleCollisionUtil__new_0()
     return this
     return 0
 end
-def RectangleCollisionUtil__s_isCollision_2__pOO(p_rectangle, p_point)
+def RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_GPoint(p_rectangle, p_point)
     l_rectangle = 0
     l_point = 0
     RectangleCollisionUtil__clinit()
     l_rectangle = p_rectangle
     l_point = p_point
-    if ((((jm_getX_0(l_point) > (ji((jgetf_x(l_rectangle) + jm_getWidth_0(l_rectangle))))) or (jm_getY_0(l_point) > (ji((jgetf_y(l_rectangle) + jm_getHeight_0(l_rectangle)))))) or (jm_getX_0(l_point) < jgetf_x(l_rectangle))) or (jm_getY_0(l_point) < jgetf_y(l_rectangle))) then
-        return 0
-    else
-        return 1
-    end
+        if ((((jm_getX_0(l_point) > (ji((jgetf_x(l_rectangle) + jm_getWidth_0(l_rectangle))))) or (jm_getY_0(l_point) > (ji((jgetf_y(l_rectangle) + jm_getHeight_0(l_rectangle)))))) or (jm_getX_0(l_point) < jgetf_x(l_rectangle))) or (jm_getY_0(l_point) < jgetf_y(l_rectangle))) then
+            return 0
+        else
+            return 1
+        end
     return 0
     return 0
 end
-def RectangleCollisionUtil__s_isCollision_2__pOO(p_rectangle1, p_rectangle2)
+def RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_Rectangle(p_rectangle1, p_rectangle2)
     l_rectangle1 = 0
     l_rectangle2 = 0
     RectangleCollisionUtil__clinit()
     l_rectangle1 = p_rectangle1
     l_rectangle2 = p_rectangle2
-    return RectangleCollisionUtil__s_isCollision_8__hIIIIIIII(jgetf_x(l_rectangle1), jgetf_y(l_rectangle1), ji((jgetf_x(l_rectangle1) + jgetf_width(l_rectangle1))), ji((jgetf_y(l_rectangle1) + jgetf_height(l_rectangle1))), jgetf_x(l_rectangle2), jgetf_y(l_rectangle2), ji((jgetf_x(l_rectangle2) + jgetf_width(l_rectangle2))), ji((jgetf_y(l_rectangle2) + jgetf_height(l_rectangle2))))
+        return RectangleCollisionUtil__s_isCollision_8__hIIIIIIII(jgetf_x(l_rectangle1), jgetf_y(l_rectangle1), ji((jgetf_x(l_rectangle1) + jgetf_width(l_rectangle1))), ji((jgetf_y(l_rectangle1) + jgetf_height(l_rectangle1))), jgetf_x(l_rectangle2), jgetf_y(l_rectangle2), ji((jgetf_x(l_rectangle2) + jgetf_width(l_rectangle2))), ji((jgetf_y(l_rectangle2) + jgetf_height(l_rectangle2))))
     return 0
     return 0
 end
@@ -91,11 +91,11 @@ def RectangleCollisionUtil__s_isCollision_8__pIIIIIIII(p_rectX1, p_rectY1, p_rec
     l_rect2Y1 = p_rect2Y1
     l_rect2X2 = p_rect2X2
     l_rect2Y2 = p_rect2Y2
-    if ((((l_rect2X1 >= l_rectX2) or (l_rect2Y1 >= l_rectY2)) or (l_rect2X2 <= l_rectX1)) or (l_rect2Y2 <= l_rectY1)) then
-        return 0
-    else
-        return 1
-    end
+        if ((((l_rect2X1 >= l_rectX2) or (l_rect2Y1 >= l_rectY2)) or (l_rect2X2 <= l_rectX1)) or (l_rect2Y2 <= l_rectY1)) then
+            return 0
+        else
+            return 1
+        end
     return 0
     return 0
 end

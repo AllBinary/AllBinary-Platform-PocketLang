@@ -66,10 +66,10 @@ def TestRemoteHighScoresNotFinished__s_main_1__pA(p_args)
     l_args = 0
     TestRemoteHighScoresNotFinished__clinit()
     l_args = p_args
-    TestRemoteHighScoresNotFinished__new_0()
-    if (jexc != 0) then
-        return 0
-    end
+        TestRemoteHighScoresNotFinished__new_0()
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -77,7 +77,7 @@ def HtmlMetaData__new_0()
 end
 def HtmlMetaData__s_getInstance_0()
     HtmlMetaData__clinit()
-    return HtmlMetaData__sget_instance()
+        return HtmlMetaData__sget_instance()
     return 0
     return 0
 end

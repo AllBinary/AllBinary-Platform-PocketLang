@@ -44,7 +44,7 @@ def NormalRaceTrackGeographicMapCellTypeFactory__initFields(this)
 end
 def NormalRaceTrackGeographicMapCellTypeFactory__s_getInstance_0()
     NormalRaceTrackGeographicMapCellTypeFactory__clinit()
-    return NormalRaceTrackGeographicMapCellTypeFactory__sget_instanceC()
+        return NormalRaceTrackGeographicMapCellTypeFactory__sget_instanceC()
     return 0
     return 0
 end
@@ -54,12 +54,12 @@ def NormalRaceTrackGeographicMapCellTypeFactory__init_0(this)
         return 0
     end
     NormalRaceTrackGeographicMapCellTypeFactory__initFields(this)
-    NormalRaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE(this, jgetf_EMPTY_CELL_TYPE(EmptyRaceRaceTrackGeographicMapCellTypeFactory__s_getInstance_0()))
-    if (jexc != 0) then
-        return 0
-    end
-    NormalRaceTrackGeographicMapCellTypeFactory__uset_EASY_CELL_TYPE(this, NormalRaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this))
-    NormalRaceTrackGeographicMapCellTypeFactory__uset_FINISH_LINE_ROAD_CELL_TYPE(this, NormalRaceTrackGeographicMapCellTypeFactory__uget_DEFAULT_FINISH_LINE_ROAD_CELL_TYPE(this))
+        NormalRaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE(this, jgetf_EMPTY_CELL_TYPE(EmptyRaceRaceTrackGeographicMapCellTypeFactory__s_getInstance_0()))
+        if (jexc != 0) then
+            return 0
+        end
+        NormalRaceTrackGeographicMapCellTypeFactory__uset_EASY_CELL_TYPE(this, NormalRaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this))
+        NormalRaceTrackGeographicMapCellTypeFactory__uset_FINISH_LINE_ROAD_CELL_TYPE(this, NormalRaceTrackGeographicMapCellTypeFactory__uget_DEFAULT_FINISH_LINE_ROAD_CELL_TYPE(this))
     return 0
     return 0
 end

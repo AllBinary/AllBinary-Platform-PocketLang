@@ -39,18 +39,18 @@ def AdvertisementAreaConstraints__init_1(this, p_document)
         return 0
     end
     AdvertisementAreaConstraints__initFields(this)
-    l_node = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(AdvertisementAreaData__s_getInstance_0()), jm_getChildNodes_0(l_document))
-    if (jexc != 0) then
-        return 0
-    end
-    AdvertisementAreaConstraints__uset_displayInBrowserContraintsInterface(this, DisplayInBrowserContraints__new_1(l_node))
-    if (jexc != 0) then
-        return 0
-    end
-    AdvertisementAreaConstraints__uset_twoDimensionConstraintsInterface(this, TwoDimensionalConstraint__new_1(l_node))
-    if (jexc != 0) then
-        return 0
-    end
+        l_node = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(AdvertisementAreaData__s_getInstance_0()), jm_getChildNodes_0(l_document))
+        if (jexc != 0) then
+            return 0
+        end
+        AdvertisementAreaConstraints__uset_displayInBrowserContraintsInterface(this, DisplayInBrowserContraints__new_1(l_node))
+        if (jexc != 0) then
+            return 0
+        end
+        AdvertisementAreaConstraints__uset_twoDimensionConstraintsInterface(this, TwoDimensionalConstraint__new_1(l_node))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -68,24 +68,24 @@ end
 def AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO(this, p_displayInBrowserContraintsInterface)
     l_displayInBrowserContraintsInterface = 0
     l_displayInBrowserContraintsInterface = p_displayInBrowserContraintsInterface
-    AdvertisementAreaConstraints__uset_displayInBrowserContraintsInterface(this, l_displayInBrowserContraintsInterface)
+        AdvertisementAreaConstraints__uset_displayInBrowserContraintsInterface(this, l_displayInBrowserContraintsInterface)
     return 0
     return 0
 end
 def AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO(this, p_twoDimensionConstraintsInterface)
     l_twoDimensionConstraintsInterface = 0
     l_twoDimensionConstraintsInterface = p_twoDimensionConstraintsInterface
-    AdvertisementAreaConstraints__uset_twoDimensionConstraintsInterface(this, l_twoDimensionConstraintsInterface)
+        AdvertisementAreaConstraints__uset_twoDimensionConstraintsInterface(this, l_twoDimensionConstraintsInterface)
     return 0
     return 0
 end
 def AdvertisementAreaConstraints__m_getDisplayInBrowserContraints_0(this)
-    return AdvertisementAreaConstraints__uget_displayInBrowserContraintsInterface(this)
+        return AdvertisementAreaConstraints__uget_displayInBrowserContraintsInterface(this)
     return 0
     return 0
 end
 def AdvertisementAreaConstraints__m_getTwoDimensionContraints_0(this)
-    return AdvertisementAreaConstraints__uget_twoDimensionConstraintsInterface(this)
+        return AdvertisementAreaConstraints__uget_twoDimensionConstraintsInterface(this)
     return 0
     return 0
 end

@@ -66,47 +66,47 @@ def CaptureWorkerUtil__s_processProfileActionConditions_2__pOO(p_vector, p_frame
     CaptureWorkerUtil__clinit()
     l_vector = p_vector
     l_frame = p_frame
-    l_logUtil = LogUtil__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), jr_str(jr_lit("jls_af1816ecce30c806")), jr_str(jr_lit("jls_809de0e7a257b65b")))
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jm_size_0(l_vector)
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N68287 = 1
-    while true do
-        if (not (jfirst_N68287 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N68287 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        l_profileActionConditionInterface = jm_get_1__hI(l_vector, l_index)
+        l_logUtil = LogUtil__s_getInstance_0()
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (jm_shouldProcess_1__hO(l_profileActionConditionInterface, l_frame) != 0) then
-            jm_process_1__hO(l_profileActionConditionInterface, l_frame)
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), jr_str(jr_lit("jls_af1816ecce30c806")), jr_str(jr_lit("jls_809de0e7a257b65b")))
+        if (jexc != 0) then
+            return 0
+        end
+        l_size = jm_size_0(l_vector)
+        if (jexc != 0) then
+            return 0
+        end
+        l_index = 0
+        jfirst_N68287 = 1
+        while true do
+            if (not (jfirst_N68287 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N68287 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            l_profileActionConditionInterface = jm_get_1__hI(l_vector, l_index)
             if (jexc != 0) then
                 break
             end
-        else
+            if (jm_shouldProcess_1__hO__xLong(l_profileActionConditionInterface, l_frame) != 0) then
+                jm_process_1__hO__xLong(l_profileActionConditionInterface, l_frame)
+                if (jexc != 0) then
+                    break
+                end
+            else
+            end
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -40,11 +40,11 @@ end
 def FakeLayerManager__init_1(this, p_gameInfo)
     l_gameInfo = 0
     l_gameInfo = p_gameInfo
-    AllBinaryGameLayerManager__init_3(this, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0()), l_gameInfo)
-    if (jexc != 0) then
-        return 0
-    end
-    FakeLayerManager__initFields(this)
+        AllBinaryGameLayerManager__init_3(this, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0()), l_gameInfo)
+        if (jexc != 0) then
+            return 0
+        end
+        FakeLayerManager__initFields(this)
     return 0
     return 0
 end
@@ -60,23 +60,23 @@ def FakeLayerManager__new_1(p_gameInfo)
     return 0
 end
 def FakeLayerManager__m_getGeographicMapInterface_0(this)
-    return FakeLayerManager__uget_geographicMapInterfaceArray(this)
+        return FakeLayerManager__uget_geographicMapInterfaceArray(this)
     return 0
     return 0
 end
 def FakeLayerManager__m_setGeographicMapInterface_1__pA(this, p_geographicMapInterfaceArray)
     l_geographicMapInterfaceArray = 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
-    FakeLayerManager__uset_geographicMapInterfaceArray(this, l_geographicMapInterfaceArray)
-    FakeLayerManager__uset_cachedGeographicMapCellTypes(this, jr_newArray(jr_alen(FakeLayerManager__uget_geographicMapInterfaceArray(this))))
-    if (jexc != 0) then
-        return 0
-    end
+        FakeLayerManager__uset_geographicMapInterfaceArray(this, l_geographicMapInterfaceArray)
+        FakeLayerManager__uset_cachedGeographicMapCellTypes(this, jr_newArray(jr_alen(FakeLayerManager__uget_geographicMapInterfaceArray(this))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def FakeLayerManager__m_geographicMapCellTypeArray_0(this)
-    return FakeLayerManager__uget_cachedGeographicMapCellTypes(this)
+        return FakeLayerManager__uget_cachedGeographicMapCellTypes(this)
     return 0
     return 0
 end

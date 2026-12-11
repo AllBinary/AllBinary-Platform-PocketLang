@@ -38,7 +38,7 @@ def CanvasTreeLabel__init_1(this, p_str)
         return 0
     end
     CanvasTreeLabel__initFields(this)
-    CanvasTreeLabel__uset_label(this, l_str)
+        CanvasTreeLabel__uset_label(this, l_str)
     return 0
     return 0
 end
@@ -54,7 +54,7 @@ def CanvasTreeLabel__new_1(p_str)
     return 0
 end
 def CanvasTreeLabel__m_toString_0(this)
-    return CanvasTreeLabel__uget_label(this)
+        return CanvasTreeLabel__uget_label(this)
     return 0
     return 0
 end

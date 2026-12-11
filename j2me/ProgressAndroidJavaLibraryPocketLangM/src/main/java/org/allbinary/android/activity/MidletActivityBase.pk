@@ -89,18 +89,18 @@ def MidletActivityBase__m_onShowProgress_2__pZA(this, p_indeterminate, p_animati
     return 0
 end
 def MidletActivityBase__m_getRootView_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def MidletActivityBase__m_getView_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -113,10 +113,10 @@ end
 def MidletActivityBase__m_onGenericMotionEvent_1__pO(this, p_event)
     l_event = 0
     l_event = p_event
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

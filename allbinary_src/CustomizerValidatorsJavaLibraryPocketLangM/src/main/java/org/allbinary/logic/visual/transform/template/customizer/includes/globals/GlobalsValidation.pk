@@ -42,10 +42,10 @@ def GlobalsValidation__init_1(this, p_storeName)
         return 0
     end
     GlobalsValidation__initFields(this)
-    GlobalsValidation__uset_storeFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS(l_storeName))
-    if (jexc != 0) then
-        return 0
-    end
+        GlobalsValidation__uset_storeFrontInterface(this, StoreFrontFactory__s_getInstance_1__hS(l_storeName))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -68,10 +68,10 @@ def GlobalsValidation__init_b_1(this, p_document)
         return 0
     end
     GlobalsValidation__initFields(this)
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -89,65 +89,65 @@ end
 def GlobalsValidation__m_isValid_0(this)
     l_valid = 0
     l_e = 0
-    while true do
-        l_valid = 1
-        return l_valid
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(GlobalsValidation__uget_logUtil(this), jr_str(jr_lit("jls_c123a8d84bcd477d")), this, jgetf_IS_VALID(GlobalsValidation__uget_commonStrings(this)), l_e)
-            if (jexc != 0) then
-                return 0
-            end
+        while true do
+            l_valid = 1
+            return l_valid
+            break
         end
-        return 0
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(GlobalsValidation__uget_logUtil(this), jr_str(jr_lit("jls_c123a8d84bcd477d")), this, jgetf_IS_VALID(GlobalsValidation__uget_commonStrings(this)), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            return 0
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def GlobalsValidation__m_validationInfo_0(this)
     l_stringBuffer = 0
     l_e = 0
-    while true do
-        l_stringBuffer = StringMaker__new_0()
-        if (jexc != 0) then
+        while true do
+            l_stringBuffer = StringMaker__new_0()
+            if (jexc != 0) then
+                break
+            end
+            return jm_toString_0(l_stringBuffer)
             break
         end
-        return jm_toString_0(l_stringBuffer)
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(GlobalsValidation__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
-            if (jexc != 0) then
-                return 0
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(GlobalsValidation__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
             end
+            return jr_str(jr_lit("jls_131cb1af1cee80be"))
         end
-        return jr_str(jr_lit("jls_131cb1af1cee80be"))
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def GlobalsValidation__m_toValidationInfoDoc_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def GlobalsValidation__m_toValidationInfoNode_1__pO(this, p_document)
     l_document = 0
     l_document = p_document
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -155,15 +155,15 @@ def GlobalsValidation__m_toXmlNode_1__pO(this, p_document)
     l_document = 0
     l_node = 0
     l_document = p_document
-    l_node = jm_createElement_1__hS(l_document, GlobalsData__sget_NAME())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(StoreFrontView__new_1(GlobalsValidation__uget_storeFrontInterface(this)), l_document))
-    if (jexc != 0) then
-        return 0
-    end
-    return l_node
+        l_node = jm_createElement_1__hS(l_document, GlobalsData__sget_NAME())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(StoreFrontView__new_1(GlobalsValidation__uget_storeFrontInterface(this)), l_document))
+        if (jexc != 0) then
+            return 0
+        end
+        return l_node
     return 0
     return 0
 end

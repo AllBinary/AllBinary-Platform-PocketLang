@@ -59,19 +59,19 @@ def HealthBarFactory__m_getInstance_4__pOOII(this, p_layerInterface, p_healthInt
     l_healthInterface = p_healthInterface
     l_location = p_location
     l_direction = p_direction
-    if (jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0()) != 0) then
-        l_featuredAnimationInterfaceFactoryInterfaceFactory = FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0()
-        if (jexc != 0) then
-            return 0
+        if (jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0()) != 0) then
+            l_featuredAnimationInterfaceFactoryInterfaceFactory = FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0()
+            if (jexc != 0) then
+                return 0
+            end
+            l_healthBarAnimationInterfaceFactory = jm_get_1__hS(l_featuredAnimationInterfaceFactoryInterfaceFactory, Health__sget_NAME())
+            if (jexc != 0) then
+                return 0
+            end
+            return HealthBar__new_4(l_layerInterface, l_healthInterface, jm_getInstanceByLocation_2__hOI__xAllBinaryLayer_int(l_healthBarAnimationInterfaceFactory, l_layerInterface, l_location), l_direction)
+        else
+            return HealthBar__new_4(l_layerInterface, l_healthInterface, HealthBarTwodAnimation__new_2(l_layerInterface, l_location), l_direction)
         end
-        l_healthBarAnimationInterfaceFactory = jm_get_1__hS(l_featuredAnimationInterfaceFactoryInterfaceFactory, Health__sget_NAME())
-        if (jexc != 0) then
-            return 0
-        end
-        return HealthBar__new_4(l_layerInterface, l_healthInterface, jm_getInstanceByLocation_2__hOI(l_healthBarAnimationInterfaceFactory, l_layerInterface, l_location), l_direction)
-    else
-        return HealthBar__new_4(l_layerInterface, l_healthInterface, HealthBarTwodAnimation__new_2(l_layerInterface, l_location), l_direction)
-    end
     return 0
     return 0
 end

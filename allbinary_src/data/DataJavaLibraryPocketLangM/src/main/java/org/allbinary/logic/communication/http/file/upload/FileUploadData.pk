@@ -76,7 +76,7 @@ def FileUploadData__new_0()
 end
 def FileUploadData__s_getInstance_0()
     FileUploadData__clinit()
-    return FileUploadData__sget_instance()
+        return FileUploadData__sget_instance()
     return 0
     return 0
 end

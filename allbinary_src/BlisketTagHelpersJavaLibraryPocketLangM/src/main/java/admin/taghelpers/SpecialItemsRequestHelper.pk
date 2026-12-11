@@ -48,14 +48,14 @@ def SpecialItemsRequestHelper__init_2(this, p_hashMap, p_pageContext)
         return 0
     end
     SpecialItemsRequestHelper__initFields(this)
-    SpecialItemsRequestHelper__uset_request(this, jm_getRequest_0(l_pageContext))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_getFormData_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        SpecialItemsRequestHelper__uset_request(this, jm_getRequest_0(l_pageContext))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_getFormData_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -71,38 +71,38 @@ def SpecialItemsRequestHelper__new_2(p_hashMap, p_pageContext)
     return 0
 end
 def SpecialItemsRequestHelper__m_getFormData_0(this)
-    SpecialItemsRequestHelper__uset_id(this, jm_getParameter_1__hS(SpecialItemsRequestHelper__uget_request(this), jgetf_ID(SpecialItemsRequestHelper__uget_basicItemData(this))))
-    if (jexc != 0) then
-        return 0
-    end
-    SpecialItemsRequestHelper__uset_number(this, jm_getParameter_1__hS(SpecialItemsRequestHelper__uget_request(this), jgetf_NUMBER(SpecialItemsRequestHelper__uget_basicItemData(this))))
-    if (jexc != 0) then
-        return 0
-    end
-    SpecialItemsRequestHelper__uset_enabled(this, jm_getParameter_1__hS(SpecialItemsRequestHelper__uget_request(this), jgetf_ENABLE(EntryData__s_getInstance_0())))
-    if (jexc != 0) then
-        return 0
-    end
-    SpecialItemsRequestHelper__uset_startTime(this, jm_getParameter_1__hS(SpecialItemsRequestHelper__uget_request(this), SpecialItemData__sget_START_TIME()))
-    if (jexc != 0) then
-        return 0
-    end
-    SpecialItemsRequestHelper__uset_endTime(this, jm_getParameter_1__hS(SpecialItemsRequestHelper__uget_request(this), SpecialItemData__sget_END_TIME()))
-    if (jexc != 0) then
-        return 0
-    end
-    SpecialItemsRequestHelper__uset_price(this, jm_getParameter_1__hS(SpecialItemsRequestHelper__uget_request(this), jgetf_PRICE(SpecialItemsRequestHelper__uget_basicItemData(this))))
-    if (jexc != 0) then
-        return 0
-    end
-    SpecialItemsRequestHelper__uset_timeEntered(this, jm_getParameter_1__hS(SpecialItemsRequestHelper__uget_request(this), jgetf_TIMECREATED(EntryData__s_getInstance_0())))
-    if (jexc != 0) then
-        return 0
-    end
-    SpecialItemsRequestHelper__uset_lastModified(this, jm_getParameter_1__hS(SpecialItemsRequestHelper__uget_request(this), jgetf_LASTMODIFIED(EntryData__s_getInstance_0())))
-    if (jexc != 0) then
-        return 0
-    end
+        SpecialItemsRequestHelper__uset_id(this, jm_getParameter_1__hS(SpecialItemsRequestHelper__uget_request(this), jgetf_ID(SpecialItemsRequestHelper__uget_basicItemData(this))))
+        if (jexc != 0) then
+            return 0
+        end
+        SpecialItemsRequestHelper__uset_number(this, jm_getParameter_1__hS(SpecialItemsRequestHelper__uget_request(this), jgetf_NUMBER(SpecialItemsRequestHelper__uget_basicItemData(this))))
+        if (jexc != 0) then
+            return 0
+        end
+        SpecialItemsRequestHelper__uset_enabled(this, jm_getParameter_1__hS(SpecialItemsRequestHelper__uget_request(this), jgetf_ENABLE(EntryData__s_getInstance_0())))
+        if (jexc != 0) then
+            return 0
+        end
+        SpecialItemsRequestHelper__uset_startTime(this, jm_getParameter_1__hS(SpecialItemsRequestHelper__uget_request(this), SpecialItemData__sget_START_TIME()))
+        if (jexc != 0) then
+            return 0
+        end
+        SpecialItemsRequestHelper__uset_endTime(this, jm_getParameter_1__hS(SpecialItemsRequestHelper__uget_request(this), SpecialItemData__sget_END_TIME()))
+        if (jexc != 0) then
+            return 0
+        end
+        SpecialItemsRequestHelper__uset_price(this, jm_getParameter_1__hS(SpecialItemsRequestHelper__uget_request(this), jgetf_PRICE(SpecialItemsRequestHelper__uget_basicItemData(this))))
+        if (jexc != 0) then
+            return 0
+        end
+        SpecialItemsRequestHelper__uset_timeEntered(this, jm_getParameter_1__hS(SpecialItemsRequestHelper__uget_request(this), jgetf_TIMECREATED(EntryData__s_getInstance_0())))
+        if (jexc != 0) then
+            return 0
+        end
+        SpecialItemsRequestHelper__uset_lastModified(this, jm_getParameter_1__hS(SpecialItemsRequestHelper__uget_request(this), jgetf_LASTMODIFIED(EntryData__s_getInstance_0())))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -110,47 +110,47 @@ def SpecialItemsRequestHelper__m_getHashMap_0(this)
     l_values = 0
     l_calendar = 0
     l_time = 0
-    l_values = jm_createHashMap_0(StdUtil__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_put_2__hSS(l_values, jgetf_ID(SpecialItemsRequestHelper__uget_basicItemData(this)), SpecialItemsRequestHelper__uget_id(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_put_2__hSS(l_values, jgetf_NUMBER(SpecialItemsRequestHelper__uget_basicItemData(this)), SpecialItemsRequestHelper__uget_number(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_put_2__hSS(l_values, jgetf_ENABLE(EntryData__s_getInstance_0()), SpecialItemsRequestHelper__uget_enabled(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_put_2__hSS(l_values, SpecialItemData__sget_START_TIME(), SpecialItemsRequestHelper__uget_startTime(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_put_2__hSS(l_values, SpecialItemData__sget_END_TIME(), SpecialItemsRequestHelper__uget_endTime(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_put_2__hSS(l_values, jgetf_PRICE(SpecialItemsRequestHelper__uget_basicItemData(this)), SpecialItemsRequestHelper__uget_price(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_calendar = Calendar__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_time = jr_newString1(jm_toString_0(Long__new_1(jm_getTimeInMillis_0(l_calendar))))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_put_2__hSS(l_values, jgetf_LASTMODIFIED(EntryData__s_getInstance_0()), l_time)
-    if (jexc != 0) then
-        return 0
-    end
-    return l_values
+        l_values = jm_createHashMap_0(StdUtil__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_put_2__hSS(l_values, jgetf_ID(SpecialItemsRequestHelper__uget_basicItemData(this)), SpecialItemsRequestHelper__uget_id(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_put_2__hSS(l_values, jgetf_NUMBER(SpecialItemsRequestHelper__uget_basicItemData(this)), SpecialItemsRequestHelper__uget_number(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_put_2__hSS(l_values, jgetf_ENABLE(EntryData__s_getInstance_0()), SpecialItemsRequestHelper__uget_enabled(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_put_2__hSS(l_values, SpecialItemData__sget_START_TIME(), SpecialItemsRequestHelper__uget_startTime(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_put_2__hSS(l_values, SpecialItemData__sget_END_TIME(), SpecialItemsRequestHelper__uget_endTime(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_put_2__hSS(l_values, jgetf_PRICE(SpecialItemsRequestHelper__uget_basicItemData(this)), SpecialItemsRequestHelper__uget_price(this))
+        if (jexc != 0) then
+            return 0
+        end
+        l_calendar = Calendar__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_time = jr_newString1(jm_toString_0(Long__new_1(jm_getTimeInMillis_0(l_calendar))))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_put_2__hSS(l_values, jgetf_LASTMODIFIED(EntryData__s_getInstance_0()), l_time)
+        if (jexc != 0) then
+            return 0
+        end
+        return l_values
     return 0
     return 0
 end
@@ -161,80 +161,80 @@ def SpecialItemsRequestHelper__m_insert_0(this)
     l_success = 0
     l_e = 0
     l_error = 0
-    while true do
-        l_calendar = Calendar__s_getInstance_0()
-        if (jexc != 0) then
-            break
-        end
-        l_time = jr_newString1(jm_toString_0(Long__new_1(jm_getTimeInMillis_0(l_calendar))))
-        if (jexc != 0) then
-            break
-        end
-        l_values = BasicArrayListD__new_0()
-        if (jexc != 0) then
-            break
-        end
-        jm_add_1__hS(l_values, SpecialItemsRequestHelper__uget_id(this))
-        if (jexc != 0) then
-            break
-        end
-        jm_add_1__hS(l_values, SpecialItemsRequestHelper__uget_number(this))
-        if (jexc != 0) then
-            break
-        end
-        jm_add_1__hS(l_values, SpecialItemsRequestHelper__uget_enabled(this))
-        if (jexc != 0) then
-            break
-        end
-        jm_add_1__hS(l_values, SpecialItemsRequestHelper__uget_startTime(this))
-        if (jexc != 0) then
-            break
-        end
-        jm_add_1__hS(l_values, SpecialItemsRequestHelper__uget_endTime(this))
-        if (jexc != 0) then
-            break
-        end
-        jm_add_1__hS(l_values, SpecialItemsRequestHelper__uget_price(this))
-        if (jexc != 0) then
-            break
-        end
-        jm_add_1__hS(l_values, l_time)
-        if (jexc != 0) then
-            break
-        end
-        jm_add_1__hS(l_values, l_time)
-        if (jexc != 0) then
-            break
-        end
-        jm_insert_1__hO(jm_getSpecialItemsEntityInstance_0(SpecialItemsEntityFactory__s_getInstance_0()), l_values)
-        if (jexc != 0) then
-            break
-        end
-        l_success = jr_concat(jr_concat(jr_str(jr_lit("jls_f235eccd5bc59fa5")), SpecialItemsRequestHelper__uget_id(this)), jr_str(jr_lit("jls_3438f22973eb60b3")))
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_putF_3__hSOS(SpecialItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_90f51d2511b08461")))
+        while true do
+            l_calendar = Calendar__s_getInstance_0()
             if (jexc != 0) then
                 break
             end
-        end
-        return l_success
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_error = jr_concat(jr_concat(jr_str(jr_lit("jls_30f8764552b70b11")), SpecialItemsRequestHelper__uget_id(this)), jr_str(jr_lit("jls_3438f22973eb60b3")))
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(SpecialItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(SpecialItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_db224780db715752")), l_e)
+            l_time = jr_newString1(jm_toString_0(Long__new_1(jm_getTimeInMillis_0(l_calendar))))
             if (jexc != 0) then
-                return 0
+                break
             end
+            l_values = BasicArrayListD__new_0()
+            if (jexc != 0) then
+                break
+            end
+            jm_add_1__hS(l_values, SpecialItemsRequestHelper__uget_id(this))
+            if (jexc != 0) then
+                break
+            end
+            jm_add_1__hS(l_values, SpecialItemsRequestHelper__uget_number(this))
+            if (jexc != 0) then
+                break
+            end
+            jm_add_1__hS(l_values, SpecialItemsRequestHelper__uget_enabled(this))
+            if (jexc != 0) then
+                break
+            end
+            jm_add_1__hS(l_values, SpecialItemsRequestHelper__uget_startTime(this))
+            if (jexc != 0) then
+                break
+            end
+            jm_add_1__hS(l_values, SpecialItemsRequestHelper__uget_endTime(this))
+            if (jexc != 0) then
+                break
+            end
+            jm_add_1__hS(l_values, SpecialItemsRequestHelper__uget_price(this))
+            if (jexc != 0) then
+                break
+            end
+            jm_add_1__hS(l_values, l_time)
+            if (jexc != 0) then
+                break
+            end
+            jm_add_1__hS(l_values, l_time)
+            if (jexc != 0) then
+                break
+            end
+            jm_insert_1__hO__xBasicArrayList(jm_getSpecialItemsEntityInstance_0(SpecialItemsEntityFactory__s_getInstance_0()), l_values)
+            if (jexc != 0) then
+                break
+            end
+            l_success = jr_concat(jr_concat(jr_str(jr_lit("jls_f235eccd5bc59fa5")), SpecialItemsRequestHelper__uget_id(this)), jr_str(jr_lit("jls_3438f22973eb60b3")))
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_putF_3__hSOS(SpecialItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_90f51d2511b08461")))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            return l_success
+            break
         end
-        return l_error
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_error = jr_concat(jr_concat(jr_str(jr_lit("jls_30f8764552b70b11")), SpecialItemsRequestHelper__uget_id(this)), jr_str(jr_lit("jls_3438f22973eb60b3")))
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(SpecialItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(SpecialItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_db224780db715752")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            return l_error
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -242,36 +242,36 @@ def SpecialItemsRequestHelper__m_delete_0(this)
     l_success = 0
     l_e = 0
     l_error = 0
-    while true do
-        jm_delete_1__hS(jm_getSpecialItemsEntityInstance_0(SpecialItemsEntityFactory__s_getInstance_0()), SpecialItemsRequestHelper__uget_id(this))
-        if (jexc != 0) then
-            break
-        end
-        l_success = jr_str(jr_lit("jls_9450281c91ac8895"))
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_putF_3__hSOS(SpecialItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_ca18c6b7ff7e0bf2")))
+        while true do
+            jm_delete_1__hS(jm_getSpecialItemsEntityInstance_0(SpecialItemsEntityFactory__s_getInstance_0()), SpecialItemsRequestHelper__uget_id(this))
             if (jexc != 0) then
                 break
             end
-        end
-        return l_success
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_error = jr_str(jr_lit("jls_c8401f85620e5321"))
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(SpecialItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(SpecialItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_ca18c6b7ff7e0bf2")), l_e)
-            if (jexc != 0) then
-                return 0
+            l_success = jr_str(jr_lit("jls_9450281c91ac8895"))
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_putF_3__hSOS(SpecialItemsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_ca18c6b7ff7e0bf2")))
+                if (jexc != 0) then
+                    break
+                end
             end
+            return l_success
+            break
         end
-        return l_error
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_error = jr_str(jr_lit("jls_c8401f85620e5321"))
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(SpecialItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(SpecialItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_ca18c6b7ff7e0bf2")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            return l_error
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -280,40 +280,40 @@ def SpecialItemsRequestHelper__m_update_0(this)
     l_values = 0
     l_e = 0
     l_error = 0
-    while true do
-        l_success = jr_str(jr_lit("jls_ebd8bea368deccdf"))
-        l_values = jm_getHashMap_0(this)
-        if (jexc != 0) then
-            break
-        end
-        jm_update_1__hO(jm_getSpecialItemsEntityInstance_0(SpecialItemsEntityFactory__s_getInstance_0()), l_values)
-        if (jexc != 0) then
-            break
-        end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_putF_3__hSOS(SpecialItemsRequestHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), SpecialItemsRequestHelper__uget_id(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success)), this, jr_str(jr_lit("jls_8d46c0eba03b9e90")))
+        while true do
+            l_success = jr_str(jr_lit("jls_ebd8bea368deccdf"))
+            l_values = jm_getHashMap_0(this)
             if (jexc != 0) then
                 break
             end
-        end
-        return l_success
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_error = jr_concat(jr_str(jr_lit("jls_88ec6e7b5b9c2b1f")), SpecialItemsRequestHelper__uget_id(this))
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(SpecialItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(SpecialItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_8d46c0eba03b9e90")), l_e)
+            jm_update_1__hO__xHashMap(jm_getSpecialItemsEntityInstance_0(SpecialItemsEntityFactory__s_getInstance_0()), l_values)
             if (jexc != 0) then
-                return 0
+                break
             end
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_putF_3__hSOS(SpecialItemsRequestHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), SpecialItemsRequestHelper__uget_id(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_success)), this, jr_str(jr_lit("jls_8d46c0eba03b9e90")))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            return l_success
+            break
         end
-        return l_error
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_error = jr_concat(jr_str(jr_lit("jls_88ec6e7b5b9c2b1f")), SpecialItemsRequestHelper__uget_id(this))
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(SpecialItemsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(SpecialItemsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_8d46c0eba03b9e90")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            return l_error
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

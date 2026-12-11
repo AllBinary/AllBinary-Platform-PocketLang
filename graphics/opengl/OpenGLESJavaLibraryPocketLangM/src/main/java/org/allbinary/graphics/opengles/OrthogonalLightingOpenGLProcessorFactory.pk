@@ -72,7 +72,7 @@ def OrthogonalLightingOpenGLProcessorFactory__new_0()
 end
 def OrthogonalLightingOpenGLProcessorFactory__s_getInstance_0()
     OrthogonalLightingOpenGLProcessorFactory__clinit()
-    return OrthogonalLightingOpenGLProcessorFactory__sget_instance()
+        return OrthogonalLightingOpenGLProcessorFactory__sget_instance()
     return 0
     return 0
 end

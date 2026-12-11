@@ -34,15 +34,15 @@ def XAxisMathVector__init_2(this, p_magnitudeBasicDecimal, p_direction)
     l_direction = 0
     l_magnitudeBasicDecimal = p_magnitudeBasicDecimal
     l_direction = p_direction
-    MathVector__init_2(this, l_magnitudeBasicDecimal, l_direction)
-    if (jexc != 0) then
-        return 0
-    end
-    XAxisMathVector__initFields(this)
-    jm_calculate_0(this)
-    if (jexc != 0) then
-        return 0
-    end
+        MathVector__init_2(this, l_magnitudeBasicDecimal, l_direction)
+        if (jexc != 0) then
+            return 0
+        end
+        XAxisMathVector__initFields(this)
+        jm_calculate_0(this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -59,14 +59,14 @@ def XAxisMathVector__new_2(p_magnitudeBasicDecimal, p_direction)
 end
 def XAxisMathVector__m_calculate_0(this)
     l_result = 0
-    l_result = YAxisMathVectorUtil__s_calculate_2__hLI(jm_getUnscaled_0(jm_getMagnitude_0(this)), jm_getDirection_0(this))
-    if (jexc != 0) then
-        return 0
-    end
-    XAxisMathVector__uset_resultBasicDecimal(this, BasicDecimal__new_1(l_result))
-    if (jexc != 0) then
-        return 0
-    end
+        l_result = YAxisMathVectorUtil__s_calculate_2__hLI(jm_getUnscaled_0(jm_getMagnitude_0(this)), jm_getDirection_0(this))
+        if (jexc != 0) then
+            return 0
+        end
+        XAxisMathVector__uset_resultBasicDecimal(this, BasicDecimal__new_1(l_result))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

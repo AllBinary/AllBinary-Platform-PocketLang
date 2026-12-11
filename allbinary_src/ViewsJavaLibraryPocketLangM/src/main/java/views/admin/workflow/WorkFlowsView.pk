@@ -37,15 +37,15 @@ end
 def WorkFlowsView__init_1(this, p_transformInfoInterface)
     l_transformInfoInterface = 0
     l_transformInfoInterface = p_transformInfoInterface
-    HttpStoreComponentView__init_1(this, l_transformInfoInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    WorkFlowsView__initFields(this)
-    WorkFlowsView__uset_workFlowsVector(this, jm_get_1__hS(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), jm_getStoreName_0(jm_getWeblisketSession_0(this))))
-    if (jexc != 0) then
-        return 0
-    end
+        HttpStoreComponentView__init_1(this, l_transformInfoInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        WorkFlowsView__initFields(this)
+        WorkFlowsView__uset_workFlowsVector(this, jm_get_1__hS(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), jm_getStoreName_0(jm_getWeblisketSession_0(this))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -61,40 +61,40 @@ def WorkFlowsView__new_1(p_transformInfoInterface)
     return 0
 end
 def WorkFlowsView__m_addDomNodeInterfaces_0(this)
-    jm_addDomNodeInterface_1__hO(this, this)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def WorkFlowsView__m_view_0(this)
     l_e = 0
-    while true do
-        jm_addDomNodeInterfaces_0(this)
-        if (jexc != 0) then
+        while true do
+            jm_addDomNodeInterfaces_0(this)
+            if (jexc != 0) then
+                break
+            end
+            return HttpStoreComponentView__m_view_0(this)
             break
         end
-        return HttpStoreComponentView__m_view_0(this)
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(WorkFlowsView__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowsView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(WorkFlowsView__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowsView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            jthrow(l_e)
             if (jexc != 0) then
                 return 0
             end
         end
-        jthrow(l_e)
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -107,50 +107,50 @@ def WorkFlowsView__m_toXmlNode_1__pO(this, p_document)
     l_workFlowInterface = 0
     l_e = 0
     l_document = p_document
-    while true do
-        l_node = jm_createElement_1__hS(l_document, jgetf_WORKFLOWS(WorkFlowData__s_getInstance_0()))
-        if (jexc != 0) then
-            break
-        end
-        l_size = jm_size_0(WorkFlowsView__uget_workFlowsVector(this))
-        if (jexc != 0) then
-            break
-        end
-        l_index = 0
-        jfirst_N71751 = 1
         while true do
-            if (not (jfirst_N71751 != 0)) then
-                l_index = ji((l_index + 1))
-            end
-            jfirst_N71751 = 0
-            if (not (l_index < l_size)) then
-                break
-            end
-            l_workFlowInterface = jm_get_1__hI(WorkFlowsView__uget_workFlowsVector(this), l_index)
+            l_node = jm_createElement_1__hS(l_document, jgetf_WORKFLOWS(WorkFlowData__s_getInstance_0()))
             if (jexc != 0) then
                 break
             end
-        end
-        if (jexc != 0) then
+            l_size = jm_size_0(WorkFlowsView__uget_workFlowsVector(this))
+            if (jexc != 0) then
+                break
+            end
+            l_index = 0
+            jfirst_N71751 = 1
+            while true do
+                if (not (jfirst_N71751 != 0)) then
+                    l_index = ji((l_index + 1))
+                end
+                jfirst_N71751 = 0
+                if (not (l_index < l_size)) then
+                    break
+                end
+                l_workFlowInterface = jm_get_1__hI(WorkFlowsView__uget_workFlowsVector(this), l_index)
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (jexc != 0) then
+                break
+            end
+            return l_node
             break
         end
-        return l_node
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(WorkFlowsView__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowsView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_dd783253a05324a0")), l_e)
-            if (jexc != 0) then
-                return 0
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(WorkFlowsView__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowsView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_dd783253a05324a0")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
             end
+            return 0
         end
-        return 0
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

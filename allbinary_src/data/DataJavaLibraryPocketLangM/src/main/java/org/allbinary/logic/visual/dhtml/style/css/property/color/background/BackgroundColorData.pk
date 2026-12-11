@@ -49,7 +49,7 @@ def BackgroundColorData__initFields(this)
 end
 def BackgroundColorData__s_getInstance_0()
     BackgroundColorData__clinit()
-    return BackgroundColorData__sget_instance()
+        return BackgroundColorData__sget_instance()
     return 0
     return 0
 end

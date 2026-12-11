@@ -73,12 +73,12 @@ def PathCacheFactory__new_0()
 end
 def PathCacheFactory__s_getInstance_0()
     PathCacheFactory__clinit()
-    return PathCacheFactory__sget_pathFactory()
+        return PathCacheFactory__sget_pathFactory()
     return 0
     return 0
 end
 def PathCacheFactory__m_getSize_0(this)
-    return jm_size_0(PathCacheFactory__uget_hashtable(this))
+        return jm_size_0(PathCacheFactory__uget_hashtable(this))
     return 0
     return 0
 end
@@ -87,34 +87,34 @@ def PathCacheFactory__m_add_2__pOO(this, p_pathId, p_list)
     l_list = 0
     l_pathId = p_pathId
     l_list = p_list
-    jm_put_2__hOO(PathCacheFactory__uget_hashtable(this), l_pathId, l_list)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_put_2__hOO__xInteger_BasicArrayList(PathCacheFactory__uget_hashtable(this), l_pathId, l_list)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def PathCacheFactory__m_remove_1__pO(this, p_pathId)
     l_pathId = 0
     l_pathId = p_pathId
-    jm_remove_1__hO(PathCacheFactory__uget_hashtable(this), l_pathId)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_remove_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathId)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def PathCacheFactory__m_removeAll_0(this)
-    jm_clear_0(PathCacheFactory__uget_hashtable(this))
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_size_0(PathCacheFactory__uget_hashtable(this)) > 0) then
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_2303bf35c89679c5"))))
+        jm_clear_0(PathCacheFactory__uget_hashtable(this))
         if (jexc != 0) then
             return 0
         end
-    end
+        if (jm_size_0(PathCacheFactory__uget_hashtable(this)) > 0) then
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_2303bf35c89679c5"))))
+            if (jexc != 0) then
+                return 0
+            end
+        end
     return 0
     return 0
 end
@@ -122,17 +122,17 @@ def PathCacheFactory__m_getOrCreate_1__pO(this, p_pathIdInteger)
     l_pathIdInteger = 0
     l_listCanBeNull = 0
     l_pathIdInteger = p_pathIdInteger
-    l_listCanBeNull = jm_get_1__hO(PathCacheFactory__uget_hashtable(this), l_pathIdInteger)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_listCanBeNull == 0) then
-        l_listCanBeNull = jm_getImmutableInstance_0(PathCacheFactory__uget_basicArrayListUtil(this))
+        l_listCanBeNull = jm_get_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathIdInteger)
         if (jexc != 0) then
             return 0
         end
-    end
-    return l_listCanBeNull
+        if (l_listCanBeNull == 0) then
+            l_listCanBeNull = jm_getImmutableInstance_0(PathCacheFactory__uget_basicArrayListUtil(this))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        return l_listCanBeNull
     return 0
     return 0
 end

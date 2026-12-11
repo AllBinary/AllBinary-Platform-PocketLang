@@ -53,7 +53,7 @@ def SensorActionFactory__initFields(this)
 end
 def SensorActionFactory__s_getInstance_0()
     SensorActionFactory__clinit()
-    return SensorActionFactory__sget_instance()
+        return SensorActionFactory__sget_instance()
     return 0
     return 0
 end

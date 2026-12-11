@@ -69,7 +69,7 @@ def LogConfigTypeFactory__initFields(this)
 end
 def LogConfigTypeFactory__s_getInstance_0()
     LogConfigTypeFactory__clinit()
-    return LogConfigTypeFactory__sget_instance()
+        return LogConfigTypeFactory__sget_instance()
     return 0
     return 0
 end
@@ -79,10 +79,10 @@ def LogConfigTypeFactory__init_0(this)
         return 0
     end
     LogConfigTypeFactory__initFields(this)
-    jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_INIT_SERVER(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_add_1__hO(LogConfigTypes__sget_LOGGING(), LogConfigTypeFactory__uget_INIT_SERVER(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

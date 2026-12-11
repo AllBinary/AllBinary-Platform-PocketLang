@@ -68,7 +68,7 @@ def TagStrings__new_0()
 end
 def TagStrings__s_getInstance_0()
     TagStrings__clinit()
-    return TagStrings__sget_instance()
+        return TagStrings__sget_instance()
     return 0
     return 0
 end

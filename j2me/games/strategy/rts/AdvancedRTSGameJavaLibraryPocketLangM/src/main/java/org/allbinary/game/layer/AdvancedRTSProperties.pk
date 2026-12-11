@@ -32,13 +32,13 @@ def AdvancedRTSProperties__initFields(this)
 end
 def AdvancedRTSProperties__s_createPropertiesSimulated_0()
     AdvancedRTSProperties__clinit()
-    return AdvancedRTSProperties__new_4(NoShakeAnimationListener__sget_NO_SHAKE_ANIMATION_LISTENER(), AllBinaryNoVibration__sget_NO_VIBRATION(), 0, WaypointBehaviorBase__new_0())
+        return AdvancedRTSProperties__new_4(NoShakeAnimationListener__sget_NO_SHAKE_ANIMATION_LISTENER(), AllBinaryNoVibration__sget_NO_VIBRATION(), 0, WaypointBehaviorBase__new_0())
     return 0
     return 0
 end
 def AdvancedRTSProperties__s_createProperties_0()
     AdvancedRTSProperties__clinit()
-    return AdvancedRTSProperties__new_4(ShakeAnimationListenerFactory__s_getInstance_0(), AllBinaryVibration__s_getInstance_0(), ji(jr_imul(jm_intValue_0(jm_getValue_0(jgetf_VIBRATION(GameConfigurationCentral__s_getInstance_0()))), 100)), WaypointBehaviorBase__new_0())
+        return AdvancedRTSProperties__new_4(ShakeAnimationListenerFactory__s_getInstance_0(), AllBinaryVibration__s_getInstance_0(), ji(jr_imul(jm_intValue_0(jm_getValue_0(jgetf_VIBRATION(GameConfigurationCentral__s_getInstance_0()))), 100)), WaypointBehaviorBase__new_0())
     return 0
     return 0
 end
@@ -56,10 +56,10 @@ def AdvancedRTSProperties__init_4(this, p_shakeListener, p_vibration, p_duration
         return 0
     end
     AdvancedRTSProperties__initFields(this)
-    AdvancedRTSProperties__uset_shakeListener(this, l_shakeListener)
-    AdvancedRTSProperties__uset_vibration(this, l_vibration)
-    AdvancedRTSProperties__uset_duration(this, l_duration)
-    AdvancedRTSProperties__uset_waypointBehaviorBase(this, l_waypointBehaviorBase)
+        AdvancedRTSProperties__uset_shakeListener(this, l_shakeListener)
+        AdvancedRTSProperties__uset_vibration(this, l_vibration)
+        AdvancedRTSProperties__uset_duration(this, l_duration)
+        AdvancedRTSProperties__uset_waypointBehaviorBase(this, l_waypointBehaviorBase)
     return 0
     return 0
 end

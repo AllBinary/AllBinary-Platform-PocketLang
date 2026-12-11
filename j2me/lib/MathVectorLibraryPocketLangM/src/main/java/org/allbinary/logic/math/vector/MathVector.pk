@@ -40,8 +40,8 @@ def MathVector__init_2(this, p_magnitudeBasicDecimal, p_direction)
         return 0
     end
     MathVector__initFields(this)
-    MathVector__uset_magnitudeBasicDecimal(this, l_magnitudeBasicDecimal)
-    MathVector__uset_direction(this, l_direction)
+        MathVector__uset_magnitudeBasicDecimal(this, l_magnitudeBasicDecimal)
+        MathVector__uset_direction(this, l_direction)
     return 0
     return 0
 end
@@ -57,17 +57,17 @@ def MathVector__new_2(p_magnitudeBasicDecimal, p_direction)
     return 0
 end
 def MathVector__m_getMagnitude_0(this)
-    return MathVector__uget_magnitudeBasicDecimal(this)
+        return MathVector__uget_magnitudeBasicDecimal(this)
     return 0
     return 0
 end
 def MathVector__m_getDirection_0(this)
-    return MathVector__uget_direction(this)
+        return MathVector__uget_direction(this)
     return 0
     return 0
 end
 def MathVector__m_getResult_0(this)
-    return MathVector__uget_resultBasicDecimal(this)
+        return MathVector__uget_resultBasicDecimal(this)
     return 0
     return 0
 end

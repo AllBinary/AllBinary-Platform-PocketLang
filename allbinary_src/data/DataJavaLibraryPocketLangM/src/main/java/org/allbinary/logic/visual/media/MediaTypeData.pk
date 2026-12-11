@@ -53,7 +53,7 @@ def MediaTypeData__initFields(this)
 end
 def MediaTypeData__s_getInstance_0()
     MediaTypeData__clinit()
-    return MediaTypeData__sget_instance()
+        return MediaTypeData__sget_instance()
     return 0
     return 0
 end

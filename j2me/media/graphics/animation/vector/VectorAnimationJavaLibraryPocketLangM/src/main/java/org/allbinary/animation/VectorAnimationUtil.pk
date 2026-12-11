@@ -105,7 +105,7 @@ def VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame
             if (jexc != 0) then
                 break
             end
-            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this, l_nextBasicArrayList)
+            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this, l_nextBasicArrayList)
             if (jexc != 0) then
                 break
             end
@@ -174,7 +174,7 @@ def VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this, p_vec
             if (jexc != 0) then
                 break
             end
-            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this, l_nextBasicArrayList)
+            l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this, l_nextBasicArrayList)
             if (jexc != 0) then
                 break
             end

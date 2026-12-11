@@ -55,7 +55,7 @@ def ImageModifierUtil__new_0()
 end
 def ImageModifierUtil__s_getInstanceOrCreate_0()
     ImageModifierUtil__clinit()
-    return ImageModifierUtil__new_0()
+        return ImageModifierUtil__new_0()
     return 0
     return 0
 end
@@ -68,10 +68,10 @@ def ImageModifierUtil__m_setColor_4__pOOIO(this, p_unusedOriginalImage, p_image,
     l_image = p_image
     l_imageIndex = p_imageIndex
     l_basicColor = p_basicColor
-    jm_setColorFilter_1__hO(ImageModifierUtil__uget_paint(this), PorterDuffColorFilter__new_2(jm_intValue_0(l_basicColor), jgetf_SRC_IN(PorterDuff__sget_Mode())))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setColorFilter_1__hO__xPorterDuffColorFilter(ImageModifierUtil__uget_paint(this), PorterDuffColorFilter__new_2(jm_intValue_0(l_basicColor), jgetf_SRC_IN(PorterDuff__sget_Mode())))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -84,10 +84,10 @@ def ImageModifierUtil__m_changeColor_4__pOOIO(this, p_unusedOriginalImage, p_ima
     l_image = p_image
     l_imageIndex = p_imageIndex
     l_basicColor = p_basicColor
-    jm_setColorFilter_1__hO(ImageModifierUtil__uget_paint(this), PorterDuffColorFilter__new_2(jm_intValue_0(l_basicColor), jgetf_SRC_IN(PorterDuff__sget_Mode())))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setColorFilter_1__hO__xPorterDuffColorFilter(ImageModifierUtil__uget_paint(this), PorterDuffColorFilter__new_2(jm_intValue_0(l_basicColor), jgetf_SRC_IN(PorterDuff__sget_Mode())))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -100,19 +100,19 @@ def ImageModifierUtil__m_setAlpha_4__pOOII(this, p_originalImage, p_image, p_ima
     l_image = p_image
     l_imageIndex = p_imageIndex
     l_alphaInt = p_alphaInt
-    if (l_alphaInt != jm_getAlpha_0(ImageModifierUtil__uget_paint(this))) then
-        jm_setAlpha_1__hI(ImageModifierUtil__uget_paint(this), l_alphaInt)
-        if (jexc != 0) then
-            return 0
+        if (l_alphaInt != jm_getAlpha_0(ImageModifierUtil__uget_paint(this))) then
+            jm_setAlpha_1__hI(ImageModifierUtil__uget_paint(this), l_alphaInt)
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end
 def ImageModifierUtil__m_getImageArray_1__pA(this, p_originalImageArray)
     l_originalImageArray = 0
     l_originalImageArray = p_originalImageArray
-    return l_originalImageArray
+        return l_originalImageArray
     return 0
     return 0
 end

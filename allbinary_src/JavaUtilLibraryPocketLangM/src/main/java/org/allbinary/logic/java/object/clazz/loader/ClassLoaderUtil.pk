@@ -54,17 +54,17 @@ def ClassLoaderUtil__s_getName_1__pO(p_anyType)
     l_classLoader = 0
     ClassLoaderUtil__clinit()
     l_anyType = p_anyType
-    l_classLoader = jm_getClassLoader_0(jr_classNameOf(l_anyType))
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_classLoader != 0) then
-        return jr_concat(jr_str(jr_lit("jls_a07eacf02e7d63fb")), jr_classNameOf(l_classLoader))
-    end
-    jthrow(Exception__new_1(jr_str(jr_lit("jls_c2520600ac961a95"))))
-    if (jexc != 0) then
-        return 0
-    end
+        l_classLoader = jm_getClassLoader_0(jr_classNameOf(l_anyType))
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_classLoader != 0) then
+            return jr_concat(jr_str(jr_lit("jls_a07eacf02e7d63fb")), jr_classNameOf(l_classLoader))
+        end
+        jthrow(Exception__new_1(jr_str(jr_lit("jls_c2520600ac961a95"))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

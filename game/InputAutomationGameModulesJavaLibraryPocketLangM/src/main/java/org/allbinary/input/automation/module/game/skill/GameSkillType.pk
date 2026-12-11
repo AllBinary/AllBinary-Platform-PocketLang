@@ -107,10 +107,10 @@ def GameSkillType__init_1(this, p_name)
         return 0
     end
     GameSkillType__initFields(this)
-    jm_setName_1__hS(this, l_name)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setName_1__hS(this, l_name)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -126,19 +126,19 @@ def GameSkillType__new_1(p_name)
     return 0
 end
 def GameSkillType__m_getName_0(this)
-    return GameSkillType__uget_name(this)
+        return GameSkillType__uget_name(this)
     return 0
     return 0
 end
 def GameSkillType__m_setName_1__pS(this, p_name)
     l_name = 0
     l_name = p_name
-    GameSkillType__uset_name(this, l_name)
+        GameSkillType__uset_name(this, l_name)
     return 0
     return 0
 end
 def GameSkillType__m_toString_0(this)
-    return jr_concat(GameSkillType__uget_SPELL_GAME_SKILL_TYPE(this), jm_getName_0(this))
+        return jr_concat(GameSkillType__uget_SPELL_GAME_SKILL_TYPE(this), jm_getName_0(this))
     return 0
     return 0
 end

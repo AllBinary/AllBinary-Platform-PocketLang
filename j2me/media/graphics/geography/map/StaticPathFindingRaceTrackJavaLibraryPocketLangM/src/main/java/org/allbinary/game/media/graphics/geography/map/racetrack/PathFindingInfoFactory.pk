@@ -44,7 +44,7 @@ def PathFindingInfoFactory__initFields(this)
 end
 def PathFindingInfoFactory__s_getInstance_0()
     PathFindingInfoFactory__clinit()
-    return PathFindingInfoFactory__sget_instance()
+        return PathFindingInfoFactory__sget_instance()
     return 0
     return 0
 end
@@ -75,27 +75,27 @@ def PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(this, p_geograph
     l_pathFindingInfo = 0
     l_geographicMapInterface = p_geographicMapInterface
     l_graphArray = p_graphArray
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    PreLogUtil__s_put_3__hSOS(jgetf_START(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings))
-    if (jexc != 0) then
-        return 0
-    end
-    l_pathFindingInfo = PathFindingInfo__new_3(PathFindingNodeCostInfoFactoryBase__new_0(), BasicArrayListS__new_1(1), BasicArrayListS__new_1(1))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_init_0(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_init_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_graphArray)
-    if (jexc != 0) then
-        return 0
-    end
-    return l_pathFindingInfo
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        PreLogUtil__s_put_3__hSOS(jgetf_START(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings))
+        if (jexc != 0) then
+            return 0
+        end
+        l_pathFindingInfo = PathFindingInfo__new_3(PathFindingNodeCostInfoFactoryBase__new_0(), BasicArrayListS__new_1(1), BasicArrayListS__new_1(1))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_init_0(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_init_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_graphArray)
+        if (jexc != 0) then
+            return 0
+        end
+        return l_pathFindingInfo
     return 0
     return 0
 end

@@ -49,7 +49,7 @@ def AbFileUploadFactory__initFields(this)
 end
 def AbFileUploadFactory__s_getInstance_0()
     AbFileUploadFactory__clinit()
-    return AbFileUploadFactory__sget_instance()
+        return AbFileUploadFactory__sget_instance()
     return 0
     return 0
 end
@@ -83,64 +83,64 @@ def AbFileUploadFactory__m_getFileItemStreamList_1__pO(this, p_httpServletReques
     l_e = 0
     l_commonStrings = 0
     l_httpServletRequest = p_httpServletRequest
-    while true do
-        l_fileUpload = AbFileUpload__new_1(AbFileItemFactory__new_0())
-        if (jexc != 0) then
-            break
-        end
-        l_iterator = jm_getItemIterator_1__hO(l_fileUpload, l_httpServletRequest)
-        if (jexc != 0) then
-            break
-        end
-        l_items = ArrayList__new_0()
-        if (jexc != 0) then
-            break
-        end
-        while (jm_hasNext_0(l_iterator) != 0) do
-            l_fileItemStream = jm_next_0(l_iterator)
+        while true do
+            l_fileUpload = AbFileUpload__new_1(AbFileItemFactory__new_0())
             if (jexc != 0) then
                 break
             end
-            HttpFileUploadUtil__s_log_1__hO(l_fileItemStream)
+            l_iterator = jm_getItemIterator_1__hO__xHttpServletRequest(l_fileUpload, l_httpServletRequest)
             if (jexc != 0) then
                 break
             end
-            l_fileItem = AbFileItem__new_3(jm_getName_0(l_fileItemStream), jm_getFieldName_0(l_fileItemStream), jm_getBytes_1__hO(FileItemUtil__s_getInstance_0(), l_fileItemStream))
+            l_items = ArrayList__new_0()
             if (jexc != 0) then
                 break
             end
-            jm_add_1__hO(l_items, l_fileItem)
+            while (jm_hasNext_0(l_iterator) != 0) do
+                l_fileItemStream = jm_next_0(l_iterator)
+                if (jexc != 0) then
+                    break
+                end
+                HttpFileUploadUtil__s_log_1__hO__xFileItemStream(l_fileItemStream)
+                if (jexc != 0) then
+                    break
+                end
+                l_fileItem = AbFileItem__new_3(jm_getName_0(l_fileItemStream), jm_getFieldName_0(l_fileItemStream), jm_getBytes_1__hO__xFileItemStream(FileItemUtil__s_getInstance_0(), l_fileItemStream))
+                if (jexc != 0) then
+                    break
+                end
+                jm_add_1__hO__xAbFileItem(l_items, l_fileItem)
+                if (jexc != 0) then
+                    break
+                end
+            end
             if (jexc != 0) then
                 break
             end
-        end
-        if (jexc != 0) then
+            return l_items
             break
         end
-        return l_items
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            l_commonStrings = CommonStrings__s_getInstance_0()
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                l_commonStrings = CommonStrings__s_getInstance_0()
+                if (jexc != 0) then
+                    return 0
+                end
+                jm_put_4__hSOSU(AbFileUploadFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_2ed604f302e577dd")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            jthrow(l_e)
             if (jexc != 0) then
                 return 0
             end
-            jm_put_4__hSOSU(AbFileUploadFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_2ed604f302e577dd")), l_e)
-            if (jexc != 0) then
-                return 0
-            end
         end
-        jthrow(l_e)
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -150,35 +150,35 @@ def AbFileUploadFactory__m_getFileItemList_1__pO(this, p_httpServletRequest)
     l_e = 0
     l_commonStrings = 0
     l_httpServletRequest = p_httpServletRequest
-    while true do
-        l_abFileUpload = AbFileUpload__new_1(AbFileItemFactory__new_0())
-        if (jexc != 0) then
+        while true do
+            l_abFileUpload = AbFileUpload__new_1(AbFileItemFactory__new_0())
+            if (jexc != 0) then
+                break
+            end
+            return jm_parseRequest_1__hO__xHttpServletRequest(l_abFileUpload, l_httpServletRequest)
             break
         end
-        return jm_parseRequest_1__hO(l_abFileUpload, l_httpServletRequest)
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
-        if (jexc != 0) then
-            return 0
-        end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(AbFileUploadFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_2ed604f302e577dd")), l_e)
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0) then
+                return 0
+            end
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(AbFileUploadFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_2ed604f302e577dd")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            jthrow(l_e)
             if (jexc != 0) then
                 return 0
             end
         end
-        jthrow(l_e)
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

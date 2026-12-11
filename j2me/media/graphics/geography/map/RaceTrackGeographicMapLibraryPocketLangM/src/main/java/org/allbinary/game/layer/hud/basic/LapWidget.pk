@@ -49,13 +49,13 @@ def LapWidget__init_3(this, p_location, p_direction, p_basicColor)
     l_location = p_location
     l_direction = p_direction
     l_basicColor = p_basicColor
-    BasicHud__init_4(this, l_location, l_direction, 2, l_basicColor)
-    if (jexc != 0) then
-        return 0
-    end
-    LapWidget__initFields(this)
-    LapWidget__uset_updateMaxHeight(this, 15)
-    LapWidget__uset_updateMaxWidth(this, 40)
+        BasicHud__init_4(this, l_location, l_direction, 2, l_basicColor)
+        if (jexc != 0) then
+            return 0
+        end
+        LapWidget__initFields(this)
+        LapWidget__uset_updateMaxHeight(this, 15)
+        LapWidget__uset_updateMaxWidth(this, 40)
     return 0
     return 0
 end
@@ -74,44 +74,44 @@ def LapWidget__m_update_1__pO(this, p_lapInfo)
     l_lapInfo = 0
     l_stringBuffer = 0
     l_lapInfo = p_lapInfo
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, LapWidget__uget_LAP_STR(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendint_1__hI(l_stringBuffer, jm_getCurrentLap_0(l_lapInfo))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, LapWidget__uget_OF_STR(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendint_1__hI(l_stringBuffer, jm_getTotalLaps_0(l_lapInfo))
-    if (jexc != 0) then
-        return 0
-    end
-    LapWidget__uset_string(this, jm_toString_0(l_stringBuffer))
-    if (jexc != 0) then
-        return 0
-    end
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, LapWidget__uget_LAP_STR(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_appendint_1__hI(l_stringBuffer, jm_getCurrentLap_0(l_lapInfo))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, LapWidget__uget_OF_STR(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_appendint_1__hI(l_stringBuffer, jm_getTotalLaps_0(l_lapInfo))
+        if (jexc != 0) then
+            return 0
+        end
+        LapWidget__uset_string(this, jm_toString_0(l_stringBuffer))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def LapWidget__m_paint_1__pO(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
-    BasicHud__m_paintString_2__hOS(this, l_graphics, LapWidget__uget_string(this))
-    if (jexc != 0) then
-        return 0
-    end
+        BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, LapWidget__uget_string(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -70,14 +70,14 @@ def GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO(this, p_ge
     l_geographicMap = 0
     l_geographicMapCellPosition = 0
     l_geographicMap = p_geographicMap
-    l_geographicMapCellPosition = GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this)
-    if (l_geographicMapCellPosition != GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this)) then
-        GeographicMapCellPositionTracking__uset_currentCellType(this, jm_getCellTypeAt_1__hO(l_geographicMap, l_geographicMapCellPosition))
-        if (jexc != 0) then
-            return 0
+        l_geographicMapCellPosition = GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this)
+        if (l_geographicMapCellPosition != GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this)) then
+            GeographicMapCellPositionTracking__uset_currentCellType(this, jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMap, l_geographicMapCellPosition))
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    return GeographicMapCellPositionTracking__uget_currentCellType(this)
+        return GeographicMapCellPositionTracking__uget_currentCellType(this)
     return 0
     return 0
 end
@@ -88,44 +88,44 @@ def GeographicMapCellPositionTracking__m_updateStart_2__pOO(this, p_gameCanvasIn
     l_geographicMapInterface = 0
     l_gameCanvasInterface = p_gameCanvasInterface
     l_layer = p_layer
-    if (l_gameCanvasInterface != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()) then
-        l_geographicMapCompositeInterface = jm_getLayerManager_0(l_gameCanvasInterface)
-        if (jexc != 0) then
-            return 0
+        if (l_gameCanvasInterface != SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()) then
+            l_geographicMapCompositeInterface = jm_getLayerManager_0(l_gameCanvasInterface)
+            if (jexc != 0) then
+                return 0
+            end
+            l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
+            if (jexc != 0) then
+                return 0
+            end
+            GeographicMapCellPositionTracking__uset_newGeographicMapCellPosition(this, jm_getCellPositionAtXY_2__hII(l_geographicMapInterface, ji((jm_getXP_0(l_layer) + jm_getHalfWidth_0(l_layer))), ji((jm_getYP_0(l_layer) + jm_getHalfHeight_0(l_layer)))))
+            if (jexc != 0) then
+                return 0
+            end
+            if (GeographicMapCellPositionTracking__uget_newGeographicMapCellPosition(this) != GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this)) then
+                GeographicMapCellPositionTracking__uset_currentGeographicMapCellPosition(this, GeographicMapCellPositionTracking__uget_newGeographicMapCellPosition(this))
+                return 1
+            end
         end
-        l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
-        if (jexc != 0) then
-            return 0
-        end
-        GeographicMapCellPositionTracking__uset_newGeographicMapCellPosition(this, jm_getCellPositionAtXY_2__hII(l_geographicMapInterface, ji((jm_getXP_0(l_layer) + jm_getHalfWidth_0(l_layer))), ji((jm_getYP_0(l_layer) + jm_getHalfHeight_0(l_layer)))))
-        if (jexc != 0) then
-            return 0
-        end
-        if (GeographicMapCellPositionTracking__uget_newGeographicMapCellPosition(this) != GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this)) then
-            GeographicMapCellPositionTracking__uset_currentGeographicMapCellPosition(this, GeographicMapCellPositionTracking__uget_newGeographicMapCellPosition(this))
-            return 1
-        end
-    end
-    return 0
+        return 0
     return 0
     return 0
 end
 def GeographicMapCellPositionTracking__m_updateEnd_0(this)
-    if (GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this) != GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this)) then
-        GeographicMapCellPositionTracking__uset_previousGeographicMapCellPosition(this, GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this))
-        return 1
-    end
-    return 0
+        if (GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this) != GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this)) then
+            GeographicMapCellPositionTracking__uset_previousGeographicMapCellPosition(this, GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this))
+            return 1
+        end
+        return 0
     return 0
     return 0
 end
 def GeographicMapCellPositionTracking__m_getPreviousGeographicMapCellPosition_0(this)
-    return GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this)
+        return GeographicMapCellPositionTracking__uget_previousGeographicMapCellPosition(this)
     return 0
     return 0
 end
 def GeographicMapCellPositionTracking__m_getCurrentGeographicMapCellPosition_0(this)
-    return GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this)
+        return GeographicMapCellPositionTracking__uget_currentGeographicMapCellPosition(this)
     return 0
     return 0
 end

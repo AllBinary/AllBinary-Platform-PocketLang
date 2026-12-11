@@ -56,50 +56,50 @@ def DesktopBundle__init_0(this)
         return 0
     end
     DesktopBundle__initFields(this)
-    l_bundleContext = InputAutomationBundleActivator__s_getBundleContext_0()
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_bundleContext != 0) then
-        l_bundleArray = jm_getBundles_0(l_bundleContext)
+        l_bundleContext = InputAutomationBundleActivator__s_getBundleContext_0()
         if (jexc != 0) then
             return 0
         end
-        l_index = 0
-        jfirst_N67271 = 1
-        while true do
-            if (not (jfirst_N67271 != 0)) then
-                l_index = ji((l_index + 1))
-            end
-            jfirst_N67271 = 0
-            if (not (l_index < jr_alen(l_bundleArray))) then
-                break
-            end
-            l_bundle = jr_aget(l_bundleArray, l_index)
+        if (l_bundleContext != 0) then
+            l_bundleArray = jm_getBundles_0(l_bundleContext)
             if (jexc != 0) then
-                break
+                return 0
             end
-            l_symbolicName = jm_getSymbolicName_0(l_bundle)
+            l_index = 0
+            jfirst_N67271 = 1
+            while true do
+                if (not (jfirst_N67271 != 0)) then
+                    l_index = ji((l_index + 1))
+                end
+                jfirst_N67271 = 0
+                if (not (l_index < jr_alen(l_bundleArray))) then
+                    break
+                end
+                l_bundle = jr_aget(l_bundleArray, l_index)
+                if (jexc != 0) then
+                    break
+                end
+                l_symbolicName = jm_getSymbolicName_0(l_bundle)
+                if (jexc != 0) then
+                    break
+                end
+                if (jm_compareTo_1__hS(l_symbolicName, DesktopBundle__sget_DESKTOP_SYMBOLIC_NAME()) == 0) then
+                    DesktopBundle__uset_bundle(this, l_bundle)
+                end
+            end
             if (jexc != 0) then
-                break
+                return 0
             end
-            if (jm_compareTo_1__hS(l_symbolicName, DesktopBundle__sget_DESKTOP_SYMBOLIC_NAME()) == 0) then
-                DesktopBundle__uset_bundle(this, l_bundle)
+        else
+            l_textJDialog = BasicTextJDialog__new_1(jr_str(jr_lit("jls_595af1e1a6f72acc")))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_setVisible_1__hZ(l_textJDialog, 1)
+            if (jexc != 0) then
+                return 0
             end
         end
-        if (jexc != 0) then
-            return 0
-        end
-    else
-        l_textJDialog = BasicTextJDialog__new_1(jr_str(jr_lit("jls_595af1e1a6f72acc")))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_setVisible_1__hZ(l_textJDialog, 1)
-        if (jexc != 0) then
-            return 0
-        end
-    end
     return 0
     return 0
 end
@@ -115,10 +115,10 @@ def DesktopBundle__new_0()
     return 0
 end
 def DesktopBundle__m_start_0(this)
-    jm_start_0(DesktopBundle__uget_bundle(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_start_0(DesktopBundle__uget_bundle(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -35,14 +35,14 @@ def LogTag__init_0(this)
         return 0
     end
     LogTag__initFields(this)
-    jm_setTagHelperFactory_1__hO(this, LogHelperFactory__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setTagRequestHelperFactory_1__hO(this, LogHelperFactory__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setTagHelperFactory_1__hO__xLogHelperFactory(this, LogHelperFactory__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setTagRequestHelperFactory_1__hO__xLogHelperFactory(this, LogHelperFactory__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

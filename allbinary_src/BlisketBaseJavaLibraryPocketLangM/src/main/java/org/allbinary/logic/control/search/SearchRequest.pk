@@ -43,16 +43,16 @@ def SearchRequest__init_6(this, p_storeFront, p_searchParams, p_xslFile, p_conte
     l_contentType = p_contentType
     l_propertiesHashMap = p_propertiesHashMap
     l_pageContext = p_pageContext
-    AbContext__init_2(this, l_propertiesHashMap, l_pageContext)
-    if (jexc != 0) then
-        return 0
-    end
-    SearchRequest__initFields(this)
-    SearchRequest__uset_storeFront(this, l_storeFront)
-    SearchRequest__uset_searchParams(this, l_searchParams)
-    SearchRequest__uset_xslFile(this, l_xslFile)
-    SearchRequest__uset_pageName(this, SearchRequest__uget_pageName(this))
-    SearchRequest__uset_contentType(this, l_contentType)
+        AbContext__init_2(this, l_propertiesHashMap, l_pageContext)
+        if (jexc != 0) then
+            return 0
+        end
+        SearchRequest__initFields(this)
+        SearchRequest__uset_storeFront(this, l_storeFront)
+        SearchRequest__uset_searchParams(this, l_searchParams)
+        SearchRequest__uset_xslFile(this, l_xslFile)
+        SearchRequest__uset_pageName(this, SearchRequest__uget_pageName(this))
+        SearchRequest__uset_contentType(this, l_contentType)
     return 0
     return 0
 end
@@ -70,67 +70,67 @@ end
 def SearchRequest__m_setStoreFront_1__pO(this, p_storeFront)
     l_storeFront = 0
     l_storeFront = p_storeFront
-    SearchRequest__uset_storeFront(this, l_storeFront)
+        SearchRequest__uset_storeFront(this, l_storeFront)
     return 0
     return 0
 end
 def SearchRequest__m_setParams_1__pO(this, p_searchParams)
     l_searchParams = 0
     l_searchParams = p_searchParams
-    SearchRequest__uset_searchParams(this, l_searchParams)
+        SearchRequest__uset_searchParams(this, l_searchParams)
     return 0
     return 0
 end
 def SearchRequest__m_setXslFile_1__pS(this, p_value)
     l_value = 0
     l_value = p_value
-    SearchRequest__uset_xslFile(this, l_value)
+        SearchRequest__uset_xslFile(this, l_value)
     return 0
     return 0
 end
 def SearchRequest__m_setFileBaseName_1__pS(this, p_value)
     l_value = 0
     l_value = p_value
-    SearchRequest__uset_pageName(this, l_value)
+        SearchRequest__uset_pageName(this, l_value)
     return 0
     return 0
 end
 def SearchRequest__m_setContentType_1__pS(this, p_value)
     l_value = 0
     l_value = p_value
-    SearchRequest__uset_contentType(this, l_value)
+        SearchRequest__uset_contentType(this, l_value)
     return 0
     return 0
 end
 def SearchRequest__m_getStoreFront_0(this)
-    return SearchRequest__uget_storeFront(this)
+        return SearchRequest__uget_storeFront(this)
     return 0
     return 0
 end
 def SearchRequest__m_getParams_0(this)
-    return SearchRequest__uget_searchParams(this)
+        return SearchRequest__uget_searchParams(this)
     return 0
     return 0
 end
 def SearchRequest__m_getXslFile_0(this)
-    return SearchRequest__uget_xslFile(this)
+        return SearchRequest__uget_xslFile(this)
     return 0
     return 0
 end
 def SearchRequest__m_getFileBaseName_0(this)
-    return SearchRequest__uget_pageName(this)
+        return SearchRequest__uget_pageName(this)
     return 0
     return 0
 end
 def SearchRequest__m_getContentType_0(this)
-    return SearchRequest__uget_contentType(this)
+        return SearchRequest__uget_contentType(this)
     return 0
     return 0
 end
 def SearchRequest__m_getFileBaseNameNode_1__pO(this, p_document)
     l_document = 0
     l_document = p_document
-    return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this))
+        return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this))
     return 0
     return 0
 end

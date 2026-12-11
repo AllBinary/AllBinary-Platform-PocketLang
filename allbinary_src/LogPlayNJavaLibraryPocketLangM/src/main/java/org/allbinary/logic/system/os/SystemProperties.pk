@@ -57,7 +57,7 @@ def SystemProperties__initFields(this)
 end
 def SystemProperties__s_getInstance_0()
     SystemProperties__clinit()
-    return SystemProperties__sget_instance()
+        return SystemProperties__sget_instance()
     return 0
     return 0
 end
@@ -82,25 +82,25 @@ def SystemProperties__new_0()
     return 0
 end
 def SystemProperties__m_getName_0(this)
-    return SystemProperties__uget_OS_NAME(this)
+        return SystemProperties__uget_OS_NAME(this)
     return 0
     return 0
 end
 def SystemProperties__m_getArch_0(this)
-    return SystemProperties__uget_OS_ARCH(this)
+        return SystemProperties__uget_OS_ARCH(this)
     return 0
     return 0
 end
 def SystemProperties__m_getVersion_0(this)
-    return SystemProperties__uget_OS_VERSION(this)
+        return SystemProperties__uget_OS_VERSION(this)
     return 0
     return 0
 end
 def SystemProperties__m_getUserHomePath_0(this)
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

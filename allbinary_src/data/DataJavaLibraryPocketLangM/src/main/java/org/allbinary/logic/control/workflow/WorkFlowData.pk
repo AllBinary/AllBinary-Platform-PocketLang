@@ -61,7 +61,7 @@ def WorkFlowData__initFields(this)
 end
 def WorkFlowData__s_getInstance_0()
     WorkFlowData__clinit()
-    return WorkFlowData__sget_instance()
+        return WorkFlowData__sget_instance()
     return 0
     return 0
 end

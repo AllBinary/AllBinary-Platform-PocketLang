@@ -72,7 +72,7 @@ def TableDataFactory__new_0()
 end
 def TableDataFactory__s_getInstance_0()
     TableDataFactory__clinit()
-    return TableDataFactory__sget_instance()
+        return TableDataFactory__sget_instance()
     return 0
     return 0
 end

@@ -36,10 +36,10 @@ def Points__init_0(this)
         return 0
     end
     Points__initFields(this)
-    Points__uset_pointVector(this, BasicArrayListD__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        Points__uset_pointVector(this, BasicArrayListD__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -55,39 +55,39 @@ def Points__new_0()
     return 0
 end
 def Points__m_init_0(this)
-    jm_clear_0(Points__uget_pointVector(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_clear_0(Points__uget_pointVector(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def Points__m_getPoints_0(this)
-    return Points__uget_pointVector(this)
+        return Points__uget_pointVector(this)
     return 0
     return 0
 end
 def Points__m_addPoints_1__pO(this, p_vector)
     l_vector = 0
     l_vector = p_vector
-    jm_addAll2_1__hO(Points__uget_pointVector(this), l_vector)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_addAll2_1__hO__xBasicArrayList(Points__uget_pointVector(this), l_vector)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def Points__m_isValid_0(this)
-    if (jm_size_0(Points__uget_pointVector(this)) > 1) then
-        return 1
-    else
-        return 0
-    end
+        if (jm_size_0(Points__uget_pointVector(this)) > 1) then
+            return 1
+        else
+            return 0
+        end
     return 0
     return 0
 end
 def Points__m_getSize_0(this)
-    return jm_size_0(Points__uget_pointVector(this))
+        return jm_size_0(Points__uget_pointVector(this))
     return 0
     return 0
 end

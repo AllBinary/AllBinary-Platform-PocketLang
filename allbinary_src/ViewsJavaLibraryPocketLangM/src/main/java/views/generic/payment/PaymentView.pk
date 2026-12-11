@@ -37,11 +37,11 @@ end
 def PaymentView__init_1(this, p_transformInfoInterface)
     l_transformInfoInterface = 0
     l_transformInfoInterface = p_transformInfoInterface
-    HttpStoreComponentView__init_1(this, l_transformInfoInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    PaymentView__initFields(this)
+        HttpStoreComponentView__init_1(this, l_transformInfoInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        PaymentView__initFields(this)
     return 0
     return 0
 end
@@ -66,102 +66,102 @@ def PaymentView__m_toXmlNode_1__pO(this, p_document)
     l_payment = 0
     l_e = 0
     l_document = p_document
-    while true do
-        l_paymentNode = jm_createElement_1__hU(l_document, PaymentData__sget_PAYMENT())
-        if (jexc != 0) then
-            break
-        end
-        jm_appendChild_1__hO(l_document, l_paymentNode)
-        if (jexc != 0) then
-            break
-        end
-        l_paymentVector = jm_get_1__hS(jm_getPaymentEntityInstance_0(PaymentEntityFactory__s_getInstance_0()), jm_getUserName_0(jm_getWeblisketSession_0(this)))
-        if (jexc != 0) then
-            break
-        end
-        l_size = jm_size_0(l_paymentVector)
-        if (jexc != 0) then
-            break
-        end
-        l_index = 0
-        jfirst_N71807 = 1
         while true do
-            if (not (jfirst_N71807 != 0)) then
-                l_index = ji((l_index + 1))
-            end
-            jfirst_N71807 = 0
-            if (not (l_index < l_size)) then
-                break
-            end
-            l_payment = jm_get_1__hI(l_paymentVector, l_index)
+            l_paymentNode = jm_createElement_1__hU(l_document, PaymentData__sget_PAYMENT())
             if (jexc != 0) then
                 break
             end
-            jm_appendChild_1__hU(l_paymentNode, jm_toXmlNode_1__hO(l_payment, l_document))
+            jm_appendChild_1__hO__xNode(l_document, l_paymentNode)
             if (jexc != 0) then
                 break
             end
-        end
-        if (jexc != 0) then
+            l_paymentVector = jm_get_1__hS(jm_getPaymentEntityInstance_0(PaymentEntityFactory__s_getInstance_0()), jm_getUserName_0(jm_getWeblisketSession_0(this)))
+            if (jexc != 0) then
+                break
+            end
+            l_size = jm_size_0(l_paymentVector)
+            if (jexc != 0) then
+                break
+            end
+            l_index = 0
+            jfirst_N71807 = 1
+            while true do
+                if (not (jfirst_N71807 != 0)) then
+                    l_index = ji((l_index + 1))
+                end
+                jfirst_N71807 = 0
+                if (not (l_index < l_size)) then
+                    break
+                end
+                l_payment = jm_get_1__hI(l_paymentVector, l_index)
+                if (jexc != 0) then
+                    break
+                end
+                jm_appendChild_1__hU(l_paymentNode, jm_toXmlNode_1__hO__xDocument(l_payment, l_document))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (jexc != 0) then
+                break
+            end
+            return l_paymentNode
             break
         end
-        return l_paymentNode
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(PaymentView__uget_logUtil(this), jgetf_FAILURE(PaymentView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_54c2c814e0bd60a8")), l_e)
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(PaymentView__uget_logUtil(this), jgetf_FAILURE(PaymentView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_54c2c814e0bd60a8")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            jthrow(l_e)
             if (jexc != 0) then
                 return 0
             end
         end
-        jthrow(l_e)
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
 def PaymentView__m_addDomNodeInterfaces_0(this)
-    jm_addDomNodeInterface_1__hO(this, this)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def PaymentView__m_view_0(this)
     l_e = 0
     l_error = 0
-    while true do
-        jm_addDomNodeInterfaces_0(this)
-        if (jexc != 0) then
+        while true do
+            jm_addDomNodeInterfaces_0(this)
+            if (jexc != 0) then
+                break
+            end
+            return HttpStoreComponentView__m_view_0(this)
             break
         end
-        return HttpStoreComponentView__m_view_0(this)
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_error = jr_str(jr_lit("jls_b720a0f678996af0"))
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(PaymentView__uget_logUtil(this), jgetf_EXCEPTION(PaymentView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
-            if (jexc != 0) then
-                return 0
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_error = jr_str(jr_lit("jls_b720a0f678996af0"))
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(PaymentView__uget_logUtil(this), jgetf_EXCEPTION(PaymentView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
             end
+            return l_error
         end
-        return l_error
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

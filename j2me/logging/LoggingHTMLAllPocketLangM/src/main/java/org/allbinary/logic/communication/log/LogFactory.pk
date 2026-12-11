@@ -58,7 +58,7 @@ def LogFactory__s_getInstance_4__pSOSO(p_specialMessage, p_anyType, p_functionNa
     l_anyType = p_anyType
     l_functionName = p_functionName
     l_exception = p_exception
-    return Log__new_4(l_specialMessage, l_anyType, l_functionName, l_exception)
+        return Log__new_4(l_specialMessage, l_anyType, l_functionName, l_exception)
     return 0
     return 0
 end
@@ -70,7 +70,7 @@ def LogFactory__s_getInstanceF_3__pSOS(p_specialMessage, p_anyType, p_functionNa
     l_specialMessage = p_specialMessage
     l_anyType = p_anyType
     l_functionName = p_functionName
-    return Log__new_4(l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
+        return Log__new_4(l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))
     return 0
     return 0
 end

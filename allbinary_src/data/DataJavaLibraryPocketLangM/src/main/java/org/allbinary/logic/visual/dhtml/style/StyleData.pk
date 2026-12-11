@@ -53,7 +53,7 @@ def StyleData__initFields(this)
 end
 def StyleData__s_getInstance_0()
     StyleData__clinit()
-    return StyleData__sget_instance()
+        return StyleData__sget_instance()
     return 0
     return 0
 end

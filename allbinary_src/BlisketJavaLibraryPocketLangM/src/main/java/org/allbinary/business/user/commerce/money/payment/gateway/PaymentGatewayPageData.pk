@@ -107,187 +107,187 @@ def PaymentGatewayPageData__init_2(this, p_location, p_paymentMethod)
         return 0
     end
     PaymentGatewayPageData__initFields(this)
-    l_paymentMethodString = jr_concat(PaymentGatewayPageData__sget_NAME(), l_paymentMethod)
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, l_location)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_580f44f85ea64ea1")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION())
-    if (jexc != 0) then
-        return 0
-    end
-    PaymentGatewayPageData__uset_MAKEPAYMENT(this, jm_toString_0(l_stringBuffer))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, l_paymentMethodString)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_f6b1b4f2f9ad47f1")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION())
-    if (jexc != 0) then
-        return 0
-    end
-    PaymentGatewayPageData__uset_CHECKOUT(this, jm_toString_0(l_stringBuffer))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, l_paymentMethodString)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_f99b6401c2041c9a")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION())
-    if (jexc != 0) then
-        return 0
-    end
-    PaymentGatewayPageData__uset_SHIPPING(this, jm_toString_0(l_stringBuffer))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, l_paymentMethodString)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_dbc35237d4fe2c0c")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION())
-    if (jexc != 0) then
-        return 0
-    end
-    PaymentGatewayPageData__uset_SHIPPINGADDRESS(this, jm_toString_0(l_stringBuffer))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, l_paymentMethodString)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_87c479a4b4275a89")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION())
-    if (jexc != 0) then
-        return 0
-    end
-    PaymentGatewayPageData__uset_SHIPPINGADDRESSACTION(this, jm_toString_0(l_stringBuffer))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, l_paymentMethodString)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_665e1bf7d90e3d9a")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION())
-    if (jexc != 0) then
-        return 0
-    end
-    PaymentGatewayPageData__uset_BILLINGADDRESS(this, jm_toString_0(l_stringBuffer))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, l_paymentMethodString)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1883afcc42727142")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION())
-    if (jexc != 0) then
-        return 0
-    end
-    PaymentGatewayPageData__uset_PAYMENT(this, jm_toString_0(l_stringBuffer))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, l_paymentMethodString)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_11fcdf771cc54967")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION())
-    if (jexc != 0) then
-        return 0
-    end
-    PaymentGatewayPageData__uset_AUTHORIZE(this, jm_toString_0(l_stringBuffer))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, l_paymentMethodString)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_ac9e5ae9de6d625b")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION())
-    if (jexc != 0) then
-        return 0
-    end
-    PaymentGatewayPageData__uset_FINISH(this, jm_toString_0(l_stringBuffer))
-    if (jexc != 0) then
-        return 0
-    end
+        l_paymentMethodString = jr_concat(PaymentGatewayPageData__sget_NAME(), l_paymentMethod)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, l_location)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_580f44f85ea64ea1")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION())
+        if (jexc != 0) then
+            return 0
+        end
+        PaymentGatewayPageData__uset_MAKEPAYMENT(this, jm_toString_0(l_stringBuffer))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, l_paymentMethodString)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_f6b1b4f2f9ad47f1")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION())
+        if (jexc != 0) then
+            return 0
+        end
+        PaymentGatewayPageData__uset_CHECKOUT(this, jm_toString_0(l_stringBuffer))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, l_paymentMethodString)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_f99b6401c2041c9a")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION())
+        if (jexc != 0) then
+            return 0
+        end
+        PaymentGatewayPageData__uset_SHIPPING(this, jm_toString_0(l_stringBuffer))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, l_paymentMethodString)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_dbc35237d4fe2c0c")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION())
+        if (jexc != 0) then
+            return 0
+        end
+        PaymentGatewayPageData__uset_SHIPPINGADDRESS(this, jm_toString_0(l_stringBuffer))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, l_paymentMethodString)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_87c479a4b4275a89")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION())
+        if (jexc != 0) then
+            return 0
+        end
+        PaymentGatewayPageData__uset_SHIPPINGADDRESSACTION(this, jm_toString_0(l_stringBuffer))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, l_paymentMethodString)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_665e1bf7d90e3d9a")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION())
+        if (jexc != 0) then
+            return 0
+        end
+        PaymentGatewayPageData__uset_BILLINGADDRESS(this, jm_toString_0(l_stringBuffer))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, l_paymentMethodString)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1883afcc42727142")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION())
+        if (jexc != 0) then
+            return 0
+        end
+        PaymentGatewayPageData__uset_PAYMENT(this, jm_toString_0(l_stringBuffer))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, l_paymentMethodString)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_11fcdf771cc54967")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION())
+        if (jexc != 0) then
+            return 0
+        end
+        PaymentGatewayPageData__uset_AUTHORIZE(this, jm_toString_0(l_stringBuffer))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, l_paymentMethodString)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_ac9e5ae9de6d625b")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION())
+        if (jexc != 0) then
+            return 0
+        end
+        PaymentGatewayPageData__uset_FINISH(this, jm_toString_0(l_stringBuffer))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -40,14 +40,14 @@ def JListSwingWorker__init_2(this, p_jList, p_listModel)
         return 0
     end
     JListSwingWorker__initFields(this)
-    jm_setJList_1__hO(this, l_jList)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setListModel_1__hO(this, l_listModel)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setJList_1__hO__xJList(this, l_jList)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setListModel_1__hO__xListModel(this, l_listModel)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -63,39 +63,39 @@ def JListSwingWorker__new_2(p_jList, p_listModel)
     return 0
 end
 def JListSwingWorker__m_doInBackground_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def JListSwingWorker__m_done_0(this)
-    jm_setModel_1__hO(jm_getJList_0(this), jm_getListModel_0(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setModel_1__hO(jm_getJList_0(this), jm_getListModel_0(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def JListSwingWorker__m_getJList_0(this)
-    return JListSwingWorker__uget_jList(this)
+        return JListSwingWorker__uget_jList(this)
     return 0
     return 0
 end
 def JListSwingWorker__m_setJList_1__pO(this, p_jList)
     l_jList = 0
     l_jList = p_jList
-    JListSwingWorker__uset_jList(this, l_jList)
+        JListSwingWorker__uset_jList(this, l_jList)
     return 0
     return 0
 end
 def JListSwingWorker__m_getListModel_0(this)
-    return JListSwingWorker__uget_listModel(this)
+        return JListSwingWorker__uget_listModel(this)
     return 0
     return 0
 end
 def JListSwingWorker__m_setListModel_1__pO(this, p_listModel)
     l_listModel = 0
     l_listModel = p_listModel
-    JListSwingWorker__uset_listModel(this, l_listModel)
+        JListSwingWorker__uset_listModel(this, l_listModel)
     return 0
     return 0
 end

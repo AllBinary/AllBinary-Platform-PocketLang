@@ -40,10 +40,10 @@ def LogBuffer__init_0(this)
         return 0
     end
     LogBuffer__initFields(this)
-    LogBuffer__uset_logEntryVector(this, BasicArrayListD__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        LogBuffer__uset_logEntryVector(this, BasicArrayListD__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -61,10 +61,10 @@ end
 def LogBuffer__m_add_1__pO(this, p_log)
     l_log = 0
     l_log = p_log
-    jm_add_1__hO(LogBuffer__uget_logEntryVector(this), l_log)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_add_1__hO__xLog(LogBuffer__uget_logEntryVector(this), l_log)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -73,32 +73,32 @@ def LogBuffer__m_logAll_0(this)
     l_index = 0
     jfirst_N68526 = 0
     l_log = 0
-    l_size = jm_size_0(LogBuffer__uget_logEntryVector(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N68526 = 1
-    while true do
-        if (not (jfirst_N68526 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N68526 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        l_log = jm_get_1__hI(LogBuffer__uget_logEntryVector(this), l_index)
+        l_size = jm_size_0(LogBuffer__uget_logEntryVector(this))
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_putL_1__hO(LogBuffer__uget_logUtil(this), l_log)
+        l_index = 0
+        jfirst_N68526 = 1
+        while true do
+            if (not (jfirst_N68526 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N68526 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            l_log = jm_get_1__hI(LogBuffer__uget_logEntryVector(this), l_index)
+            if (jexc != 0) then
+                break
+            end
+            jm_putL_1__hO__xLog(LogBuffer__uget_logUtil(this), l_log)
+            if (jexc != 0) then
+                break
+            end
+        end
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

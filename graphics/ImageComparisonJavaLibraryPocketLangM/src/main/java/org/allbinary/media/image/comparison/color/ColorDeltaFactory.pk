@@ -41,42 +41,42 @@ def ColorDeltaFactory__clinit()
     ColorDeltaFactory__sinit = 1
     Object__clinit()
     ColorDeltaFactory__sv_cacheInterface = 0
-    l_logUtil = LogUtil__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_STATIC_BLOCK = jr_str(jr_lit("jls_f42c51e765af93c8"))
-    l_instance = jr_str(jr_lit("jls_8f8999c85f6c6e28"))
-    while true do
-        jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), l_instance, l_STATIC_BLOCK)
-        if (jexc != 0) then
-            break
-        end
-        ColorDeltaFactory__sset_cacheInterface(CacheInterfaceFactory__s_getInstance_2__hUU(jgetf_CACHE(CacheTypeFactory__s_getInstance_0()), jgetf_THIRTY_MINUTES_TEN_THOUSAND_MAX(CachePolicyFactory__s_getInstance_0())))
-        if (jexc != 0) then
-            break
-        end
-        jm_putF_3__hSSS(l_logUtil, jgetf_END(l_commonStrings), l_instance, l_STATIC_BLOCK)
-        if (jexc != 0) then
-            break
-        end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_instance, l_STATIC_BLOCK, l_e)
+        l_logUtil = LogUtil__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        l_commonStrings = CommonStrings__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_STATIC_BLOCK = jr_str(jr_lit("jls_f42c51e765af93c8"))
+        l_instance = jr_str(jr_lit("jls_8f8999c85f6c6e28"))
+        while true do
+            jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), l_instance, l_STATIC_BLOCK)
+            if (jexc != 0) then
+                break
+            end
+            ColorDeltaFactory__sset_cacheInterface(CacheInterfaceFactory__s_getInstance_2__hUU(jgetf_CACHE(CacheTypeFactory__s_getInstance_0()), jgetf_THIRTY_MINUTES_TEN_THOUSAND_MAX(CachePolicyFactory__s_getInstance_0())))
+            if (jexc != 0) then
+                break
+            end
+            jm_putF_3__hSSS(l_logUtil, jgetf_END(l_commonStrings), l_instance, l_STATIC_BLOCK)
+            if (jexc != 0) then
+                break
+            end
+            break
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_instance, l_STATIC_BLOCK, l_e)
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -115,17 +115,17 @@ def ColorDeltaFactory__s_getInstance_2__pII(p_rgb1, p_rgb2)
     ColorDeltaFactory__clinit()
     l_rgb1 = p_rgb1
     l_rgb2 = p_rgb2
-    l_colorDelta = jm_get_1__hU(ColorDeltaFactory__sget_cacheInterface(), ColorDelta__s_getKey_2__hII(l_rgb1, l_rgb2))
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_colorDelta == 0) then
-        l_colorDelta = ColorDelta__new_2(l_rgb1, l_rgb2)
+        l_colorDelta = jm_get_1__hU(ColorDeltaFactory__sget_cacheInterface(), ColorDelta__s_getKey_2__hII(l_rgb1, l_rgb2))
         if (jexc != 0) then
             return 0
         end
-    end
-    return l_colorDelta
+        if (l_colorDelta == 0) then
+            l_colorDelta = ColorDelta__new_2(l_rgb1, l_rgb2)
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        return l_colorDelta
     return 0
     return 0
 end

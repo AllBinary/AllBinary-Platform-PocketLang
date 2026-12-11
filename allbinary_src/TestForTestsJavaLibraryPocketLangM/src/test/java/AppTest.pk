@@ -34,34 +34,34 @@ def AppTest__new_0()
     return 0
 end
 def AppTest__m_testAddition_0(this)
-    Assertions__s_assertEquals_2__hII(2, ji((1 + 1)))
-    if (jexc != 0) then
-        return 0
-    end
+        Assertions__s_assertEquals_2__hII(2, ji((1 + 1)))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def AppTest__m_testStringEquality_0(this)
     l_expected = 0
     l_actual = 0
-    l_expected = jr_str(jr_lit("jls_71c8744e40e6596f"))
-    l_actual = jr_str(jr_lit("jls_71c8744e40e6596f"))
-    Assertions__s_assertEquals_2__hSS(l_expected, l_actual)
-    if (jexc != 0) then
-        return 0
-    end
+        l_expected = jr_str(jr_lit("jls_71c8744e40e6596f"))
+        l_actual = jr_str(jr_lit("jls_71c8744e40e6596f"))
+        Assertions__s_assertEquals_2__hSS(l_expected, l_actual)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def AppTest__m_testBooleanAssertions_0(this)
-    Assertions__s_assertTrue_1__hZ(1)
-    if (jexc != 0) then
-        return 0
-    end
-    Assertions__s_assertFalse_1__hZ(0)
-    if (jexc != 0) then
-        return 0
-    end
+        Assertions__s_assertTrue_1__hZ(1)
+        if (jexc != 0) then
+            return 0
+        end
+        Assertions__s_assertFalse_1__hZ(0)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

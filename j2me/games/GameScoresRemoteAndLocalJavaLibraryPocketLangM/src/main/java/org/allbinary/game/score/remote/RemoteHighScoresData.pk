@@ -88,7 +88,7 @@ def RemoteHighScoresData__new_0()
 end
 def RemoteHighScoresData__s_getInstance_0()
     RemoteHighScoresData__clinit()
-    return RemoteHighScoresData__sget_SINGLETON()
+        return RemoteHighScoresData__sget_SINGLETON()
     return 0
     return 0
 end

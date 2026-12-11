@@ -44,7 +44,7 @@ def WithNormalAttributePointerOpenGLProcessor__initFields(this)
 end
 def WithNormalAttributePointerOpenGLProcessor__s_getInstance_0()
     WithNormalAttributePointerOpenGLProcessor__clinit()
-    return WithNormalAttributePointerOpenGLProcessor__sget_instance()
+        return WithNormalAttributePointerOpenGLProcessor__sget_instance()
     return 0
     return 0
 end
@@ -73,10 +73,10 @@ def WithNormalAttributePointerOpenGLProcessor__m_process_2__pOO(this, p_gl, p_aO
     l_aObject3d = 0
     l_gl = p_gl
     l_aObject3d = p_aObject3d
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

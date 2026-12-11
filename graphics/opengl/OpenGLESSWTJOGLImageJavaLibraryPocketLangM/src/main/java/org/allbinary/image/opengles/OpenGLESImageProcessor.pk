@@ -63,7 +63,7 @@ def OpenGLESImageProcessor__new_0()
 end
 def OpenGLESImageProcessor__s_getInstance_0()
     OpenGLESImageProcessor__clinit()
-    return OpenGLESImageProcessor__sget_instance()
+        return OpenGLESImageProcessor__sget_instance()
     return 0
     return 0
 end
@@ -74,10 +74,10 @@ def OpenGLESImageProcessor__m_translate_3__pODD(this, p_gl, p_translateX, p_tran
     l_gl = p_gl
     l_translateX = p_translateX
     l_translateY = p_translateY
-    jm_glTranslatef_3__hDDI(l_gl, l_translateX, l_translateY, 0)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_glTranslatef_3__hDDI(l_gl, l_translateX, l_translateY, 0)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -86,10 +86,10 @@ def OpenGLESImageProcessor__m_rotate_2__pOD(this, p_gl, p_angle)
     l_angle = 0
     l_gl = p_gl
     l_angle = p_angle
-    jm_glRotatef_4__hDIII(l_gl, (0.0 - l_angle), 0, 0, 1)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_glRotatef_4__hDIII(l_gl, (0.0 - l_angle), 0, 0, 1)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -100,10 +100,10 @@ def OpenGLESImageProcessor__m_scale_3__pODD(this, p_gl, p_scaleX, p_scaleY)
     l_gl = p_gl
     l_scaleX = p_scaleX
     l_scaleY = p_scaleY
-    jm_glScalef_3__hDDI(l_gl, l_scaleX, l_scaleY, 1)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_glScalef_3__hDDI(l_gl, l_scaleX, l_scaleY, 1)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

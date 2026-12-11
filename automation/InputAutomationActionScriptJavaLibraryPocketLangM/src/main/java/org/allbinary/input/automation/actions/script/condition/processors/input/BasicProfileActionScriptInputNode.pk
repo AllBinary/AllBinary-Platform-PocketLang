@@ -38,10 +38,10 @@ def BasicProfileActionScriptInputNode__init_1(this, p_node)
         return 0
     end
     BasicProfileActionScriptInputNode__initFields(this)
-    l_actionNode = DomSearchHelper__s_getNode_2__hSU(GenericProfileActionScriptInputData__sget_NAME(), jm_getChildNodes_0(l_node))
-    if (jexc != 0) then
-        return 0
-    end
+        l_actionNode = DomSearchHelper__s_getNode_2__hSU(GenericProfileActionScriptInputData__sget_NAME(), jm_getChildNodes_0(l_node))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -80,11 +80,11 @@ def BasicProfileActionScriptInputNode__m_toXmlNode_1__pO(this, p_document)
     l_document = 0
     l_node = 0
     l_document = p_document
-    l_node = jm_createElement_1__hS(l_document, GenericProfileActionScriptInputData__sget_NAME())
-    if (jexc != 0) then
-        return 0
-    end
-    return l_node
+        l_node = jm_createElement_1__hS(l_document, GenericProfileActionScriptInputData__sget_NAME())
+        if (jexc != 0) then
+            return 0
+        end
+        return l_node
     return 0
     return 0
 end

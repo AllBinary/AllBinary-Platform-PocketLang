@@ -57,10 +57,10 @@ def OSGIActivatorUtil__s_registerAsService_3__pOOS(p_bundleContext, p_anyType, p
     l_bundleContext = p_bundleContext
     l_anyType = p_anyType
     l_serviceName = p_serviceName
-    OSGIActivatorUtil__s_registerAsService_4__hOOSU(l_bundleContext, l_anyType, l_serviceName, jm_createHashtable_0(StdUtil__s_getInstance_0()))
-    if (jexc != 0) then
-        return 0
-    end
+        OSGIActivatorUtil__s_registerAsService_4__hOOSU(l_bundleContext, l_anyType, l_serviceName, jm_createHashtable_0(StdUtil__s_getInstance_0()))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -76,24 +76,24 @@ def OSGIActivatorUtil__s_registerAsService_4__pOOSO(p_bundleContext, p_anyType, 
     l_anyType = p_anyType
     l_serviceName = p_serviceName
     l_properties = p_properties
-    l_serviceRegistration = jm_registerService_3__hSOO(l_bundleContext, l_serviceName, l_anyType, l_properties)
-    if (jexc != 0) then
-        return 0
-    end
-    l_serviceReference = jm_getReference_0(l_serviceRegistration)
-    if (jexc != 0) then
-        return 0
-    end
-    l_serviceReference = jm_getServiceReference_1__hS(l_bundleContext, l_serviceName)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_serviceReference == jgetf_NULL_SERVICE_REFERENCE(NullServiceReferenceFactory__s_getInstance_0())) then
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_890dce213f6e9781"))))
+        l_serviceRegistration = jm_registerService_3__hSOO__xString_Any_ABHashtable(l_bundleContext, l_serviceName, l_anyType, l_properties)
         if (jexc != 0) then
             return 0
         end
-    end
+        l_serviceReference = jm_getReference_0(l_serviceRegistration)
+        if (jexc != 0) then
+            return 0
+        end
+        l_serviceReference = jm_getServiceReference_1__hS(l_bundleContext, l_serviceName)
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_serviceReference == jgetf_NULL_SERVICE_REFERENCE(NullServiceReferenceFactory__s_getInstance_0())) then
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_890dce213f6e9781"))))
+            if (jexc != 0) then
+                return 0
+            end
+        end
     return 0
     return 0
 end

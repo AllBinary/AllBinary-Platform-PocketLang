@@ -109,7 +109,7 @@ def FileData__initFields(this)
 end
 def FileData__s_getInstance_0()
     FileData__clinit()
-    return FileData__sget_instance()
+        return FileData__sget_instance()
     return 0
     return 0
 end

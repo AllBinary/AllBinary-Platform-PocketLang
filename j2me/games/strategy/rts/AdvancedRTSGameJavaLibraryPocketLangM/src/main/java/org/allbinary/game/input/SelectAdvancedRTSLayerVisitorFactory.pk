@@ -44,7 +44,7 @@ def SelectAdvancedRTSLayerVisitorFactory__initFields(this)
 end
 def SelectAdvancedRTSLayerVisitorFactory__s_getInstance_0()
     SelectAdvancedRTSLayerVisitorFactory__clinit()
-    return SelectAdvancedRTSLayerVisitorFactory__sget_instance()
+        return SelectAdvancedRTSLayerVisitorFactory__sget_instance()
     return 0
     return 0
 end
@@ -71,7 +71,7 @@ end
 def SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO(this, p_selectedRTSLayersPlayerGameInput)
     l_selectedRTSLayersPlayerGameInput = 0
     l_selectedRTSLayersPlayerGameInput = p_selectedRTSLayersPlayerGameInput
-    return SelectAdvancedRTSLayerVisitor__new_1(l_selectedRTSLayersPlayerGameInput)
+        return SelectAdvancedRTSLayerVisitor__new_1(l_selectedRTSLayersPlayerGameInput)
     return 0
     return 0
 end

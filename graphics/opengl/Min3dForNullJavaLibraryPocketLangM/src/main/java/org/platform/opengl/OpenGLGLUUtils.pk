@@ -49,7 +49,7 @@ def OpenGLGLUUtils__new_0()
 end
 def OpenGLGLUUtils__s_getInstance_0()
     OpenGLGLUUtils__clinit()
-    return OpenGLGLUUtils__sget_instance()
+        return OpenGLGLUUtils__sget_instance()
     return 0
     return 0
 end
@@ -58,14 +58,14 @@ def OpenGLGLUUtils__m_makeByteBuffer_2__pOZ(this, p_bmp, p_flip)
     l_flip = 0
     l_bmp = p_bmp
     l_flip = p_flip
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
-def OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(this, p_gl, p_glVersion, p_target, p_level, p_generateMipMap, p_openGLESImage, p_border, p_flip)
+def OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean(this, p_gl, p_glVersion, p_target, p_level, p_generateMipMap, p_openGLESImage, p_border, p_flip)
     l_gl = 0
     l_glVersion = 0
     l_target = 0
@@ -82,14 +82,14 @@ def OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(this, p_gl, p_glVersion, p_target,
     l_openGLESImage = p_openGLESImage
     l_border = p_border
     l_flip = p_flip
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
-def OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(this, p_gl, p_glVersion, p_target, p_level, p_generateMipMap, p_bitmap, p_border, p_flip)
+def OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean(this, p_gl, p_glVersion, p_target, p_level, p_generateMipMap, p_bitmap, p_border, p_flip)
     l_gl = 0
     l_glVersion = 0
     l_target = 0
@@ -106,10 +106,10 @@ def OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ(this, p_gl, p_glVersion, p_target,
     l_bitmap = p_bitmap
     l_border = p_border
     l_flip = p_flip
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

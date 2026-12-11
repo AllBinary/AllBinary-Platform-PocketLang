@@ -38,7 +38,7 @@ def PaymentTransactionKeys__init_1(this, p_value)
         return 0
     end
     PaymentTransactionKeys__initFields(this)
-    PaymentTransactionKeys__uset_key(this, l_value)
+        PaymentTransactionKeys__uset_key(this, l_value)
     return 0
     return 0
 end
@@ -54,7 +54,7 @@ def PaymentTransactionKeys__new_1(p_value)
     return 0
 end
 def PaymentTransactionKeys__m_toString_0(this)
-    return PaymentTransactionKeys__uget_key(this)
+        return PaymentTransactionKeys__uget_key(this)
     return 0
     return 0
 end

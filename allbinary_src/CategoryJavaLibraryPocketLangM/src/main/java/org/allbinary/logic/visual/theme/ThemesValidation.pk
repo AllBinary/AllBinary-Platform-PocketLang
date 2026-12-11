@@ -36,10 +36,10 @@ def ThemesValidation__init_0(this)
         return 0
     end
     ThemesValidation__initFields(this)
-    ThemesValidation__uset_themeVector(this, BasicArrayListD__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        ThemesValidation__uset_themeVector(this, BasicArrayListD__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -99,24 +99,24 @@ def ThemesValidation__new_b_1(p_hashMap)
     return 0
 end
 def ThemesValidation__m_isValid_0(this)
-    return 1
+        return 1
     return 0
     return 0
 end
 def ThemesValidation__m_validationInfo_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def ThemesValidation__m_toValidationInfoDoc_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def ThemesValidation__m_toValidationInfoNode_1__pO(this, p_document)
     l_document = 0
     l_document = p_document
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -128,37 +128,37 @@ def ThemesValidation__m_toXmlNode_1__pO(this, p_document)
     jfirst_N68921 = 0
     l_themeDomNodeInterface = 0
     l_document = p_document
-    l_node = jm_createElement_1__hS(l_document, jgetf_NAME(ThemesData__s_getInstance_0()))
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jm_size_0(ThemesValidation__uget_themeVector(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_i = 0
-    jfirst_N68921 = 1
-    while true do
-        if (not (jfirst_N68921 != 0)) then
-            l_i = ji((l_i + 1))
-        end
-        jfirst_N68921 = 0
-        if (not (l_i < l_size)) then
-            break
-        end
-        l_themeDomNodeInterface = jm_get_1__hI(ThemesValidation__uget_themeVector(this), l_i)
+        l_node = jm_createElement_1__hS(l_document, jgetf_NAME(ThemesData__s_getInstance_0()))
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_themeDomNodeInterface, l_document))
+        l_size = jm_size_0(ThemesValidation__uget_themeVector(this))
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return l_node
+        l_i = 0
+        jfirst_N68921 = 1
+        while true do
+            if (not (jfirst_N68921 != 0)) then
+                l_i = ji((l_i + 1))
+            end
+            jfirst_N68921 = 0
+            if (not (l_i < l_size)) then
+                break
+            end
+            l_themeDomNodeInterface = jm_get_1__hI(ThemesValidation__uget_themeVector(this), l_i)
+            if (jexc != 0) then
+                break
+            end
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_themeDomNodeInterface, l_document))
+            if (jexc != 0) then
+                break
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        return l_node
     return 0
     return 0
 end

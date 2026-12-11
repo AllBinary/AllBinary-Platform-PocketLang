@@ -54,21 +54,21 @@ def FixedPoint__new_0()
 end
 def FixedPoint__s_getInstance_0()
     FixedPoint__clinit()
-    return FixedPoint__sget_instance()
+        return FixedPoint__sget_instance()
     return 0
     return 0
 end
-def FixedPoint__m_toFixed_1__pD(this, p_val)
+def FixedPoint__m_toFixed_1__pD__xdouble(this, p_val)
     l_val = 0
     l_val = p_val
-    return jr_d2i(((l_val * 65536.0)))
+        return jr_d2i(((l_val * 65536.0)))
     return 0
     return 0
 end
-def FixedPoint__m_toFixed_1__pD(this, p_val)
+def FixedPoint__m_toFixed_1__pD__xfloat(this, p_val)
     l_val = 0
     l_val = p_val
-    return jr_d2i((jr_f32((l_val * 65536.0))))
+        return jr_d2i((jr_f32((l_val * 65536.0))))
     return 0
     return 0
 end
@@ -77,7 +77,7 @@ def FixedPoint__m_mul_2__pII(this, p_a, p_b)
     l_b = 0
     l_a = p_a
     l_b = p_b
-    return ji((jlshr((jlmul(l_a, l_b)), 16)))
+        return ji((jlshr((jlmul(l_a, l_b)), 16)))
     return 0
     return 0
 end
@@ -86,14 +86,14 @@ def FixedPoint__m_div_2__pII(this, p_a, p_b)
     l_b = 0
     l_a = p_a
     l_b = p_b
-    return ji((jldiv((jlshl((l_a), 16)), l_b)))
+        return ji((jldiv((jlshl((l_a), 16)), l_b)))
     return 0
     return 0
 end
 def FixedPoint__m_toInt_1__pI(this, p_fixed)
     l_fixed = 0
     l_fixed = p_fixed
-    return jishr(l_fixed, 16)
+        return jishr(l_fixed, 16)
     return 0
     return 0
 end

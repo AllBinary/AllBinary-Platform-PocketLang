@@ -44,16 +44,16 @@ def UserEmailConfiguration__init_0(this)
         return 0
     end
     UserEmailConfiguration__initFields(this)
-    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-        jm_putF_3__hSOS(UserEmailConfiguration__uget_logUtil(this), jgetf_CONSTRUCTOR(UserEmailConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(UserEmailConfiguration__uget_commonStrings(this)))
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            jm_putF_3__hSOS(UserEmailConfiguration__uget_logUtil(this), jgetf_CONSTRUCTOR(UserEmailConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(UserEmailConfiguration__uget_commonStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        jm_setUserEmailEventsConfigurationInterface_1__hO__xUserEmailEventsConfiguration(this, UserEmailEventsConfiguration__new_0())
         if (jexc != 0) then
             return 0
         end
-    end
-    jm_setUserEmailEventsConfigurationInterface_1__hO(this, UserEmailEventsConfiguration__new_0())
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -76,16 +76,16 @@ def UserEmailConfiguration__init_1(this, p_hashMap)
         return 0
     end
     UserEmailConfiguration__initFields(this)
-    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-        jm_putF_3__hSOS(UserEmailConfiguration__uget_logUtil(this), jgetf_CONSTRUCTOR(UserEmailConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(UserEmailConfiguration__uget_commonStrings(this)))
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            jm_putF_3__hSOS(UserEmailConfiguration__uget_logUtil(this), jgetf_CONSTRUCTOR(UserEmailConfiguration__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(UserEmailConfiguration__uget_commonStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        jm_setUserEmailEventsConfigurationInterface_1__hO__xUserEmailEventsConfiguration(this, UserEmailEventsConfiguration__new_1(l_hashMap))
         if (jexc != 0) then
             return 0
         end
-    end
-    jm_setUserEmailEventsConfigurationInterface_1__hO(this, UserEmailEventsConfiguration__new_1(l_hashMap))
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -101,14 +101,14 @@ def UserEmailConfiguration__new_1(p_hashMap)
     return 0
 end
 def UserEmailConfiguration__m_getUserEmailEventsConfigurationInterface_0(this)
-    return UserEmailConfiguration__uget_userEmailEventsConfigurationInterface(this)
+        return UserEmailConfiguration__uget_userEmailEventsConfigurationInterface(this)
     return 0
     return 0
 end
 def UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO(this, p_userEmailEventsConfigurationInterface)
     l_userEmailEventsConfigurationInterface = 0
     l_userEmailEventsConfigurationInterface = p_userEmailEventsConfigurationInterface
-    UserEmailConfiguration__uset_userEmailEventsConfigurationInterface(this, l_userEmailEventsConfigurationInterface)
+        UserEmailConfiguration__uset_userEmailEventsConfigurationInterface(this, l_userEmailEventsConfigurationInterface)
     return 0
     return 0
 end

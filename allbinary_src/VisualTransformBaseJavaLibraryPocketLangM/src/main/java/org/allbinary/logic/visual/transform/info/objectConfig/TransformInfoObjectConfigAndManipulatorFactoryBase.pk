@@ -53,17 +53,17 @@ def TransformInfoObjectConfigAndManipulatorFactoryBase__new_0()
     return this
     return 0
 end
-def TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO(this, p_abeClientInformation, p_transformInfoInterface, p_objectConfigFileAbPath)
+def TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath(this, p_abeClientInformation, p_transformInfoInterface, p_objectConfigFileAbPath)
     l_abeClientInformation = 0
     l_transformInfoInterface = 0
     l_objectConfigFileAbPath = 0
     l_abeClientInformation = p_abeClientInformation
     l_transformInfoInterface = p_transformInfoInterface
     l_objectConfigFileAbPath = p_objectConfigFileAbPath
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -72,24 +72,24 @@ def TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO(thi
     l_transformInfoInterface = 0
     l_abeClientInformation = p_abeClientInformation
     l_transformInfoInterface = p_transformInfoInterface
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
-def TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO(this, p_abeClientInformation, p_transformInfoInterface, p_document)
+def TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document(this, p_abeClientInformation, p_transformInfoInterface, p_document)
     l_abeClientInformation = 0
     l_transformInfoInterface = 0
     l_document = 0
     l_abeClientInformation = p_abeClientInformation
     l_transformInfoInterface = p_transformInfoInterface
     l_document = p_document
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

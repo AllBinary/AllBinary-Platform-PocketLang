@@ -63,19 +63,19 @@ def LockedUtil__new_0()
 end
 def LockedUtil__s_getInstance_0()
     LockedUtil__clinit()
-    return LockedUtil__sget_instance()
+        return LockedUtil__sget_instance()
     return 0
     return 0
 end
 def LockedUtil__m_isLocked_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def LockedUtil__m_isLockedFeature_1__pO(this, p_lockableFeatrue)
     l_lockableFeatrue = 0
     l_lockableFeatrue = p_lockableFeatrue
-    return 0
+        return 0
     return 0
     return 0
 end

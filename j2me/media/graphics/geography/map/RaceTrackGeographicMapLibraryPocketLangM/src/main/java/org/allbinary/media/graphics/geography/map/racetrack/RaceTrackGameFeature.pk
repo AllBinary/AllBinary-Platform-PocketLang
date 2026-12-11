@@ -58,11 +58,11 @@ end
 def RaceTrackGameFeature__init_1(this, p_name)
     l_name = 0
     l_name = p_name
-    GameFeature__init_1(this, l_name)
-    if (jexc != 0) then
-        return 0
-    end
-    RaceTrackGameFeature__initFields(this)
+        GameFeature__init_1(this, l_name)
+        if (jexc != 0) then
+            return 0
+        end
+        RaceTrackGameFeature__initFields(this)
     return 0
     return 0
 end

@@ -51,21 +51,21 @@ def Capital__new_0()
     return 0
 end
 def Capital__m_getTotalMoney_0(this)
-    return Capital__uget_value(this)
+        return Capital__uget_value(this)
     return 0
     return 0
 end
 def Capital__m_removeMoney_1__pI(this, p_points)
     l_points = 0
     l_points = p_points
-    Capital__uset_value(this, ji((Capital__uget_value(this) - l_points)))
+        Capital__uset_value(this, ji((Capital__uget_value(this) - l_points)))
     return 0
     return 0
 end
 def Capital__m_addMoney_1__pI(this, p_points)
     l_points = 0
     l_points = p_points
-    Capital__uset_value(this, ji((Capital__uget_value(this) + l_points)))
+        Capital__uset_value(this, ji((Capital__uget_value(this) + l_points)))
     return 0
     return 0
 end

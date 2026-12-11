@@ -45,7 +45,7 @@ def OpenGLFeatureUtil__initFields(this)
 end
 def OpenGLFeatureUtil__s_getInstance_0()
     OpenGLFeatureUtil__clinit()
-    return OpenGLFeatureUtil__sget_instance()
+        return OpenGLFeatureUtil__sget_instance()
     return 0
     return 0
 end
@@ -58,22 +58,22 @@ def OpenGLFeatureUtil__init_0(this)
         return 0
     end
     OpenGLFeatureUtil__initFields(this)
-    l_openGLConfiguration = OpenGLConfiguration__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_features = Features__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    OpenGLFeatureUtil__uset_anyThreed(this, (((jm_isOpenGL_0(l_openGLConfiguration) != 0) and (((jm_isFeature_1__hU(l_features, jgetf_OPENGL_2D_AND_3D(l_openGLFeatureFactory)) != 0) or (jm_isFeature_1__hU(l_features, jgetf_OPENGL_3D(l_openGLFeatureFactory)) != 0)))) + 0))
-    if (jexc != 0) then
-        return 0
-    end
+        l_openGLConfiguration = OpenGLConfiguration__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_features = Features__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        OpenGLFeatureUtil__uset_anyThreed(this, (((jm_isOpenGL_0(l_openGLConfiguration) != 0) and (((jm_isFeature_1__hU(l_features, jgetf_OPENGL_2D_AND_3D(l_openGLFeatureFactory)) != 0) or (jm_isFeature_1__hU(l_features, jgetf_OPENGL_3D(l_openGLFeatureFactory)) != 0)))) + 0))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -89,7 +89,7 @@ def OpenGLFeatureUtil__new_0()
     return 0
 end
 def OpenGLFeatureUtil__m_isAnyThreed_0(this)
-    return OpenGLFeatureUtil__uget_anyThreed(this)
+        return OpenGLFeatureUtil__uget_anyThreed(this)
     return 0
     return 0
 end

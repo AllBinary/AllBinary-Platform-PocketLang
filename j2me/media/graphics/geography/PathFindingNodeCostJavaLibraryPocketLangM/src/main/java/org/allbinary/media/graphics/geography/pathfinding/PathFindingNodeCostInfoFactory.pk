@@ -38,10 +38,10 @@ def PathFindingNodeCostInfoFactory__init_1(this, p_max)
         return 0
     end
     PathFindingNodeCostInfoFactory__initFields(this)
-    PathFindingNodeCostInfoFactory__uset_pathFindingNodeCostInfoAdjacencyList(this, jr_newArray2(l_max, l_max))
-    if (jexc != 0) then
-        return 0
-    end
+        PathFindingNodeCostInfoFactory__uset_pathFindingNodeCostInfoAdjacencyList(this, jr_newArray2(l_max, l_max))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -67,10 +67,10 @@ def PathFindingNodeCostInfoFactory__m_create_5__pOOOLL(this, p_geographicMapInte
     l_geographicMapCellPosition = p_geographicMapCellPosition
     l_costFromStart = p_costFromStart
     l_costToEnd = p_costToEnd
-    jm_getInstance_4__hOOLL(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -84,38 +84,38 @@ def PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL(this, p_goingToGeogra
     l_geographicMapCellPosition = p_geographicMapCellPosition
     l_costFromStart = p_costFromStart
     l_costToEnd = p_costToEnd
-    l_pathFindingNodeCostInfo = jm_getInstance_2__hOO(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_pathFindingNodeCostInfo == 0) then
-        l_pathFindingNodeCostInfo = PathFindingNodeCostInfo__new_2(l_costFromStart, l_costToEnd)
+        l_pathFindingNodeCostInfo = jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition)
         if (jexc != 0) then
             return 0
         end
-        jm_setCalculatedTotalCost_0(l_pathFindingNodeCostInfo)
-        if (jexc != 0) then
-            return 0
+        if (l_pathFindingNodeCostInfo == 0) then
+            l_pathFindingNodeCostInfo = PathFindingNodeCostInfo__new_2(l_costFromStart, l_costToEnd)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_setCalculatedTotalCost_0(l_pathFindingNodeCostInfo)
+            if (jexc != 0) then
+                return 0
+            end
+            jr_aset(jr_aget(PathFindingNodeCostInfoFactory__uget_pathFindingNodeCostInfoAdjacencyList(this), jm_getId_0(l_geographicMapCellPosition)), jm_getId_0(l_goingToGeographicMapCellPosition), l_pathFindingNodeCostInfo)
+            if (jexc != 0) then
+                return 0
+            end
+        else
+            jm_setCostFromStart_1__hL(l_pathFindingNodeCostInfo, l_costFromStart)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_setCostToEnd_1__hL(l_pathFindingNodeCostInfo, l_costToEnd)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_setCalculatedTotalCost_0(l_pathFindingNodeCostInfo)
+            if (jexc != 0) then
+                return 0
+            end
         end
-        jr_aset(jr_aget(PathFindingNodeCostInfoFactory__uget_pathFindingNodeCostInfoAdjacencyList(this), jm_getId_0(l_geographicMapCellPosition)), jm_getId_0(l_goingToGeographicMapCellPosition), l_pathFindingNodeCostInfo)
-        if (jexc != 0) then
-            return 0
-        end
-    else
-        jm_setCostFromStart_1__hL(l_pathFindingNodeCostInfo, l_costFromStart)
-        if (jexc != 0) then
-            return 0
-        end
-        jm_setCostToEnd_1__hL(l_pathFindingNodeCostInfo, l_costToEnd)
-        if (jexc != 0) then
-            return 0
-        end
-        jm_setCalculatedTotalCost_0(l_pathFindingNodeCostInfo)
-        if (jexc != 0) then
-            return 0
-        end
-    end
-    return l_pathFindingNodeCostInfo
+        return l_pathFindingNodeCostInfo
     return 0
     return 0
 end
@@ -124,7 +124,7 @@ def PathFindingNodeCostInfoFactory__m_getInstance_2__pOO(this, p_goingToFromGeog
     l_geographicMapCellPosition = 0
     l_goingToFromGeographicMapCellPosition = p_goingToFromGeographicMapCellPosition
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    return jr_aget(jr_aget(PathFindingNodeCostInfoFactory__uget_pathFindingNodeCostInfoAdjacencyList(this), jm_getId_0(l_geographicMapCellPosition)), jm_getId_0(l_goingToFromGeographicMapCellPosition))
+        return jr_aget(jr_aget(PathFindingNodeCostInfoFactory__uget_pathFindingNodeCostInfoAdjacencyList(this), jm_getId_0(l_geographicMapCellPosition)), jm_getId_0(l_goingToFromGeographicMapCellPosition))
     return 0
     return 0
 end
@@ -135,7 +135,7 @@ def PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO(this, p_geographicMap
     l_geographicMapInterface = p_geographicMapInterface
     l_comingFromGeographicMapCellPosition = p_comingFromGeographicMapCellPosition
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    return jgetf_totalCostP(jm_getInstance_2__hOO(this, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition))
+        return jgetf_totalCostP(jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition))
     return 0
     return 0
 end

@@ -53,7 +53,7 @@ def ExceptionUtil__initFields(this)
 end
 def ExceptionUtil__s_getInstance_0()
     ExceptionUtil__clinit()
-    return ExceptionUtil__sget_instance()
+        return ExceptionUtil__sget_instance()
     return 0
     return 0
 end
@@ -80,15 +80,15 @@ end
 def ExceptionUtil__m_getStackTrace_1__pO(this, p_e)
     l_e = 0
     l_e = p_e
-    if (1 != 0) then
-    end
-    if (1 != 0) then
-    end
-    if (1 != 0) then
-    end
-    if (1 != 0) then
-    end
-    return ExceptionUtil__uget_NONE(this)
+        if (1 != 0) then
+        end
+        if (1 != 0) then
+        end
+        if (1 != 0) then
+        end
+        if (1 != 0) then
+        end
+        return ExceptionUtil__uget_NONE(this)
     return 0
     return 0
 end

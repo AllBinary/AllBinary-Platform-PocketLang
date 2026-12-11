@@ -49,7 +49,7 @@ def LayerCaptionResources__initFields(this)
 end
 def LayerCaptionResources__s_getInstance_0()
     LayerCaptionResources__clinit()
-    return LayerCaptionResources__sget_instance()
+        return LayerCaptionResources__sget_instance()
     return 0
     return 0
 end

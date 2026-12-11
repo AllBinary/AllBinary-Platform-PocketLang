@@ -41,14 +41,14 @@ def PaymentProcessHelper__init_2(this, p_propertiesHashMap, p_pageContext)
         return 0
     end
     PaymentProcessHelper__initFields(this)
-    l_transformInfoInterface = TransformInfoHttpFactory__s_getInstance_2__hOO(l_propertiesHashMap, l_pageContext)
-    if (jexc != 0) then
-        return 0
-    end
-    PaymentProcessHelper__uset_paymentProcessorComponent(this, PaymentProcessorComponent__new_1(l_transformInfoInterface))
-    if (jexc != 0) then
-        return 0
-    end
+        l_transformInfoInterface = TransformInfoHttpFactory__s_getInstance_2__hOO__xHashMap_PageContext(l_propertiesHashMap, l_pageContext)
+        if (jexc != 0) then
+            return 0
+        end
+        PaymentProcessHelper__uset_paymentProcessorComponent(this, PaymentProcessorComponent__new_1(l_transformInfoInterface))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -64,7 +64,7 @@ def PaymentProcessHelper__new_2(p_propertiesHashMap, p_pageContext)
     return 0
 end
 def PaymentProcessHelper__m_process_0(this)
-    return jm_view_0(PaymentProcessHelper__uget_paymentProcessorComponent(this))
+        return jm_view_0(PaymentProcessHelper__uget_paymentProcessorComponent(this))
     return 0
     return 0
 end

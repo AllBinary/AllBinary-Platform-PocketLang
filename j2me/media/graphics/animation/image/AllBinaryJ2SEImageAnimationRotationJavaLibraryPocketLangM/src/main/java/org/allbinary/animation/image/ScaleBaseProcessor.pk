@@ -63,7 +63,7 @@ def ScaleBaseProcessor__new_0()
 end
 def ScaleBaseProcessor__s_getInstance_0()
     ScaleBaseProcessor__clinit()
-    return ScaleBaseProcessor__sget_instance()
+        return ScaleBaseProcessor__sget_instance()
     return 0
     return 0
 end

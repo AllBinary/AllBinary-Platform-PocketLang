@@ -44,7 +44,7 @@ def LogUtil__initFields(this)
 end
 def LogUtil__s_getInstance_0()
     LogUtil__clinit()
-    return LogUtil__sget_instance()
+        return LogUtil__sget_instance()
     return 0
     return 0
 end
@@ -71,10 +71,10 @@ end
 def LogUtil__m_putL_1__pO(this, p_log)
     l_log = 0
     l_log = p_log
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -107,10 +107,10 @@ def LogUtil__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionName, p
     l_anyType = p_anyType
     l_functionName = p_functionName
     l_exception = p_exception
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

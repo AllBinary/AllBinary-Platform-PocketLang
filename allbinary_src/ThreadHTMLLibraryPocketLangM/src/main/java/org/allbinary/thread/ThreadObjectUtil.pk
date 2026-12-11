@@ -54,7 +54,7 @@ def ThreadObjectUtil__new_0()
 end
 def ThreadObjectUtil__s_getInstance_0()
     ThreadObjectUtil__clinit()
-    return ThreadObjectUtil__sget_instance()
+        return ThreadObjectUtil__sget_instance()
     return 0
     return 0
 end
@@ -81,10 +81,10 @@ end
 def ThreadObjectUtil__m_processThread_1__pO(this, p_runnable)
     l_runnable = 0
     l_runnable = p_runnable
-    jm_run_0(l_runnable)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_run_0(l_runnable)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

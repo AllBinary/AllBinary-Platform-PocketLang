@@ -73,7 +73,7 @@ def InputAutomationServiceFactory__new_0()
 end
 def InputAutomationServiceFactory__s_getInstance_0()
     InputAutomationServiceFactory__clinit()
-    return InputAutomationServiceFactory__sget_inputAutomationServiceFactory()
+        return InputAutomationServiceFactory__sget_inputAutomationServiceFactory()
     return 0
     return 0
 end
@@ -82,11 +82,11 @@ def InputAutomationServiceFactory__m_getService_2__pOO(this, p_bundle, p_registr
     l_registration = 0
     l_bundle = p_bundle
     l_registration = p_registration
-    jm_putF_3__hSOS(InputAutomationServiceFactory__uget_logUtil(this), jgetf_START(InputAutomationServiceFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_b2fafe0bcd56c223")))
-    if (jexc != 0) then
-        return 0
-    end
-    return InputAutomationJFrame__s_getInstance_0()
+        jm_putF_3__hSOS(InputAutomationServiceFactory__uget_logUtil(this), jgetf_START(InputAutomationServiceFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_b2fafe0bcd56c223")))
+        if (jexc != 0) then
+            return 0
+        end
+        return InputAutomationJFrame__s_getInstance_0()
     return 0
     return 0
 end

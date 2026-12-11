@@ -37,15 +37,15 @@ end
 def ShippingAddressesEntity__init_1(this, p_userName)
     l_userName = 0
     l_userName = p_userName
-    StreetAddressesEntity__init_1(this, l_userName)
-    if (jexc != 0) then
-        return 0
-    end
-    ShippingAddressesEntity__initFields(this)
-    ShippingAddressesEntity__u_setTableName_1__hS(this, ShippingAddressesEntity__uget_TABLENAME(this))
-    if (jexc != 0) then
-        return 0
-    end
+        StreetAddressesEntity__init_1(this, l_userName)
+        if (jexc != 0) then
+            return 0
+        end
+        ShippingAddressesEntity__initFields(this)
+        ShippingAddressesEntity__u_setTableName_1__hS(this, ShippingAddressesEntity__uget_TABLENAME(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

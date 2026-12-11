@@ -35,19 +35,19 @@ def TransformInfoCustomUriTransformer__init_2(this, p_abeClientInformation, p_tr
     l_transformInfoObjectConfigInterface = 0
     l_abeClientInformation = p_abeClientInformation
     l_transformInfoInterface = p_transformInfoInterface
-    BasicTransformer__init_2(this, l_abeClientInformation, l_transformInfoInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    TransformInfoCustomUriTransformer__initFields(this)
-    l_transformInfoObjectConfigInterface = jm_getInstance_2__hOO(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setURIResolver_1__hO(this, CustomUriResolver__new_2(jm_getImportUriPath_0(l_transformInfoObjectConfigInterface), jm_getURIResolver_0(this)))
-    if (jexc != 0) then
-        return 0
-    end
+        BasicTransformer__init_2(this, l_abeClientInformation, l_transformInfoInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        TransformInfoCustomUriTransformer__initFields(this)
+        l_transformInfoObjectConfigInterface = jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setURIResolver_1__hO__xURIResolver(this, CustomUriResolver__new_2(jm_getImportUriPath_0(l_transformInfoObjectConfigInterface), jm_getURIResolver_0(this)))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

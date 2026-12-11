@@ -32,11 +32,11 @@ end
 def TimeCreated__init_1(this, p_time)
     l_time = 0
     l_time = p_time
-    Time__init_1(this, Long__s_parseLong_1__hS(l_time))
-    if (jexc != 0) then
-        return 0
-    end
-    TimeCreated__initFields(this)
+        Time__init_1(this, Long__s_parseLong_1__hS(l_time))
+        if (jexc != 0) then
+            return 0
+        end
+        TimeCreated__initFields(this)
     return 0
     return 0
 end
@@ -54,11 +54,11 @@ end
 def TimeCreated__init_b_1(this, p_time)
     l_time = 0
     l_time = p_time
-    Time__init_1(this, l_time)
-    if (jexc != 0) then
-        return 0
-    end
-    TimeCreated__initFields(this)
+        Time__init_1(this, l_time)
+        if (jexc != 0) then
+            return 0
+        end
+        TimeCreated__initFields(this)
     return 0
     return 0
 end

@@ -53,30 +53,30 @@ def AllBinaryAndroidGameInitializationUtil__s_init_0()
     l_androidResources = 0
     l_licenseInitInfoUtil = 0
     AllBinaryAndroidGameInitializationUtil__clinit()
-    l_resourceUtil = ResourceUtil__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_androidResources = AndroidResources__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_licenseInitInfoUtil = LicenseInitInfoUtil__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addResource_2__hSU(l_resourceUtil, jgetf_INITFILENAME(l_licenseInitInfoUtil), Integer__s_valueOf_1__hI(jgetf_licenseinitdata(jgetf_raw(l_androidResources))))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addResource_2__hSU(l_resourceUtil, jgetf_FILE_NAME(PartnerIdentifierFileUtil__s_getInstance_0()), Integer__s_valueOf_1__hI(jgetf_partner(jgetf_raw(l_androidResources))))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_addResource_2__hSU(l_resourceUtil, jgetf_ABOUT(l_licenseInitInfoUtil), Integer__s_valueOf_1__hI(jgetf_about(jgetf_raw(l_androidResources))))
-    if (jexc != 0) then
-        return 0
-    end
+        l_resourceUtil = ResourceUtil__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_androidResources = AndroidResources__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_licenseInitInfoUtil = LicenseInitInfoUtil__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addResource_2__hSU(l_resourceUtil, jgetf_INITFILENAME(l_licenseInitInfoUtil), Integer__s_valueOf_1__hI(jgetf_licenseinitdata(jgetf_raw(l_androidResources))))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addResource_2__hSU(l_resourceUtil, jgetf_FILE_NAME(PartnerIdentifierFileUtil__s_getInstance_0()), Integer__s_valueOf_1__hI(jgetf_partner(jgetf_raw(l_androidResources))))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_addResource_2__hSU(l_resourceUtil, jgetf_ABOUT(l_licenseInitInfoUtil), Integer__s_valueOf_1__hI(jgetf_about(jgetf_raw(l_androidResources))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

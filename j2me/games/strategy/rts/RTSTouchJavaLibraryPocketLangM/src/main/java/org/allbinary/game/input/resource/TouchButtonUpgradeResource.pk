@@ -44,16 +44,16 @@ def TouchButtonUpgradeResource__initFields(this)
 end
 def TouchButtonUpgradeResource__s_getInstance_0()
     TouchButtonUpgradeResource__clinit()
-    return TouchButtonUpgradeResource__sget_instance()
+        return TouchButtonUpgradeResource__sget_instance()
     return 0
     return 0
 end
 def TouchButtonUpgradeResource__init_0(this)
-    TouchButtonResource__init_2(this, jr_str(jr_lit("jls_892eab1ee4aed0b5")), jr_str(jr_lit("jls_f8e9f1d82b59a021")))
-    if (jexc != 0) then
-        return 0
-    end
-    TouchButtonUpgradeResource__initFields(this)
+        TouchButtonResource__init_2(this, jr_str(jr_lit("jls_892eab1ee4aed0b5")), jr_str(jr_lit("jls_f8e9f1d82b59a021")))
+        if (jexc != 0) then
+            return 0
+        end
+        TouchButtonUpgradeResource__initFields(this)
     return 0
     return 0
 end

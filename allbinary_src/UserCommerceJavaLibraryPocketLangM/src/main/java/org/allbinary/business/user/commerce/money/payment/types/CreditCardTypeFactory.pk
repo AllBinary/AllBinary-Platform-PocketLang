@@ -80,7 +80,7 @@ def CreditCardTypeFactory__new_0()
 end
 def CreditCardTypeFactory__s_getInstance_0()
     CreditCardTypeFactory__clinit()
-    return CreditCardTypeFactory__sget_instance()
+        return CreditCardTypeFactory__sget_instance()
     return 0
     return 0
 end

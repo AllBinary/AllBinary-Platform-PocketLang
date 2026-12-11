@@ -54,7 +54,7 @@ def OpenGLBitmapFactory__new_0()
 end
 def OpenGLBitmapFactory__s_getInstance_0()
     OpenGLBitmapFactory__clinit()
-    return OpenGLBitmapFactory__sget_instance()
+        return OpenGLBitmapFactory__sget_instance()
     return 0
     return 0
 end
@@ -65,21 +65,21 @@ def OpenGLBitmapFactory__m_createBitmap_3__pIIO(this, p_width, p_height, p_confi
     l_width = p_width
     l_height = p_height
     l_config = p_config
-    return OpenGLBitmap__new_1(Bitmap__s_createBitmap_3__hIIU(l_width, l_height, jgetf_bitmapConfig(l_config)))
+        return OpenGLBitmap__new_1(Bitmap__s_createBitmap_3__hIIU(l_width, l_height, jgetf_bitmapConfig(l_config)))
     return 0
     return 0
 end
 def OpenGLBitmapFactory__m_decodeStream_1__pO(this, p_inputStream)
     l_inputStream = 0
     l_inputStream = p_inputStream
-    return OpenGLBitmap__new_1(BitmapFactory__s_decodeStream_1__hO(l_inputStream))
+        return OpenGLBitmap__new_1(BitmapFactory__s_decodeStream_1__hO__xInputStream(l_inputStream))
     return 0
     return 0
 end
 def OpenGLBitmapFactory__m_createBitmap_1__pO(this, p_image)
     l_image = 0
     l_image = p_image
-    return OpenGLBitmap__new_1(jm_getBitmap_0((l_image)))
+        return OpenGLBitmap__new_1(jm_getBitmap_0((l_image)))
     return 0
     return 0
 end

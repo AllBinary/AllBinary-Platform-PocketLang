@@ -39,12 +39,12 @@ def PaymentGatewaysView__init_2(this, p_transformInfoInterface, p_gatewayVector)
     l_gatewayVector = 0
     l_transformInfoInterface = p_transformInfoInterface
     l_gatewayVector = p_gatewayVector
-    HttpStoreComponentView__init_1(this, l_transformInfoInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    PaymentGatewaysView__initFields(this)
-    PaymentGatewaysView__uset_paymentGatewayVector(this, l_gatewayVector)
+        HttpStoreComponentView__init_1(this, l_transformInfoInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        PaymentGatewaysView__initFields(this)
+        PaymentGatewaysView__uset_paymentGatewayVector(this, l_gatewayVector)
     return 0
     return 0
 end
@@ -71,110 +71,110 @@ def PaymentGatewaysView__m_toXmlNode_1__pO(this, p_document)
     l_paymentGatewayNode = 0
     l_e = 0
     l_document = p_document
-    while true do
-        l_storeName = jm_getStoreName_0(jm_getTransformInfoInterface_0(this))
-        if (jexc != 0) then
-            break
-        end
-        l_paymentGatewaysNode = jm_createElement_1__hU(l_document, PaymentGatewaysData__sget_NAME())
-        if (jexc != 0) then
-            break
-        end
-        l_size = jm_size_0(PaymentGatewaysView__uget_paymentGatewayVector(this))
-        if (jexc != 0) then
-            break
-        end
-        l_index = 0
-        jfirst_N71319 = 1
         while true do
-            if (not (jfirst_N71319 != 0)) then
-                l_index = ji((l_index + 1))
-            end
-            jfirst_N71319 = 0
-            if (not (l_index < l_size)) then
-                break
-            end
-            l_paymentType = jm_get_1__hI(PaymentGatewaysView__uget_paymentGatewayVector(this), l_index)
+            l_storeName = jm_getStoreName_0(jm_getTransformInfoInterface_0(this))
             if (jexc != 0) then
                 break
             end
-            l_hashMap = jm_toHashMap_0(l_paymentType)
+            l_paymentGatewaysNode = jm_createElement_1__hU(l_document, PaymentGatewaysData__sget_NAME())
             if (jexc != 0) then
                 break
             end
-            jm_put_2__hSS(l_hashMap, jgetf_DEFAULT(EntryData__s_getInstance_0()), jm_getName_0(jm_getBasicPaymentType_0(jm_getDefault_1__hS(PaymentTypeUtil__s_getInstance_0(), l_storeName))))
+            l_size = jm_size_0(PaymentGatewaysView__uget_paymentGatewayVector(this))
             if (jexc != 0) then
                 break
             end
-            l_paymentGatewayNode = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, jm_toString_0(PaymentGatewayData__sget_NAME()), l_hashMap)
+            l_index = 0
+            jfirst_N71319 = 1
+            while true do
+                if (not (jfirst_N71319 != 0)) then
+                    l_index = ji((l_index + 1))
+                end
+                jfirst_N71319 = 0
+                if (not (l_index < l_size)) then
+                    break
+                end
+                l_paymentType = jm_get_1__hI(PaymentGatewaysView__uget_paymentGatewayVector(this), l_index)
+                if (jexc != 0) then
+                    break
+                end
+                l_hashMap = jm_toHashMap_0(l_paymentType)
+                if (jexc != 0) then
+                    break
+                end
+                jm_put_2__hSS(l_hashMap, jgetf_DEFAULT(EntryData__s_getInstance_0()), jm_getName_0(jm_getBasicPaymentType_0(jm_getDefault_1__hS(PaymentTypeUtil__s_getInstance_0(), l_storeName))))
+                if (jexc != 0) then
+                    break
+                end
+                l_paymentGatewayNode = ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, jm_toString_0(PaymentGatewayData__sget_NAME()), l_hashMap)
+                if (jexc != 0) then
+                    break
+                end
+                jm_appendChild_1__hO__xNode(l_paymentGatewaysNode, l_paymentGatewayNode)
+                if (jexc != 0) then
+                    break
+                end
+            end
             if (jexc != 0) then
                 break
             end
-            jm_appendChild_1__hO(l_paymentGatewaysNode, l_paymentGatewayNode)
-            if (jexc != 0) then
-                break
-            end
-        end
-        if (jexc != 0) then
+            return l_paymentGatewaysNode
             break
         end
-        return l_paymentGatewaysNode
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(PaymentGatewaysView__uget_logUtil(this), jgetf_FAILURE(PaymentGatewaysView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_54c2c814e0bd60a8")), l_e)
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(PaymentGatewaysView__uget_logUtil(this), jgetf_FAILURE(PaymentGatewaysView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_54c2c814e0bd60a8")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            jthrow(l_e)
             if (jexc != 0) then
                 return 0
             end
         end
-        jthrow(l_e)
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
 def PaymentGatewaysView__m_addDomNodeInterfaces_0(this)
-    jm_addDomNodeInterface_1__hO(this, this)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_addDomNodeInterface_1__hO__xDomNodeInterface(this, this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def PaymentGatewaysView__m_view_0(this)
     l_e = 0
     l_error = 0
-    while true do
-        jm_addDomNodeInterfaces_0(this)
-        if (jexc != 0) then
+        while true do
+            jm_addDomNodeInterfaces_0(this)
+            if (jexc != 0) then
+                break
+            end
+            return HttpStoreComponentView__m_view_0(this)
             break
         end
-        return HttpStoreComponentView__m_view_0(this)
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_error = jr_str(jr_lit("jls_42bea18e8923f130"))
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(PaymentGatewaysView__uget_logUtil(this), jgetf_EXCEPTION(PaymentGatewaysView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
-            if (jexc != 0) then
-                return 0
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_error = jr_str(jr_lit("jls_42bea18e8923f130"))
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(PaymentGatewaysView__uget_logUtil(this), jgetf_EXCEPTION(PaymentGatewaysView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
             end
+            return l_error
         end
-        return l_error
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

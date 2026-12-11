@@ -50,14 +50,14 @@ def AffiliateUserFactory__new_0()
     return 0
 end
 def AffiliateUserFactory__m_getInstance_0(this)
-    return AffiliateUser__new_0()
+        return AffiliateUser__new_0()
     return 0
     return 0
 end
 def AffiliateUserFactory__m_getInstance_1__pO(this, p_hashMap)
     l_hashMap = 0
     l_hashMap = p_hashMap
-    return AffiliateUser__new_1(l_hashMap)
+        return AffiliateUser__new_1(l_hashMap)
     return 0
     return 0
 end

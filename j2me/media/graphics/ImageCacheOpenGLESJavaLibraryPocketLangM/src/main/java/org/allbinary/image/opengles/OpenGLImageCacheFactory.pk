@@ -63,7 +63,7 @@ def OpenGLImageCacheFactory__new_0()
 end
 def OpenGLImageCacheFactory__s_getInstance_0()
     OpenGLImageCacheFactory__clinit()
-    return OpenGLImageCacheFactory__sget_IMAGE_CACHE()
+        return OpenGLImageCacheFactory__sget_IMAGE_CACHE()
     return 0
     return 0
 end

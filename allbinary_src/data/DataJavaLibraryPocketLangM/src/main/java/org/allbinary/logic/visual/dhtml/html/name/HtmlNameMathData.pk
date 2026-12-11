@@ -65,7 +65,7 @@ def HtmlNameMathData__initFields(this)
 end
 def HtmlNameMathData__s_getInstance_0()
     HtmlNameMathData__clinit()
-    return HtmlNameMathData__sget_instance()
+        return HtmlNameMathData__sget_instance()
     return 0
     return 0
 end

@@ -41,16 +41,16 @@ def PreGameSelectorPaintable__init_2(this, p_title, p_preGameScrollSelectionForm
         return 0
     end
     PreGameSelectorPaintable__initFields(this)
-    PreGameSelectorPaintable__uset_title(this, l_title)
-    l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    PreGameSelectorPaintable__uset_canvasDrawLineString(this, CanvasDrawLineString__new_2(jm_getLastHalfWidth_0(l_displayInfo), 0))
-    if (jexc != 0) then
-        return 0
-    end
-    PreGameSelectorPaintable__uset_preGameScrollSelectionForm(this, l_preGameScrollSelectionForm)
+        PreGameSelectorPaintable__uset_title(this, l_title)
+        l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        PreGameSelectorPaintable__uset_canvasDrawLineString(this, CanvasDrawLineString__new_2(jm_getLastHalfWidth_0(l_displayInfo), 0))
+        if (jexc != 0) then
+            return 0
+        end
+        PreGameSelectorPaintable__uset_preGameScrollSelectionForm(this, l_preGameScrollSelectionForm)
     return 0
     return 0
 end
@@ -67,37 +67,37 @@ def PreGameSelectorPaintable__new_2(p_title, p_preGameScrollSelectionForm)
 end
 def PreGameSelectorPaintable__m_update_0(this)
     l_displayInfo = 0
-    l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    PreGameSelectorPaintable__uset_canvasDrawLineString(this, CanvasDrawLineString__new_2(jm_getLastHalfWidth_0(l_displayInfo), 0))
-    if (jexc != 0) then
-        return 0
-    end
+        l_displayInfo = DisplayInfoSingleton__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        PreGameSelectorPaintable__uset_canvasDrawLineString(this, CanvasDrawLineString__new_2(jm_getLastHalfWidth_0(l_displayInfo), 0))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def PreGameSelectorPaintable__m_paint_1__pO(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
-    jm_setColor_1__hI(l_graphics, jm_intValue_0(jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_paint_3__hOSI(PreGameSelectorPaintable__uget_canvasDrawLineString(this), l_graphics, PreGameSelectorPaintable__uget_title(this), 0)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_paint_1__hO(jm_getPreGameSelectionForm_0(this), l_graphics)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setColor_1__hI(l_graphics, jm_intValue_0(jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_paint_3__hOSI__xGraphics_String_int(PreGameSelectorPaintable__uget_canvasDrawLineString(this), l_graphics, PreGameSelectorPaintable__uget_title(this), 0)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_paint_1__hO__xGraphics(jm_getPreGameSelectionForm_0(this), l_graphics)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def PreGameSelectorPaintable__m_getPreGameSelectionForm_0(this)
-    return PreGameSelectorPaintable__uget_preGameScrollSelectionForm(this)
+        return PreGameSelectorPaintable__uget_preGameScrollSelectionForm(this)
     return 0
     return 0
 end

@@ -42,7 +42,7 @@ def DownloadableItemValidation__init_1(this, p_downloadableItem)
         return 0
     end
     DownloadableItemValidation__initFields(this)
-    DownloadableItemValidation__uset_downloadableItem(this, l_downloadableItem)
+        DownloadableItemValidation__uset_downloadableItem(this, l_downloadableItem)
     return 0
     return 0
 end
@@ -60,78 +60,78 @@ end
 def DownloadableItemValidation__m_isValid_0(this)
     l_size = 0
     l_e = 0
-    while true do
-        if (((jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXNUM())) then
-            return 0
-        end
-        if ((jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this)) != 0) and (not (jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) != 0))) then
-            return 0
-        end
-        if (((jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())) then
-            return 0
-        end
-        if (((jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())) then
-            return 0
-        end
-        if (((jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this))) < 0)) or (jm_length_0(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())) then
-            return 0
-        end
-        if (((jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())) then
-            return 0
-        end
-        if (((jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXBLOB())) then
-            return 0
-        end
-        if (jm_getSize_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) then
-            return 0
-        else
-            l_size = jm_toString_0(jm_getSize_0(DownloadableItemValidation__uget_downloadableItem(this)))
-            if (jexc != 0) then
-                break
-            end
-            if ((jm_length_0(l_size) < 1) or (jm_length_0(l_size) > AbSqlData__sget_MAXNUM())) then
+        while true do
+            if (((jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXNUM())) then
                 return 0
             end
+            if ((jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this)) != 0) and (not (jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) != 0))) then
+                return 0
+            end
+            if (((jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())) then
+                return 0
+            end
+            if (((jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())) then
+                return 0
+            end
+            if (((jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this))) < 0)) or (jm_length_0(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())) then
+                return 0
+            end
+            if (((jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())) then
+                return 0
+            end
+            if (((jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXBLOB())) then
+                return 0
+            end
+            if (jm_getSize_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) then
+                return 0
+            else
+                l_size = jm_toString_0(jm_getSize_0(DownloadableItemValidation__uget_downloadableItem(this)))
+                if (jexc != 0) then
+                    break
+                end
+                if ((jm_length_0(l_size) < 1) or (jm_length_0(l_size) > AbSqlData__sget_MAXNUM())) then
+                    return 0
+                end
+            end
+            if (jm_getValidTime_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) then
+                return 0
+            else
+                l_size = jm_toString_0(jm_getValidTime_0(DownloadableItemValidation__uget_downloadableItem(this)))
+                if (jexc != 0) then
+                    break
+                end
+                if ((jm_length_0(l_size) < 1) or (jm_length_0(l_size) > AbSqlData__sget_MAXNUM())) then
+                    return 0
+                end
+            end
+            if (jm_getRetries_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) then
+                return 0
+            else
+                l_size = jm_toString_0(jm_getRetries_0(DownloadableItemValidation__uget_downloadableItem(this)))
+                if (jexc != 0) then
+                    break
+                end
+                if ((jm_length_0(l_size) < 1) or (jm_length_0(l_size) > AbSqlData__sget_MAXNUM())) then
+                    return 0
+                end
+            end
+            return 1
+            break
         end
-        if (jm_getValidTime_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) then
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(DownloadableItemValidation__uget_logUtil(this), jr_str(jr_lit("jls_c123a8d84bcd477d")), this, jgetf_IS_VALID(DownloadableItemValidation__uget_commonStrings(this)), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
             return 0
-        else
-            l_size = jm_toString_0(jm_getValidTime_0(DownloadableItemValidation__uget_downloadableItem(this)))
-            if (jexc != 0) then
-                break
-            end
-            if ((jm_length_0(l_size) < 1) or (jm_length_0(l_size) > AbSqlData__sget_MAXNUM())) then
-                return 0
-            end
         end
-        if (jm_getRetries_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) then
+        if (jexc != 0) then
             return 0
-        else
-            l_size = jm_toString_0(jm_getRetries_0(DownloadableItemValidation__uget_downloadableItem(this)))
-            if (jexc != 0) then
-                break
-            end
-            if ((jm_length_0(l_size) < 1) or (jm_length_0(l_size) > AbSqlData__sget_MAXNUM())) then
-                return 0
-            end
         end
-        return 1
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(DownloadableItemValidation__uget_logUtil(this), jr_str(jr_lit("jls_c123a8d84bcd477d")), this, jgetf_IS_VALID(DownloadableItemValidation__uget_commonStrings(this)), l_e)
-            if (jexc != 0) then
-                return 0
-            end
-        end
-        return 0
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -139,205 +139,205 @@ def DownloadableItemValidation__m_validationInfo_0(this)
     l_stringBuffer = 0
     l_size = 0
     l_e = 0
-    while true do
-        l_stringBuffer = StringMaker__new_0()
-        if (jexc != 0) then
+        while true do
+            l_stringBuffer = StringMaker__new_0()
+            if (jexc != 0) then
+                break
+            end
+            if (((jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXNUM())) then
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_ef819a9c709d465f")))
+                if (jexc != 0) then
+                    break
+                end
+                jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXNUM())
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_bdc6f40b0bab84ce")))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if ((jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this)) != 0) and (not (jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) != 0))) then
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_3382cadad04a960e")))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (((jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())) then
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_f5f52d0f4f2886fb")))
+                if (jexc != 0) then
+                    break
+                end
+                jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXSTRING())
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_048be8b930031933")))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (((jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())) then
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_f653419b70552107")))
+                if (jexc != 0) then
+                    break
+                end
+                jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXSTRING())
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_048be8b930031933")))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (((jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this))) < 0)) or (jm_length_0(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())) then
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_0f10efa09f02916c")))
+                if (jexc != 0) then
+                    break
+                end
+                jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXSTRING())
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_048be8b930031933")))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (((jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())) then
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_21c5974f53ee0048")))
+                if (jexc != 0) then
+                    break
+                end
+                jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXSTRING())
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_048be8b930031933")))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (((jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this))) < 0)) or (jm_length_0(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXBLOB())) then
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_4b0f936668720bc7")))
+                if (jexc != 0) then
+                    break
+                end
+                jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXBLOB())
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_152b107b7eb17023")))
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (jm_getSize_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) then
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_d5bbcbca8b015635")))
+                if (jexc != 0) then
+                    break
+                end
+            else
+                l_size = jm_toString_0(jm_getSize_0(DownloadableItemValidation__uget_downloadableItem(this)))
+                if (jexc != 0) then
+                    break
+                end
+                if ((jm_length_0(l_size) < 1) or (jm_length_0(l_size) > AbSqlData__sget_MAXNUM())) then
+                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_d01784cf2019cfd7")))
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXNUM())
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_bdc6f40b0bab84ce")))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+            end
+            if (jm_getValidTime_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) then
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_e00f1d59feab186f")))
+                if (jexc != 0) then
+                    break
+                end
+            else
+                l_size = jm_toString_0(jm_getValidTime_0(DownloadableItemValidation__uget_downloadableItem(this)))
+                if (jexc != 0) then
+                    break
+                end
+                if ((jm_length_0(l_size) < 1) or (jm_length_0(l_size) > AbSqlData__sget_MAXNUM())) then
+                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_7c997c635f041483")))
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXNUM())
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_bdc6f40b0bab84ce")))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+            end
+            if (jm_getRetries_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) then
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_22a7065a59234065")))
+                if (jexc != 0) then
+                    break
+                end
+            else
+                l_size = jm_toString_0(jm_getRetries_0(DownloadableItemValidation__uget_downloadableItem(this)))
+                if (jexc != 0) then
+                    break
+                end
+                if ((jm_length_0(l_size) < 1) or (jm_length_0(l_size) > AbSqlData__sget_MAXNUM())) then
+                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_6540baa0058d302b")))
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXNUM())
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_bdc6f40b0bab84ce")))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+            end
+            return jm_toString_0(l_stringBuffer)
             break
         end
-        if (((jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXNUM())) then
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_ef819a9c709d465f")))
-            if (jexc != 0) then
-                break
-            end
-            jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXNUM())
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_bdc6f40b0bab84ce")))
-            if (jexc != 0) then
-                break
-            end
-        end
-        if ((jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this)) != 0) and (not (jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), jm_getId_0(DownloadableItemValidation__uget_downloadableItem(this))) != 0))) then
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_3382cadad04a960e")))
-            if (jexc != 0) then
-                break
-            end
-        end
-        if (((jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getSystem_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())) then
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_f5f52d0f4f2886fb")))
-            if (jexc != 0) then
-                break
-            end
-            jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXSTRING())
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_048be8b930031933")))
-            if (jexc != 0) then
-                break
-            end
-        end
-        if (((jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getPlatform_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())) then
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_f653419b70552107")))
-            if (jexc != 0) then
-                break
-            end
-            jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXSTRING())
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_048be8b930031933")))
-            if (jexc != 0) then
-                break
-            end
-        end
-        if (((jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this))) < 0)) or (jm_length_0(jm_getSpecialName_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())) then
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_0f10efa09f02916c")))
-            if (jexc != 0) then
-                break
-            end
-            jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXSTRING())
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_048be8b930031933")))
-            if (jexc != 0) then
-                break
-            end
-        end
-        if (((jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this))) < 1)) or (jm_length_0(jm_getVersion_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXSTRING())) then
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_21c5974f53ee0048")))
-            if (jexc != 0) then
-                break
-            end
-            jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXSTRING())
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_048be8b930031933")))
-            if (jexc != 0) then
-                break
-            end
-        end
-        if (((jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) or (jm_length_0(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this))) < 0)) or (jm_length_0(jm_getChanges_0(DownloadableItemValidation__uget_downloadableItem(this))) > AbSqlData__sget_MAXBLOB())) then
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_4b0f936668720bc7")))
-            if (jexc != 0) then
-                break
-            end
-            jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXBLOB())
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_152b107b7eb17023")))
-            if (jexc != 0) then
-                break
-            end
-        end
-        if (jm_getSize_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) then
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_d5bbcbca8b015635")))
-            if (jexc != 0) then
-                break
-            end
-        else
-            l_size = jm_toString_0(jm_getSize_0(DownloadableItemValidation__uget_downloadableItem(this)))
-            if (jexc != 0) then
-                break
-            end
-            if ((jm_length_0(l_size) < 1) or (jm_length_0(l_size) > AbSqlData__sget_MAXNUM())) then
-                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_d01784cf2019cfd7")))
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(DownloadableItemValidation__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
                 if (jexc != 0) then
-                    break
-                end
-                jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXNUM())
-                if (jexc != 0) then
-                    break
-                end
-                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_bdc6f40b0bab84ce")))
-                if (jexc != 0) then
-                    break
+                    return 0
                 end
             end
+            return jr_str(jr_lit("jls_131cb1af1cee80be"))
         end
-        if (jm_getValidTime_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) then
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_e00f1d59feab186f")))
-            if (jexc != 0) then
-                break
-            end
-        else
-            l_size = jm_toString_0(jm_getValidTime_0(DownloadableItemValidation__uget_downloadableItem(this)))
-            if (jexc != 0) then
-                break
-            end
-            if ((jm_length_0(l_size) < 1) or (jm_length_0(l_size) > AbSqlData__sget_MAXNUM())) then
-                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_7c997c635f041483")))
-                if (jexc != 0) then
-                    break
-                end
-                jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXNUM())
-                if (jexc != 0) then
-                    break
-                end
-                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_bdc6f40b0bab84ce")))
-                if (jexc != 0) then
-                    break
-                end
-            end
+        if (jexc != 0) then
+            return 0
         end
-        if (jm_getRetries_0(DownloadableItemValidation__uget_downloadableItem(this)) == 0) then
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_22a7065a59234065")))
-            if (jexc != 0) then
-                break
-            end
-        else
-            l_size = jm_toString_0(jm_getRetries_0(DownloadableItemValidation__uget_downloadableItem(this)))
-            if (jexc != 0) then
-                break
-            end
-            if ((jm_length_0(l_size) < 1) or (jm_length_0(l_size) > AbSqlData__sget_MAXNUM())) then
-                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_6540baa0058d302b")))
-                if (jexc != 0) then
-                    break
-                end
-                jm_appendint_1__hI(l_stringBuffer, AbSqlData__sget_MAXNUM())
-                if (jexc != 0) then
-                    break
-                end
-                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_bdc6f40b0bab84ce")))
-                if (jexc != 0) then
-                    break
-                end
-            end
-        end
-        return jm_toString_0(l_stringBuffer)
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(DownloadableItemValidation__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
-            if (jexc != 0) then
-                return 0
-            end
-        end
-        return jr_str(jr_lit("jls_131cb1af1cee80be"))
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
 def DownloadableItemValidation__m_toValidationInfoDoc_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def DownloadableItemValidation__m_toValidationInfoNode_1__pO(this, p_document)
     l_document = 0
     l_document = p_document
-    return 0
+        return 0
     return 0
     return 0
 end

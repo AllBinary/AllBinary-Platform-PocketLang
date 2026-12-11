@@ -53,7 +53,7 @@ def LogConfigTypeData__initFields(this)
 end
 def LogConfigTypeData__s_getInstance_0()
     LogConfigTypeData__clinit()
-    return LogConfigTypeData__sget_instance()
+        return LogConfigTypeData__sget_instance()
     return 0
     return 0
 end

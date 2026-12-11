@@ -42,9 +42,9 @@ def BufferedImageInfo__init_3(this, p_width, p_height, p_type)
         return 0
     end
     BufferedImageInfo__initFields(this)
-    BufferedImageInfo__uset_width(this, l_width)
-    BufferedImageInfo__uset_height(this, l_height)
-    BufferedImageInfo__uset_type(this, l_type)
+        BufferedImageInfo__uset_width(this, l_width)
+        BufferedImageInfo__uset_height(this, l_height)
+        BufferedImageInfo__uset_type(this, l_type)
     return 0
     return 0
 end
@@ -60,81 +60,81 @@ def BufferedImageInfo__new_3(p_width, p_height, p_type)
     return 0
 end
 def BufferedImageInfo__m_getWidth_0(this)
-    return BufferedImageInfo__uget_width(this)
+        return BufferedImageInfo__uget_width(this)
     return 0
     return 0
 end
 def BufferedImageInfo__m_setWidth_1__pI(this, p_width)
     l_width = 0
     l_width = p_width
-    BufferedImageInfo__uset_width(this, l_width)
+        BufferedImageInfo__uset_width(this, l_width)
     return 0
     return 0
 end
 def BufferedImageInfo__m_getHeight_0(this)
-    return BufferedImageInfo__uget_height(this)
+        return BufferedImageInfo__uget_height(this)
     return 0
     return 0
 end
 def BufferedImageInfo__m_setHeight_1__pI(this, p_height)
     l_height = 0
     l_height = p_height
-    BufferedImageInfo__uset_height(this, l_height)
+        BufferedImageInfo__uset_height(this, l_height)
     return 0
     return 0
 end
 def BufferedImageInfo__m_getType_0(this)
-    return BufferedImageInfo__uget_type(this)
+        return BufferedImageInfo__uget_type(this)
     return 0
     return 0
 end
 def BufferedImageInfo__m_setType_1__pI(this, p_type)
     l_type = 0
     l_type = p_type
-    BufferedImageInfo__uset_type(this, l_type)
+        BufferedImageInfo__uset_type(this, l_type)
     return 0
     return 0
 end
 def BufferedImageInfo__m_toString_0(this)
     l_commonLabels = 0
     l_stringBuffer = 0
-    l_commonLabels = CommonLabels__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_71b8fa8b69f0b82c")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendint_1__hI(l_stringBuffer, jm_getWidth_0(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendint_1__hI(l_stringBuffer, jm_getHeight_0(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_0af29f8e15d2fad5")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_appendint_1__hI(l_stringBuffer, jm_getType_0(this))
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_toString_0(l_stringBuffer)
+        l_commonLabels = CommonLabels__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_71b8fa8b69f0b82c")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_appendint_1__hI(l_stringBuffer, jm_getWidth_0(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_appendint_1__hI(l_stringBuffer, jm_getHeight_0(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_0af29f8e15d2fad5")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_appendint_1__hI(l_stringBuffer, jm_getType_0(this))
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 end

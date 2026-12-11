@@ -38,7 +38,7 @@ def UserEmailConfigurationMapping__init_1(this, p_userEmailConfigurationInterfac
         return 0
     end
     UserEmailConfigurationMapping__initFields(this)
-    UserEmailConfigurationMapping__uset_userEmailConfigurationInterface(this, l_userEmailConfigurationInterface)
+        UserEmailConfigurationMapping__uset_userEmailConfigurationInterface(this, l_userEmailConfigurationInterface)
     return 0
     return 0
 end
@@ -55,26 +55,26 @@ def UserEmailConfigurationMapping__new_1(p_userEmailConfigurationInterface)
 end
 def UserEmailConfigurationMapping__m_toHashMap_0(this)
     l_hashMap = 0
-    l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    return l_hashMap
+        l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0())
+        if (jexc != 0) then
+            return 0
+        end
+        return l_hashMap
     return 0
     return 0
 end
 def UserEmailConfigurationMapping__m_getKey_0(this)
-    return UserEmailConfigurationData__sget_NAME()
+        return UserEmailConfigurationData__sget_NAME()
     return 0
     return 0
 end
 def UserEmailConfigurationMapping__m_toVector_0(this)
     l_vector = 0
-    l_vector = BasicArrayListD__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    return l_vector
+        l_vector = BasicArrayListD__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        return l_vector
     return 0
     return 0
 end

@@ -213,7 +213,7 @@ def BasicViewData__initFields(this)
 end
 def BasicViewData__s_getInstance_0()
     BasicViewData__clinit()
-    return BasicViewData__sget_instance()
+        return BasicViewData__sget_instance()
     return 0
     return 0
 end

@@ -58,41 +58,41 @@ def GenericProfileCaptureWorkerFactory__s_getInstance_1__pO(p_genericProfile)
     l_genericProfileDataWorkerType = 0
     GenericProfileCaptureWorkerFactory__clinit()
     l_genericProfile = p_genericProfile
-    l_vector = jm_getGenericProfileDataWorkerTypeVector_0(l_genericProfile)
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jm_size_0(l_vector)
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N68048 = 1
-    while true do
-        if (not (jfirst_N68048 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N68048 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        l_genericProfileDataWorkerType = jm_get_1__hI(l_vector, l_index)
+        l_vector = jm_getGenericProfileDataWorkerTypeVector_0(l_genericProfile)
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (l_genericProfileDataWorkerType == GenericProfileDataWorkerType__sget_SCREEN_CAPTURE()) then
-            return ScreenCaptureImagesWorker__new_0()
-        elif (l_genericProfileDataWorkerType == GenericProfileDataWorkerType__sget_SAVED_CAPTURE()) then
-            return SavedCaptureImagesWorker__new_1(l_genericProfileDataWorkerType)
+        l_size = jm_size_0(l_vector)
+        if (jexc != 0) then
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    jthrow(Exception__new_1(jr_str(jr_lit("jls_842cd9acd1918d52"))))
-    if (jexc != 0) then
-        return 0
-    end
+        l_index = 0
+        jfirst_N68048 = 1
+        while true do
+            if (not (jfirst_N68048 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N68048 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            l_genericProfileDataWorkerType = jm_get_1__hI(l_vector, l_index)
+            if (jexc != 0) then
+                break
+            end
+            if (l_genericProfileDataWorkerType == GenericProfileDataWorkerType__sget_SCREEN_CAPTURE()) then
+                return ScreenCaptureImagesWorker__new_0()
+            elif (l_genericProfileDataWorkerType == GenericProfileDataWorkerType__sget_SAVED_CAPTURE()) then
+                return SavedCaptureImagesWorker__new_1(l_genericProfileDataWorkerType)
+            end
+        end
+        if (jexc != 0) then
+            return 0
+        end
+        jthrow(Exception__new_1(jr_str(jr_lit("jls_842cd9acd1918d52"))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -69,7 +69,7 @@ def QuoteRequestData__initFields(this)
 end
 def QuoteRequestData__s_getInstance_0()
     QuoteRequestData__clinit()
-    return QuoteRequestData__sget_instance()
+        return QuoteRequestData__sget_instance()
     return 0
     return 0
 end

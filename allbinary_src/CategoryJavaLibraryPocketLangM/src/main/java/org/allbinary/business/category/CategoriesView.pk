@@ -38,7 +38,7 @@ def CategoriesView__init_1(this, p_categoryInterface)
         return 0
     end
     CategoriesView__initFields(this)
-    CategoriesView__uset_categoryInterface(this, l_categoryInterface)
+        CategoriesView__uset_categoryInterface(this, l_categoryInterface)
     return 0
     return 0
 end
@@ -63,42 +63,42 @@ def CategoriesView__m_toXmlNode_1__pO(this, p_document)
     l_childCategoryInterface = 0
     l_childCategoryNode = 0
     l_document = p_document
-    l_node = jm_toXmlNode_1__hO(CategoryView__new_1(CategoriesView__uget_categoryInterface(this)), l_document)
-    if (jexc != 0) then
-        return 0
-    end
-    l_childArray = jm_toArray_0(jm_getChildNodes_0(CategoriesView__uget_categoryInterface(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jr_alen(l_childArray)
-    l_i = 0
-    jfirst_N67865 = 1
-    while true do
-        if (not (jfirst_N67865 != 0)) then
-            l_i = ji((l_i + 1))
-        end
-        jfirst_N67865 = 0
-        if (not (l_i < l_size)) then
-            break
-        end
-        l_childCategoryInterface = jr_aget(l_childArray, l_i)
+        l_node = jm_toXmlNode_1__hO__xDocument(CategoryView__new_1(CategoriesView__uget_categoryInterface(this)), l_document)
         if (jexc != 0) then
-            break
+            return 0
         end
-        l_childCategoryNode = jm_toXmlNode_1__hO(CategoriesView__new_1(l_childCategoryInterface), l_document)
+        l_childArray = jm_toArray_0(jm_getChildNodes_0(CategoriesView__uget_categoryInterface(this)))
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_appendChild_1__hO(l_node, l_childCategoryNode)
+        l_size = jr_alen(l_childArray)
+        l_i = 0
+        jfirst_N67865 = 1
+        while true do
+            if (not (jfirst_N67865 != 0)) then
+                l_i = ji((l_i + 1))
+            end
+            jfirst_N67865 = 0
+            if (not (l_i < l_size)) then
+                break
+            end
+            l_childCategoryInterface = jr_aget(l_childArray, l_i)
+            if (jexc != 0) then
+                break
+            end
+            l_childCategoryNode = jm_toXmlNode_1__hO__xDocument(CategoriesView__new_1(l_childCategoryInterface), l_document)
+            if (jexc != 0) then
+                break
+            end
+            jm_appendChild_1__hO__xNode(l_node, l_childCategoryNode)
+            if (jexc != 0) then
+                break
+            end
+        end
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return l_node
+        return l_node
     return 0
     return 0
 end

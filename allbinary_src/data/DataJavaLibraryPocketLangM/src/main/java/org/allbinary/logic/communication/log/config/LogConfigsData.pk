@@ -68,7 +68,7 @@ def LogConfigsData__new_0()
 end
 def LogConfigsData__s_getInstance_0()
     LogConfigsData__clinit()
-    return LogConfigsData__sget_instance()
+        return LogConfigsData__sget_instance()
     return 0
     return 0
 end

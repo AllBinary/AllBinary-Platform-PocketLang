@@ -55,10 +55,10 @@ def PathFinderGraphVisitorBase__m_visit_3__pOOO(this, p_graph, p_startPathFindin
     l_graph = p_graph
     l_startPathFindingNodeList = p_startPathFindingNodeList
     l_endPathFindingNodeList = p_endPathFindingNodeList
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -69,30 +69,30 @@ def PathFinderGraphVisitorBase__m_fixPath_3__pOOO(this, p_startPathFindingNodeLi
     l_startPathFindingNodeList = p_startPathFindingNodeList
     l_endPathFindingNodeList = p_endPathFindingNodeList
     l_pathList = p_pathList
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def PathFinderGraphVisitorBase__m_isValid_1__pO(this, p_graphPath)
     l_graphPath = 0
     l_graphPath = p_graphPath
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def PathFinderGraphVisitorBase__m_getInvalidReason_1__pO(this, p_graphPath)
     l_graphPath = 0
     l_graphPath = p_graphPath
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

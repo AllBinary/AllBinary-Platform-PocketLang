@@ -81,7 +81,7 @@ def AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(this, p_graphics, p_fr
         if (jexc != 0) then
             return 0
         end
-        SpriteIndexedAnimation__m_paint_1__hO(this, l_graphics)
+        SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_graphics)
         if (jexc != 0) then
             return 0
         end
@@ -99,7 +99,7 @@ def AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(this, p_g, p_x, p_y)
         if (jexc != 0) then
             return 0
         end
-        SpriteIndexedAnimation__m_paint_1__hO(this, l_g)
+        SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g)
         if (jexc != 0) then
             return 0
         end
@@ -113,7 +113,7 @@ def AdjustedSpriteIndexedAnimation__m_paint_1__pO(this, p_g)
         if (jexc != 0) then
             return 0
         end
-        SpriteIndexedAnimation__m_paint_1__hO(this, l_g)
+        SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g)
         if (jexc != 0) then
             return 0
         end

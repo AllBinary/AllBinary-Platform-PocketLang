@@ -51,10 +51,10 @@ end
 def PathFinderGraphVisitorFactoryBase__m_getInstance_1__pO(this, p_geographicMapInterface)
     l_geographicMapInterface = 0
     l_geographicMapInterface = p_geographicMapInterface
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

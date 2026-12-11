@@ -40,8 +40,8 @@ def GameInputMotionInfo__init_2(this, p_maxApi, p_maxPointers)
         return 0
     end
     GameInputMotionInfo__initFields(this)
-    GameInputMotionInfo__uset_MAX_API(this, l_maxApi)
-    GameInputMotionInfo__uset_MAX_POINTERS(this, l_maxPointers)
+        GameInputMotionInfo__uset_MAX_API(this, l_maxApi)
+        GameInputMotionInfo__uset_MAX_POINTERS(this, l_maxPointers)
     return 0
     return 0
 end

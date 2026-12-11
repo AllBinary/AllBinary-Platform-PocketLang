@@ -36,38 +36,38 @@ def ImageColorResults__init_0(this)
         return 0
     end
     ImageColorResults__initFields(this)
-    jm_setColorRange_1__hO(this, ColorRange__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setMaxRed_1__hI(jm_getColorRange_0(this), ((-1)))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setMaxGreen_1__hI(jm_getColorRange_0(this), ((-1)))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setMaxBlue_1__hI(jm_getColorRange_0(this), ((-1)))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setMinRed_1__hI(jm_getColorRange_0(this), 256)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setMinGreen_1__hI(jm_getColorRange_0(this), 256)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setMinBlue_1__hI(jm_getColorRange_0(this), 256)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setColorAverage_1__hO(this, ColorAverage__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setColorRange_1__hO__xColorRange(this, ColorRange__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setMaxRed_1__hI(jm_getColorRange_0(this), ((-1)))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setMaxGreen_1__hI(jm_getColorRange_0(this), ((-1)))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setMaxBlue_1__hI(jm_getColorRange_0(this), ((-1)))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setMinRed_1__hI(jm_getColorRange_0(this), 256)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setMinGreen_1__hI(jm_getColorRange_0(this), 256)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setMinBlue_1__hI(jm_getColorRange_0(this), 256)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setColorAverage_1__hO__xColorAverage(this, ColorAverage__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -83,26 +83,26 @@ def ImageColorResults__new_0()
     return 0
 end
 def ImageColorResults__m_getColorRange_0(this)
-    return ImageColorResults__uget_colorRange(this)
+        return ImageColorResults__uget_colorRange(this)
     return 0
     return 0
 end
 def ImageColorResults__m_setColorRange_1__pO(this, p_colorRange)
     l_colorRange = 0
     l_colorRange = p_colorRange
-    ImageColorResults__uset_colorRange(this, l_colorRange)
+        ImageColorResults__uset_colorRange(this, l_colorRange)
     return 0
     return 0
 end
 def ImageColorResults__m_getColorAverage_0(this)
-    return ImageColorResults__uget_colorAverage(this)
+        return ImageColorResults__uget_colorAverage(this)
     return 0
     return 0
 end
 def ImageColorResults__m_setColorAverage_1__pO(this, p_colorAverage)
     l_colorAverage = 0
     l_colorAverage = p_colorAverage
-    ImageColorResults__uset_colorAverage(this, l_colorAverage)
+        ImageColorResults__uset_colorAverage(this, l_colorAverage)
     return 0
     return 0
 end

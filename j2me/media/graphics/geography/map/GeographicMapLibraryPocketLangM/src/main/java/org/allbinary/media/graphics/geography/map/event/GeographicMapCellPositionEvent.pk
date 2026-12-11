@@ -39,12 +39,12 @@ def GeographicMapCellPositionEvent__init_2(this, p_anyType, p_geographicMapCellP
     l_geographicMapCellPosition = 0
     l_anyType = p_anyType
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    AllBinaryEventObject__init_1(this, l_anyType)
-    if (jexc != 0) then
-        return 0
-    end
-    GeographicMapCellPositionEvent__initFields(this)
-    GeographicMapCellPositionEvent__uset_geographicMapCellPosition(this, l_geographicMapCellPosition)
+        AllBinaryEventObject__init_1(this, l_anyType)
+        if (jexc != 0) then
+            return 0
+        end
+        GeographicMapCellPositionEvent__initFields(this)
+        GeographicMapCellPositionEvent__uset_geographicMapCellPosition(this, l_geographicMapCellPosition)
     return 0
     return 0
 end
@@ -62,44 +62,44 @@ end
 def GeographicMapCellPositionEvent__m_init_1__pO(this, p_anyType)
     l_anyType = 0
     l_anyType = p_anyType
-    jm_setSource_1__hO(this, l_anyType)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setSource_1__hO__xAny(this, l_anyType)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO(this, p_geographicMapCellPosition)
     l_geographicMapCellPosition = 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
-    GeographicMapCellPositionEvent__uset_geographicMapCellPosition(this, l_geographicMapCellPosition)
+        GeographicMapCellPositionEvent__uset_geographicMapCellPosition(this, l_geographicMapCellPosition)
     return 0
     return 0
 end
 def GeographicMapCellPositionEvent__m_getGeographicMapCellPosition_0(this)
-    return GeographicMapCellPositionEvent__uget_geographicMapCellPosition(this)
+        return GeographicMapCellPositionEvent__uget_geographicMapCellPosition(this)
     return 0
     return 0
 end
 def GeographicMapCellPositionEvent__m_toString_0(this)
     l_stringBuffer = 0
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_db6d81bf5d8a9f12")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_eddd79160433bfe2")))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getGeographicMapCellPosition_0(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    return jm_toString_0(l_stringBuffer)
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_db6d81bf5d8a9f12")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_eddd79160433bfe2")))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getGeographicMapCellPosition_0(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_toString_0(l_stringBuffer)
     return 0
     return 0
 end

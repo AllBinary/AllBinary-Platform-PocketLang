@@ -48,37 +48,37 @@ def AdvancedRTSLayerFormFactory__init_2(this, p_label, p_itemArrayFactoryInterfa
         return 0
     end
     AdvancedRTSLayerFormFactory__initFields(this)
-    l_scrollSelectionForm = ScrollSelectionForm__s_getNullScrollSelectionForm_0()
-    if (jexc != 0) then
-        return 0
-    end
-    while true do
-        l_items = jm_getItems_0(l_itemArrayFactoryInterface)
-        if (jexc != 0) then
-            break
-        end
-        l_scrollSelectionForm = RTSScrollSelectionFormFactory__s_getInstance_2__hSA(l_label, l_items)
-        if (jexc != 0) then
-            break
-        end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
+        l_scrollSelectionForm = ScrollSelectionForm__s_getNullScrollSelectionForm_0()
         if (jexc != 0) then
             return 0
         end
-        jm_put_4__hSOSU(AdvancedRTSLayerFormFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
+        while true do
+            l_items = jm_getItems_0(l_itemArrayFactoryInterface)
+            if (jexc != 0) then
+                break
+            end
+            l_scrollSelectionForm = RTSScrollSelectionFormFactory__s_getInstance_2__hSA(l_label, l_items)
+            if (jexc != 0) then
+                break
+            end
+            break
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0) then
+                return 0
+            end
+            jm_put_4__hSOSU(AdvancedRTSLayerFormFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+        end
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    AdvancedRTSLayerFormFactory__uset_scrollSelectionForm(this, l_scrollSelectionForm)
+        AdvancedRTSLayerFormFactory__uset_scrollSelectionForm(this, l_scrollSelectionForm)
     return 0
     return 0
 end
@@ -96,7 +96,7 @@ end
 def AdvancedRTSLayerFormFactory__m_getInstance_1__pO(this, p_rtsLayer)
     l_rtsLayer = 0
     l_rtsLayer = p_rtsLayer
-    return AdvancedRTSLayerFormFactory__uget_scrollSelectionForm(this)
+        return AdvancedRTSLayerFormFactory__uget_scrollSelectionForm(this)
     return 0
     return 0
 end

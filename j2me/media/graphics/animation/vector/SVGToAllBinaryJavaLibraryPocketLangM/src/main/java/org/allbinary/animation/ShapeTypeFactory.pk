@@ -61,7 +61,7 @@ def ShapeTypeFactory__initFields(this)
 end
 def ShapeTypeFactory__s_getInstance_0()
     ShapeTypeFactory__clinit()
-    return ShapeTypeFactory__sget_instance()
+        return ShapeTypeFactory__sget_instance()
     return 0
     return 0
 end
@@ -71,18 +71,18 @@ def ShapeTypeFactory__init_0(this)
         return 0
     end
     ShapeTypeFactory__initFields(this)
-    ShapeTypeFactory__uset_LINE(this, ShapeType__new_1(ShapeTypeFactory__uget_KEY_LINE(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    ShapeTypeFactory__uset_CIRCLE(this, ShapeType__new_1(ShapeTypeFactory__uget_KEY_CIRCLE(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    ShapeTypeFactory__uset_RECTANGLE(this, ShapeType__new_1(ShapeTypeFactory__uget_KEY_RECTANGLE(this)))
-    if (jexc != 0) then
-        return 0
-    end
+        ShapeTypeFactory__uset_LINE(this, ShapeType__new_1(ShapeTypeFactory__uget_KEY_LINE(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        ShapeTypeFactory__uset_CIRCLE(this, ShapeType__new_1(ShapeTypeFactory__uget_KEY_CIRCLE(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        ShapeTypeFactory__uset_RECTANGLE(this, ShapeType__new_1(ShapeTypeFactory__uget_KEY_RECTANGLE(this)))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

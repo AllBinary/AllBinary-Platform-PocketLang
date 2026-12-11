@@ -55,29 +55,29 @@ def CreateUserFactory__s_getInstance_1__pO(p_hashMap)
     l_role = 0
     CreateUserFactory__clinit()
     l_hashMap = p_hashMap
-    if (l_hashMap != 0) then
-        l_roleString = jm_get_1__hS(l_hashMap, jm_toString_0(UserRoleData__sget_NAME()))
-        if (jexc != 0) then
-            return 0
-        end
-        if (not (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_roleString) != 0)) then
-            l_role = UserRoleB__s_getRole_1__hS(l_roleString)
+        if (l_hashMap != 0) then
+            l_roleString = jm_get_1__hS(l_hashMap, jm_toString_0(UserRoleData__sget_NAME()))
             if (jexc != 0) then
                 return 0
             end
-            return jm_getInstance_1__hO(jm_getUserFactory_0(l_role), l_hashMap)
+            if (not (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_roleString) != 0)) then
+                l_role = UserRoleB__s_getRole_1__hS(l_roleString)
+                if (jexc != 0) then
+                    return 0
+                end
+                return jm_getInstance_1__hO__xHashMap(jm_getUserFactory_0(l_role), l_hashMap)
+            else
+                jthrow(Exception__new_1(jr_str(jr_lit("jls_9ddce16040bea0ad"))))
+                if (jexc != 0) then
+                    return 0
+                end
+            end
         else
-            jthrow(Exception__new_1(jr_str(jr_lit("jls_9ddce16040bea0ad"))))
+            jthrow(Exception__new_1(jr_str(jr_lit("jls_4fade63a3607dc77"))))
             if (jexc != 0) then
                 return 0
             end
         end
-    else
-        jthrow(Exception__new_1(jr_str(jr_lit("jls_4fade63a3607dc77"))))
-        if (jexc != 0) then
-            return 0
-        end
-    end
     return 0
     return 0
 end

@@ -49,7 +49,7 @@ def UserName__initFields(this)
 end
 def UserName__s_getInstance_0()
     UserName__clinit()
-    return UserName__sget_instance()
+        return UserName__sget_instance()
     return 0
     return 0
 end
@@ -81,10 +81,10 @@ def UserName__init_1(this, p_hashMap)
         return 0
     end
     UserName__initFields(this)
-    UserName__uset_userName(this, jm_get_1__hS(l_hashMap, UserData__sget_USERNAME()))
-    if (jexc != 0) then
-        return 0
-    end
+        UserName__uset_userName(this, jm_get_1__hS(l_hashMap, UserData__sget_USERNAME()))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -101,29 +101,29 @@ def UserName__new_1(p_hashMap)
 end
 def UserName__m_isValid_0(this)
     l_e = 0
-    while true do
-        return jm_isValid_1__hS(this, UserName__uget_userName(this))
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(UserName__uget_logUtil(this), jr_str(jr_lit("jls_c123a8d84bcd477d")), this, jr_str(jr_lit("jls_1c427b9ecbfbbf18")), l_e)
-            if (jexc != 0) then
-                return 0
-            end
+        while true do
+            return jm_isValid_1__hS(this, UserName__uget_userName(this))
+            break
         end
-        return 0
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(UserName__uget_logUtil(this), jr_str(jr_lit("jls_c123a8d84bcd477d")), this, jr_str(jr_lit("jls_1c427b9ecbfbbf18")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            return 0
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def UserName__m_get_0(this)
-    return UserName__uget_userName(this)
+        return UserName__uget_userName(this)
     return 0
     return 0
 end
@@ -134,48 +134,48 @@ def UserName__m_isValid_1__pS(this, p_aUserName)
     l_valid = 0
     l_e = 0
     l_aUserName = p_aUserName
-    l_commonStrings = CommonStrings__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    while true do
-        l_booleanFactory = BooleanFactory__s_getInstance_0()
+        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0) then
-            break
+            return 0
         end
-        l_valid = jgetf_TRUE(l_booleanFactory)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_putF_3__hSOS(UserName__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_a57ea5199df30ba3")), l_aUserName), this, jgetf_IS_VALID(l_commonStrings))
+        while true do
+            l_booleanFactory = BooleanFactory__s_getInstance_0()
             if (jexc != 0) then
                 break
             end
-        end
-        if (not (jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_aUserName, 5, UserData__sget_MAXLEN()) != 0)) then
+            l_valid = jgetf_TRUE(l_booleanFactory)
             if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_putF_3__hSOS(UserName__uget_logUtil(this), jr_str(jr_lit("jls_90f896ede7aadc96")), this, jgetf_IS_VALID(l_commonStrings))
+                jm_putF_3__hSOS(UserName__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_a57ea5199df30ba3")), l_aUserName), this, jgetf_IS_VALID(l_commonStrings))
                 if (jexc != 0) then
                     break
                 end
             end
-            l_valid = jgetf_FALSE(l_booleanFactory)
-        end
-        return l_valid
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(UserName__uget_logUtil(this), jr_str(jr_lit("jls_c123a8d84bcd477d")), this, jgetf_IS_VALID(l_commonStrings), l_e)
-            if (jexc != 0) then
-                return 0
+            if (not (jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_aUserName, 5, UserData__sget_MAXLEN()) != 0)) then
+                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATION(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    jm_putF_3__hSOS(UserName__uget_logUtil(this), jr_str(jr_lit("jls_90f896ede7aadc96")), this, jgetf_IS_VALID(l_commonStrings))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+                l_valid = jgetf_FALSE(l_booleanFactory)
             end
+            return l_valid
+            break
         end
-        return 0
-    end
-    if (jexc != 0) then
-        return 0
-    end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(UserName__uget_logUtil(this), jr_str(jr_lit("jls_c123a8d84bcd477d")), this, jgetf_IS_VALID(l_commonStrings), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            return 0
+        end
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -183,10 +183,10 @@ def UserName__s_getValidationInfo_1__pS(p_aUserName)
     l_aUserName = 0
     UserName__clinit()
     l_aUserName = p_aUserName
-    if (not (jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_aUserName, 5, UserData__sget_MAXLEN()) != 0)) then
-        return jr_str(jr_lit("jls_22990cd45207ba17"))
-    end
-    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+        if (not (jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_aUserName, 5, UserData__sget_MAXLEN()) != 0)) then
+            return jr_str(jr_lit("jls_22990cd45207ba17"))
+        end
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
     return 0
     return 0
 end

@@ -80,7 +80,7 @@ def WebCommandProcessor__new_0()
 end
 def WebCommandProcessor__s_getInstance_0()
     WebCommandProcessor__clinit()
-    return WebCommandProcessor__sget_instance()
+        return WebCommandProcessor__sget_instance()
     return 0
     return 0
 end
@@ -95,44 +95,44 @@ def WebCommandProcessor__m_process_3__pOOO(this, p_midletCommandListener, p_comm
     l_midletCommandListener = p_midletCommandListener
     l_command = p_command
     l_canvas = p_canvas
-    while true do
-        l_context = jm_getContext_0(WebCommandProcessor__uget_aboutCommandProcessor(this))
-        if (jexc != 0) then
+        while true do
+            l_context = jm_getContext_0(WebCommandProcessor__uget_aboutCommandProcessor(this))
+            if (jexc != 0) then
+                break
+            end
+            l_intent = Intent__new_2(l_context, jm_loadClass_1__hS(jm_getClassClassLoader_1__hO(TsUtil__s_getInstance_0(), this), WebCommandProcessor__uget_WEB_VIEW_ACTIVITY(this)))
+            if (jexc != 0) then
+                break
+            end
+            jm_putExtra_2__hSO__xString_String(l_intent, jgetf_URL(WebCommandProcessor__uget_aboutCommandProcessor(this)), jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0))
+            if (jexc != 0) then
+                break
+            end
+            jm_setFlags_1__hU(l_intent, Intent__sget_FLAG_ACTIVITY_NEW_TASK())
+            if (jexc != 0) then
+                break
+            end
+            jm_startActivity_1__hO__xIntent(l_context, l_intent)
+            if (jexc != 0) then
+                break
+            end
             break
         end
-        l_intent = Intent__new_2(l_context, jm_loadClass_1__hS(jm_getClassClassLoader_1__hO(TsUtil__s_getInstance_0(), this), WebCommandProcessor__uget_WEB_VIEW_ACTIVITY(this)))
-        if (jexc != 0) then
-            break
+        if ((jexc != 0) and ((jr_catch(jcid_ClassNotFoundException)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_commonStrings = CommonStrings__s_getInstance_0()
+            if (jexc != 0) then
+                return 0
+            end
+            jm_put_4__hSOSU(WebCommandProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_2f87bba8eb4a1e52")), l_e)
+            if (jexc != 0) then
+                return 0
+            end
         end
-        jm_putExtra_2__hSO(l_intent, jgetf_URL(WebCommandProcessor__uget_aboutCommandProcessor(this)), jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0))
-        if (jexc != 0) then
-            break
-        end
-        jm_setFlags_1__hU(l_intent, Intent__sget_FLAG_ACTIVITY_NEW_TASK())
-        if (jexc != 0) then
-            break
-        end
-        jm_startActivity_1__hO(l_context, l_intent)
-        if (jexc != 0) then
-            break
-        end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_ClassNotFoundException)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_commonStrings = CommonStrings__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-        jm_put_4__hSOSU(WebCommandProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_2f87bba8eb4a1e52")), l_e)
-        if (jexc != 0) then
-            return 0
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

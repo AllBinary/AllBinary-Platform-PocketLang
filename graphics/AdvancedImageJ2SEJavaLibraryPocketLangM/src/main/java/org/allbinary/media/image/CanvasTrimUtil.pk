@@ -72,7 +72,7 @@ def CanvasTrimUtil__new_0()
 end
 def CanvasTrimUtil__s_getInstance_0()
     CanvasTrimUtil__clinit()
-    return CanvasTrimUtil__sget_instance()
+        return CanvasTrimUtil__sget_instance()
     return 0
     return 0
 end
@@ -95,42 +95,42 @@ def CanvasTrimUtil__m_process_6__pOIIIIO(this, p_imageProcessorInput, p_cutCanva
     l_cutCanvasFromRightReduction = p_cutCanvasFromRightReduction
     l_cutCanvasFromBottomReduction = p_cutCanvasFromBottomReduction
     l_visitor = p_visitor
-    l_bufferedImageArray = jm_getBufferedImageArray_0(l_imageProcessorInput)
-    if (jexc != 0) then
-        return 0
-    end
-    l_subBufferedImageArray = jr_newArray(jr_alen(l_bufferedImageArray))
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jr_alen(l_bufferedImageArray)
-    l_bufferedImage = 0
-    l_index = 0
-    jfirst_N67711 = 1
-    while true do
-        if (not (jfirst_N67711 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N67711 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        l_bufferedImage = jr_aget(l_bufferedImageArray, l_index)
+        l_bufferedImageArray = jm_getBufferedImageArray_0(l_imageProcessorInput)
         if (jexc != 0) then
-            break
+            return 0
         end
-        jr_aset(l_subBufferedImageArray, l_index, jm_getSubimage_4__hIIUU(l_bufferedImage, l_cutCanvasFromLeftReduction, l_cutCanvasFromTopReduction, ji((ji((jm_getWidth_0(l_bufferedImage) - l_cutCanvasFromLeftReduction)) - l_cutCanvasFromRightReduction)), ji((ji((jm_getHeight_0(l_bufferedImage) - l_cutCanvasFromTopReduction)) - l_cutCanvasFromBottomReduction))))
+        l_subBufferedImageArray = jr_newArray(jr_alen(l_bufferedImageArray))
         if (jexc != 0) then
-            break
+            return 0
         end
-        jm_visit_3__hOSI(l_visitor, jr_aget(l_subBufferedImageArray, l_index), jgetf_EMPTY_STRING(CanvasTrimUtil__uget_stringUtil(this)), l_index)
+        l_size = jr_alen(l_bufferedImageArray)
+        l_bufferedImage = 0
+        l_index = 0
+        jfirst_N67711 = 1
+        while true do
+            if (not (jfirst_N67711 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N67711 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            l_bufferedImage = jr_aget(l_bufferedImageArray, l_index)
+            if (jexc != 0) then
+                break
+            end
+            jr_aset(l_subBufferedImageArray, l_index, jm_getSubimage_4__hIIUU(l_bufferedImage, l_cutCanvasFromLeftReduction, l_cutCanvasFromTopReduction, ji((ji((jm_getWidth_0(l_bufferedImage) - l_cutCanvasFromLeftReduction)) - l_cutCanvasFromRightReduction)), ji((ji((jm_getHeight_0(l_bufferedImage) - l_cutCanvasFromTopReduction)) - l_cutCanvasFromBottomReduction))))
+            if (jexc != 0) then
+                break
+            end
+            jm_visit_3__hOSI(l_visitor, jr_aget(l_subBufferedImageArray, l_index), jgetf_EMPTY_STRING(CanvasTrimUtil__uget_stringUtil(this)), l_index)
+            if (jexc != 0) then
+                break
+            end
+        end
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

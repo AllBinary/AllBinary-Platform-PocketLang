@@ -44,8 +44,8 @@ def MyCanvasEventSource__init_2(this, p_command, p_treeNode)
         return 0
     end
     MyCanvasEventSource__initFields(this)
-    MyCanvasEventSource__uset_command(this, l_command)
-    MyCanvasEventSource__uset_treeNode(this, l_treeNode)
+        MyCanvasEventSource__uset_command(this, l_command)
+        MyCanvasEventSource__uset_treeNode(this, l_treeNode)
     return 0
     return 0
 end
@@ -72,12 +72,12 @@ def MyCanvasEventSource__init_3(this, p_command, p_angle, p_treeNode)
         return 0
     end
     MyCanvasEventSource__initFields(this)
-    MyCanvasEventSource__uset_command(this, l_command)
-    MyCanvasEventSource__uset_treeNode(this, l_treeNode)
-    jm_setAngle_1__hD(this, l_angle)
-    if (jexc != 0) then
-        return 0
-    end
+        MyCanvasEventSource__uset_command(this, l_command)
+        MyCanvasEventSource__uset_treeNode(this, l_treeNode)
+        jm_setAngle_1__hD(this, l_angle)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -93,24 +93,24 @@ def MyCanvasEventSource__new_3(p_command, p_angle, p_treeNode)
     return 0
 end
 def MyCanvasEventSource__m_getCommand_0(this)
-    return MyCanvasEventSource__uget_command(this)
+        return MyCanvasEventSource__uget_command(this)
     return 0
     return 0
 end
 def MyCanvasEventSource__m_getTreeNode_0(this)
-    return MyCanvasEventSource__uget_treeNode(this)
+        return MyCanvasEventSource__uget_treeNode(this)
     return 0
     return 0
 end
 def MyCanvasEventSource__m_getAngle_0(this)
-    return MyCanvasEventSource__uget_angle(this)
+        return MyCanvasEventSource__uget_angle(this)
     return 0
     return 0
 end
 def MyCanvasEventSource__m_setAngle_1__pD(this, p_angle)
     l_angle = 0
     l_angle = p_angle
-    MyCanvasEventSource__uset_angle(this, l_angle)
+        MyCanvasEventSource__uset_angle(this, l_angle)
     return 0
     return 0
 end

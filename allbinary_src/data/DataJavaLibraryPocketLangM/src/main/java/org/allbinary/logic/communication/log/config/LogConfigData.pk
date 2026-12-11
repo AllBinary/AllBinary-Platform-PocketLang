@@ -57,7 +57,7 @@ def LogConfigData__initFields(this)
 end
 def LogConfigData__s_getInstance_0()
     LogConfigData__clinit()
-    return LogConfigData__sget_instance()
+        return LogConfigData__sget_instance()
     return 0
     return 0
 end

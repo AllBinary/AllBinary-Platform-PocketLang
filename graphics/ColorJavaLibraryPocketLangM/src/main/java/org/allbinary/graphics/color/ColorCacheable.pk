@@ -38,11 +38,11 @@ def ColorCacheable__init_1(this, p_key)
         return 0
     end
     ColorCacheable__initFields(this)
-    ColorCacheable__uset_key(this, l_key)
-    ColorCacheable__uset_color(this, Color__new_1(jm_intValue_0((l_key))))
-    if (jexc != 0) then
-        return 0
-    end
+        ColorCacheable__uset_key(this, l_key)
+        ColorCacheable__uset_color(this, Color__new_1(jm_intValue_0((l_key))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -58,19 +58,19 @@ def ColorCacheable__new_1(p_key)
     return 0
 end
 def ColorCacheable__m_getKey_0(this)
-    return ColorCacheable__uget_key(this)
+        return ColorCacheable__uget_key(this)
     return 0
     return 0
 end
 def ColorCacheable__m_getColor_0(this)
-    return ColorCacheable__uget_color(this)
+        return ColorCacheable__uget_color(this)
     return 0
     return 0
 end
 def ColorCacheable__m_setColor_1__pO(this, p_color)
     l_color = 0
     l_color = p_color
-    ColorCacheable__uset_color(this, l_color)
+        ColorCacheable__uset_color(this, l_color)
     return 0
     return 0
 end

@@ -99,57 +99,57 @@ def ThreadPool__new_3(p_poolName, p_numThreads, p_priority)
 end
 def ThreadPool__m_runAPriorityTask_0(this)
     l_runnable = 0
-    if (not (jm_isDone_0(ThreadPool__uget_currentPriorityRunnable(this)) != 0)) then
-        jm_run_0(ThreadPool__uget_currentPriorityRunnable(this))
-        if (jexc != 0) then
-            return 0
-        end
-    else
-        l_runnable = jm_getTask_0(this)
-        if (jexc != 0) then
-            return 0
-        end
-        if (l_runnable == ThreadPool__uget_NULL_RUNNABLE(this)) then
-            return 0
-        end
-        ThreadPool__uset_currentPriorityRunnable(this, l_runnable)
-        if (not ((ThreadPool__uget_currentPriorityRunnable(this) == jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this))))) then
-            jm_reset_0(ThreadPool__uget_currentPriorityRunnable(this))
-            if (jexc != 0) then
-                return 0
-            end
+        if (not (jm_isDone_0(ThreadPool__uget_currentPriorityRunnable(this)) != 0)) then
             jm_run_0(ThreadPool__uget_currentPriorityRunnable(this))
             if (jexc != 0) then
                 return 0
             end
+        else
+            l_runnable = jm_getTask_0(this)
+            if (jexc != 0) then
+                return 0
+            end
+            if (l_runnable == ThreadPool__uget_NULL_RUNNABLE(this)) then
+                return 0
+            end
+            ThreadPool__uset_currentPriorityRunnable(this, l_runnable)
+            if (not ((ThreadPool__uget_currentPriorityRunnable(this) == jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this))))) then
+                jm_reset_0(ThreadPool__uget_currentPriorityRunnable(this))
+                if (jexc != 0) then
+                    return 0
+                end
+                jm_run_0(ThreadPool__uget_currentPriorityRunnable(this))
+                if (jexc != 0) then
+                    return 0
+                end
+            end
         end
-    end
     return 0
     return 0
 end
 def ThreadPool__m_runATask_0(this)
     l_runnable = 0
-    l_runnable = jm_getTask_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_runnable != 0) then
-        jm_run_0(l_runnable)
+        l_runnable = jm_getTask_0(this)
         if (jexc != 0) then
             return 0
         end
-    end
+        if (l_runnable != 0) then
+            jm_run_0(l_runnable)
+            if (jexc != 0) then
+                return 0
+            end
+        end
     return 0
     return 0
 end
 def ThreadPool__m_init_0(this)
-    if (not (ThreadPool__uget_isAlive(this) != 0)) then
-        ThreadPool__uset_isAlive(this, 1)
-        ThreadPool__uset_taskQueue(this, BasicArrayListD__new_0())
-        if (jexc != 0) then
-            return 0
+        if (not (ThreadPool__uget_isAlive(this) != 0)) then
+            ThreadPool__uset_isAlive(this, 1)
+            ThreadPool__uset_taskQueue(this, BasicArrayListD__new_0())
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end
@@ -161,127 +161,127 @@ def ThreadPool__m_runTaskWithPriority_1__pO(this, p_task)
     l_index = 0
     jfirst_N69281 = 0
     l_task = p_task
-    if (not (ThreadPool__uget_isAlive(this) != 0)) then
-        jm_init_0(this)
-        if (jexc != 0) then
-            return 0
-        end
-    end
-    if (l_task != 0) then
-        l_size = jm_size_0(ThreadPool__uget_taskQueue(this))
-        if (jexc != 0) then
-            return 0
-        end
-        l_runnable = 0
-        l_lowerPriorityRunnable = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this))
-        l_index = 0
-        jfirst_N69281 = 1
-        while true do
-            if (not (jfirst_N69281 != 0)) then
-                l_index = ji((l_index + 1))
-            end
-            jfirst_N69281 = 0
-            if (not (l_index < l_size)) then
-                break
-            end
-            l_runnable = jm_get_1__hI(ThreadPool__uget_taskQueue(this), l_index)
-            if (jexc != 0) then
-                break
-            end
-            if (jm_getPriority_0(l_runnable) > jm_getPriority_0(l_task)) then
-                l_lowerPriorityRunnable = l_runnable
-                break
-            end
-        end
-        if (jexc != 0) then
-            return 0
-        end
-        if (l_lowerPriorityRunnable == jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this))) then
-            jm_add_1__hO(ThreadPool__uget_taskQueue(this), l_task)
-            if (jexc != 0) then
-                return 0
-            end
-        else
-            l_index = jm_indexOf_1__hO(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable)
-            if (jexc != 0) then
-                return 0
-            end
-            jm_addAt_2__hIO(ThreadPool__uget_taskQueue(this), l_index, l_task)
+        if (not (ThreadPool__uget_isAlive(this) != 0)) then
+            jm_init_0(this)
             if (jexc != 0) then
                 return 0
             end
         end
-    end
+        if (l_task != 0) then
+            l_size = jm_size_0(ThreadPool__uget_taskQueue(this))
+            if (jexc != 0) then
+                return 0
+            end
+            l_runnable = 0
+            l_lowerPriorityRunnable = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this))
+            l_index = 0
+            jfirst_N69281 = 1
+            while true do
+                if (not (jfirst_N69281 != 0)) then
+                    l_index = ji((l_index + 1))
+                end
+                jfirst_N69281 = 0
+                if (not (l_index < l_size)) then
+                    break
+                end
+                l_runnable = jm_get_1__hI(ThreadPool__uget_taskQueue(this), l_index)
+                if (jexc != 0) then
+                    break
+                end
+                if (jm_getPriority_0(l_runnable) > jm_getPriority_0(l_task)) then
+                    l_lowerPriorityRunnable = l_runnable
+                    break
+                end
+            end
+            if (jexc != 0) then
+                return 0
+            end
+            if (l_lowerPriorityRunnable == jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this))) then
+                jm_add_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_task)
+                if (jexc != 0) then
+                    return 0
+                end
+            else
+                l_index = jm_indexOf_1__hO__xPriorityRunnable(ThreadPool__uget_taskQueue(this), l_lowerPriorityRunnable)
+                if (jexc != 0) then
+                    return 0
+                end
+                jm_addAt_2__hIO__xint_PriorityRunnable(ThreadPool__uget_taskQueue(this), l_index, l_task)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+        end
     return 0
     return 0
 end
 def ThreadPool__m_runTask_1__pO(this, p_task)
     l_task = 0
     l_task = p_task
-    if (not (ThreadPool__uget_isAlive(this) != 0)) then
-        jm_init_0(this)
-        if (jexc != 0) then
-            return 0
+        if (not (ThreadPool__uget_isAlive(this) != 0)) then
+            jm_init_0(this)
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    if (l_task != 0) then
-        jm_add_1__hO(ThreadPool__uget_taskQueue(this), l_task)
-        if (jexc != 0) then
-            return 0
+        if (l_task != 0) then
+            jm_add_1__hO__xRunnable(ThreadPool__uget_taskQueue(this), l_task)
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end
 def ThreadPool__m_getTask_0(this)
-    if (jm_isEmpty_0(ThreadPool__uget_taskQueue(this)) != 0) then
-        return ThreadPool__uget_NULL_RUNNABLE(this)
-    end
-    return jm_removeAt_1__hI(ThreadPool__uget_taskQueue(this), 0)
+        if (jm_isEmpty_0(ThreadPool__uget_taskQueue(this)) != 0) then
+            return ThreadPool__uget_NULL_RUNNABLE(this)
+        end
+        return jm_removeAt_1__hI(ThreadPool__uget_taskQueue(this), 0)
     return 0
     return 0
 end
 def ThreadPool__m_clear_0(this)
-    jm_clear_0(ThreadPool__uget_taskQueue(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_clear_0(ThreadPool__uget_taskQueue(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def ThreadPool__m_close_0(this)
-    if (ThreadPool__uget_isAlive(this) != 0) then
+        if (ThreadPool__uget_isAlive(this) != 0) then
+            ThreadPool__uset_isAlive(this, 0)
+            jm_clear_0(ThreadPool__uget_taskQueue(this))
+            if (jexc != 0) then
+                return 0
+            end
+            ThreadPool__uset_currentPriorityRunnable(this, jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this)))
+        end
+    return 0
+    return 0
+end
+def ThreadPool__m_join_0(this)
         ThreadPool__uset_isAlive(this, 0)
         jm_clear_0(ThreadPool__uget_taskQueue(this))
         if (jexc != 0) then
             return 0
         end
         ThreadPool__uset_currentPriorityRunnable(this, jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this)))
-    end
-    return 0
-    return 0
-end
-def ThreadPool__m_join_0(this)
-    ThreadPool__uset_isAlive(this, 0)
-    jm_clear_0(ThreadPool__uget_taskQueue(this))
-    if (jexc != 0) then
-        return 0
-    end
-    ThreadPool__uset_currentPriorityRunnable(this, jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this)))
     return 0
     return 0
 end
 def ThreadPool__m_isBusy_0(this)
-    if (not (ThreadPool__uget_isAlive(this) != 0)) then
+        if (not (ThreadPool__uget_isAlive(this) != 0)) then
+            return 0
+        end
+        if (jm_size_0(ThreadPool__uget_taskQueue(this)) > 0) then
+            return 1
+        end
+        if (ThreadPool__uget_runningTask(this) != 0) then
+            return 1
+        end
         return 0
-    end
-    if (jm_size_0(ThreadPool__uget_taskQueue(this)) > 0) then
-        return 1
-    end
-    if (ThreadPool__uget_runningTask(this) != 0) then
-        return 1
-    end
-    return 0
     return 0
     return 0
 end
@@ -290,14 +290,14 @@ def ThreadPool__m_threadStarted_0(this)
     return 0
 end
 def ThreadPool__m_threadStopped_0(this)
-    if (ThreadPool__uget_numThreads(this) == 1) then
-        ThreadPool__uset_isAlive(this, 0)
-        jm_clear_0(ThreadPool__uget_taskQueue(this))
-        if (jexc != 0) then
-            return 0
+        if (ThreadPool__uget_numThreads(this) == 1) then
+            ThreadPool__uset_isAlive(this, 0)
+            jm_clear_0(ThreadPool__uget_taskQueue(this))
+            if (jexc != 0) then
+                return 0
+            end
+            ThreadPool__uset_currentPriorityRunnable(this, jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this)))
         end
-        ThreadPool__uset_currentPriorityRunnable(this, jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this)))
-    end
     return 0
     return 0
 end

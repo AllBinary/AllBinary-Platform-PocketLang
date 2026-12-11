@@ -45,13 +45,13 @@ def FileStreamFactory__initFields(this)
 end
 def FileStreamFactory__s_getInstance_0()
     FileStreamFactory__clinit()
-    if (FileStreamFactory__sget_SINGLETON() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
-        FileStreamFactory__sset_SINGLETON(FileStreamFactory__new_1(jm_getContext_0(ResourceUtil__s_getInstance_0())))
-        if (jexc != 0) then
-            return 0
+        if (FileStreamFactory__sget_SINGLETON() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
+            FileStreamFactory__sset_SINGLETON(FileStreamFactory__new_1(jm_getContext_0(ResourceUtil__s_getInstance_0())))
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    return FileStreamFactory__sget_SINGLETON()
+        return FileStreamFactory__sget_SINGLETON()
     return 0
     return 0
 end
@@ -63,7 +63,7 @@ def FileStreamFactory__init_1(this, p_context)
         return 0
     end
     FileStreamFactory__initFields(this)
-    FileStreamFactory__uset_context(this, l_context)
+        FileStreamFactory__uset_context(this, l_context)
     return 0
     return 0
 end
@@ -83,7 +83,7 @@ def FileStreamFactory__m_getFileInputStreamInstance_2__pSS(this, p_path, p_fileN
     l_fileName = 0
     l_path = p_path
     l_fileName = p_fileName
-    return AbFileInputStream__new_1(jm_openFileInput_1__hS(jm_getContext_0(this), l_fileName))
+        return AbFileInputStream__new_1(jm_openFileInput_1__hS(jm_getContext_0(this), l_fileName))
     return 0
     return 0
 end
@@ -93,15 +93,15 @@ def FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(this, p_path, p_file
     l_context = 0
     l_path = p_path
     l_fileName = p_fileName
-    l_context = jm_getContext_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_deleteFile_1__hS(l_context, l_fileName)
-    if (jexc != 0) then
-        return 0
-    end
-    return AbFileOutputStream__new_1(jm_openFileOutput_2__hSI(l_context, l_fileName, 0))
+        l_context = jm_getContext_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_deleteFile_1__hS(l_context, l_fileName)
+        if (jexc != 0) then
+            return 0
+        end
+        return AbFileOutputStream__new_1(jm_openFileOutput_2__hSI(l_context, l_fileName, 0))
     return 0
     return 0
 end
@@ -110,15 +110,15 @@ def FileStreamFactory__m_delete_2__pSS(this, p_path, p_fileName)
     l_fileName = 0
     l_path = p_path
     l_fileName = p_fileName
-    jm_deleteFile_1__hS(jm_getContext_0(this), l_fileName)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_deleteFile_1__hS(jm_getContext_0(this), l_fileName)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def FileStreamFactory__m_getContext_0(this)
-    return FileStreamFactory__uget_context(this)
+        return FileStreamFactory__uget_context(this)
     return 0
     return 0
 end

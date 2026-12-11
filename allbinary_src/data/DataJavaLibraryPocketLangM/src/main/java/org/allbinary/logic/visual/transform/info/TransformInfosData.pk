@@ -85,7 +85,7 @@ def TransformInfosData__new_0()
 end
 def TransformInfosData__s_getInstance_0()
     TransformInfosData__clinit()
-    return TransformInfosData__sget_instance()
+        return TransformInfosData__sget_instance()
     return 0
     return 0
 end

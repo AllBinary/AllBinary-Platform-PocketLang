@@ -63,7 +63,7 @@ def ServiceClientInformationInterfaceFactory__new_0()
 end
 def ServiceClientInformationInterfaceFactory__s_getInstance_0()
     ServiceClientInformationInterfaceFactory__clinit()
-    return ServiceClientInformationInterfaceFactory__sget_instance()
+        return ServiceClientInformationInterfaceFactory__sget_instance()
     return 0
     return 0
 end

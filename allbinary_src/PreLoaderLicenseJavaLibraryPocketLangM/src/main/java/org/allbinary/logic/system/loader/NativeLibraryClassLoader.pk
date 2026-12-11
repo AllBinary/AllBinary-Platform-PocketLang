@@ -37,11 +37,11 @@ end
 def NativeLibraryClassLoader__init_1(this, p_parent)
     l_parent = 0
     l_parent = p_parent
-    ClassLoader__init_1(this, l_parent)
-    if (jexc != 0) then
-        return 0
-    end
-    NativeLibraryClassLoader__initFields(this)
+        ClassLoader__init_1(this, l_parent)
+        if (jexc != 0) then
+            return 0
+        end
+        NativeLibraryClassLoader__initFields(this)
     return 0
     return 0
 end

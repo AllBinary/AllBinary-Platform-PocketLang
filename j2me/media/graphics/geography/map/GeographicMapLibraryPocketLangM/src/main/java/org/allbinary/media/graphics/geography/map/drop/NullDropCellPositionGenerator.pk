@@ -63,7 +63,7 @@ def NullDropCellPositionGenerator__new_0()
 end
 def NullDropCellPositionGenerator__s_getInstance_0()
     NullDropCellPositionGenerator__clinit()
-    return NullDropCellPositionGenerator__sget_instance()
+        return NullDropCellPositionGenerator__sget_instance()
     return 0
     return 0
 end

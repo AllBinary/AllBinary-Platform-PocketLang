@@ -76,7 +76,7 @@ def TenderTypeFactory__new_0()
 end
 def TenderTypeFactory__s_getInstance_0()
     TenderTypeFactory__clinit()
-    return TenderTypeFactory__sget_instance()
+        return TenderTypeFactory__sget_instance()
     return 0
     return 0
 end

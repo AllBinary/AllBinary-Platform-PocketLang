@@ -38,7 +38,7 @@ def RTSPlayerGameInputProcessor__init_1(this, p_rtsPlayerGameInput)
         return 0
     end
     RTSPlayerGameInputProcessor__initFields(this)
-    RTSPlayerGameInputProcessor__uset_rtsPlayerGameInput(this, l_rtsPlayerGameInput)
+        RTSPlayerGameInputProcessor__uset_rtsPlayerGameInput(this, l_rtsPlayerGameInput)
     return 0
     return 0
 end

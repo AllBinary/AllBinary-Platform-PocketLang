@@ -37,12 +37,12 @@ def TransformInfoBasic__init_3(this, p_storeFrontInterface, p_propertiesHashMap,
     l_storeFrontInterface = p_storeFrontInterface
     l_propertiesHashMap = p_propertiesHashMap
     l_pageContext = p_pageContext
-    AbContext__init_2(this, l_propertiesHashMap, l_pageContext)
-    if (jexc != 0) then
-        return 0
-    end
-    TransformInfoBasic__initFields(this)
-    TransformInfoBasic__uset_storeFrontInterface(this, l_storeFrontInterface)
+        AbContext__init_2(this, l_propertiesHashMap, l_pageContext)
+        if (jexc != 0) then
+            return 0
+        end
+        TransformInfoBasic__initFields(this)
+        TransformInfoBasic__uset_storeFrontInterface(this, l_storeFrontInterface)
     return 0
     return 0
 end
@@ -58,12 +58,12 @@ def TransformInfoBasic__new_3(p_storeFrontInterface, p_propertiesHashMap, p_page
     return 0
 end
 def TransformInfoBasic__m_getStoreName_0(this)
-    return jm_getName_0(TransformInfoBasic__uget_storeFrontInterface(this))
+        return jm_getName_0(TransformInfoBasic__uget_storeFrontInterface(this))
     return 0
     return 0
 end
 def TransformInfoBasic__m_log_0(this)
-    return jgetf_NOT_IMPLEMENTED(TransformInfoBasic__uget_commonStrings(this))
+        return jgetf_NOT_IMPLEMENTED(TransformInfoBasic__uget_commonStrings(this))
     return 0
     return 0
 end
@@ -74,22 +74,22 @@ def TransformInfoBasic__m_override_1__pO(this, p_hashMap)
     return 0
 end
 def TransformInfoBasic__m_getName_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def TransformInfoBasic__m_getObjectFile_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def TransformInfoBasic__m_getObject_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def TransformInfoBasic__m_getObjectConfigInterface_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -100,35 +100,35 @@ def TransformInfoBasic__m_setObjectConfigInterface_1__pO(this, p_transformInfoOb
     return 0
 end
 def TransformInfoBasic__m_getTemplateFilePath_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def TransformInfoBasic__m_getTemplateFile_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def TransformInfoBasic__m_getTemplate_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def TransformInfoBasic__m_getDataFilePath_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def TransformInfoBasic__m_getDataFile_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def TransformInfoBasic__m_getDataDocument_0(this)
-    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(TransformInfoBasic__uget_commonStrings(this))))
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(TransformInfoBasic__uget_commonStrings(this))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -191,12 +191,12 @@ def TransformInfoBasic__m_setChild_0(this)
     return 0
 end
 def TransformInfoBasic__m_isChild_0(this)
-    return 1
+        return 1
     return 0
     return 0
 end
 def TransformInfoBasic__m_getImportUriPath_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -207,32 +207,32 @@ def TransformInfoBasic__m_setImportUriPath_1__pS(this, p_importUriPath)
     return 0
 end
 def TransformInfoBasic__m_getKey_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def TransformInfoBasic__m_toVector_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def TransformInfoBasic__m_toHashMap_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def TransformInfoBasic__m_getWeblisketSession_0(this)
-    return AbContext__m_getWeblisketSession_0(this)
+        return AbContext__m_getWeblisketSession_0(this)
     return 0
     return 0
 end
 def TransformInfoBasic__m_getPageContext_0(this)
-    return AbContext__m_getPageContext_0(this)
+        return AbContext__m_getPageContext_0(this)
     return 0
     return 0
 end
 def TransformInfoBasic__m_getPropertiesHashMap_0(this)
-    return AbContext__m_getPropertiesHashMap_0(this)
+        return AbContext__m_getPropertiesHashMap_0(this)
     return 0
     return 0
 end

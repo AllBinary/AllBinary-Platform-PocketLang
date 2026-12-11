@@ -51,7 +51,7 @@ end
 def CustomMapGeneratorFactory__m_create_1__pO(this, p_raceTrackGeographicMap)
     l_raceTrackGeographicMap = 0
     l_raceTrackGeographicMap = p_raceTrackGeographicMap
-    return CustomMapGenerator__new_1(l_raceTrackGeographicMap)
+        return CustomMapGenerator__new_1(l_raceTrackGeographicMap)
     return 0
     return 0
 end

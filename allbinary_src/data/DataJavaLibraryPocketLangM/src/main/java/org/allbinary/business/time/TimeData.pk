@@ -57,7 +57,7 @@ def TimeData__initFields(this)
 end
 def TimeData__s_getInstance_0()
     TimeData__clinit()
-    return TimeData__sget_instance()
+        return TimeData__sget_instance()
     return 0
     return 0
 end

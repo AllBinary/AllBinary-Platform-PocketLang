@@ -51,17 +51,17 @@ def AdvertisementThumbnail__new_0()
     return 0
 end
 def AdvertisementThumbnail__m_getFileName_0(this)
-    return AdvertisementThumbnail__uget_imageFileName(this)
+        return AdvertisementThumbnail__uget_imageFileName(this)
     return 0
     return 0
 end
 def AdvertisementThumbnail__m_getUrl_0(this)
-    return AdvertisementThumbnail__uget_imageUrl(this)
+        return AdvertisementThumbnail__uget_imageUrl(this)
     return 0
     return 0
 end
 def AdvertisementThumbnail__m_getTwoDimensionalConstraint_0(this)
-    return AdvertisementThumbnail__uget_constraint(this)
+        return AdvertisementThumbnail__uget_constraint(this)
     return 0
     return 0
 end

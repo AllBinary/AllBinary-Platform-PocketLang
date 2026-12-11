@@ -53,7 +53,7 @@ def CssPropertyData__initFields(this)
 end
 def CssPropertyData__s_getInstance_0()
     CssPropertyData__clinit()
-    return CssPropertyData__sget_instance()
+        return CssPropertyData__sget_instance()
     return 0
     return 0
 end

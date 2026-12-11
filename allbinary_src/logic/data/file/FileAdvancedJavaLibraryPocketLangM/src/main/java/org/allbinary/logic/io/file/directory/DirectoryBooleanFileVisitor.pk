@@ -49,20 +49,20 @@ def DirectoryBooleanFileVisitor__new_0()
     return this
     return 0
 end
-def DirectoryBooleanFileVisitor__m_visit_1__pO(this, p_anyType)
+def DirectoryBooleanFileVisitor__m_visit_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_anyType = p_anyType
-    return jm_visit_1__hO(this, l_anyType)
+        return jm_visit_1__hO__xAbFile(this, l_anyType)
     return 0
     return 0
 end
-def DirectoryBooleanFileVisitor__m_visit_1__pO(this, p_file)
+def DirectoryBooleanFileVisitor__m_visit_1__pO__xAbFile(this, p_file)
     l_file = 0
     l_file = p_file
-    if (jm_isDirectory_0(l_file) != 0) then
-        return 1
-    end
-    return 0
+        if (jm_isDirectory_0(l_file) != 0) then
+            return 1
+        end
+        return 0
     return 0
     return 0
 end

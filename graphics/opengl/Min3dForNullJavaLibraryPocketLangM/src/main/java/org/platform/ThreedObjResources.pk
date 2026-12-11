@@ -68,7 +68,7 @@ def ThreedObjResources__new_0()
 end
 def ThreedObjResources__s_getInstance_0()
     ThreedObjResources__clinit()
-    return ThreedObjResources__sget_instance()
+        return ThreedObjResources__sget_instance()
     return 0
     return 0
 end
@@ -76,14 +76,14 @@ def ThreedObjResources__m_get_1__pS(this, p_resourceName)
     l_resourceName = 0
     l_resourceName2 = 0
     l_resourceName = p_resourceName
-    l_resourceName2 = jm_get_1__hS(ThreedObjResources__uget_hashtable(this), l_resourceName)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_resourceName2 != 0) then
-        return l_resourceName2
-    end
-    return l_resourceName
+        l_resourceName2 = jm_get_1__hS(ThreedObjResources__uget_hashtable(this), l_resourceName)
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_resourceName2 != 0) then
+            return l_resourceName2
+        end
+        return l_resourceName
     return 0
     return 0
 end

@@ -62,60 +62,60 @@ def AndroidDebug__new_0()
     return 0
 end
 def AndroidDebug__m_start_0(this)
-    jm_setStartTime_1__hL(this, System__s_currentTimeMillis_0())
-    if (jexc != 0) then
-        return 0
-    end
-    Debug__s_startMethodTracing_2__hSI(jr_str(jr_lit("jls_e99f5d4a7060a4c1")), AndroidDebug__uget_bufferSize(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setRunning_1__hZ(this, 1)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setStartTime_1__hL(this, System__s_currentTimeMillis_0())
+        if (jexc != 0) then
+            return 0
+        end
+        Debug__s_startMethodTracing_2__hSI(jr_str(jr_lit("jls_e99f5d4a7060a4c1")), AndroidDebug__uget_bufferSize(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setRunning_1__hZ(this, 1)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def AndroidDebug__m_stop_0(this)
-    AndroidDebug__uset_startTime(this, Long__sget_MAX_VALUE())
-    Debug__s_stopMethodTracing_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setRunning_1__hZ(this, 0)
-    if (jexc != 0) then
-        return 0
-    end
+        AndroidDebug__uset_startTime(this, Long__sget_MAX_VALUE())
+        Debug__s_stopMethodTracing_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setRunning_1__hZ(this, 0)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def AndroidDebug__m_getMaxTime_0(this)
-    return 120000
+        return 120000
     return 0
     return 0
 end
 def AndroidDebug__m_setStartTime_1__pL(this, p_startTime)
     l_startTime = 0
     l_startTime = p_startTime
-    AndroidDebug__uset_startTime(this, l_startTime)
+        AndroidDebug__uset_startTime(this, l_startTime)
     return 0
     return 0
 end
 def AndroidDebug__m_getStartTime_0(this)
-    return AndroidDebug__uget_startTime(this)
+        return AndroidDebug__uget_startTime(this)
     return 0
     return 0
 end
 def AndroidDebug__m_setRunning_1__pZ(this, p_running)
     l_running = 0
     l_running = p_running
-    AndroidDebug__uset_running(this, l_running)
+        AndroidDebug__uset_running(this, l_running)
     return 0
     return 0
 end
 def AndroidDebug__m_isRunning_0(this)
-    return AndroidDebug__uget_running(this)
+        return AndroidDebug__uget_running(this)
     return 0
     return 0
 end

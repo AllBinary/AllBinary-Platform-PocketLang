@@ -34,15 +34,15 @@ def StoreTransformer__init_2(this, p_abeClientInformation, p_transformInfoInterf
     l_transformInfoInterface = 0
     l_abeClientInformation = p_abeClientInformation
     l_transformInfoInterface = p_transformInfoInterface
-    BasicTransformer__init_2(this, l_abeClientInformation, l_transformInfoInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    StoreTransformer__initFields(this)
-    jm_setURIResolver_1__hO(this, StoreUriResolver__new_2(jm_getTransformInfoInterface_0(this), jm_getURIResolver_0(this)))
-    if (jexc != 0) then
-        return 0
-    end
+        BasicTransformer__init_2(this, l_abeClientInformation, l_transformInfoInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        StoreTransformer__initFields(this)
+        jm_setURIResolver_1__hO__xURIResolver(this, StoreUriResolver__new_2(jm_getTransformInfoInterface_0(this), jm_getURIResolver_0(this)))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

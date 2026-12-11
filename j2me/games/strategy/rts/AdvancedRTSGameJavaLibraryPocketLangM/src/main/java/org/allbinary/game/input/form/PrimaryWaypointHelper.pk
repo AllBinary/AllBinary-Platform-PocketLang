@@ -49,7 +49,7 @@ def PrimaryWaypointHelper__initFields(this)
 end
 def PrimaryWaypointHelper__s_getInstance_0()
     PrimaryWaypointHelper__clinit()
-    return PrimaryWaypointHelper__sget_instance()
+        return PrimaryWaypointHelper__sget_instance()
     return 0
     return 0
 end
@@ -74,14 +74,14 @@ def PrimaryWaypointHelper__new_0()
     return 0
 end
 def PrimaryWaypointHelper__m_getWaypointLayer_0(this)
-    return PrimaryWaypointHelper__uget_waypointLayer(this)
+        return PrimaryWaypointHelper__uget_waypointLayer(this)
     return 0
     return 0
 end
 def PrimaryWaypointHelper__m_setWaypointLayer_1__pO(this, p_waypointLayer)
     l_waypointLayer = 0
     l_waypointLayer = p_waypointLayer
-    PrimaryWaypointHelper__uset_waypointLayer(this, l_waypointLayer)
+        PrimaryWaypointHelper__uset_waypointLayer(this, l_waypointLayer)
     return 0
     return 0
 end

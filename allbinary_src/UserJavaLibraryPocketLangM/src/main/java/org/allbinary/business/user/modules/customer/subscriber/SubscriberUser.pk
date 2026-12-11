@@ -31,15 +31,15 @@ def SubscriberUser__initFields(this)
     return 0
 end
 def SubscriberUser__init_0(this)
-    User__init_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    SubscriberUser__initFields(this)
-    SubscriberUser__uset_subscription(this, Subscription__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        User__init_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        SubscriberUser__initFields(this)
+        SubscriberUser__uset_subscription(this, Subscription__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -57,15 +57,15 @@ end
 def SubscriberUser__init_1(this, p_userHashMap)
     l_userHashMap = 0
     l_userHashMap = p_userHashMap
-    User__init_1(this, l_userHashMap)
-    if (jexc != 0) then
-        return 0
-    end
-    SubscriberUser__initFields(this)
-    SubscriberUser__uset_subscription(this, Subscription__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        User__init_1(this, l_userHashMap)
+        if (jexc != 0) then
+            return 0
+        end
+        SubscriberUser__initFields(this)
+        SubscriberUser__uset_subscription(this, Subscription__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -83,29 +83,29 @@ end
 def SubscriberUser__m_validateSession_1__pO(this, p_weblisketSession)
     l_weblisketSession = 0
     l_weblisketSession = p_weblisketSession
-    User__m_validateSession_1__hO(this, l_weblisketSession)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_updateSession_1__hO(this, l_weblisketSession)
-    if (jexc != 0) then
-        return 0
-    end
+        User__m_validateSession_1__hO__xWeblisketSessionInterface(this, l_weblisketSession)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_updateSession_1__hO__xWeblisketSessionInterface(this, l_weblisketSession)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def SubscriberUser__m_updateSession_1__pO(this, p_weblisketSession)
     l_weblisketSession = 0
     l_weblisketSession = p_weblisketSession
-    jm_setStoreName_1__hU(l_weblisketSession, jm_getPermissions_0(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setStoreName_1__hU(l_weblisketSession, jm_getPermissions_0(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def SubscriberUser__m_isSessionValid_0(this)
-    return jm_isSubscribed_0(SubscriberUser__uget_subscription(this))
+        return jm_isSubscribed_0(SubscriberUser__uget_subscription(this))
     return 0
     return 0
 end

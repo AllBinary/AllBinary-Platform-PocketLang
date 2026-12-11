@@ -156,7 +156,7 @@ def SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this, p_inputStream, p_m
             if (jexc != 0) then
                 break
             end
-            jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
+            jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
             if (jexc != 0) then
                 break
             end
@@ -165,7 +165,7 @@ def SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this, p_inputStream, p_m
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            jm_close_1__hO(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
+            jm_close_1__hO__xInputStream(SimpleFileUtil__uget_streamUtil(this), l_inputStream)
             if (jexc != 0) then
                 return 0
             end

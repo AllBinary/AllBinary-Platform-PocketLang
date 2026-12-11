@@ -76,7 +76,7 @@ def DropCellPositionHistory__new_0()
 end
 def DropCellPositionHistory__s_getInstance_0()
     DropCellPositionHistory__clinit()
-    return DropCellPositionHistory__sget_SINGLETON()
+        return DropCellPositionHistory__sget_SINGLETON()
     return 0
     return 0
 end
@@ -85,14 +85,14 @@ def DropCellPositionHistory__m_add_2__pOO(this, p_cellPosition, p_layerInterface
     l_layerInterface = 0
     l_cellPosition = p_cellPosition
     l_layerInterface = p_layerInterface
-    jm_add_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hO(DropCellPositionHistory__uget_layerList(this), l_layerInterface)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_add_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hO__xAllBinaryLayer(DropCellPositionHistory__uget_layerList(this), l_layerInterface)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -103,24 +103,24 @@ def DropCellPositionHistory__m_addAll_2__pOO(this, p_list, p_layerInterface)
     jfirst_N69148 = 0
     l_list = p_list
     l_layerInterface = p_layerInterface
-    l_index = ji((jm_size_0(l_list) - 1))
-    jfirst_N69148 = 1
-    while true do
-        if (not (jfirst_N69148 != 0)) then
-            l_index = ji((l_index - 1))
+        l_index = ji((jm_size_0(l_list) - 1))
+        jfirst_N69148 = 1
+        while true do
+            if (not (jfirst_N69148 != 0)) then
+                l_index = ji((l_index - 1))
+            end
+            jfirst_N69148 = 0
+            if (not (l_index >= 0)) then
+                break
+            end
+            jm_add_2__hOO__xCellPosition_AllBinaryLayer(this, jm_get_1__hI(l_list, l_index), l_layerInterface)
+            if (jexc != 0) then
+                break
+            end
         end
-        jfirst_N69148 = 0
-        if (not (l_index >= 0)) then
-            break
-        end
-        jm_add_2__hOO(this, jm_get_1__hI(l_list, l_index), l_layerInterface)
         if (jexc != 0) then
-            break
+            return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -128,20 +128,20 @@ def DropCellPositionHistory__m_remove_1__pO(this, p_cellPosition)
     l_cellPosition = 0
     l_index = 0
     l_cellPosition = p_cellPosition
-    l_index = jm_indexOf_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_index >= 0) then
-        jm_removeAt_1__hI(DropCellPositionHistory__uget_positionList(this), l_index)
+        l_index = jm_indexOf_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
         if (jexc != 0) then
             return 0
         end
-        jm_removeAt_1__hI(DropCellPositionHistory__uget_layerList(this), l_index)
-        if (jexc != 0) then
-            return 0
+        if (l_index >= 0) then
+            jm_removeAt_1__hI(DropCellPositionHistory__uget_positionList(this), l_index)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_removeAt_1__hI(DropCellPositionHistory__uget_layerList(this), l_index)
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
     return 0
     return 0
 end
@@ -149,45 +149,45 @@ def DropCellPositionHistory__m_removeAll_1__pO(this, p_layerInterface)
     l_layerInterface = 0
     l_index = 0
     l_layerInterface = p_layerInterface
-    l_index = 0
-    while (l_index != ((-1))) do
-        l_index = jm_indexOf_1__hO(DropCellPositionHistory__uget_layerList(this), l_layerInterface)
+        l_index = 0
+        while (l_index != ((-1))) do
+            l_index = jm_indexOf_1__hO__xAllBinaryLayer(DropCellPositionHistory__uget_layerList(this), l_layerInterface)
+            if (jexc != 0) then
+                break
+            end
+            if (l_index >= 0) then
+                jm_removeAt_1__hI(DropCellPositionHistory__uget_positionList(this), l_index)
+                if (jexc != 0) then
+                    break
+                end
+                jm_removeAt_1__hI(DropCellPositionHistory__uget_layerList(this), l_index)
+                if (jexc != 0) then
+                    break
+                end
+            end
+        end
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (l_index >= 0) then
-            jm_removeAt_1__hI(DropCellPositionHistory__uget_positionList(this), l_index)
-            if (jexc != 0) then
-                break
-            end
-            jm_removeAt_1__hI(DropCellPositionHistory__uget_layerList(this), l_index)
-            if (jexc != 0) then
-                break
-            end
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
 def DropCellPositionHistory__m_clear_0(this)
-    jm_clear_0(DropCellPositionHistory__uget_positionList(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_clear_0(DropCellPositionHistory__uget_layerList(this))
-    if (jexc != 0) then
-        return 0
-    end
+        jm_clear_0(DropCellPositionHistory__uget_positionList(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_clear_0(DropCellPositionHistory__uget_layerList(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def DropCellPositionHistory__m_isCellPositionWithDrop_1__pO(this, p_cellPosition)
     l_cellPosition = 0
     l_cellPosition = p_cellPosition
-    return jm_contains_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
+        return jm_contains_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
     return 0
     return 0
 end
@@ -196,24 +196,24 @@ def DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this, p_list)
     l_index = 0
     jfirst_N69994 = 0
     l_list = p_list
-    l_index = ji((jm_size_0(l_list) - 1))
-    jfirst_N69994 = 1
-    while true do
-        if (not (jfirst_N69994 != 0)) then
-            l_index = ji((l_index - 1))
+        l_index = ji((jm_size_0(l_list) - 1))
+        jfirst_N69994 = 1
+        while true do
+            if (not (jfirst_N69994 != 0)) then
+                l_index = ji((l_index - 1))
+            end
+            jfirst_N69994 = 0
+            if (not (l_index >= 0)) then
+                break
+            end
+            if (jm_isCellPositionWithDrop_1__hO__xCellPosition(this, jm_get_1__hI(l_list, l_index)) != 0) then
+                return 1
+            end
         end
-        jfirst_N69994 = 0
-        if (not (l_index >= 0)) then
-            break
+        if (jexc != 0) then
+            return 0
         end
-        if (jm_isCellPositionWithDrop_1__hO(this, jm_get_1__hI(l_list, l_index)) != 0) then
-            return 1
-        end
-    end
-    if (jexc != 0) then
         return 0
-    end
-    return 0
     return 0
     return 0
 end
@@ -223,29 +223,29 @@ def DropCellPositionHistory__m_getCellPositionWithDrop_1__pO(this, p_list)
     l_index = 0
     jfirst_N70245 = 0
     l_list = p_list
-    l_cellPosition = 0
-    l_index = ji((jm_size_0(l_list) - 1))
-    jfirst_N70245 = 1
-    while true do
-        if (not (jfirst_N70245 != 0)) then
-            l_index = ji((l_index - 1))
+        l_cellPosition = 0
+        l_index = ji((jm_size_0(l_list) - 1))
+        jfirst_N70245 = 1
+        while true do
+            if (not (jfirst_N70245 != 0)) then
+                l_index = ji((l_index - 1))
+            end
+            jfirst_N70245 = 0
+            if (not (l_index >= 0)) then
+                break
+            end
+            l_cellPosition = jm_get_1__hI(l_list, l_index)
+            if (jexc != 0) then
+                break
+            end
+            if (jm_isCellPositionWithDrop_1__hO__xCellPosition(this, l_cellPosition) != 0) then
+                return l_cellPosition
+            end
         end
-        jfirst_N70245 = 0
-        if (not (l_index >= 0)) then
-            break
-        end
-        l_cellPosition = jm_get_1__hI(l_list, l_index)
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (jm_isCellPositionWithDrop_1__hO(this, l_cellPosition) != 0) then
-            return l_cellPosition
-        end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    return jgetf_NONE(DropCellPositionHistory__uget_cellPositionFactory(this))
+        return jgetf_NONE(DropCellPositionHistory__uget_cellPositionFactory(this))
     return 0
     return 0
 end
@@ -253,15 +253,15 @@ def DropCellPositionHistory__m_getLayerInterface_1__pO(this, p_cellPosition)
     l_cellPosition = 0
     l_index = 0
     l_cellPosition = p_cellPosition
-    l_index = jm_indexOf_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_index >= 0) then
-        return jm_get_1__hI(DropCellPositionHistory__uget_layerList(this), l_index)
-    else
-        return AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()
-    end
+        l_index = jm_indexOf_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
+        if (jexc != 0) then
+            return 0
+        end
+        if (l_index >= 0) then
+            return jm_get_1__hI(DropCellPositionHistory__uget_layerList(this), l_index)
+        else
+            return AllBinaryLayer__sget_NULL_ALLBINARY_LAYER()
+        end
     return 0
     return 0
 end

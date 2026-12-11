@@ -63,7 +63,7 @@ def ChangeColorProcessor__new_0()
 end
 def ChangeColorProcessor__s_getInstance_0()
     ChangeColorProcessor__clinit()
-    return ChangeColorProcessor__sget_instanceC()
+        return ChangeColorProcessor__sget_instanceC()
     return 0
     return 0
 end
@@ -78,10 +78,10 @@ def ChangeColorProcessor__m_updateColor_5__pOOOIO(this, p_imageModifierUtil, p_o
     l_imageToShow = p_imageToShow
     l_index = p_index
     l_basicColor = p_basicColor
-    jm_changeColor_4__hOOIO(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor)
-    if (jexc != 0) then
-        return 0
-    end
+        jm_changeColor_4__hOOIO__xImage_Image_int_BasicColor(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

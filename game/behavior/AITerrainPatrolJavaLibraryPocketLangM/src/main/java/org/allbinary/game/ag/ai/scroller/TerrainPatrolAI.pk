@@ -54,7 +54,7 @@ def TerrainPatrolAI__init_3(this, p_hashtable, p_ownerLayerInterface, p_gameInpu
             return 0
         end
         TerrainPatrolAI__initFields(this)
-        jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this))
+        jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this))
         if (jexc != 0) then
             return 0
         end

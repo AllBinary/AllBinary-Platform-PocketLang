@@ -55,7 +55,7 @@ def TransformHttpRequestDocumentFactory__s_getInstance_2__pOO(p_pageContext, p_w
     TransformHttpRequestDocumentFactory__clinit()
     l_pageContext = p_pageContext
     l_weblisketSession = p_weblisketSession
-    return TransformHttpRequestDocument__new_2(l_pageContext, l_weblisketSession)
+        return TransformHttpRequestDocument__new_2(l_pageContext, l_weblisketSession)
     return 0
     return 0
 end

@@ -112,7 +112,7 @@ def HtmlTableData__new_0()
 end
 def HtmlTableData__s_getInstance_0()
     HtmlTableData__clinit()
-    return HtmlTableData__sget_instance()
+        return HtmlTableData__sget_instance()
     return 0
     return 0
 end

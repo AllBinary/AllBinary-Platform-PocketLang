@@ -53,7 +53,7 @@ def FilePathData__initFields(this)
 end
 def FilePathData__s_getInstance_0()
     FilePathData__clinit()
-    return FilePathData__sget_instance()
+        return FilePathData__sget_instance()
     return 0
     return 0
 end
@@ -63,9 +63,9 @@ def FilePathData__init_0(this)
         return 0
     end
     FilePathData__initFields(this)
-    if (File__sget_separatorChar() == 92) then
-        FilePathData__uset_PATH_START(this, jr_concat(File__sget_separator(), File__sget_separator()))
-    end
+        if (File__sget_separatorChar() == 92) then
+            FilePathData__uset_PATH_START(this, jr_concat(File__sget_separator(), File__sget_separator()))
+        end
     return 0
     return 0
 end

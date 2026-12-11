@@ -54,18 +54,18 @@ def GraphicItemBuilder__s_getInstance_1__pO(p_node)
     l_graphicItemName = 0
     GraphicItemBuilder__clinit()
     l_node = p_node
-    l_graphicItemName = jm_getNodeName_0(l_node)
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_compareTo_1__hS(l_graphicItemName, jgetf_LINES(PointsDomUtil__s_getInstance_0())) == 0) then
-        return LinesGraphicItem__new_1(l_node)
-    else
-        jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_afccdf2ae6d0428b")), l_graphicItemName)))
+        l_graphicItemName = jm_getNodeName_0(l_node)
         if (jexc != 0) then
             return 0
         end
-    end
+        if (jm_compareTo_1__hS(l_graphicItemName, jgetf_LINES(PointsDomUtil__s_getInstance_0())) == 0) then
+            return LinesGraphicItem__new_1(l_node)
+        else
+            jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_afccdf2ae6d0428b")), l_graphicItemName)))
+            if (jexc != 0) then
+                return 0
+            end
+        end
     return 0
     return 0
 end

@@ -35,7 +35,7 @@ def OpenGLTextureFactory__initFields(this)
 end
 def OpenGLTextureFactory__s_getInstance_0()
     OpenGLTextureFactory__clinit()
-    return OpenGLTextureFactory__sget_instance()
+        return OpenGLTextureFactory__sget_instance()
     return 0
     return 0
 end
@@ -72,10 +72,10 @@ def OpenGLTextureFactory__m_load_6__pOIIOIZ(this, p_gl, p_target, p_level, p_ima
     l_image = p_image
     l_border = p_border
     l_flip = p_flip
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

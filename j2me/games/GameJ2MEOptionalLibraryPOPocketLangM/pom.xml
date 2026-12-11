@@ -63,7 +63,7 @@
         <module>../../../../workpocketlang/j2me/media/graphics/FormJSEJavaLibraryPocketLangM</module>
         -->
 
-        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryPocketLangM</module>-->
+        <module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryPocketLangM</module>
 <!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryPocketLangM</module>-->
         <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryPocketLangM</module>-->
 

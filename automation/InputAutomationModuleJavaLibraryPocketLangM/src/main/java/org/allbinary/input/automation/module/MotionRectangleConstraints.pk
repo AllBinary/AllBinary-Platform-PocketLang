@@ -51,45 +51,45 @@ def MotionRectangleConstraints__new_0()
     return 0
 end
 def MotionRectangleConstraints__m_getMinDimension_0(this)
-    return MotionRectangleConstraints__uget_minDimension(this)
+        return MotionRectangleConstraints__uget_minDimension(this)
     return 0
     return 0
 end
 def MotionRectangleConstraints__m_getMaxDimension_0(this)
-    return MotionRectangleConstraints__uget_maxDimension(this)
+        return MotionRectangleConstraints__uget_maxDimension(this)
     return 0
     return 0
 end
 def MotionRectangleConstraints__m_isTooSmall_1__pO(this, p_rectangle)
     l_rectangle = 0
     l_rectangle = p_rectangle
-    if ((jgetf_width(l_rectangle) < jgetf_width(jm_getMinDimension_0(this))) or (jgetf_height(l_rectangle) < jgetf_height(jm_getMinDimension_0(this)))) then
-        return 1
-    else
-        return 0
-    end
+        if ((jgetf_width(l_rectangle) < jgetf_width(jm_getMinDimension_0(this))) or (jgetf_height(l_rectangle) < jgetf_height(jm_getMinDimension_0(this)))) then
+            return 1
+        else
+            return 0
+        end
     return 0
     return 0
 end
 def MotionRectangleConstraints__m_isAreaTooSmall_1__pO(this, p_rectangle)
     l_rectangle = 0
     l_rectangle = p_rectangle
-    if (ji(jr_imul(jgetf_width(l_rectangle), jgetf_height(l_rectangle))) < jm_getMinArea_0(this)) then
-        return 1
-    else
-        return 0
-    end
+        if (ji(jr_imul(jgetf_width(l_rectangle), jgetf_height(l_rectangle))) < jm_getMinArea_0(this)) then
+            return 1
+        else
+            return 0
+        end
     return 0
     return 0
 end
 def MotionRectangleConstraints__m_isTooBig_1__pO(this, p_rectangle)
     l_rectangle = 0
     l_rectangle = p_rectangle
-    if ((jgetf_width(l_rectangle) > jgetf_width(jm_getMaxDimension_0(this))) or (jgetf_height(l_rectangle) > jgetf_height(jm_getMaxDimension_0(this)))) then
-        return 1
-    else
-        return 0
-    end
+        if ((jgetf_width(l_rectangle) > jgetf_width(jm_getMaxDimension_0(this))) or (jgetf_height(l_rectangle) > jgetf_height(jm_getMaxDimension_0(this)))) then
+            return 1
+        else
+            return 0
+        end
     return 0
     return 0
 end
@@ -100,48 +100,48 @@ def MotionRectangleConstraints__m_isValid_3__pOOO(this, p_frame, p_bufferedImage
     l_frame = p_frame
     l_bufferedImage = p_bufferedImage
     l_rectangle = p_rectangle
-    jthrow(RuntimeException__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(RuntimeException__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def MotionRectangleConstraints__m_setMinDimension_1__pO(this, p_minDimension)
     l_minDimension = 0
     l_minDimension = p_minDimension
-    MotionRectangleConstraints__uset_minDimension(this, l_minDimension)
+        MotionRectangleConstraints__uset_minDimension(this, l_minDimension)
     return 0
     return 0
 end
 def MotionRectangleConstraints__m_setMaxDimension_1__pO(this, p_maxDimension)
     l_maxDimension = 0
     l_maxDimension = p_maxDimension
-    MotionRectangleConstraints__uset_maxDimension(this, l_maxDimension)
+        MotionRectangleConstraints__uset_maxDimension(this, l_maxDimension)
     return 0
     return 0
 end
 def MotionRectangleConstraints__m_getMaxMotionRectangles_0(this)
-    return MotionRectangleConstraints__uget_maxMotionRectangles(this)
+        return MotionRectangleConstraints__uget_maxMotionRectangles(this)
     return 0
     return 0
 end
 def MotionRectangleConstraints__m_setMaxMotionRectangles_1__pI(this, p_maxMotionRectangles)
     l_maxMotionRectangles = 0
     l_maxMotionRectangles = p_maxMotionRectangles
-    MotionRectangleConstraints__uset_maxMotionRectangles(this, l_maxMotionRectangles)
+        MotionRectangleConstraints__uset_maxMotionRectangles(this, l_maxMotionRectangles)
     return 0
     return 0
 end
 def MotionRectangleConstraints__m_getMinArea_0(this)
-    return MotionRectangleConstraints__uget_minArea(this)
+        return MotionRectangleConstraints__uget_minArea(this)
     return 0
     return 0
 end
 def MotionRectangleConstraints__m_setMinArea_1__pI(this, p_minArea)
     l_minArea = 0
     l_minArea = p_minArea
-    MotionRectangleConstraints__uset_minArea(this, l_minArea)
+        MotionRectangleConstraints__uset_minArea(this, l_minArea)
     return 0
     return 0
 end

@@ -36,14 +36,14 @@ def BasicGroupItemsTag__init_0(this)
         return 0
     end
     BasicGroupItemsTag__initFields(this)
-    jm_setTagHelperFactory_1__hO(this, BasicGroupItemsHelperFactory__new_0())
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setTagRequestHelperFactory_1__hO(this, BasicGroupItemsRequestHelperFactory__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setTagHelperFactory_1__hO__xBasicGroupItemsHelperFactory(this, BasicGroupItemsHelperFactory__new_0())
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setTagRequestHelperFactory_1__hO__xBasicGroupItemsRequestHelperFactory(this, BasicGroupItemsRequestHelperFactory__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

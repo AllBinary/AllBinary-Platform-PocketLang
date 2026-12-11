@@ -376,15 +376,15 @@ def UserEmailEventNameData__init_1(this, p_eventHandlerName)
         return 0
     end
     UserEmailEventNameData__initFields(this)
-    UserEmailEventNameData__uset_eventHandlerName(this, l_eventHandlerName)
-    jm_initNextId_0(this)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_put_2__hSO(UserEmailEventNameData__sget_userNameEvenNameHashMap(), UserEmailEventNameData__uget_eventHandlerName(this), this)
-    if (jexc != 0) then
-        return 0
-    end
+        UserEmailEventNameData__uset_eventHandlerName(this, l_eventHandlerName)
+        jm_initNextId_0(this)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_put_2__hSO(UserEmailEventNameData__sget_userNameEvenNameHashMap(), UserEmailEventNameData__uget_eventHandlerName(this), this)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -400,15 +400,15 @@ def UserEmailEventNameData__new_1(p_eventHandlerName)
     return 0
 end
 def UserEmailEventNameData__m_initNextId_0(this)
-    UserEmailEventNameData__uset_eventNameId(this, UserEmailEventNameData__sget_nextId())
-    UserEmailEventNameData__sset_nextId(ji((UserEmailEventNameData__sget_nextId() + 1)))
+        UserEmailEventNameData__uset_eventNameId(this, UserEmailEventNameData__sget_nextId())
+        UserEmailEventNameData__sset_nextId(ji((UserEmailEventNameData__sget_nextId() + 1)))
     return 0
     return 0
 end
 def UserEmailEventNameData__m_isEvent_1__pS(this, p_userEmailEventNameString)
     l_userEmailEventNameString = 0
     l_userEmailEventNameString = p_userEmailEventNameString
-    return jm_containsKey_1__hS(UserEmailEventNameData__sget_userNameEvenNameHashMap(), l_userEmailEventNameString)
+        return jm_containsKey_1__hS(UserEmailEventNameData__sget_userNameEvenNameHashMap(), l_userEmailEventNameString)
     return 0
     return 0
 end
@@ -417,23 +417,23 @@ def UserEmailEventNameData__s_getInstance_1__pS(p_userEmailEventNameString)
     l_userEmailEventNameData = 0
     UserEmailEventNameData__clinit()
     l_userEmailEventNameString = p_userEmailEventNameString
-    l_userEmailEventNameData = jm_get_1__hS(UserEmailEventNameData__sget_userNameEvenNameHashMap(), l_userEmailEventNameString)
-    if (jexc != 0) then
-        return 0
-    end
-    if (l_userEmailEventNameData == 0) then
-        jthrow(Exception__new_0())
+        l_userEmailEventNameData = jm_get_1__hS(UserEmailEventNameData__sget_userNameEvenNameHashMap(), l_userEmailEventNameString)
         if (jexc != 0) then
             return 0
         end
-    else
-        return l_userEmailEventNameData
-    end
+        if (l_userEmailEventNameData == 0) then
+            jthrow(Exception__new_0())
+            if (jexc != 0) then
+                return 0
+            end
+        else
+            return l_userEmailEventNameData
+        end
     return 0
     return 0
 end
 def UserEmailEventNameData__m_toString_0(this)
-    return UserEmailEventNameData__uget_eventHandlerName(this)
+        return UserEmailEventNameData__uget_eventHandlerName(this)
     return 0
     return 0
 end

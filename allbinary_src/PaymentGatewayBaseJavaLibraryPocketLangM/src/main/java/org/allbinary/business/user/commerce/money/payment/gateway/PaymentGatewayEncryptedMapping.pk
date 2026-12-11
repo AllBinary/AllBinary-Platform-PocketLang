@@ -38,7 +38,7 @@ def PaymentGatewayEncryptedMapping__init_1(this, p_paymentGatewayInterface)
         return 0
     end
     PaymentGatewayEncryptedMapping__initFields(this)
-    PaymentGatewayEncryptedMapping__uset_paymentGatewayInterface(this, l_paymentGatewayInterface)
+        PaymentGatewayEncryptedMapping__uset_paymentGatewayInterface(this, l_paymentGatewayInterface)
     return 0
     return 0
 end
@@ -54,17 +54,17 @@ def PaymentGatewayEncryptedMapping__new_1(p_paymentGatewayInterface)
     return 0
 end
 def PaymentGatewayEncryptedMapping__m_toHashMap_0(this)
-    return jm_toHashMap_1__hZ(PaymentGatewayEncryptedMapping__uget_paymentGatewayInterface(this), 1)
+        return jm_toHashMap_1__hZ(PaymentGatewayEncryptedMapping__uget_paymentGatewayInterface(this), 1)
     return 0
     return 0
 end
 def PaymentGatewayEncryptedMapping__m_toVector_0(this)
-    return jm_toVector_1__hZ(PaymentGatewayEncryptedMapping__uget_paymentGatewayInterface(this), 1)
+        return jm_toVector_1__hZ(PaymentGatewayEncryptedMapping__uget_paymentGatewayInterface(this), 1)
     return 0
     return 0
 end
 def PaymentGatewayEncryptedMapping__m_getKey_0(this)
-    return jm_getKey_0(PaymentGatewayEncryptedMapping__uget_paymentGatewayInterface(this))
+        return jm_getKey_0(PaymentGatewayEncryptedMapping__uget_paymentGatewayInterface(this))
     return 0
     return 0
 end

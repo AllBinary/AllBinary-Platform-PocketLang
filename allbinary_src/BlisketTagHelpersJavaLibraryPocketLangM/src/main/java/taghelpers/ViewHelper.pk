@@ -56,10 +56,10 @@ def ViewHelper__init_2(this, p_hashMap, p_pageContext)
         return 0
     end
     ViewHelper__initFields(this)
-    ViewHelper__uset_componentInterface(this, jm_getInstance_3__hOOO(TransformFactory__s_getInstance_0(), ViewHelper__uget_abeClientInformation(this), l_hashMap, l_pageContext))
-    if (jexc != 0) then
-        return 0
-    end
+        ViewHelper__uset_componentInterface(this, jm_getInstance_3__hOOO(TransformFactory__s_getInstance_0(), ViewHelper__uget_abeClientInformation(this), l_hashMap, l_pageContext))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -75,104 +75,104 @@ def ViewHelper__new_2(p_hashMap, p_pageContext)
     return 0
 end
 def ViewHelper__m_getTypeId_0(this)
-    return ViewHelper__uget_NO_TYPE(this)
+        return ViewHelper__uget_NO_TYPE(this)
     return 0
     return 0
 end
 def ViewHelper__m_view_0(this)
     l_e = 0
     l_error = 0
-    while true do
-        return jm_view_0(ViewHelper__uget_componentInterface(this))
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_error = jr_str(jr_lit("jls_2deeec39a047b27a"))
-        if (ViewHelper__uget_componentInterface(this) != 0) then
-            l_error = jr_concat(l_error, jr_classNameOf(ViewHelper__uget_componentInterface(this)))
+        while true do
+            return jm_view_0(ViewHelper__uget_componentInterface(this))
+            break
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_error = jr_str(jr_lit("jls_2deeec39a047b27a"))
+            if (ViewHelper__uget_componentInterface(this) != 0) then
+                l_error = jr_concat(l_error, jr_classNameOf(ViewHelper__uget_componentInterface(this)))
             if (jexc != 0) then
                 return 0
             end
-        else
-            l_error = jr_concat(l_error, jr_str(jr_lit("jls_8a5344634db4594c")))
-        end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(ViewHelper__uget_logUtil(this), jgetf_EXCEPTION(ViewHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
+            else
+                l_error = jr_concat(l_error, jr_str(jr_lit("jls_8a5344634db4594c")))
+            end
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(ViewHelper__uget_logUtil(this), jgetf_EXCEPTION(ViewHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            jthrow(l_e)
             if (jexc != 0) then
                 return 0
             end
         end
-        jthrow(l_e)
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
 def ViewHelper__m_toXmlDoc_0(this)
     l_e = 0
     l_error = 0
-    while true do
-        jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_a4ea2fa717f29169")), jr_strOf(jm_getDoc_0(jm_getTransformDocumentInterface_0(ViewHelper__uget_componentInterface(this)))))))
-        if (jexc != 0) then
+        while true do
+            jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_a4ea2fa717f29169")), jr_strOf(jm_getDoc_0(jm_getTransformDocumentInterface_0(ViewHelper__uget_componentInterface(this)))))))
+            if (jexc != 0) then
+                break
+            end
             break
         end
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        l_error = jr_str(jr_lit("jls_2deeec39a047b27a"))
-        if (ViewHelper__uget_componentInterface(this) != 0) then
-            l_error = jr_concat(l_error, jr_classNameOf(ViewHelper__uget_componentInterface(this)))
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            l_error = jr_str(jr_lit("jls_2deeec39a047b27a"))
+            if (ViewHelper__uget_componentInterface(this) != 0) then
+                l_error = jr_concat(l_error, jr_classNameOf(ViewHelper__uget_componentInterface(this)))
             if (jexc != 0) then
                 return 0
             end
-        else
-            l_error = jr_concat(l_error, jr_str(jr_lit("jls_8a5344634db4594c")))
-        end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_put_4__hSOSU(ViewHelper__uget_logUtil(this), jgetf_EXCEPTION(ViewHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
+            else
+                l_error = jr_concat(l_error, jr_str(jr_lit("jls_8a5344634db4594c")))
+            end
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(ViewHelper__uget_logUtil(this), jgetf_EXCEPTION(ViewHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            jthrow(l_e)
             if (jexc != 0) then
                 return 0
             end
         end
-        jthrow(l_e)
         if (jexc != 0) then
             return 0
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
 def ViewHelper__m_getViewObject_0(this)
-    return ViewHelper__uget_componentInterface(this)
+        return ViewHelper__uget_componentInterface(this)
     return 0
     return 0
 end
 def ViewHelper__m_getTransformInfoInterface_0(this)
-    return jm_getTransformInfoInterface_0(ViewHelper__uget_componentInterface(this))
+        return jm_getTransformInfoInterface_0(ViewHelper__uget_componentInterface(this))
     return 0
     return 0
 end
 def ViewHelper__m_getTransformDocumentInterface_0(this)
-    return 0
+        return 0
     return 0
     return 0
 end
 def ViewHelper__m_setTransformDocumentInterface_1__pO(this, p_viewDocumentInterface)
     l_viewDocumentInterface = 0
     l_viewDocumentInterface = p_viewDocumentInterface
-    return 0
+        return 0
     return 0
     return 0
 end

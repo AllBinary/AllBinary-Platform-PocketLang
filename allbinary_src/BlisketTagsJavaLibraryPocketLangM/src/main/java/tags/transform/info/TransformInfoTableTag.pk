@@ -35,10 +35,10 @@ def TransformInfoTableTag__init_0(this)
         return 0
     end
     TransformInfoTableTag__initFields(this)
-    jm_setTagHelperFactory_1__hO(this, TransformInfoHelperFactory__new_0())
-    if (jexc != 0) then
-        return 0
-    end
+        jm_setTagHelperFactory_1__hO__xTransformInfoHelperFactory(this, TransformInfoHelperFactory__new_0())
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

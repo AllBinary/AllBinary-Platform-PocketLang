@@ -109,7 +109,7 @@ def TransformInfoData__initFields(this)
 end
 def TransformInfoData__s_getInstance_0()
     TransformInfoData__clinit()
-    return TransformInfoData__sget_instance()
+        return TransformInfoData__sget_instance()
     return 0
     return 0
 end

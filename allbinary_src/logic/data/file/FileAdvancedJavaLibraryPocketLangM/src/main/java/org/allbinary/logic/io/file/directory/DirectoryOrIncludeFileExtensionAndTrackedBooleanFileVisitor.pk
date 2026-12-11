@@ -41,12 +41,12 @@ end
 def DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__init_1(this, p_filterStringBasicArrayList)
     l_filterStringBasicArrayList = 0
     l_filterStringBasicArrayList = p_filterStringBasicArrayList
-    IncludeFileExtensionsBooleanFileVisitor__init_1(this, l_filterStringBasicArrayList)
-    if (jexc != 0) then
-        return 0
-    end
-    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__initFields(this)
-    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uset_includesString(this, 0)
+        IncludeFileExtensionsBooleanFileVisitor__init_1(this, l_filterStringBasicArrayList)
+        if (jexc != 0) then
+            return 0
+        end
+        DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__initFields(this)
+        DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uset_includesString(this, 0)
     return 0
     return 0
 end
@@ -66,12 +66,12 @@ def DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__init_2(this, p_
     l_includesString = 0
     l_filterStringBasicArrayList = p_filterStringBasicArrayList
     l_includesString = p_includesString
-    IncludeFileExtensionsBooleanFileVisitor__init_1(this, l_filterStringBasicArrayList)
-    if (jexc != 0) then
-        return 0
-    end
-    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__initFields(this)
-    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uset_includesString(this, l_includesString)
+        IncludeFileExtensionsBooleanFileVisitor__init_1(this, l_filterStringBasicArrayList)
+        if (jexc != 0) then
+            return 0
+        end
+        DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__initFields(this)
+        DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uset_includesString(this, l_includesString)
     return 0
     return 0
 end
@@ -89,14 +89,14 @@ end
 def DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO(this, p_file)
     l_file = 0
     l_file = p_file
-    if (jm_isDirectory_0(l_file) != 0) then
-        return 1
-    end
-    if ((DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString(this) == 0) or (jm_indexOf_1__hS(jm_getAbsolutePath_0(l_file), DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString(this)) >= 0)) then
-        return IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO(this, l_file)
-    else
-        return 0
-    end
+        if (jm_isDirectory_0(l_file) != 0) then
+            return 1
+        end
+        if ((DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString(this) == 0) or (jm_indexOf_1__hS(jm_getAbsolutePath_0(l_file), DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString(this)) >= 0)) then
+            return IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO__xAbFile(this, l_file)
+        else
+            return 0
+        end
     return 0
     return 0
 end
@@ -106,23 +106,23 @@ def DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS(
     l_filePath = 0
     l_file = p_file
     l_fileNameString = p_fileNameString
-    l_filePath = jm_getPath_0(l_file)
-    if (jexc != 0) then
-        return 0
-    end
-    if (IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS(this, l_file, l_fileNameString) != 0) then
-        if (not ((((jm_contains_1__hS(l_filePath, jgetf_APPLICATION(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))) != 0) or (jm_contains_1__hS(l_filePath, jgetf_APP(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))) != 0)) or (jm_contains_1__hS(l_filePath, jgetf_HTML_TEMP(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))) != 0)))) then
-            if (not (((jm_contains_1__hS(l_filePath, jgetf_TARGET_PATH_WINDOWS(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))) != 0) or (jm_contains_1__hS(l_filePath, jgetf_TARGET_PATH_UNIX(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))) != 0)))) then
-                if (jm_isTracked_1__hO(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper(this), l_file) != 0) then
-                    return 1
+        l_filePath = jm_getPath_0(l_file)
+        if (jexc != 0) then
+            return 0
+        end
+        if (IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS__xAbFile_String(this, l_file, l_fileNameString) != 0) then
+            if (not ((((jm_contains_1__hS(l_filePath, jgetf_APPLICATION(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))) != 0) or (jm_contains_1__hS(l_filePath, jgetf_APP(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))) != 0)) or (jm_contains_1__hS(l_filePath, jgetf_HTML_TEMP(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))) != 0)))) then
+                if (not (((jm_contains_1__hS(l_filePath, jgetf_TARGET_PATH_WINDOWS(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))) != 0) or (jm_contains_1__hS(l_filePath, jgetf_TARGET_PATH_UNIX(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))) != 0)))) then
+                    if (jm_isTracked_1__hO__xAbFile(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper(this), l_file) != 0) then
+                        return 1
+                    else
+                    end
                 else
                 end
             else
             end
-        else
         end
-    end
-    return 0
+        return 0
     return 0
     return 0
 end
@@ -134,27 +134,27 @@ def DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__s_main_1__pA(p_
     l_result = 0
     DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__clinit()
     l_args = p_args
-    l_commonFileStrings = CommonDataFileStrings__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_list = BasicArrayListD__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hS(l_list, jgetf_JAVA(l_commonFileStrings))
-    if (jexc != 0) then
-        return 0
-    end
-    l_filePath = jr_str(jr_lit("jls_c9f0a812021ef562"))
-    l_result = jm_visit_1__hU(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1(l_list), AbFile__s_createAbFileFromRawPath_1__hS(l_filePath))
-    if (jexc != 0) then
-        return 0
-    end
-    jr_println(jr_concat(jr_concat(l_filePath, jr_str(jr_lit("jls_2c7417774217d723"))), jr_strOfBool(l_result)))
-    if (jexc != 0) then
-        return 0
-    end
+        l_commonFileStrings = CommonDataFileStrings__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        l_list = BasicArrayListD__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hS(l_list, jgetf_JAVA(l_commonFileStrings))
+        if (jexc != 0) then
+            return 0
+        end
+        l_filePath = jr_str(jr_lit("jls_c9f0a812021ef562"))
+        l_result = jm_visit_1__hU(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1(l_list), AbFile__s_createAbFileFromRawPath_1__hS(l_filePath))
+        if (jexc != 0) then
+            return 0
+        end
+        jr_println(jr_concat(jr_concat(l_filePath, jr_str(jr_lit("jls_2c7417774217d723"))), jr_strOfBool(l_result)))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

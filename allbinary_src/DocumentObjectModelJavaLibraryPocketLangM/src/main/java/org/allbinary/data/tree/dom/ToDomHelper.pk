@@ -53,13 +53,13 @@ def ToDomHelper__s_convertNull_1__pS(p_value)
     l_value = 0
     ToDomHelper__clinit()
     l_value = p_value
-    if (l_value == 0) then
-        l_value = jgetf_NULL_STRING(StringUtil__s_getInstance_0())
-        if (jexc != 0) then
-            return 0
+        if (l_value == 0) then
+            l_value = jgetf_NULL_STRING(StringUtil__s_getInstance_0())
+            if (jexc != 0) then
+                return 0
+            end
         end
-    end
-    return l_value
+        return l_value
     return 0
     return 0
 end

@@ -52,15 +52,15 @@ def ConstrainedMotionRectangles__init_2(this, p_motionRectangleConstraintsInterf
     l_motionRectangles = 0
     l_motionRectangleConstraintsInterface = p_motionRectangleConstraintsInterface
     l_motionRectangles = p_motionRectangles
-    MotionRectangles__init_2(this, ConstrainedMotionRectangles__uget_NAME(this), jm_getImageComparisonResult_0(l_motionRectangles))
-    if (jexc != 0) then
-        return 0
-    end
-    ConstrainedMotionRectangles__initFields(this)
-    jm_setMotionRectangleConstraintsInterface_1__hO(this, l_motionRectangleConstraintsInterface)
-    if (jexc != 0) then
-        return 0
-    end
+        MotionRectangles__init_2(this, ConstrainedMotionRectangles__uget_NAME(this), jm_getImageComparisonResult_0(l_motionRectangles))
+        if (jexc != 0) then
+            return 0
+        end
+        ConstrainedMotionRectangles__initFields(this)
+        jm_setMotionRectangleConstraintsInterface_1__hO__xMotionRectangleConstraintsInterface(this, l_motionRectangleConstraintsInterface)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -91,102 +91,102 @@ def ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO(this, p
     l_isTooBig = 0
     l_isValid = 0
     l_motionRectangles = p_motionRectangles
-    jm_putF_3__hSOS(ConstrainedMotionRectangles__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_6c82d879c9d1cd60")), jr_strOfLong(jm_size_0(jm_getVector_0(l_motionRectangles)))), this, jr_str(jr_lit("jls_3a546bcfe0f5d360")))
-    if (jexc != 0) then
-        return 0
-    end
-    l_bufferedImageArray = jm_getBufferedImages_0(jm_getImageComparisonResult_0(l_motionRectangles))
-    if (jexc != 0) then
-        return 0
-    end
-    l_bufferedImage = jr_aget(l_bufferedImageArray, 1)
-    if (jexc != 0) then
-        return 0
-    end
-    l_vector = BasicArrayListD__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_vector2 = jm_getVector_0(l_motionRectangles)
-    if (jexc != 0) then
-        return 0
-    end
-    l_size = jm_size_0(l_vector2)
-    if (jexc != 0) then
-        return 0
-    end
-    l_index = 0
-    jfirst_N69578 = 1
-    while true do
-        if (not (jfirst_N69578 != 0)) then
-            l_index = ji((l_index + 1))
-        end
-        jfirst_N69578 = 0
-        if (not (l_index < l_size)) then
-            break
-        end
-        l_motionRectangle = jm_get_1__hI(l_vector2, l_index)
+        jm_putF_3__hSOS(ConstrainedMotionRectangles__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_6c82d879c9d1cd60")), jr_strOfLong(jm_size_0(jm_getVector_0(l_motionRectangles)))), this, jr_str(jr_lit("jls_3a546bcfe0f5d360")))
         if (jexc != 0) then
-            break
+            return 0
         end
-        l_rectangle = jm_getRectangle_0(l_motionRectangle)
+        l_bufferedImageArray = jm_getBufferedImages_0(jm_getImageComparisonResult_0(l_motionRectangles))
         if (jexc != 0) then
-            break
+            return 0
         end
-        l_isTooSmall = jm_isTooSmall_1__hO(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle)
+        l_bufferedImage = jr_aget(l_bufferedImageArray, 1)
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (l_isTooSmall != 0) then
-            continue
-        end
-        l_isAreaTooSmall = jm_isAreaTooSmall_1__hO(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle)
+        l_vector = BasicArrayListD__new_0()
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (l_isAreaTooSmall != 0) then
-            continue
-        end
-        l_isTooBig = jm_isTooBig_1__hO(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle)
+        l_vector2 = jm_getVector_0(l_motionRectangles)
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (l_isTooBig != 0) then
-            continue
-        end
-        l_isValid = jm_isValid_3__hUOU(jm_getMotionRectangleConstraintsInterface_0(this), jm_getFrameTwo_0(jm_getImageComparisonResult_0(this)), l_bufferedImage, jm_getRectangle_0(l_motionRectangle))
+        l_size = jm_size_0(l_vector2)
         if (jexc != 0) then
-            break
+            return 0
         end
-        if (not (l_isValid != 0)) then
-            continue
-        end
-        if ((((not (l_isTooSmall != 0)) and (not (l_isAreaTooSmall != 0))) and (not (l_isTooBig != 0))) and (l_isValid != 0)) then
-            jm_add_1__hO(l_vector, l_motionRectangle)
+        l_index = 0
+        jfirst_N69578 = 1
+        while true do
+            if (not (jfirst_N69578 != 0)) then
+                l_index = ji((l_index + 1))
+            end
+            jfirst_N69578 = 0
+            if (not (l_index < l_size)) then
+                break
+            end
+            l_motionRectangle = jm_get_1__hI(l_vector2, l_index)
             if (jexc != 0) then
                 break
             end
+            l_rectangle = jm_getRectangle_0(l_motionRectangle)
+            if (jexc != 0) then
+                break
+            end
+            l_isTooSmall = jm_isTooSmall_1__hO__xRectangle(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle)
+            if (jexc != 0) then
+                break
+            end
+            if (l_isTooSmall != 0) then
+                continue
+            end
+            l_isAreaTooSmall = jm_isAreaTooSmall_1__hO__xRectangle(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle)
+            if (jexc != 0) then
+                break
+            end
+            if (l_isAreaTooSmall != 0) then
+                continue
+            end
+            l_isTooBig = jm_isTooBig_1__hO__xRectangle(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle)
+            if (jexc != 0) then
+                break
+            end
+            if (l_isTooBig != 0) then
+                continue
+            end
+            l_isValid = jm_isValid_3__hUOU(jm_getMotionRectangleConstraintsInterface_0(this), jm_getFrameTwo_0(jm_getImageComparisonResult_0(this)), l_bufferedImage, jm_getRectangle_0(l_motionRectangle))
+            if (jexc != 0) then
+                break
+            end
+            if (not (l_isValid != 0)) then
+                continue
+            end
+            if ((((not (l_isTooSmall != 0)) and (not (l_isAreaTooSmall != 0))) and (not (l_isTooBig != 0))) and (l_isValid != 0)) then
+                jm_add_1__hO__xMotionRectangle(l_vector, l_motionRectangle)
+            if (jexc != 0) then
+                break
+            end
+            end
         end
-    end
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setVector_1__hO(this, l_vector)
-    if (jexc != 0) then
-        return 0
-    end
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setVector_1__hO__xBasicArrayList(this, l_vector)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def ConstrainedMotionRectangles__m_getMotionRectangleConstraintsInterface_0(this)
-    return ConstrainedMotionRectangles__uget_motionRectangleConstraintsInterface(this)
+        return ConstrainedMotionRectangles__uget_motionRectangleConstraintsInterface(this)
     return 0
     return 0
 end
 def ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO(this, p_motionRectangleConstraintsInterface)
     l_motionRectangleConstraintsInterface = 0
     l_motionRectangleConstraintsInterface = p_motionRectangleConstraintsInterface
-    ConstrainedMotionRectangles__uset_motionRectangleConstraintsInterface(this, l_motionRectangleConstraintsInterface)
+        ConstrainedMotionRectangles__uset_motionRectangleConstraintsInterface(this, l_motionRectangleConstraintsInterface)
     return 0
     return 0
 end

@@ -37,15 +37,15 @@ end
 def BillingAddressesEntity__init_1(this, p_userName)
     l_userName = 0
     l_userName = p_userName
-    StreetAddressesEntity__init_1(this, l_userName)
-    if (jexc != 0) then
-        return 0
-    end
-    BillingAddressesEntity__initFields(this)
-    BillingAddressesEntity__u_setTableName_1__hS(this, BillingAddressesEntity__uget_TABLENAME(this))
-    if (jexc != 0) then
-        return 0
-    end
+        StreetAddressesEntity__init_1(this, l_userName)
+        if (jexc != 0) then
+            return 0
+        end
+        BillingAddressesEntity__initFields(this)
+        BillingAddressesEntity__u_setTableName_1__hS(this, BillingAddressesEntity__uget_TABLENAME(this))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

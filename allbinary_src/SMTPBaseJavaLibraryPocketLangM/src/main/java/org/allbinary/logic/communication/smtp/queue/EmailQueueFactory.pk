@@ -64,7 +64,7 @@ def EmailQueueFactory__new_0()
 end
 def EmailQueueFactory__s_getInstance_0()
     EmailQueueFactory__clinit()
-    return EmailQueueFactory__sget_emailQueueInterface()
+        return EmailQueueFactory__sget_emailQueueInterface()
     return 0
     return 0
 end

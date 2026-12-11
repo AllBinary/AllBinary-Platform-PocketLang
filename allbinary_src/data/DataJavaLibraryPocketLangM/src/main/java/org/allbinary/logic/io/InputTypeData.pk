@@ -49,7 +49,7 @@ def InputTypeData__initFields(this)
 end
 def InputTypeData__s_getInstance_0()
     InputTypeData__clinit()
-    return InputTypeData__sget_instance()
+        return InputTypeData__sget_instance()
     return 0
     return 0
 end

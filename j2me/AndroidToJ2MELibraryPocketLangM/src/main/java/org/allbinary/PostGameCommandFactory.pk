@@ -63,7 +63,7 @@ def PostGameCommandFactory__new_0()
 end
 def PostGameCommandFactory__s_getInstance_0()
     PostGameCommandFactory__clinit()
-    return PostGameCommandFactory__sget_instance()
+        return PostGameCommandFactory__sget_instance()
     return 0
     return 0
 end
@@ -72,24 +72,24 @@ def PostGameCommandFactory__m_addCommands_1__pO(this, p_canvas)
     l_operatingSystemInterface = 0
     l_gameCommandsFactory = 0
     l_canvas = p_canvas
-    l_operatingSystemInterface = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0())
-    if (jexc != 0) then
-        return 0
-    end
-    l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    if (not (jm_isOverScan_0(l_operatingSystemInterface) != 0)) then
-        jm_addCommand_1__hU(l_canvas, jgetf_TOGGLE_KEYBOARD(l_gameCommandsFactory))
+        l_operatingSystemInterface = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0())
         if (jexc != 0) then
             return 0
         end
-    end
-    jm_addCommands_1__hO(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas)
-    if (jexc != 0) then
-        return 0
-    end
+        l_gameCommandsFactory = GameCommandsFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        if (not (jm_isOverScan_0(l_operatingSystemInterface) != 0)) then
+            jm_addCommand_1__hU(l_canvas, jgetf_TOGGLE_KEYBOARD(l_gameCommandsFactory))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        jm_addCommands_1__hO__xMyCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

@@ -43,11 +43,11 @@ def StaticPagesDbInitInfo__initFields(this)
     return 0
 end
 def StaticPagesDbInitInfo__init_0(this)
-    DbInitInfo__init_2(this, StaticPagesDbInitInfo__uget_INITFILE(this), 1)
-    if (jexc != 0) then
-        return 0
-    end
-    StaticPagesDbInitInfo__initFields(this)
+        DbInitInfo__init_2(this, StaticPagesDbInitInfo__uget_INITFILE(this), 1)
+        if (jexc != 0) then
+            return 0
+        end
+        StaticPagesDbInitInfo__initFields(this)
     return 0
     return 0
 end
@@ -65,11 +65,11 @@ end
 def StaticPagesDbInitInfo__init_1(this, p_read)
     l_read = 0
     l_read = p_read
-    DbInitInfo__init_2(this, StaticPagesDbInitInfo__uget_INITFILE(this), l_read)
-    if (jexc != 0) then
-        return 0
-    end
-    StaticPagesDbInitInfo__initFields(this)
+        DbInitInfo__init_2(this, StaticPagesDbInitInfo__uget_INITFILE(this), l_read)
+        if (jexc != 0) then
+            return 0
+        end
+        StaticPagesDbInitInfo__initFields(this)
     return 0
     return 0
 end

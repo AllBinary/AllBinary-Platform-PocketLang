@@ -37,16 +37,16 @@ def MotionRectanglesResultsEvent__init_3(this, p_anyType, p_frame, p_motionRecta
     l_anyType = p_anyType
     l_frame = p_frame
     l_motionRectangles = p_motionRectangles
-    AllBinaryEventObject__init_1(this, l_anyType)
-    if (jexc != 0) then
-        return 0
-    end
-    MotionRectanglesResultsEvent__initFields(this)
-    MotionRectanglesResultsEvent__uset_frame(this, l_frame)
-    jm_setMotionRectangles_1__hO(this, l_motionRectangles)
-    if (jexc != 0) then
-        return 0
-    end
+        AllBinaryEventObject__init_1(this, l_anyType)
+        if (jexc != 0) then
+            return 0
+        end
+        MotionRectanglesResultsEvent__initFields(this)
+        MotionRectanglesResultsEvent__uset_frame(this, l_frame)
+        jm_setMotionRectangles_1__hO__xMotionRectangles(this, l_motionRectangles)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -62,19 +62,19 @@ def MotionRectanglesResultsEvent__new_3(p_anyType, p_frame, p_motionRectangles)
     return 0
 end
 def MotionRectanglesResultsEvent__m_getMotionRectangles_0(this)
-    return MotionRectanglesResultsEvent__uget_motionRectangles(this)
+        return MotionRectanglesResultsEvent__uget_motionRectangles(this)
     return 0
     return 0
 end
 def MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO(this, p_motionRectangles)
     l_motionRectangles = 0
     l_motionRectangles = p_motionRectangles
-    MotionRectanglesResultsEvent__uset_motionRectangles(this, l_motionRectangles)
+        MotionRectanglesResultsEvent__uset_motionRectangles(this, l_motionRectangles)
     return 0
     return 0
 end
 def MotionRectanglesResultsEvent__m_getFrame_0(this)
-    return MotionRectanglesResultsEvent__uget_frame(this)
+        return MotionRectanglesResultsEvent__uget_frame(this)
     return 0
     return 0
 end

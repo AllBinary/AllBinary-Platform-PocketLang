@@ -63,7 +63,7 @@ def DecalAnimationInterfaceFactory__new_0()
 end
 def DecalAnimationInterfaceFactory__s_getInstance_0()
     DecalAnimationInterfaceFactory__clinit()
-    return DecalAnimationInterfaceFactory__sget_instance()
+        return DecalAnimationInterfaceFactory__sget_instance()
     return 0
     return 0
 end
@@ -73,19 +73,19 @@ def DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO(this, p_basicGa
     l_animationInterfaceFactoryInterface = 0
     l_basicGameResources = p_basicGameResources
     l_basicColor = p_basicColor
-    l_animationInterfaceFactoryInterface = 0
-    if (l_basicColor == jgetf_RED(BasicColorFactory__s_getInstance_0())) then
-        l_animationInterfaceFactoryInterface = jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(l_basicGameResources))
-        if (jexc != 0) then
-            return 0
+        l_animationInterfaceFactoryInterface = 0
+        if (l_basicColor == jgetf_RED(BasicColorFactory__s_getInstance_0())) then
+            l_animationInterfaceFactoryInterface = jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(l_basicGameResources))
+            if (jexc != 0) then
+                return 0
+            end
+        else
+            l_animationInterfaceFactoryInterface = NullRotationAnimationFactory__s_getFactoryInstance_0()
+            if (jexc != 0) then
+                return 0
+            end
         end
-    else
-        l_animationInterfaceFactoryInterface = NullRotationAnimationFactory__s_getFactoryInstance_0()
-        if (jexc != 0) then
-            return 0
-        end
-    end
-    return l_animationInterfaceFactoryInterface
+        return l_animationInterfaceFactoryInterface
     return 0
     return 0
 end

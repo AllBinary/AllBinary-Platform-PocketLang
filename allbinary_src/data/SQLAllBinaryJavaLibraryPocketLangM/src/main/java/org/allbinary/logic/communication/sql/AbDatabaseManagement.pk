@@ -105,11 +105,11 @@ end
 def AbDatabaseManagement__init_1(this, p_databaseConnectionInfoInterface)
     l_databaseConnectionInfoInterface = 0
     l_databaseConnectionInfoInterface = p_databaseConnectionInfoInterface
-    AbSqlBean__init_1(this, l_databaseConnectionInfoInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    AbDatabaseManagement__initFields(this)
+        AbSqlBean__init_1(this, l_databaseConnectionInfoInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        AbDatabaseManagement__initFields(this)
     return 0
     return 0
 end
@@ -127,11 +127,11 @@ end
 def AbDatabaseManagement__init_b_1(this, p_connectionInfo)
     l_connectionInfo = 0
     l_connectionInfo = p_connectionInfo
-    AbSqlBean__init_1(this, l_connectionInfo)
-    if (jexc != 0) then
-        return 0
-    end
-    AbDatabaseManagement__initFields(this)
+        AbSqlBean__init_1(this, l_connectionInfo)
+        if (jexc != 0) then
+            return 0
+        end
+        AbDatabaseManagement__initFields(this)
     return 0
     return 0
 end
@@ -149,26 +149,26 @@ end
 def AbDatabaseManagement__m_getHostName_0(this)
     l_addr = 0
     l_e = 0
-    while true do
-        l_addr = InetAddress__s_getLocalHost_0()
-        if (jexc != 0) then
+        while true do
+            l_addr = InetAddress__s_getLocalHost_0()
+            if (jexc != 0) then
+                break
+            end
+            return jm_getHostName_0(l_addr)
             break
         end
-        return jm_getHostName_0(l_addr)
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(AbDatabaseManagement__uget_logUtil(this), AbDatabaseManagement__uget_FAILED(this), this, AbDatabaseManagement__uget_GET_HOST_NAME(this), l_e)
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(AbDatabaseManagement__uget_logUtil(this), AbDatabaseManagement__uget_FAILED(this), this, AbDatabaseManagement__uget_GET_HOST_NAME(this), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+            return 0
+        end
         if (jexc != 0) then
             return 0
         end
-        return 0
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -183,63 +183,63 @@ def AbDatabaseManagement__m_addDbUser_4__pSSSS(this, p_hostName, p_db, p_userNam
     l_db = p_db
     l_userName = p_userName
     l_password = p_password
-    l_stringBuffer = StringMaker__new_0()
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_GRANT_ALL(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, l_db)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_DOT_STAR(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_TO(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, l_userName)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, l_hostName)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_IDENTIFIED_BY(this))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, l_password)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_WITH_GRANT_OPTION(this))
-    if (jexc != 0) then
-        return 0
-    end
-    l_sqlStatement = jm_toString_0(l_stringBuffer)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(AbDatabaseManagement__uget_sqlCommandLog(this), l_sqlStatement)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_append_1__hS(AbDatabaseManagement__uget_sqlCommandLog(this), jgetf_NEW_LINE(AbDatabaseManagement__uget_commonSeps(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    AbSqlBean__m_executeSQLStatement_1__hS(this, l_sqlStatement)
-    if (jexc != 0) then
-        return 0
-    end
-    return 1
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_GRANT_ALL(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, l_db)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_DOT_STAR(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_TO(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, l_userName)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, l_hostName)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_IDENTIFIED_BY(this))
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, l_password)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(l_stringBuffer, AbDatabaseManagement__uget_WITH_GRANT_OPTION(this))
+        if (jexc != 0) then
+            return 0
+        end
+        l_sqlStatement = jm_toString_0(l_stringBuffer)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(AbDatabaseManagement__uget_sqlCommandLog(this), l_sqlStatement)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_append_1__hS(AbDatabaseManagement__uget_sqlCommandLog(this), jgetf_NEW_LINE(AbDatabaseManagement__uget_commonSeps(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        AbSqlBean__m_executeSQLStatement_1__hS(this, l_sqlStatement)
+        if (jexc != 0) then
+            return 0
+        end
+        return 1
     return 0
     return 0
 end
@@ -252,36 +252,36 @@ def AbDatabaseManagement__m_addDbUser_3__pSSS(this, p_db, p_userName, p_password
     l_db = p_db
     l_userName = p_userName
     l_password = p_password
-    while true do
-        jm_addDbUser_4__hSSSS(this, AbDatabaseManagement__uget_AT_LOCALHOST(this), l_db, l_userName, l_password)
-        if (jexc != 0) then
-            break
-        end
-        l_hostName = jm_getHostName_0(this)
-        if (jexc != 0) then
-            break
-        end
-        if (l_hostName != 0) then
-            jm_addDbUser_4__hSSSS(this, l_hostName, l_db, l_userName, l_password)
+        while true do
+            jm_addDbUser_4__hSSSS(this, AbDatabaseManagement__uget_AT_LOCALHOST(this), l_db, l_userName, l_password)
             if (jexc != 0) then
                 break
             end
+            l_hostName = jm_getHostName_0(this)
+            if (jexc != 0) then
+                break
+            end
+            if (l_hostName != 0) then
+                jm_addDbUser_4__hSSSS(this, l_hostName, l_db, l_userName, l_password)
+                if (jexc != 0) then
+                    break
+                end
+            end
+            return 1
+            break
         end
-        return 1
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(AbDatabaseManagement__uget_logUtil(this), jr_concat(AbDatabaseManagement__uget_UNABLE_TO_CREATE_USER(this), l_userName), this, AbDatabaseManagement__uget_METHOD_ADD_USER(this), l_e)
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(AbDatabaseManagement__uget_logUtil(this), jr_concat(AbDatabaseManagement__uget_UNABLE_TO_CREATE_USER(this), l_userName), this, AbDatabaseManagement__uget_METHOD_ADD_USER(this), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+            return 0
+        end
         if (jexc != 0) then
             return 0
         end
-        return 0
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end
@@ -290,35 +290,35 @@ def AbDatabaseManagement__m_addDb_1__pS(this, p_db)
     l_sqlStatement = 0
     l_e = 0
     l_db = p_db
-    while true do
-        l_sqlStatement = jr_concat(jgetf_CREATE_DATABASE(AbDatabaseManagement__uget_sqlStrings(this)), l_db)
-        jm_append_1__hS(AbDatabaseManagement__uget_sqlCommandLog(this), l_sqlStatement)
-        if (jexc != 0) then
+        while true do
+            l_sqlStatement = jr_concat(jgetf_CREATE_DATABASE(AbDatabaseManagement__uget_sqlStrings(this)), l_db)
+            jm_append_1__hS(AbDatabaseManagement__uget_sqlCommandLog(this), l_sqlStatement)
+            if (jexc != 0) then
+                break
+            end
+            jm_append_1__hS(AbDatabaseManagement__uget_sqlCommandLog(this), jgetf_NEW_LINE(AbDatabaseManagement__uget_commonSeps(this)))
+            if (jexc != 0) then
+                break
+            end
+            AbSqlBean__m_executeSQLStatement_1__hS(this, l_sqlStatement)
+            if (jexc != 0) then
+                break
+            end
+            return 1
             break
         end
-        jm_append_1__hS(AbDatabaseManagement__uget_sqlCommandLog(this), jgetf_NEW_LINE(AbDatabaseManagement__uget_commonSeps(this)))
-        if (jexc != 0) then
-            break
+        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+            l_e = jexc
+            jexc = 0
+            jm_put_4__hSOSU(AbDatabaseManagement__uget_logUtil(this), jr_concat(AbDatabaseManagement__uget_UNABLE_TO_CREATE_DATABASE(this), l_db), this, AbDatabaseManagement__uget_METHOD_ADD_DB(this), l_e)
+            if (jexc != 0) then
+                return 0
+            end
+            return 0
         end
-        AbSqlBean__m_executeSQLStatement_1__hS(this, l_sqlStatement)
-        if (jexc != 0) then
-            break
-        end
-        return 1
-        break
-    end
-    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-        l_e = jexc
-        jexc = 0
-        jm_put_4__hSOSU(AbDatabaseManagement__uget_logUtil(this), jr_concat(AbDatabaseManagement__uget_UNABLE_TO_CREATE_DATABASE(this), l_db), this, AbDatabaseManagement__uget_METHOD_ADD_DB(this), l_e)
         if (jexc != 0) then
             return 0
         end
-        return 0
-    end
-    if (jexc != 0) then
-        return 0
-    end
     return 0
     return 0
 end

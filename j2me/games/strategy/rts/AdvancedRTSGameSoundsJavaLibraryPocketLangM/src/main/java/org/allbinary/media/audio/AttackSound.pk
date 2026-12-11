@@ -42,11 +42,11 @@ def AttackSound__initFields(this)
     return 0
 end
 def AttackSound__init_0(this)
-    CompositeSound__init_1(this, jr_str(jr_lit("jls_4008e151f1220347")))
-    if (jexc != 0) then
-        return 0
-    end
-    AttackSound__initFields(this)
+        CompositeSound__init_1(this, jr_str(jr_lit("jls_4008e151f1220347")))
+        if (jexc != 0) then
+            return 0
+        end
+        AttackSound__initFields(this)
     return 0
     return 0
 end
@@ -63,7 +63,7 @@ def AttackSound__new_0()
 end
 def AttackSound__s_getInstance_0()
     AttackSound__clinit()
-    return AttackSound__sget_soundInterface()
+        return AttackSound__sget_soundInterface()
     return 0
     return 0
 end

@@ -53,7 +53,7 @@ def PathFindingNodeCostInfoData__initFields(this)
 end
 def PathFindingNodeCostInfoData__s_getInstance_0()
     PathFindingNodeCostInfoData__clinit()
-    return PathFindingNodeCostInfoData__sget_instance()
+        return PathFindingNodeCostInfoData__sget_instance()
     return 0
     return 0
 end

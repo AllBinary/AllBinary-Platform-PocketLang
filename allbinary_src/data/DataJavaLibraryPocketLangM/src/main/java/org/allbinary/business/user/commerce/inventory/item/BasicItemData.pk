@@ -180,7 +180,7 @@ def BasicItemData__new_0()
 end
 def BasicItemData__s_getInstance_0()
     BasicItemData__clinit()
-    return BasicItemData__sget_instance()
+        return BasicItemData__sget_instance()
     return 0
     return 0
 end

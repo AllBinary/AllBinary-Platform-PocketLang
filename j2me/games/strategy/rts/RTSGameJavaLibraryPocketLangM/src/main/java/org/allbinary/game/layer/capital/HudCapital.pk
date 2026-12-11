@@ -38,7 +38,7 @@ def HudCapital__init_1(this, p_moneyGraphic)
         return 0
     end
     HudCapital__initFields(this)
-    HudCapital__uset_capitalGraphic(this, l_moneyGraphic)
+        HudCapital__uset_capitalGraphic(this, l_moneyGraphic)
     return 0
     return 0
 end
@@ -56,33 +56,33 @@ end
 def HudCapital__m_removeMoney_1__pI(this, p_points)
     l_points = 0
     l_points = p_points
-    Capital__m_removeMoney_1__hI(this, l_points)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_reduce_1__hI(HudCapital__uget_capitalGraphic(this), l_points)
-    if (jexc != 0) then
-        return 0
-    end
+        Capital__m_removeMoney_1__hI(this, l_points)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_reduce_1__hI(HudCapital__uget_capitalGraphic(this), l_points)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
 def HudCapital__m_getTotalMoney_0(this)
-    return jm_get_0(HudCapital__uget_capitalGraphic(this))
+        return jm_get_0(HudCapital__uget_capitalGraphic(this))
     return 0
     return 0
 end
 def HudCapital__m_addMoney_1__pI(this, p_points)
     l_points = 0
     l_points = p_points
-    Capital__m_addMoney_1__hI(this, l_points)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_add_1__hI(HudCapital__uget_capitalGraphic(this), l_points)
-    if (jexc != 0) then
-        return 0
-    end
+        Capital__m_addMoney_1__hI(this, l_points)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_add_1__hI(HudCapital__uget_capitalGraphic(this), l_points)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

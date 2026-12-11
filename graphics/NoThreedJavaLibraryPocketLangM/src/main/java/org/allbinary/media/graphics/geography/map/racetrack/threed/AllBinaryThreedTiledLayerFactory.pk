@@ -63,7 +63,7 @@ def AllBinaryThreedTiledLayerFactory__new_0()
 end
 def AllBinaryThreedTiledLayerFactory__s_getInstance_0()
     AllBinaryThreedTiledLayerFactory__clinit()
-    return AllBinaryThreedTiledLayerFactory__sget_instance()
+        return AllBinaryThreedTiledLayerFactory__sget_instance()
     return 0
     return 0
 end
@@ -72,10 +72,10 @@ def AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO(this, p_raceTrackInfo
     l_raceTrackData = 0
     l_raceTrackInfo = p_raceTrackInfo
     l_raceTrackData = p_raceTrackData
-    jthrow(Exception__new_1(jr_str(jr_lit("jls_f5557e83150e26c9"))))
-    if (jexc != 0) then
-        return 0
-    end
+        jthrow(Exception__new_1(jr_str(jr_lit("jls_f5557e83150e26c9"))))
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end

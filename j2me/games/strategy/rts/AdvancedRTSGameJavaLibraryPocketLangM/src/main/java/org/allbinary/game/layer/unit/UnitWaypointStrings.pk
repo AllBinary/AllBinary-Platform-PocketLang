@@ -136,7 +136,7 @@ def UnitWaypointStrings__new_0()
 end
 def UnitWaypointStrings__s_getInstance_0()
     UnitWaypointStrings__clinit()
-    return UnitWaypointStrings__sget_instance()
+        return UnitWaypointStrings__sget_instance()
     return 0
     return 0
 end

@@ -58,16 +58,16 @@ def LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO(this, p_userEmai
     l_userEmailInfoEvent = 0
     l_message = 0
     l_userEmailInfoEvent = p_userEmailInfoEvent
-    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-        l_message = jr_concat(jr_str(jr_lit("jls_b03d614fbc870d8f")), jm_toString_0(l_userEmailInfoEvent))
-        if (jexc != 0) then
-            return 0
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            l_message = jr_concat(jr_str(jr_lit("jls_b03d614fbc870d8f")), jm_toString_0(l_userEmailInfoEvent))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_putF_3__hSOS(LogUserEmailEventListenerModule__uget_logUtil(this), l_message, this, jr_str(jr_lit("jls_129d9d02e78c3248")))
+            if (jexc != 0) then
+                return 0
+            end
         end
-        jm_putF_3__hSOS(LogUserEmailEventListenerModule__uget_logUtil(this), l_message, this, jr_str(jr_lit("jls_129d9d02e78c3248")))
-        if (jexc != 0) then
-            return 0
-        end
-    end
     return 0
     return 0
 end

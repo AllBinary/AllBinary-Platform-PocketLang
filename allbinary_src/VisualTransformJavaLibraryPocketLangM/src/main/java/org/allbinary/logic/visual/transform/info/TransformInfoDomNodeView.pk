@@ -34,11 +34,11 @@ def TransformInfoDomNodeView__init_2(this, p_transformInfoInterface, p_mapping)
     l_mapping = 0
     l_transformInfoInterface = p_transformInfoInterface
     l_mapping = p_mapping
-    TransformInfoDomNode__init_2(this, l_transformInfoInterface, l_mapping)
-    if (jexc != 0) then
-        return 0
-    end
-    TransformInfoDomNodeView__initFields(this)
+        TransformInfoDomNode__init_2(this, l_transformInfoInterface, l_mapping)
+        if (jexc != 0) then
+            return 0
+        end
+        TransformInfoDomNodeView__initFields(this)
     return 0
     return 0
 end
@@ -56,11 +56,11 @@ end
 def TransformInfoDomNodeView__init_1(this, p_transformInfoInterface)
     l_transformInfoInterface = 0
     l_transformInfoInterface = p_transformInfoInterface
-    TransformInfoDomNode__init_1(this, l_transformInfoInterface)
-    if (jexc != 0) then
-        return 0
-    end
-    TransformInfoDomNodeView__initFields(this)
+        TransformInfoDomNode__init_1(this, l_transformInfoInterface)
+        if (jexc != 0) then
+            return 0
+        end
+        TransformInfoDomNodeView__initFields(this)
     return 0
     return 0
 end
@@ -80,11 +80,11 @@ def TransformInfoDomNodeView__init_b_2(this, p_name, p_mappedName)
     l_mappedName = 0
     l_name = p_name
     l_mappedName = p_mappedName
-    TransformInfoDomNode__init_2(this, l_name, l_mappedName)
-    if (jexc != 0) then
-        return 0
-    end
-    TransformInfoDomNodeView__initFields(this)
+        TransformInfoDomNode__init_2(this, l_name, l_mappedName)
+        if (jexc != 0) then
+            return 0
+        end
+        TransformInfoDomNodeView__initFields(this)
     return 0
     return 0
 end
@@ -102,11 +102,11 @@ end
 def TransformInfoDomNodeView__init_b_1(this, p_name)
     l_name = 0
     l_name = p_name
-    TransformInfoDomNode__init_2(this, l_name, 0)
-    if (jexc != 0) then
-        return 0
-    end
-    TransformInfoDomNodeView__initFields(this)
+        TransformInfoDomNode__init_2(this, l_name, 0)
+        if (jexc != 0) then
+            return 0
+        end
+        TransformInfoDomNodeView__initFields(this)
     return 0
     return 0
 end
@@ -129,45 +129,45 @@ def TransformInfoDomNodeView__m_toXmlNode_1__pO(this, p_document)
     l_componentNodeAttributes = 0
     l_mappedNameAttr = 0
     l_document = p_document
-    l_transformInfoData = TransformInfoData__s_getInstance_0()
-    if (jexc != 0) then
-        return 0
-    end
-    l_subViewNode = jm_createElement_1__hS(l_document, jgetf_NAME(l_transformInfoData))
-    if (jexc != 0) then
-        return 0
-    end
-    l_viewNameAttr = jm_createAttribute_1__hS(l_document, jgetf_NAME(l_transformInfoData))
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setValue_1__hS(l_viewNameAttr, jm_getName_0(jm_getTransformInfoInterface_0(this)))
-    if (jexc != 0) then
-        return 0
-    end
-    l_componentNodeAttributes = jm_getAttributes_0(l_subViewNode)
-    if (jexc != 0) then
-        return 0
-    end
-    jm_setNamedItem_1__hO(l_componentNodeAttributes, l_viewNameAttr)
-    if (jexc != 0) then
-        return 0
-    end
-    if (jm_getMappedName_0(this) != 0) then
-        l_mappedNameAttr = jm_createAttribute_1__hS(l_document, jgetf_MAPPED(l_transformInfoData))
+        l_transformInfoData = TransformInfoData__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-        jm_setValue_1__hU(l_mappedNameAttr, jm_getMappedName_0(this))
+        l_subViewNode = jm_createElement_1__hS(l_document, jgetf_NAME(l_transformInfoData))
         if (jexc != 0) then
             return 0
         end
-        jm_setNamedItem_1__hO(l_componentNodeAttributes, l_mappedNameAttr)
+        l_viewNameAttr = jm_createAttribute_1__hS(l_document, jgetf_NAME(l_transformInfoData))
         if (jexc != 0) then
             return 0
         end
-    end
-    return l_subViewNode
+        jm_setValue_1__hS(l_viewNameAttr, jm_getName_0(jm_getTransformInfoInterface_0(this)))
+        if (jexc != 0) then
+            return 0
+        end
+        l_componentNodeAttributes = jm_getAttributes_0(l_subViewNode)
+        if (jexc != 0) then
+            return 0
+        end
+        jm_setNamedItem_1__hO__xAttr(l_componentNodeAttributes, l_viewNameAttr)
+        if (jexc != 0) then
+            return 0
+        end
+        if (jm_getMappedName_0(this) != 0) then
+            l_mappedNameAttr = jm_createAttribute_1__hS(l_document, jgetf_MAPPED(l_transformInfoData))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_setValue_1__hU(l_mappedNameAttr, jm_getMappedName_0(this))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_setNamedItem_1__hO__xAttr(l_componentNodeAttributes, l_mappedNameAttr)
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        return l_subViewNode
     return 0
     return 0
 end

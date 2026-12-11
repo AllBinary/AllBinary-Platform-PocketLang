@@ -35,15 +35,15 @@ def ImageComparisonResultsEvent__init_2(this, p_anyType, p_imageComparisonInfo)
     l_imageComparisonInfo = 0
     l_anyType = p_anyType
     l_imageComparisonInfo = p_imageComparisonInfo
-    AllBinaryEventObject__init_1(this, l_anyType)
-    if (jexc != 0) then
-        return 0
-    end
-    ImageComparisonResultsEvent__initFields(this)
-    jm_setImageComparisonResult_1__hO(this, l_imageComparisonInfo)
-    if (jexc != 0) then
-        return 0
-    end
+        AllBinaryEventObject__init_1(this, l_anyType)
+        if (jexc != 0) then
+            return 0
+        end
+        ImageComparisonResultsEvent__initFields(this)
+        jm_setImageComparisonResult_1__hO__xImageComparisonResult(this, l_imageComparisonInfo)
+        if (jexc != 0) then
+            return 0
+        end
     return 0
     return 0
 end
@@ -59,14 +59,14 @@ def ImageComparisonResultsEvent__new_2(p_anyType, p_imageComparisonInfo)
     return 0
 end
 def ImageComparisonResultsEvent__m_getImageComparisonResult_0(this)
-    return ImageComparisonResultsEvent__uget_imageComparisonResult(this)
+        return ImageComparisonResultsEvent__uget_imageComparisonResult(this)
     return 0
     return 0
 end
 def ImageComparisonResultsEvent__m_setImageComparisonResult_1__pO(this, p_imageComparisonResult)
     l_imageComparisonResult = 0
     l_imageComparisonResult = p_imageComparisonResult
-    ImageComparisonResultsEvent__uset_imageComparisonResult(this, l_imageComparisonResult)
+        ImageComparisonResultsEvent__uset_imageComparisonResult(this, l_imageComparisonResult)
     return 0
     return 0
 end

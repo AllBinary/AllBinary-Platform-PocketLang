@@ -73,7 +73,7 @@ def StoreFrontUsersStatisticsData__new_0()
 end
 def StoreFrontUsersStatisticsData__s_getInstance_0()
     StoreFrontUsersStatisticsData__clinit()
-    return StoreFrontUsersStatisticsData__sget_instance()
+        return StoreFrontUsersStatisticsData__sget_instance()
     return 0
     return 0
 end

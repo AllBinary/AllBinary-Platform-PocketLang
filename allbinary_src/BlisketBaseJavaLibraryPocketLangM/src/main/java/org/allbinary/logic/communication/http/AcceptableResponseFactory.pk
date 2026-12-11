@@ -76,7 +76,7 @@ def AcceptableResponseFactory__new_0()
 end
 def AcceptableResponseFactory__s_getInstance_0()
     AcceptableResponseFactory__clinit()
-    return AcceptableResponseFactory__sget_instance()
+        return AcceptableResponseFactory__sget_instance()
     return 0
     return 0
 end

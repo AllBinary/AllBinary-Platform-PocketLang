@@ -76,7 +76,7 @@ def MusicStrings__new_0()
 end
 def MusicStrings__s_getInstance_0()
     MusicStrings__clinit()
-    return MusicStrings__sget_instance()
+        return MusicStrings__sget_instance()
     return 0
     return 0
 end

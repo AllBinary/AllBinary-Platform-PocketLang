@@ -42,9 +42,9 @@ def SimplePathFinderGraphVisitorFactory__init_3(this, p_edgeMinimum, p_minPathWe
         return 0
     end
     SimplePathFinderGraphVisitorFactory__initFields(this)
-    SimplePathFinderGraphVisitorFactory__uset_edgeMinimum(this, l_edgeMinimum)
-    SimplePathFinderGraphVisitorFactory__uset_minPathWeight(this, l_minPathWeight)
-    SimplePathFinderGraphVisitorFactory__uset_maxPathWeight(this, l_maxPathWeight)
+        SimplePathFinderGraphVisitorFactory__uset_edgeMinimum(this, l_edgeMinimum)
+        SimplePathFinderGraphVisitorFactory__uset_minPathWeight(this, l_minPathWeight)
+        SimplePathFinderGraphVisitorFactory__uset_maxPathWeight(this, l_maxPathWeight)
     return 0
     return 0
 end
@@ -62,7 +62,7 @@ end
 def SimplePathFinderGraphVisitorFactory__m_getInstance_1__pO(this, p_geographicMapInterface)
     l_geographicMapInterface = 0
     l_geographicMapInterface = p_geographicMapInterface
-    return BasePathFinderGraphVisitor__new_4(l_geographicMapInterface, SimplePathFinderGraphVisitorFactory__uget_edgeMinimum(this), SimplePathFinderGraphVisitorFactory__uget_minPathWeight(this), SimplePathFinderGraphVisitorFactory__uget_maxPathWeight(this))
+        return BasePathFinderGraphVisitor__new_4(l_geographicMapInterface, SimplePathFinderGraphVisitorFactory__uget_edgeMinimum(this), SimplePathFinderGraphVisitorFactory__uget_minPathWeight(this), SimplePathFinderGraphVisitorFactory__uget_maxPathWeight(this))
     return 0
     return 0
 end
