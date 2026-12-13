@@ -68,7 +68,7 @@ def DamageableBaseBehavior__s_getInstance_0()
     return 0
 end
 def DamageableBaseBehavior__m_getName_0(this)
-        return jr_classNameOf(this)
+        return jm_getName_0(Object__m_getClass_0(this))
     return 0
     return 0
 end

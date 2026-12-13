@@ -80,7 +80,7 @@ def StraightMultiProjectileWeaponPart__new_7(p_animationInterface, p_sourceLayer
     return this
     return 0
 end
-def StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface)
+def StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface)
     l_allbinaryLayerManager = 0
     l_angle = 0
     l_otherAngle = 0
@@ -99,7 +99,7 @@ def StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this, p_allbinar
     l_increment = 0
     l_next = 0
     l_index = 0
-    jfirst_N74354 = 0
+    jfirst_N75768 = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_angle = p_angle
     l_otherAngle = p_otherAngle
@@ -130,12 +130,12 @@ def StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this, p_allbinar
         l_increment = jidiv(l_reducedWidth, (ji((StraightMultiProjectileWeaponPart__uget_total(this) - 1))))
         l_next = ji((0 - l_halfWidth))
         l_index = 0
-        jfirst_N74354 = 1
+        jfirst_N75768 = 1
         while true do
-            if (not (jfirst_N74354 != 0)) then
+            if (not (jfirst_N75768 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N74354 = 0
+            jfirst_N75768 = 0
             if (not (l_index < StraightMultiProjectileWeaponPart__uget_total(this))) then
                 break
             end
@@ -153,7 +153,7 @@ def StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO(this, p_allbinar
             if (jexc != 0) then
                 break
             end
-            jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer))
+            jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer)
             if (jexc != 0) then
                 break
             end

@@ -75,7 +75,7 @@ def BasicInputMappingHelpPaintable__m_update_2__pOO(this, p_selectedGameKey, p_s
     l_gameKey = 0
     l_list = 0
     l_index = 0
-    jfirst_N69665 = 0
+    jfirst_N69264 = 0
     l_selectedGameKey = p_selectedGameKey
     l_selectedInput = p_selectedInput
         l_gameKeyMapping = jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())
@@ -96,12 +96,12 @@ def BasicInputMappingHelpPaintable__m_update_2__pOO(this, p_selectedGameKey, p_s
         l_gameKey = 0
         l_list = 0
         l_index = 0
-        jfirst_N69665 = 1
+        jfirst_N69264 = 1
         while true do
-            if (not (jfirst_N69665 != 0)) then
+            if (not (jfirst_N69264 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69665 = 0
+            jfirst_N69264 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -144,7 +144,7 @@ def BasicInputMappingHelpPaintable__m_get_1__pO(this, p_keyList)
     l_key = 0
     l_size = 0
     l_index = 0
-    jfirst_N70340 = 0
+    jfirst_N69939 = 0
     l_keyList = p_keyList
         l_commonSeps = CommonSeps__s_getInstance_0()
         if (jexc != 0) then
@@ -161,12 +161,12 @@ def BasicInputMappingHelpPaintable__m_get_1__pO(this, p_keyList)
             return 0
         end
         l_index = 0
-        jfirst_N70340 = 1
+        jfirst_N69939 = 1
         while true do
-            if (not (jfirst_N70340 != 0)) then
+            if (not (jfirst_N69939 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70340 = 0
+            jfirst_N69939 = 0
             if (not (l_index < l_size)) then
                 break
             end

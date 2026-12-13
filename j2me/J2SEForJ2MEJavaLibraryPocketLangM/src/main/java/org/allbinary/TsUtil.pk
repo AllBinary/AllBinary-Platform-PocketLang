@@ -107,7 +107,7 @@ def TsUtil__m_getRecord_2__pOI(this, p_anyType, p_recordId)
     l_recordId = 0
     l_recordStore = 0
     l_data = 0
-    jtmp_N74731 = 0
+    jtmp_N71984 = 0
     l_anyType = p_anyType
     l_recordId = p_recordId
         l_recordStore = l_anyType
@@ -122,11 +122,11 @@ def TsUtil__m_getRecord_2__pOI(this, p_anyType, p_recordId)
                 return 0
             end
         if (jr_alen(l_data) < 1) then
-            jtmp_N74731 = jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
+            jtmp_N71984 = jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())
         else
-            jtmp_N74731 = l_data
+            jtmp_N71984 = l_data
         end
-        return jtmp_N74731
+        return jtmp_N71984
     return 0
     return 0
 end
@@ -160,7 +160,7 @@ end
 def TsUtil__m_getClassClassLoader_1__pO(this, p_anyType)
     l_anyType = 0
     l_anyType = p_anyType
-        return jm_getClassLoader_0(jr_classNameOf(l_anyType))
+        return jm_getClassLoader_0(Object__m_getClass_0(l_anyType))
     return 0
     return 0
 end

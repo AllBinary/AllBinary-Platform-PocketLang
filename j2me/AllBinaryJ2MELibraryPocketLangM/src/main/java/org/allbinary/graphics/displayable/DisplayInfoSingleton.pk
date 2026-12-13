@@ -180,7 +180,7 @@ end
 def DisplayInfoSingleton__init_0(this)
     l_size = 0
     l_index = 0
-    jfirst_N78942 = 0
+    jfirst_N73227 = 0
     Object__init_0(this)
     if (jexc != 0) then
         return 0
@@ -188,12 +188,12 @@ def DisplayInfoSingleton__init_0(this)
     DisplayInfoSingleton__initFields(this)
         l_size = jr_alen(DisplayInfoSingleton__uget_last(this))
         l_index = 0
-        jfirst_N78942 = 1
+        jfirst_N73227 = 1
         while true do
-            if (not (jfirst_N78942 != 0)) then
+            if (not (jfirst_N73227 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N78942 = 0
+            jfirst_N73227 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -721,7 +721,7 @@ def DisplayInfoSingleton__m_toString_0(this)
 end
 def DisplayInfoSingleton__m_toStringAppend_1__pO(this, p_stringBuffer)
     l_stringBuffer = 0
-    jtmp_N88235 = 0
+    jtmp_N82520 = 0
     l_stringBuffer = p_stringBuffer
         jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO(this))
         if (jexc != 0) then
@@ -824,11 +824,11 @@ def DisplayInfoSingleton__m_toStringAppend_1__pO(this, p_stringBuffer)
             return 0
         end
         if (jm_isPortrait_0(this) != 0) then
-            jtmp_N88235 = DisplayInfoSingleton__uget_PORTRAIT(this)
+            jtmp_N82520 = DisplayInfoSingleton__uget_PORTRAIT(this)
         else
-            jtmp_N88235 = DisplayInfoSingleton__uget_LANDSCAPE(this)
+            jtmp_N82520 = DisplayInfoSingleton__uget_LANDSCAPE(this)
         end
-        jm_append_1(l_stringBuffer, jr_strOf(jtmp_N88235))
+        jm_append_1(l_stringBuffer, jr_strOf(jtmp_N82520))
         if (jexc != 0) then
             return 0
         end

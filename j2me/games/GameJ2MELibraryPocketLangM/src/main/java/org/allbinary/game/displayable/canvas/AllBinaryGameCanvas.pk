@@ -728,7 +728,7 @@ def AllBinaryGameCanvas__m_updateMenu2_0(this)
     l_items = 0
     l_size = 0
     l_index = 0
-    jfirst_N112445 = 0
+    jfirst_N113055 = 0
     l_formType = 0
     l_rectangle = 0
         l_scrollSelectionForm = jm_getMenuForm_0(this)
@@ -753,12 +753,12 @@ def AllBinaryGameCanvas__m_updateMenu2_0(this)
         end
         l_size = jr_alen(l_items)
         l_index = 0
-        jfirst_N112445 = 1
+        jfirst_N113055 = 1
         while true do
-            if (not (jfirst_N112445 != 0)) then
+            if (not (jfirst_N113055 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N112445 = 0
+            jfirst_N113055 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -1636,19 +1636,19 @@ def AllBinaryGameCanvas__m_removeAllGameKeyInputListeners_0(this)
 end
 def AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0(this)
     l_index = 0
-    jfirst_N121286 = 0
+    jfirst_N121896 = 0
     l_playerGameInput = 0
         jm_putF_3__hSOS(AllBinaryGameCanvas__uget_logUtil(this), jr_str(jr_lit("jls_45ec409956035912")), this, jr_str(jr_lit("jls_b7633a2b25d1df9b")))
         if (jexc != 0) then
             return 0
         end
         l_index = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-        jfirst_N121286 = 1
+        jfirst_N121896 = 1
         while true do
-            if (not (jfirst_N121286 != 0)) then
+            if (not (jfirst_N121896 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N121286 = 0
+            jfirst_N121896 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -1909,19 +1909,19 @@ end
 def AllBinaryGameCanvas__m_buildGame2_0(this)
     l_playerGameInput = 0
     l_index = 0
-    jfirst_N123882 = 0
+    jfirst_N124492 = 0
         PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_ENABLE_PLAYER_GAME_INPUTS(AllBinaryGameCanvas__uget_gameInputStrings(this))), jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)))), this, AllBinaryGameCanvas__uget_BUILD_GAME(this))
         if (jexc != 0) then
             return 0
         end
         l_playerGameInput = 0
         l_index = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-        jfirst_N123882 = 1
+        jfirst_N124492 = 1
         while true do
-            if (not (jfirst_N123882 != 0)) then
+            if (not (jfirst_N124492 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N123882 = 0
+            jfirst_N124492 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -2804,15 +2804,15 @@ end
 def AllBinaryGameCanvas__m_clearPlayerGameInputList_0(this)
     l_playerGameInput = 0
     l_index = 0
-    jfirst_N133281 = 0
+    jfirst_N133891 = 0
         l_playerGameInput = 0
         l_index = ji((jm_size_0(AllBinaryGameCanvas__uget_localPlayerGameInputList(this)) - 1))
-        jfirst_N133281 = 1
+        jfirst_N133891 = 1
         while true do
-            if (not (jfirst_N133281 != 0)) then
+            if (not (jfirst_N133891 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N133281 = 0
+            jfirst_N133891 = 0
             if (not (l_index >= 0)) then
                 break
             end
