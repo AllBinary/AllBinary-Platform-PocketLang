@@ -48,7 +48,7 @@ def AnalogLocationInputProcessor__new_0()
     return this
     return 0
 end
-def AnalogLocationInputProcessor__m_process_2__pOO(this, p_allbinaryLayerManager, p_analogLocationInput)
+def AnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput(this, p_allbinaryLayerManager, p_analogLocationInput)
     l_allbinaryLayerManager = 0
     l_analogLocationInput = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager

@@ -125,7 +125,7 @@ def InputFactory__new_0()
     return this
     return 0
 end
-def InputFactory__m_add_2__pIO(this, p_id, p_input)
+def InputFactory__m_add_2__pIO__xint_Input(this, p_id, p_input)
     l_id = 0
     l_input = 0
     l_id = p_id

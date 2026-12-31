@@ -48,7 +48,7 @@ def LurchRotationAIFactory__new_0()
     return this
     return 0
 end
-def LurchRotationAIFactory__m_getInstance_3__pOOO(this, p_hashtable, p_ownerLayerInterface, p_gameInput)
+def LurchRotationAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput(this, p_hashtable, p_ownerLayerInterface, p_gameInput)
     l_hashtable = 0
     l_ownerLayerInterface = 0
     l_gameInput = 0

@@ -61,7 +61,7 @@ def NullRecordFilter__new_0()
     return this
     return 0
 end
-def NullRecordFilter__m_matches_1__pA(this, p_candidate)
+def NullRecordFilter__m_matches_1__pA__xbyteA(this, p_candidate)
     l_candidate = 0
     l_candidate = p_candidate
         return 1

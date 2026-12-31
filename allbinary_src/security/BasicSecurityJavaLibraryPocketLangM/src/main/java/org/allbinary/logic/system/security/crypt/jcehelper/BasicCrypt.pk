@@ -86,12 +86,14 @@ def BasicCrypt__new_1(p_keyAsString)
     return this
     return 0
 end
-def BasicCrypt__m_encrypt_1__pA(this, p_array)
+def BasicCrypt__m_encrypt_1__pA__xbyteA(this, p_array)
     l_array = 0
     l_e = 0
     l_array = p_array
         while true do
-            return jm_mutilate_1__hA(this, l_array)
+            jreturn_N67313 = jm_mutilate_1__hA__xbyteA(this, l_array)
+            if jexc != 0 then break end
+            return jreturn_N67313
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -109,12 +111,14 @@ def BasicCrypt__m_encrypt_1__pA(this, p_array)
     return 0
     return 0
 end
-def BasicCrypt__m_decrypt_1__pA(this, p_array)
+def BasicCrypt__m_decrypt_1__pA__xbyteA(this, p_array)
     l_array = 0
     l_e = 0
     l_array = p_array
         while true do
-            return jm_mutilate_1__hA(this, l_array)
+            jreturn_N67529 = jm_mutilate_1__hA__xbyteA(this, l_array)
+            if jexc != 0 then break end
+            return jreturn_N67529
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -132,7 +136,7 @@ def BasicCrypt__m_decrypt_1__pA(this, p_array)
     return 0
     return 0
 end
-def BasicCrypt__m_mutilate_1__pA(this, p_array)
+def BasicCrypt__m_mutilate_1__pA__xbyteA(this, p_array)
     l_array = 0
     l_value = 0
     l_index = 0
@@ -153,7 +157,7 @@ def BasicCrypt__m_mutilate_1__pA(this, p_array)
             if (jexc != 0) then
                 break
             end
-            l_array = jm_xor_2__hAI(BasicCrypt__uget_byteUtil(this), l_array, l_value)
+            l_array = jm_xor_2__hAI__xbyteA_byte(BasicCrypt__uget_byteUtil(this), l_array, l_value)
             if (jexc != 0) then
                 break
             end

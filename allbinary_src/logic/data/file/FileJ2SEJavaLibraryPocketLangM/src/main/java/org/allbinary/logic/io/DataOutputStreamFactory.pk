@@ -67,7 +67,7 @@ def DataOutputStreamFactory__s_getInstance_0()
     return 0
     return 0
 end
-def DataOutputStreamFactory__m_getInstanceForAbFile_1__pO(this, p_file)
+def DataOutputStreamFactory__m_getInstanceForAbFile_1__pO__xAbFile(this, p_file)
     l_file = 0
     l_idFileOutputStream = 0
     l_idOutData = 0

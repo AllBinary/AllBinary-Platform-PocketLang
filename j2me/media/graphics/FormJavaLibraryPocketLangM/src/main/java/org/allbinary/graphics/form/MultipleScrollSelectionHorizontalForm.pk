@@ -108,7 +108,7 @@ def MultipleScrollSelectionHorizontalForm__new_6(p_title, p_items, p_formPaintab
     return this
     return 0
 end
-def MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO(this, p_graphics)
+def MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
         jm_setColor_1__hI(l_graphics, MultipleScrollSelectionHorizontalForm__uget_backgroundColor(this))
@@ -122,7 +122,7 @@ def MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO(this, p_graphics)
     return 0
     return 0
 end
-def MultipleScrollSelectionHorizontalForm__m_init_2__pOO(this, p_rectangle, p_formType)
+def MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType(this, p_rectangle, p_formType)
     l_rectangle = 0
     l_formType = 0
     l_formTypeFactory = 0
@@ -156,7 +156,7 @@ def MultipleScrollSelectionHorizontalForm__m_init_2__pOO(this, p_rectangle, p_fo
     return 0
     return 0
 end
-def MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO(this, p_graphics)
+def MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
@@ -175,7 +175,7 @@ def MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO(this, p_gra
     return 0
     return 0
 end
-def MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII(this, p_graphics, p_index, p_item, p_dx, p_dy)
+def MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this, p_graphics, p_index, p_item, p_dx, p_dy)
     l_graphics = 0
     l_index = 0
     l_item = 0
@@ -200,7 +200,7 @@ def MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII(this, p_g
     return 0
     return 0
 end
-def MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII(this, p_graphics, p_index, p_item, p_dx, p_dy)
+def MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this, p_graphics, p_index, p_item, p_dx, p_dy)
     l_graphics = 0
     l_index = 0
     l_item = 0
@@ -228,7 +228,7 @@ def MultipleScrollSelectionHorizontalForm__m_getStartIndex_0(this)
     return 0
     return 0
 end
-def MultipleScrollSelectionHorizontalForm__m_paint_1__pO(this, p_graphics)
+def MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_start = 0
     l_size = 0
@@ -236,7 +236,7 @@ def MultipleScrollSelectionHorizontalForm__m_paint_1__pO(this, p_graphics)
     l_dy = 0
     l_item = 0
     l_index = 0
-    jfirst_N77537 = 0
+    jfirst_N77663 = 0
     l_e = 0
     l_graphics = p_graphics
         while true do
@@ -264,12 +264,12 @@ def MultipleScrollSelectionHorizontalForm__m_paint_1__pO(this, p_graphics)
             end
             l_item = 0
             l_index = l_start
-            jfirst_N77537 = 1
+            jfirst_N77663 = 1
             while true do
-                if (not (jfirst_N77537 != 0)) then
+                if (not (jfirst_N77663 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N77537 = 0
+                jfirst_N77663 = 0
                 if (not (l_index < l_size)) then
                     break
                 end

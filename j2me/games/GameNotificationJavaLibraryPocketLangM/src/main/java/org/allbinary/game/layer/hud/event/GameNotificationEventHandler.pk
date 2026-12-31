@@ -70,24 +70,25 @@ end
 def GameNotificationEventHandler__m_removeAllListeners_0(this)
     l_eventListenerInterface = 0
     l_list = 0
-        l_eventListenerInterface = NullEventListener__sget_NULL_EVENT_LISTENER()
-        l_list = GameNotificationEventHandler__uget_eventListenerInterfaceList(this)
-        if (jm_size_0(l_list) > 0) then
-            l_eventListenerInterface = jr_aget(jgetf_objectArray(l_list), 0)
+        
+            l_eventListenerInterface = NullEventListener__sget_NULL_EVENT_LISTENER()
+            l_list = GameNotificationEventHandler__uget_eventListenerInterfaceList(this)
+            if (jm_size_0(l_list) > 0) then
+                l_eventListenerInterface = jr_aget(jgetf_objectArray(l_list), 0)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            BasicEventHandler__m_removeAllListeners_0(this)
             if (jexc != 0) then
                 return 0
             end
-        end
-        BasicEventHandler__m_removeAllListeners_0(this)
-        if (jexc != 0) then
-            return 0
-        end
-        if (l_eventListenerInterface != NullEventListener__sget_NULL_EVENT_LISTENER()) then
-            jm_addListenerInterface_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
-            if (jexc != 0) then
-                return 0
+            if (l_eventListenerInterface != NullEventListener__sget_NULL_EVENT_LISTENER()) then
+                jm_addListenerInterface_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
+                if (jexc != 0) then
+                    return 0
+                end
             end
-        end
     return 0
     return 0
 end
@@ -97,7 +98,7 @@ def GameNotificationEventHandler__s_getInstance_0()
     return 0
     return 0
 end
-def GameNotificationEventHandler__m_process_2__pOO(this, p_eventObject, p_eventListenerInterface)
+def GameNotificationEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this, p_eventObject, p_eventListenerInterface)
     l_eventObject = 0
     l_eventListenerInterface = 0
     l_gameNotificationListenerInterface = 0

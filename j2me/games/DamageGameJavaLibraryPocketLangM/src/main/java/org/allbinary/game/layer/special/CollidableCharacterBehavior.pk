@@ -51,7 +51,7 @@ def CollidableCharacterBehavior__new_1(p_collidable)
     return this
     return 0
 end
-def CollidableCharacterBehavior__m_collide_2__pOO(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
+def CollidableCharacterBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
     l_ownerLayer = 0
     l_collidableInterfaceCompositeInterface = 0
     l_collisionTypeFactory = 0
@@ -82,7 +82,7 @@ def CollidableCharacterBehavior__m_collide_2__pOO(this, p_ownerLayer, p_collidab
     return 0
     return 0
 end
-def CollidableCharacterBehavior__m_collideInterface_2__pOO(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
+def CollidableCharacterBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
     l_ownerLayer = 0
     l_collidableInterfaceCompositeInterface = 0
     l_ownerLayer = p_ownerLayer

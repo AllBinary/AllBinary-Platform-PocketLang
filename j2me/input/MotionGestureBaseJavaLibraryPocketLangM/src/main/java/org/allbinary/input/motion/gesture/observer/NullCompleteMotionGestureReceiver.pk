@@ -63,7 +63,7 @@ def NullCompleteMotionGestureReceiver__new_0()
     return this
     return 0
 end
-def NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO(this, p_list)
+def NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList(this, p_list)
     l_list = 0
     l_list = p_list
     return 0

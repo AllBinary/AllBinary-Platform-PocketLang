@@ -49,7 +49,7 @@ def WeaponLayerCircularPool__new_0()
     return this
     return 0
 end
-def WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO(this, p_sourceLayerInterface, p_x, p_y, p_z, p_angle, p_otherAngle, p_weaponProperties, p_scoreable)
+def WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface(this, p_sourceLayerInterface, p_x, p_y, p_z, p_angle, p_otherAngle, p_weaponProperties, p_scoreable)
     l_sourceLayerInterface = 0
     l_x = 0
     l_y = 0

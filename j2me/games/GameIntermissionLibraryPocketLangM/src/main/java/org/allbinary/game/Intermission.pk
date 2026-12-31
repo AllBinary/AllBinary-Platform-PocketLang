@@ -58,7 +58,7 @@ def Intermission__new_0()
     return this
     return 0
 end
-def Intermission__m_setListener_1__pO(this, p_enableListener)
+def Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface(this, p_enableListener)
     l_enableListener = 0
     l_enableListener = p_enableListener
         Intermission__uset_intermissionEnableListener(this, l_enableListener)

@@ -104,12 +104,12 @@ def HighScoreNamePersistanceSingleton__m_clear_0(this)
     return 0
     return 0
 end
-def HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(this, p_abeClientInformation, p_gameInfo)
+def HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo(this, p_abeClientInformation, p_gameInfo)
     l_abeClientInformation = 0
     l_gameInfo = 0
     l_size = 0
     l_index = 0
-    jfirst_N72793 = 0
+    jfirst_N73311 = 0
     l_integer = 0
     l_abeClientInformation = p_abeClientInformation
     l_gameInfo = p_gameInfo
@@ -118,12 +118,12 @@ def HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(this, p_abeClientInfor
             return 0
         end
         l_index = 0
-        jfirst_N72793 = 1
+        jfirst_N73311 = 1
         while true do
-            if (not (jfirst_N72793 != 0)) then
+            if (not (jfirst_N73311 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72793 = 0
+            jfirst_N73311 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -146,20 +146,20 @@ def HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO(this, p_abeClientInfor
     return 0
     return 0
 end
-def HighScoreNamePersistanceSingleton__m_getRecordId_1__pO(this, p_abeClientInformation)
+def HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_abeClientInformation = p_abeClientInformation
         return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(this), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(this))
     return 0
     return 0
 end
-def HighScoreNamePersistanceSingleton__m_delete_3__pOOI(this, p_abeClientInformation, p_gameInfo, p_deleteId)
+def HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int(this, p_abeClientInformation, p_gameInfo, p_deleteId)
     l_abeClientInformation = 0
     l_gameInfo = 0
     l_deleteId = 0
     l_recordStore = 0
     l_e = 0
-    jsave_N73241 = 0
+    jsave_N73759 = 0
     l_abeClientInformation = p_abeClientInformation
     l_gameInfo = p_gameInfo
     l_deleteId = p_deleteId
@@ -179,15 +179,18 @@ def HighScoreNamePersistanceSingleton__m_delete_3__pOOI(this, p_abeClientInforma
             end
             break
         end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             jthrow(l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N73241 = jexc
+            break
+        end
+        jsave_N73759 = jexc
         jexc = 0
             if (l_recordStore != 0) then
                 PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_a32d9b266c7d3474")), this, jgetf_delete(HighScoreNamePersistanceSingleton__uget_commonStrings(this)))
@@ -200,7 +203,7 @@ def HighScoreNamePersistanceSingleton__m_delete_3__pOOI(this, p_abeClientInforma
                 end
             end
         if (jexc == 0) then
-            jexc = jsave_N73241
+            jexc = jsave_N73759
         end
         if (jexc != 0) then
             return 0
@@ -213,7 +216,7 @@ def HighScoreNamePersistanceSingleton__m_getIds_0(this)
     return 0
     return 0
 end
-def HighScoreNamePersistanceSingleton__m_load_2__pOO(this, p_abeClientInformation, p_gameInfo)
+def HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo(this, p_abeClientInformation, p_gameInfo)
     l_abeClientInformation = 0
     l_gameInfo = 0
     l_recordStore = 0
@@ -225,7 +228,7 @@ def HighScoreNamePersistanceSingleton__m_load_2__pOO(this, p_abeClientInformatio
     l_inputStream = 0
     l_id = 0
     l_e = 0
-    jsave_N73788 = 0
+    jsave_N74306 = 0
     l_abeClientInformation = p_abeClientInformation
     l_gameInfo = p_gameInfo
         l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
@@ -277,7 +280,7 @@ def HighScoreNamePersistanceSingleton__m_load_2__pOO(this, p_abeClientInformatio
                     if (jexc != 0) then
                         break
                     end
-                    jm_add_1__hU(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id))
+                    jm_add_1__hU__xInteger(HighScoreNamePersistanceSingleton__uget_nameBasicArrayList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id))
                     if (jexc != 0) then
                         break
                     end
@@ -288,19 +291,22 @@ def HighScoreNamePersistanceSingleton__m_load_2__pOO(this, p_abeClientInformatio
             end
             break
         end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String(this, l_abeClientInformation, l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(this))
             if (jexc != 0) then
-                return 0
+                break
             end
             jm_putF_3__hSOS(HighScoreNamePersistanceSingleton__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(HighScoreNamePersistanceSingleton__uget_commonStrings(this))), jm_getStackTrace_1__hU(ExceptionUtil__s_getInstance_0(), l_e))), this, jgetf_LOAD(HighScoreNamePersistanceSingleton__uget_commonStrings(this)))
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N73788 = jexc
+            break
+        end
+        jsave_N74306 = jexc
         jexc = 0
             while true do
                 if (l_recordStore != 0) then
@@ -327,7 +333,7 @@ def HighScoreNamePersistanceSingleton__m_load_2__pOO(this, p_abeClientInformatio
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N73788
+            jexc = jsave_N74306
         end
         if (jexc != 0) then
             return 0
@@ -336,7 +342,7 @@ def HighScoreNamePersistanceSingleton__m_load_2__pOO(this, p_abeClientInformatio
     return 0
     return 0
 end
-def HighScoreNamePersistanceSingleton__m_save_3__pOOS(this, p_abeClientInformation, p_gameInfo, p_name)
+def HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String(this, p_abeClientInformation, p_gameInfo, p_name)
     l_abeClientInformation = 0
     l_gameInfo = 0
     l_name = 0
@@ -345,7 +351,7 @@ def HighScoreNamePersistanceSingleton__m_save_3__pOOS(this, p_abeClientInformati
     l_outputStream = 0
     l_savedGameBytes = 0
     l_e = 0
-    jsave_N75197 = 0
+    jsave_N75715 = 0
     l_abeClientInformation = p_abeClientInformation
     l_gameInfo = p_gameInfo
     l_name = p_name
@@ -375,22 +381,25 @@ def HighScoreNamePersistanceSingleton__m_save_3__pOOS(this, p_abeClientInformati
             if (jexc != 0) then
                 break
             end
-            jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
+            jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
             if (jexc != 0) then
                 break
             end
             HighScoreNamePersistanceSingleton__uset_name(this, l_name)
             break
         end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             jm_put_4__hSOSU(HighScoreNamePersistanceSingleton__uget_logUtil(this), jgetf_EXCEPTION(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), this, jgetf_SAVE(HighScoreNamePersistanceSingleton__uget_commonStrings(this)), l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N75197 = jexc
+            break
+        end
+        jsave_N75715 = jexc
         jexc = 0
             while true do
                 if (l_recordStore != 0) then
@@ -417,7 +426,7 @@ def HighScoreNamePersistanceSingleton__m_save_3__pOOS(this, p_abeClientInformati
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N75197
+            jexc = jsave_N75715
         end
         if (jexc != 0) then
             return 0

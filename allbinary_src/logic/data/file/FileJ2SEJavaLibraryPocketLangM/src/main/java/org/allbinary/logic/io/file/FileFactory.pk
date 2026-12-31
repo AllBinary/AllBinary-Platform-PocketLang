@@ -74,7 +74,7 @@ def FileFactory__m_getInstance_1__pS(this, p_filePath)
     return 0
     return 0
 end
-def FileFactory__m_getInstance_2__pOS(this, p_file, p_childFilePath)
+def FileFactory__m_getInstance_2__pOS__xAbFile_String(this, p_file, p_childFilePath)
     l_file = 0
     l_childFilePath = 0
     l_file = p_file

@@ -72,7 +72,7 @@ def GameLevelDisplayChangeEventListenersFactory__s_getInstance_0()
     return 0
     return 0
 end
-def GameLevelDisplayChangeEventListenersFactory__m_add_1__pO(this, p_displayChangeEventListener)
+def GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener(this, p_displayChangeEventListener)
     l_displayChangeEventListener = 0
     l_displayChangeEventListener = p_displayChangeEventListener
         jm_add_1__hO__xDisplayChangeEventListener(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener)
@@ -90,16 +90,16 @@ def GameLevelDisplayChangeEventListenersFactory__m_clear_0(this)
     l_displayChangeEventHandler = 0
     l_displayChangeEventListener = 0
     l_index = 0
-    jfirst_N67390 = 0
+    jfirst_N67395 = 0
         l_displayChangeEventHandler = DisplayChangeEventHandler__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
         l_displayChangeEventListener = 0
         l_index = jm_size_0(GameLevelDisplayChangeEventListenersFactory__uget_list(this))
-        jfirst_N67390 = 1
+        jfirst_N67395 = 1
         while true do
-            jfirst_N67390 = 0
+            jfirst_N67395 = 0
             l_index = ji(l_index - 1)
             if (not (l_index >= 0)) then
                 break

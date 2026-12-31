@@ -105,7 +105,7 @@ def GameNotificationEvent__m_setString_1__pS(this, p_string)
     return 0
     return 0
 end
-def GameNotificationEvent__m_setBasicColorP_1__pO(this, p_basicColor)
+def GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor)
     l_basicColor = 0
     l_basicColor = p_basicColor
         GameNotificationEvent__uset_basicColor(this, l_basicColor)

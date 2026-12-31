@@ -118,7 +118,7 @@ def CommandForm__new_4(p_commandListener, p_formTitle, p_backgrounBasicColor, p_
     return this
     return 0
 end
-def CommandForm__m_initCommands_1__pO(this, p_cmdListener)
+def CommandForm__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
     l_cmdListener = 0
     l_cmdListener = p_cmdListener
     return 0
@@ -153,7 +153,7 @@ def CommandForm__m_getSourceId_0(this)
     return 0
     return 0
 end
-def CommandForm__m_addCommand_1__pO(this, p_command)
+def CommandForm__m_addCommand_1__pO__xCommand(this, p_command)
     l_command = 0
     l_command = p_command
         jm_push_1__hO__xCommand(CommandForm__uget_commandStack(this), l_command)
@@ -170,18 +170,18 @@ end
 def CommandForm__m_removeAllCommands_0(this)
     l_size = 0
     l_index = 0
-    jfirst_N77903 = 0
+    jfirst_N79369 = 0
         l_size = jm_size_0(CommandForm__uget_commandStack(this))
         if (jexc != 0) then
             return 0
         end
         l_index = 0
-        jfirst_N77903 = 1
+        jfirst_N79369 = 1
         while true do
-            if (not (jfirst_N77903 != 0)) then
+            if (not (jfirst_N79369 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N77903 = 0
+            jfirst_N79369 = 0
             if (not (l_index < l_size)) then
                 break
             end

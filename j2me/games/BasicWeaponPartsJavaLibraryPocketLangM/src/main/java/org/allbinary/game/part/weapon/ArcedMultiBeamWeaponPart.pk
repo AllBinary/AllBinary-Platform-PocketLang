@@ -81,7 +81,7 @@ def ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_s
     l_next = 0
     l_weaponLayer = 0
     l_index = 0
-    jfirst_N75261 = 0
+    jfirst_N73891 = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_angle = p_angle
     l_otherAngle = p_otherAngle
@@ -92,12 +92,12 @@ def ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_s
         l_next = 0
         l_weaponLayer = 0
         l_index = 0
-        jfirst_N75261 = 1
+        jfirst_N73891 = 1
         while true do
-            if (not (jfirst_N75261 != 0)) then
+            if (not (jfirst_N73891 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75261 = 0
+            jfirst_N73891 = 0
             if (not (l_index < ArcedMultiBeamWeaponPart__uget_total(this))) then
                 break
             end

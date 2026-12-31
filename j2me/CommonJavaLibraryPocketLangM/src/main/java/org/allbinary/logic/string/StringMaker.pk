@@ -76,12 +76,12 @@ def StringMaker__m_appendchar_1__pC(this, p_c)
     return 0
     return 0
 end
-def StringMaker__m_appendCharArray_3__pAII(this, p_charArray, p_start, p_end)
+def StringMaker__m_appendCharArray_3__pAII__xcharA_int_int(this, p_charArray, p_start, p_end)
     l_charArray = 0
     l_start = 0
     l_end = 0
     l_index = 0
-    jfirst_N67312 = 0
+    jfirst_N67455 = 0
     l_charArray = p_charArray
     l_start = p_start
     l_end = p_end
@@ -90,12 +90,12 @@ def StringMaker__m_appendCharArray_3__pAII(this, p_charArray, p_start, p_end)
             return 0
         end
         l_index = l_start
-        jfirst_N67312 = 1
+        jfirst_N67455 = 1
         while true do
-            if (not (jfirst_N67312 != 0)) then
+            if (not (jfirst_N67455 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N67312 = 0
+            jfirst_N67455 = 0
             if (not (l_index < l_end)) then
                 break
             end
@@ -253,15 +253,15 @@ end
 def StringMaker__m_min_2__pII(this, p_value, p_value2)
     l_value = 0
     l_value2 = 0
-    jtmp_N69180 = 0
+    jtmp_N69323 = 0
     l_value = p_value
     l_value2 = p_value2
         if ((l_value <= l_value2)) then
-            jtmp_N69180 = l_value
+            jtmp_N69323 = l_value
         else
-            jtmp_N69180 = l_value2
+            jtmp_N69323 = l_value2
         end
-        return jtmp_N69180
+        return jtmp_N69323
     return 0
     return 0
 end

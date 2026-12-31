@@ -95,7 +95,7 @@ def TouchButtonsPaintableComposite__new_2(p_inputMappingInterface, p_basicColor)
     return this
     return 0
 end
-def TouchButtonsPaintableComposite__m_onEvent_1__pO(this, p_eventObject)
+def TouchButtonsPaintableComposite__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -105,7 +105,7 @@ def TouchButtonsPaintableComposite__m_onEvent_1__pO(this, p_eventObject)
     return 0
     return 0
 end
-def TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO(this, p_completeMotionGestureInputEvent)
+def TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(this, p_completeMotionGestureInputEvent)
     l_completeMotionGestureInputEvent = 0
     l_touchMotionGestureFactory = 0
     l_gameKeyCompleteMotionGestureInputEvent = 0

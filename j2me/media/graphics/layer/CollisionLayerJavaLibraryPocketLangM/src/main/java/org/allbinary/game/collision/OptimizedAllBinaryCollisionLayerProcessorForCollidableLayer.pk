@@ -49,7 +49,7 @@ def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__new_0()
     return this
     return 0
 end
-def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI(this, p_allBinaryLayerManager, p_layerInterface, p_startIndex)
+def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, p_allBinaryLayerManager, p_layerInterface, p_startIndex)
     l_allBinaryLayerManager = 0
     l_layerInterface = 0
     l_startIndex = 0
@@ -60,7 +60,7 @@ def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__
     l_collidableInterfaceCompositeInterface2 = 0
     l_collidableBase2 = 0
     l_index = 0
-    jfirst_N70569 = 0
+    jfirst_N70608 = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_layerInterface = p_layerInterface
     l_startIndex = p_startIndex
@@ -81,12 +81,12 @@ def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__
             l_collidableInterfaceCompositeInterface2 = 0
             l_collidableBase2 = 0
             l_index = ji((l_startIndex + 1))
-            jfirst_N70569 = 1
+            jfirst_N70608 = 1
             while true do
-                if (not (jfirst_N70569 != 0)) then
+                if (not (jfirst_N70608 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N70569 = 0
+                jfirst_N70608 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -116,7 +116,7 @@ def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__
     return 0
     return 0
 end
-def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO(this, p_layerInterface)
+def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer(this, p_layerInterface)
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
         if (jm_implmentsCollidableInterface_0(l_layerInterface) != 0) then

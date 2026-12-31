@@ -62,7 +62,7 @@ def AdjustedVectorAnimation__new_5(p_currentPoints, p_basicColor, p_dx, p_dy, p_
     return this
     return 0
 end
-def AdjustedVectorAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+def AdjustedVectorAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
     l_graphics = 0
     l_x = 0
     l_y = 0

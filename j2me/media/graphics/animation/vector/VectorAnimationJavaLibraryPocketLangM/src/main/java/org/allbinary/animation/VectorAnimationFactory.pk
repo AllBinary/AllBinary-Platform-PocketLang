@@ -48,7 +48,7 @@ def VectorAnimationFactory__new_0()
     return this
     return 0
 end
-def VectorAnimationFactory__m_getInstance_2__pAO(this, p_points, p_basicColor)
+def VectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor(this, p_points, p_basicColor)
     l_points = 0
     l_basicColor = 0
     l_points = p_points

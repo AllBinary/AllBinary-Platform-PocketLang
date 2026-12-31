@@ -141,7 +141,7 @@ def GameKeyEventFactory__m_init_0(this)
     return 0
     return 0
 end
-def GameKeyEventFactory__m_getInstanceForKey_2__pOI(this, p_anyType, p_key)
+def GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int(this, p_anyType, p_key)
     l_anyType = 0
     l_key = 0
     l_gameKeyEvent = 0
@@ -155,7 +155,7 @@ def GameKeyEventFactory__m_getInstanceForKey_2__pOI(this, p_anyType, p_key)
     return 0
     return 0
 end
-def GameKeyEventFactory__m_getInstanceForInput_2__pOO(this, p_anyType, p_input)
+def GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input(this, p_anyType, p_input)
     l_anyType = 0
     l_input = 0
     l_gameKeyEvent = 0

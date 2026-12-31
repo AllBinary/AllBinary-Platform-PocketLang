@@ -67,20 +67,20 @@ def LayerManager__new_1(p_layerManagerLogging)
     return this
     return 0
 end
-def LayerManager__m_contains_1__pO(this, p_layerInterface)
+def LayerManager__m_contains_1__pO__xAllBinaryLayer(this, p_layerInterface)
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
         return jm_contains_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
     return 0
     return 0
 end
-def LayerManager__m_update_1__pO(this, p_layerInterface)
+def LayerManager__m_update_1__pO__xAllBinaryLayer(this, p_layerInterface)
     l_layerInterface = 0
     l_had = 0
     l_nextLayerInterface = 0
     l_size = 0
     l_index = 0
-    jfirst_N71513 = 0
+    jfirst_N71558 = 0
     l_layerInterface = p_layerInterface
         l_had = jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface)
         if (jexc != 0) then
@@ -93,12 +93,12 @@ def LayerManager__m_update_1__pO(this, p_layerInterface)
                 return 0
             end
             l_index = 0
-            jfirst_N71513 = 1
+            jfirst_N71558 = 1
             while true do
-                if (not (jfirst_N71513 != 0)) then
+                if (not (jfirst_N71558 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N71513 = 0
+                jfirst_N71558 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -125,12 +125,12 @@ def LayerManager__m_update_1__pO(this, p_layerInterface)
     return 0
     return 0
 end
-def LayerManager__m_insert_1__pO(this, p_layerInterface)
+def LayerManager__m_insert_1__pO__xAllBinaryLayer(this, p_layerInterface)
     l_layerInterface = 0
     l_nextLayerInterface = 0
     l_size = 0
     l_index = 0
-    jfirst_N71915 = 0
+    jfirst_N71960 = 0
     l_layerInterface = p_layerInterface
         l_nextLayerInterface = 0
         l_size = jm_size_0(LayerManager__uget_list(this))
@@ -138,12 +138,12 @@ def LayerManager__m_insert_1__pO(this, p_layerInterface)
             return 0
         end
         l_index = 0
-        jfirst_N71915 = 1
+        jfirst_N71960 = 1
         while true do
-            if (not (jfirst_N71915 != 0)) then
+            if (not (jfirst_N71960 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71915 = 0
+            jfirst_N71960 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -169,7 +169,7 @@ def LayerManager__m_insert_1__pO(this, p_layerInterface)
     return 0
     return 0
 end
-def LayerManager__m_append_1__pO(this, p_layerInterface)
+def LayerManager__m_append_1__pO__xAllBinaryLayer(this, p_layerInterface)
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
         jm_append_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this), l_layerInterface)
@@ -183,7 +183,7 @@ def LayerManager__m_append_1__pO(this, p_layerInterface)
     return 0
     return 0
 end
-def LayerManager__m_appendAt_2__pOI(this, p_layerInterface, p_index)
+def LayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int(this, p_layerInterface, p_index)
     l_layerInterface = 0
     l_index = 0
     l_layerInterface = p_layerInterface
@@ -199,7 +199,7 @@ def LayerManager__m_appendAt_2__pOI(this, p_layerInterface, p_index)
     return 0
     return 0
 end
-def LayerManager__m_remove_1__pO(this, p_layerInterface)
+def LayerManager__m_remove_1__pO__xAllBinaryLayer(this, p_layerInterface)
     l_layerInterface = 0
     l_result = 0
     l_layerInterface = p_layerInterface
@@ -252,22 +252,22 @@ def LayerManager__m_cleanup_0(this)
     return 0
     return 0
 end
-def LayerManager__m_paint_3__pOII(this, p_g, p_x, p_y)
+def LayerManager__m_paint_3__pOII__xGraphics_int_int(this, p_g, p_x, p_y)
     l_g = 0
     l_x = 0
     l_y = 0
     l_comp = 0
     l_index = 0
-    jfirst_N73086 = 0
+    jfirst_N73131 = 0
     l_g = p_g
     l_x = p_x
     l_y = p_y
         
             l_comp = 0
             l_index = jm_size_0(LayerManager__uget_list(this))
-            jfirst_N73086 = 1
+            jfirst_N73131 = 1
             while true do
-                jfirst_N73086 = 0
+                jfirst_N73131 = 0
                 l_index = ji(l_index - 1)
                 if (not (l_index >= 0)) then
                     break

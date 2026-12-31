@@ -68,7 +68,7 @@ def ByteUtil__new_0()
     return this
     return 0
 end
-def ByteUtil__m_xor_2__pAI(this, p_array, p_mask)
+def ByteUtil__m_xor_2__pAI__xbyteA_byte(this, p_array, p_mask)
     l_array = 0
     l_mask = 0
     l_bytes = 0
@@ -102,7 +102,7 @@ def ByteUtil__m_xor_2__pAI(this, p_array, p_mask)
     return 0
     return 0
 end
-def ByteUtil__m_not_1__pA(this, p_array)
+def ByteUtil__m_not_1__pA__xbyteA(this, p_array)
     l_array = 0
     l_bytes = 0
     l_size = 0
@@ -128,7 +128,7 @@ def ByteUtil__m_not_1__pA(this, p_array)
     return 0
     return 0
 end
-def ByteUtil__m_xorByte_2__pAI(this, p_array, p_index)
+def ByteUtil__m_xorByte_2__pAI__xbyteA_int(this, p_array, p_index)
     l_array = 0
     l_index = 0
     l_mask = 0
@@ -159,11 +159,11 @@ def ByteUtil__m_xorByte_2__pAI(this, p_array, p_index)
         if (l_index == 7) then
             l_mask = jr_i8(((-127)))
         end
-        return jm_xor_2__hAI(this, l_array, l_mask)
+        return jm_xor_2__hAI__xbyteA_byte(this, l_array, l_mask)
     return 0
     return 0
 end
-def ByteUtil__m_compare_2__pAA(this, p_newByteArray, p_oldByteArray)
+def ByteUtil__m_compare_2__pAA__xbyteA_byteA(this, p_newByteArray, p_oldByteArray)
     l_newByteArray = 0
     l_oldByteArray = 0
     l_size = 0
@@ -197,7 +197,7 @@ def ByteUtil__m_compare_2__pAA(this, p_newByteArray, p_oldByteArray)
     return 0
     return 0
 end
-def ByteUtil__m_compareWithStats_4__pAIAA(this, p_newByteArray, p_newSize, p_oldByteArray, p_stats)
+def ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA(this, p_newByteArray, p_newSize, p_oldByteArray, p_stats)
     l_newByteArray = 0
     l_newSize = 0
     l_oldByteArray = 0

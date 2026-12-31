@@ -96,15 +96,15 @@ def HighScoresCanvas__init_6(this, p_commandListener, p_allBinaryGameLayerManage
             return 0
         end
         HighScoresCanvas__uset_gameInfo(this, l_gameInfo)
-        jm_setBasicColorP_1__hU(HighScoresCanvas__uget_waitPaintable(this), jm_getForegroundBasicColor_0(l_allBinaryGameLayerManager))
+        jm_setBasicColorP_1__hU__xBasicColor(HighScoresCanvas__uget_waitPaintable(this), jm_getForegroundBasicColor_0(l_allBinaryGameLayerManager))
         if (jexc != 0) then
             return 0
         end
-        jm_setBasicColorP_1__hU(jm_getHighScoresPaintable_0(this), jm_getForegroundBasicColor_0(l_allBinaryGameLayerManager))
+        jm_setBasicColorP_1__hU__xBasicColor(jm_getHighScoresPaintable_0(this), jm_getForegroundBasicColor_0(l_allBinaryGameLayerManager))
         if (jexc != 0) then
             return 0
         end
-        HighScoresCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0))
+        HighScoresCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0))
         if (jexc != 0) then
             return 0
         end
@@ -145,7 +145,7 @@ def HighScoresCanvas__new_6(p_commandListener, p_allBinaryGameLayerManager, p_ga
     return this
     return 0
 end
-def HighScoresCanvas__m_initCommands_1__pO(this, p_cmdListener)
+def HighScoresCanvas__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
     l_cmdListener = 0
     l_cmdListener = p_cmdListener
         jm_removeAllCommands_0(this)
@@ -187,7 +187,7 @@ def HighScoresCanvas__m_close_0(this)
     return 0
     return 0
 end
-def HighScoresCanvas__m_paint_1__pO(this, p_graphics)
+def HighScoresCanvas__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
         jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_colorFillPaintable(this), l_graphics)
@@ -240,7 +240,7 @@ def HighScoresCanvas__m_getHighScoresPaintable_0(this)
     return 0
     return 0
 end
-def HighScoresCanvas__m_setHighScoresArray_1__pA(this, p_highScoresArray)
+def HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA(this, p_highScoresArray)
     l_highScoresArray = 0
     l_e = 0
     l_highScoresArray = p_highScoresArray
@@ -256,7 +256,7 @@ def HighScoresCanvas__m_setHighScoresArray_1__pA(this, p_highScoresArray)
                     break
                 end
             end
-            jm_setHighScoresArray_1__hA(HighScoresCanvas__uget_highScoresHelper(this), l_highScoresArray)
+            jm_setHighScoresArray_1__hA__xHighScoresA(HighScoresCanvas__uget_highScoresHelper(this), l_highScoresArray)
             if (jexc != 0) then
                 break
             end
@@ -284,7 +284,7 @@ def HighScoresCanvas__m_setHighScoresArray_1__pA(this, p_highScoresArray)
     return 0
     return 0
 end
-def HighScoresCanvas__m_updateCommand_1__pO(this, p_command)
+def HighScoresCanvas__m_updateCommand_1__pO__xCommand(this, p_command)
     l_command = 0
     l_gameCommandsFactory = 0
     l_index = 0
@@ -318,7 +318,7 @@ def HighScoresCanvas__m_updateCommand_1__pO(this, p_command)
                     return 0
                 end
             else
-                jm_setHighScores_1__hU(jm_getHighScoresPaintable_0(this), NullHighScoresSingletonFactory__s_getInstance_0())
+                jm_setHighScores_1__hU__xHighScores(jm_getHighScoresPaintable_0(this), NullHighScoresSingletonFactory__s_getInstance_0())
                 if (jexc != 0) then
                     return 0
                 end
@@ -363,7 +363,7 @@ def HighScoresCanvas__m_getGameInfo_0(this)
     return 0
     return 0
 end
-def HighScoresCanvas__m_setPaintable_1__pO(this, p_paintable)
+def HighScoresCanvas__m_setPaintable_1__pO__xPaintable(this, p_paintable)
     l_paintable = 0
     l_paintable = p_paintable
         HighScoresCanvas__uset_paintable(this, l_paintable)

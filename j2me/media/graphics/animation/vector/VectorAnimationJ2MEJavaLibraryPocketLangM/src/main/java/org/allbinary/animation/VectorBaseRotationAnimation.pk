@@ -48,7 +48,7 @@ def VectorBaseRotationAnimation__init_4(this, p_angleInfo, p_currentPoints, p_ba
             return 0
         end
         VectorBaseRotationAnimation__initFields(this)
-        jm_setPoints_1__hA(this, l_currentPoints)
+        jm_setPoints_1__hA__xintAAA(this, l_currentPoints)
         if (jexc != 0) then
             return 0
         end
@@ -111,7 +111,7 @@ def VectorBaseRotationAnimation__m_getSize_0(this)
     return 0
     return 0
 end
-def VectorBaseRotationAnimation__m_setSequence_1__pA(this, p_sequence)
+def VectorBaseRotationAnimation__m_setSequence_1__pA__xintA(this, p_sequence)
     l_sequence = 0
     l_sequence = p_sequence
     return 0
@@ -122,7 +122,7 @@ def VectorBaseRotationAnimation__m_getSequence_0(this)
     return 0
     return 0
 end
-def VectorBaseRotationAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+def VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
     l_graphics = 0
     l_x = 0
     l_y = 0
@@ -206,7 +206,7 @@ def VectorBaseRotationAnimation__m_getPoints_1__pI(this, p_frame)
     return 0
     return 0
 end
-def VectorBaseRotationAnimation__m_setPoints_1__pA(this, p_currentPoints)
+def VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA(this, p_currentPoints)
     l_currentPoints = 0
     l_currentPoints = p_currentPoints
         VectorBaseRotationAnimation__uset_currentPoints(this, l_currentPoints)
@@ -222,7 +222,7 @@ def VectorBaseRotationAnimation__m_getBasicColorP_0(this)
     return 0
     return 0
 end
-def VectorBaseRotationAnimation__m_setBasicColorP_1__pO(this, p_basicColor)
+def VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor)
     l_basicColor = 0
     l_basicColor = p_basicColor
         RotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)

@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.util.cache
 # jclass BaseCircularPool extends Object
-# jfield BaseCircularPool circularIndexUtil OBJECT_ARRAY
+# jfield BaseCircularPool lockObject circularIndexUtil OBJECT_ARRAY
 BaseCircularPool__sinit = 0
 def BaseCircularPool__clinit()
     if (BaseCircularPool__sinit != 0) then
@@ -27,6 +27,10 @@ def BaseCircularPool__clinit()
     return 0
 end
 def BaseCircularPool__initFields(this)
+    BaseCircularPool__uset_lockObject(this, Object__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     BaseCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__sget_NULL_CIRCULAR_INDEX_UTIL())
     if (jexc != 0) then
         return 0
@@ -59,23 +63,24 @@ def BaseCircularPool__new_0()
 end
 def BaseCircularPool__m_getNextInstance_0(this)
     l_anyType = 0
-        l_anyType = jr_aget(BaseCircularPool__uget_OBJECT_ARRAY(this), jm_getIndex_0(BaseCircularPool__uget_circularIndexUtil(this)))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_next_0(BaseCircularPool__uget_circularIndexUtil(this))
-        if (jexc != 0) then
-            return 0
-        end
-        return l_anyType
+        
+            l_anyType = jr_aget(BaseCircularPool__uget_OBJECT_ARRAY(this), jm_getIndex_0(BaseCircularPool__uget_circularIndexUtil(this)))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_next_0(BaseCircularPool__uget_circularIndexUtil(this))
+            if (jexc != 0) then
+                return 0
+            end
+            return l_anyType
     return 0
     return 0
 end
-def BaseCircularPool__m_init_1__pO(this, p_allBinaryObjectFactoryInterface)
+def BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface(this, p_allBinaryObjectFactoryInterface)
     l_allBinaryObjectFactoryInterface = 0
     l_size = 0
     l_index = 0
-    jfirst_N66710 = 0
+    jfirst_N66779 = 0
     l_allBinaryObjectFactoryInterface = p_allBinaryObjectFactoryInterface
         jm_setIndex_1__hI(BaseCircularPool__uget_circularIndexUtil(this), 0)
         if (jexc != 0) then
@@ -86,12 +91,12 @@ def BaseCircularPool__m_init_1__pO(this, p_allBinaryObjectFactoryInterface)
             return 0
         end
         l_index = 0
-        jfirst_N66710 = 1
+        jfirst_N66779 = 1
         while true do
-            if (not (jfirst_N66710 != 0)) then
+            if (not (jfirst_N66779 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N66710 = 0
+            jfirst_N66779 = 0
             if (not (l_index < l_size)) then
                 break
             end

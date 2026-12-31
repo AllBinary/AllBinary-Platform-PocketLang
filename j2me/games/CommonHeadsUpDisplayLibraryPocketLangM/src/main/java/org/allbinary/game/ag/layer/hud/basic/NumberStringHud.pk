@@ -83,7 +83,7 @@ def NumberStringHud__new_6(p_prependString, p_max, p_location, p_direction, p_bu
     return this
     return 0
 end
-def NumberStringHud__m_updateMeasurement_1__pO(this, p_graphics)
+def NumberStringHud__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
@@ -145,7 +145,7 @@ def NumberStringHud__m_reduce_1__pI(this, p_value)
     return 0
     return 0
 end
-def NumberStringHud__m_paint_1__pO(this, p_graphics)
+def NumberStringHud__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
         BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, NumberStringHud__uget_PREPEND_STRING(this), 0, jr_alen(NumberStringHud__uget_PREPEND_STRING(this)), NumberStringHud__uget_valueString(this), 0, NumberStringHud__uget_valueTotalDigits(this), NumberStringHud__uget_offset(this))
@@ -155,7 +155,7 @@ def NumberStringHud__m_paint_1__pO(this, p_graphics)
     return 0
     return 0
 end
-def NumberStringHud__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+def NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
     l_graphics = 0
     l_x = 0
     l_y = 0
@@ -178,18 +178,18 @@ def NumberStringHud__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
         if (jexc != 0) then
             return 0
         end
-        jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0)
+        jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0)
         if (jexc != 0) then
             return 0
         end
-        jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0, l_len2, ji((l_x - NumberStringHud__uget_offset(this))), l_y, 0)
+        jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, 0, l_len2, ji((l_x - NumberStringHud__uget_offset(this))), l_y, 0)
         if (jexc != 0) then
             return 0
         end
     return 0
     return 0
 end
-def NumberStringHud__m_paintThreed_1__pO(this, p_graphics)
+def NumberStringHud__m_paintThreed_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
     return 0

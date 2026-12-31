@@ -116,7 +116,7 @@ def SaveGameForm__new_4(p_commandListener, p_title, p_backgrounBasicColor, p_for
     return this
     return 0
 end
-def SaveGameForm__m_initCommands_1__pO(this, p_cmdListener)
+def SaveGameForm__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
     l_cmdListener = 0
     l_gameCommandsFactory = 0
     l_cmdListener = p_cmdListener

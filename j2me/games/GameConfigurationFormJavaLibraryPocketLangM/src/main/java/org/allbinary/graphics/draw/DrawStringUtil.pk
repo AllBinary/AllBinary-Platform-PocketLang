@@ -76,7 +76,7 @@ def DrawStringUtil__s_getInstance_0()
     return 0
     return 0
 end
-def DrawStringUtil__m_drawCenterString_6__pOSIIII(this, p_graphics, p_string, p_offset, p_length, p_x, p_y)
+def DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int(this, p_graphics, p_string, p_offset, p_length, p_x, p_y)
     l_graphics = 0
     l_string = 0
     l_offset = 0
@@ -116,7 +116,7 @@ def DrawStringUtil__m_drawCenterString_6__pOSIIII(this, p_graphics, p_string, p_
     return 0
     return 0
 end
-def DrawStringUtil__m_drawCenterStrings_6__pOAIIII(this, p_graphics, p_stringArray, p_maxWidth, p_charHeight, p_x, p_y)
+def DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int(this, p_graphics, p_stringArray, p_maxWidth, p_charHeight, p_x, p_y)
     l_graphics = 0
     l_stringArray = 0
     l_maxWidth = 0
@@ -125,7 +125,7 @@ def DrawStringUtil__m_drawCenterStrings_6__pOAIIII(this, p_graphics, p_stringArr
     l_y = 0
     l_extraLines = 0
     l_index = 0
-    jfirst_N69122 = 0
+    jfirst_N69196 = 0
     l_string = 0
     l_width = 0
     l_minTotalLines = 0
@@ -133,7 +133,7 @@ def DrawStringUtil__m_drawCenterStrings_6__pOAIIII(this, p_graphics, p_stringArr
     l_offset = 0
     l_currentLength = 0
     l_size = 0
-    jtmp_N69927 = 0
+    jtmp_N70001 = 0
     l_graphics = p_graphics
     l_stringArray = p_stringArray
     l_maxWidth = p_maxWidth
@@ -142,12 +142,12 @@ def DrawStringUtil__m_drawCenterStrings_6__pOAIIII(this, p_graphics, p_stringArr
     l_y = p_y
         l_extraLines = 0
         l_index = 0
-        jfirst_N69122 = 1
+        jfirst_N69196 = 1
         while true do
-            if (not (jfirst_N69122 != 0)) then
+            if (not (jfirst_N69196 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69122 = 0
+            jfirst_N69196 = 0
             if (not (l_index < jr_alen(l_stringArray))) then
                 break
             end
@@ -189,9 +189,9 @@ def DrawStringUtil__m_drawCenterStrings_6__pOAIIII(this, p_graphics, p_stringArr
                             l_currentLength = l_linePortion
                         end
                     end
-                    jtmp_N69927 = l_extraLines
+                    jtmp_N70001 = l_extraLines
                     l_extraLines = ji(l_extraLines + 1)
-                    jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(jr_imul((ji((l_index + jtmp_N69927))), l_charHeight))))))
+                    jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(this, l_graphics, l_string, l_offset, l_currentLength, l_x, ji((l_y + (ji(jr_imul((ji((l_index + jtmp_N70001))), l_charHeight))))))
                     if (jexc != 0) then
                         break
                     end

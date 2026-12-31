@@ -85,7 +85,7 @@ def VectorExplosionGenerator__new_0()
     return this
     return 0
 end
-def VectorExplosionGenerator__m_createList_3__pOIO(this, p_list, p_howMuch, p_type)
+def VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType(this, p_list, p_howMuch, p_type)
     l_list = 0
     l_howMuch = 0
     l_type = 0
@@ -132,11 +132,11 @@ def VectorExplosionGenerator__m_createList_3__pOIO(this, p_list, p_howMuch, p_ty
         if (jexc != 0) then
             return 0
         end
-        return jm_createListFromPoints_4__hOAIO(this, l_list, l_points, l_howMuch, l_type)
+        return jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this, l_list, l_points, l_howMuch, l_type)
     return 0
     return 0
 end
-def VectorExplosionGenerator__m_getInstance_3__pAIO(this, p_points, p_howMuch, p_type)
+def VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionType(this, p_points, p_howMuch, p_type)
     l_points = 0
     l_howMuch = 0
     l_type = 0
@@ -146,7 +146,7 @@ def VectorExplosionGenerator__m_getInstance_3__pAIO(this, p_points, p_howMuch, p
     l_points = p_points
     l_howMuch = p_howMuch
     l_type = p_type
-        l_pointsBasicArrayList = jm_getInstanceStartFrame_4__hAIOZ(this, l_points, l_howMuch, l_type, 1)
+        l_pointsBasicArrayList = jm_getInstanceStartFrame_4__hAIOZ__xintAA_int_VectorExplosionType_boolean(this, l_points, l_howMuch, l_type, 1)
         if (jexc != 0) then
             return 0
         end
@@ -162,7 +162,7 @@ def VectorExplosionGenerator__m_getInstance_3__pAIO(this, p_points, p_howMuch, p
     return 0
     return 0
 end
-def VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this, p_points, p_howMuch, p_type, p_startFrame)
+def VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean(this, p_points, p_howMuch, p_type, p_startFrame)
     l_points = 0
     l_howMuch = 0
     l_type = 0
@@ -181,7 +181,7 @@ def VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this, p_points, p
             if (jexc != 0) then
                 break
             end
-            jm_add_1__hO(l_pointsBasicArrayList, jm_createPointsBasicArrayList_1__hA(this, l_points))
+            jm_add_1__hO(l_pointsBasicArrayList, jm_createPointsBasicArrayList_1__hA__xintAA(this, l_points))
             if (jexc != 0) then
                 break
             end
@@ -193,7 +193,7 @@ def VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this, p_points, p
                 if (jexc != 0) then
                     break
                 end
-                l_pointBasicArrayList = jm_createListFromPoints_4__hOAIO(this, l_tempBasicArrayList, l_points, l_howMuch, l_type)
+                l_pointBasicArrayList = jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this, l_tempBasicArrayList, l_points, l_howMuch, l_type)
                 if (jexc != 0) then
                     break
                 end
@@ -212,7 +212,9 @@ def VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this, p_points, p
                     break
                 end
             end
-            return l_pointsBasicArrayList
+            jreturn_N68635 = l_pointsBasicArrayList
+            if jexc != 0 then break end
+            return jreturn_N68635
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -229,7 +231,7 @@ def VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ(this, p_points, p
     return 0
     return 0
 end
-def VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(this, p_tempBasicArrayList, p_points, p_howMuch, p_type)
+def VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType(this, p_tempBasicArrayList, p_points, p_howMuch, p_type)
     l_tempBasicArrayList = 0
     l_points = 0
     l_howMuch = 0
@@ -317,7 +319,7 @@ def VectorExplosionGenerator__m_createListFromPoints_4__pOAIO(this, p_tempBasicA
     return 0
     return 0
 end
-def VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA(this, p_points)
+def VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA(this, p_points)
     l_points = 0
     l_firstPointBasicArrayList = 0
     l_pointFactory = 0
@@ -348,7 +350,7 @@ def VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA(this, p_points)
             if (not (l_index < jr_alen(l_points))) then
                 break
             end
-            jm_add_1__hU(l_firstPointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)))
+            jm_add_1__hU__xGPoint(l_firstPointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)))
             if (jexc != 0) then
                 break
             end

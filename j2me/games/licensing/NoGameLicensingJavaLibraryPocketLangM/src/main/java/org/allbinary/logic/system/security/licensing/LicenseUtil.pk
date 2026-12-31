@@ -15,6 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.system.security.licensing
 # jclass LicenseUtil extends Object
+# jfield LicenseUtil lockObject
 LicenseUtil__sinit = 0
 LicenseUtil__sv_instance = 0
 def LicenseUtil__sget_instance()
@@ -39,6 +40,10 @@ def LicenseUtil__clinit()
     return 0
 end
 def LicenseUtil__initFields(this)
+    LicenseUtil__uset_lockObject(this, SynchObject__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     return 0
     return 0
 end
@@ -72,17 +77,19 @@ def LicenseUtil__m_init_0(this)
     return 0
 end
 def LicenseUtil__m_isRunning_0(this)
-        return 0
+        
+            return 0
     return 0
     return 0
 end
 def LicenseUtil__m_setRunning_1__pZ(this, p_running)
     l_running = 0
     l_running = p_running
+        
     return 0
     return 0
 end
-def LicenseUtil__m_shouldWait_1__pO(this, p_commandListener)
+def LicenseUtil__m_shouldWait_1__pO__xCommandListener(this, p_commandListener)
     l_commandListener = 0
     l_commandListener = p_commandListener
         return jm_isRunning_0(this)

@@ -89,7 +89,7 @@ def CollidableWeaponBehavior__new_1(p_collidable)
     return this
     return 0
 end
-def CollidableWeaponBehavior__m_init_1__pO(this, p_sourceLayerInterface)
+def CollidableWeaponBehavior__m_init_1__pO__xAllBinaryLayer(this, p_sourceLayerInterface)
     l_sourceLayerInterface = 0
     l_sourceLayerInterface = p_sourceLayerInterface
         jm_setCollided_1__hZ(this, 0)
@@ -103,7 +103,7 @@ def CollidableWeaponBehavior__m_init_1__pO(this, p_sourceLayerInterface)
     return 0
     return 0
 end
-def CollidableWeaponBehavior__m_isCollision_2__pOO(this, p_ownerLayer, p_collisionLayer)
+def CollidableWeaponBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_collisionLayer)
     l_ownerLayer = 0
     l_collisionLayer = 0
     l_ownerLayer = p_ownerLayer
@@ -117,7 +117,7 @@ def CollidableWeaponBehavior__m_isCollision_2__pOO(this, p_ownerLayer, p_collisi
     return 0
     return 0
 end
-def CollidableWeaponBehavior__m_collide_2__pOO(this, p_ownerLayer, p_collisionLayer)
+def CollidableWeaponBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_collisionLayer)
     l_ownerLayer = 0
     l_collisionLayer = 0
     l_ownerLayer = p_ownerLayer
@@ -130,7 +130,7 @@ def CollidableWeaponBehavior__m_collide_2__pOO(this, p_ownerLayer, p_collisionLa
     return 0
     return 0
 end
-def CollidableWeaponBehavior__m_isCollisionInterface_2__pOO(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
+def CollidableWeaponBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
     l_ownerLayer = 0
     l_collidableInterfaceCompositeInterface = 0
     l_layerInterface = 0
@@ -148,7 +148,7 @@ def CollidableWeaponBehavior__m_isCollisionInterface_2__pOO(this, p_ownerLayer, 
     return 0
     return 0
 end
-def CollidableWeaponBehavior__m_collideInterface_2__pOO(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
+def CollidableWeaponBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
     l_ownerLayer = 0
     l_collidableInterfaceCompositeInterface = 0
     l_ownerDamageableInterface = 0
@@ -165,7 +165,7 @@ def CollidableWeaponBehavior__m_collideInterface_2__pOO(this, p_ownerLayer, p_co
     return 0
     return 0
 end
-def CollidableWeaponBehavior__m_getCollisionTypeWith_1__pO(this, p_layerInterface)
+def CollidableWeaponBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer(this, p_layerInterface)
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
         return jgetf_COLLISION(CollisionTypeFactory__s_getInstance_0())

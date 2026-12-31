@@ -98,7 +98,7 @@ def ResourceUtil__m_setLoadingPaths_2__pSS(this, p_path, p_ext)
     return 0
     return 0
 end
-def ResourceUtil__m_setClassLoader_1__pO(this, p_classLoader)
+def ResourceUtil__m_setClassLoader_1__pO__xClassLoader(this, p_classLoader)
     l_classLoader = 0
     l_classLoader = p_classLoader
         jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_02a9d31d4de8db95"))), jm_getName_0(Object__m_getClass_0(l_classLoader)))), this, jr_str(jr_lit("jls_205946cd36297f78")))
@@ -181,7 +181,7 @@ def ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this, p_resource, p_startI
     return 0
     return 0
 end
-def ResourceUtil__m_addResource_2__pSO(this, p_resource, p_value)
+def ResourceUtil__m_addResource_2__pSO__xString_Integer(this, p_resource, p_value)
     l_resource = 0
     l_value = 0
     l_resource = p_resource

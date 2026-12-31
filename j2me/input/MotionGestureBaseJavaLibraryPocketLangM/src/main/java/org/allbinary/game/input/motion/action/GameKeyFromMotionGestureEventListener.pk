@@ -57,7 +57,7 @@ def GameKeyFromMotionGestureEventListener__new_0()
     return this
     return 0
 end
-def GameKeyFromMotionGestureEventListener__m_onEvent_1__pO(this, p_eventObject)
+def GameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -67,7 +67,7 @@ def GameKeyFromMotionGestureEventListener__m_onEvent_1__pO(this, p_eventObject)
     return 0
     return 0
 end
-def GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO(this, p_completeMotionGestureInputEvent)
+def GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent(this, p_completeMotionGestureInputEvent)
     l_completeMotionGestureInputEvent = 0
     l_gameKeyCompleteMotionGestureInputEvent = 0
     l_gameKeyEvent = 0

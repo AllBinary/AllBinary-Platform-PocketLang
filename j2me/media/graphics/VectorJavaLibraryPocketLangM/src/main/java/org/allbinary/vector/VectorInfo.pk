@@ -91,7 +91,7 @@ def VectorInfo__m_getPoints_0(this)
     return 0
     return 0
 end
-def VectorInfo__m_setPoints_1__pA(this, p_points)
+def VectorInfo__m_setPoints_1__pA__xintAA(this, p_points)
     l_points = 0
     l_points = p_points
         VectorInfo__uset_points(this, l_points)

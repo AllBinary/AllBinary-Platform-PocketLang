@@ -97,7 +97,7 @@ def GameFeatureChoiceGroups__m_get_0(this)
     return 0
     return 0
 end
-def GameFeatureChoiceGroups__m_add_2__pSO(this, p_name, p_list)
+def GameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList(this, p_name, p_list)
     l_name = 0
     l_list = 0
     l_name = p_name

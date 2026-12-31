@@ -40,7 +40,7 @@ def ARectangleFilledAnimation__m_nextFrame_0(this)
     return 0
     return 0
 end
-def ARectangleFilledAnimation__m_paintXY_3__pOII(this, p_graphics, p_unusedX, p_unusedY)
+def ARectangleFilledAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_unusedX, p_unusedY)
     l_graphics = 0
     l_unusedX = 0
     l_unusedY = 0

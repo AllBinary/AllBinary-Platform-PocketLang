@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.thread
 # jclass ThreadPool extends Object
-# jfield ThreadPool logUtil commonStrings NULL_RUNNABLE threadPoolStrings threadObjectUtil poolName priority isAlive taskQueue threadID numThreads runningTask
+# jfield ThreadPool lockObject logUtil commonStrings NULL_RUNNABLE threadPoolStrings threadObjectUtil poolName priority isAlive taskQueue threadID numThreads runningTask
 ThreadPool__sinit = 0
 ThreadPool__sv_ROOT_NAME = 0
 def ThreadPool__sget_ROOT_NAME()
@@ -53,6 +53,10 @@ def ThreadPool__clinit()
     return 0
 end
 def ThreadPool__initFields(this)
+    ThreadPool__uset_lockObject(this, Object__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     ThreadPool__uset_logUtil(this, LogUtil__s_getInstance_0())
     if (jexc != 0) then
         return 0
@@ -116,7 +120,7 @@ end
 def ThreadPool__m_init_0(this)
     l_pooledThread = 0
     l_i = 0
-    jfirst_N70721 = 0
+    jfirst_N70843 = 0
         if (not (ThreadPool__uget_isAlive(this) != 0)) then
             ThreadPool__uset_isAlive(this, 1)
             ThreadPool__uset_taskQueue(this, BasicArrayListD__new_0())
@@ -125,12 +129,12 @@ def ThreadPool__m_init_0(this)
             end
             l_pooledThread = 0
             l_i = 0
-            jfirst_N70721 = 1
+            jfirst_N70843 = 1
             while true do
-                if (not (jfirst_N70721 != 0)) then
+                if (not (jfirst_N70843 != 0)) then
                     l_i = ji((l_i + 1))
                 end
-                jfirst_N70721 = 0
+                jfirst_N70843 = 0
                 if (not (l_i < ThreadPool__uget_numThreads(this))) then
                     break
                 end
@@ -162,13 +166,13 @@ def ThreadPool__m_runAPriorityTask_0(this)
     return 0
     return 0
 end
-def ThreadPool__m_runTaskWithPriority_1__pO(this, p_task)
+def ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(this, p_task)
     l_task = 0
     l_size = 0
     l_runnable = 0
     l_lowerPriorityRunnable = 0
     l_index = 0
-    jfirst_N71167 = 0
+    jfirst_N71289 = 0
     l_task = p_task
         
             if (not (ThreadPool__uget_isAlive(this) != 0)) then
@@ -185,12 +189,12 @@ def ThreadPool__m_runTaskWithPriority_1__pO(this, p_task)
                 l_runnable = 0
                 l_lowerPriorityRunnable = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this))
                 l_index = 0
-                jfirst_N71167 = 1
+                jfirst_N71289 = 1
                 while true do
-                    if (not (jfirst_N71167 != 0)) then
+                    if (not (jfirst_N71289 != 0)) then
                         l_index = ji((l_index + 1))
                     end
-                    jfirst_N71167 = 0
+                    jfirst_N71289 = 0
                     if (not (l_index < l_size)) then
                         break
                     end
@@ -221,7 +225,7 @@ def ThreadPool__m_runTaskWithPriority_1__pO(this, p_task)
                         return 0
                     end
                 end
-                jm_notify_0(this)
+                jm_notify_0(ThreadPool__uget_lockObject(this))
                 if (jexc != 0) then
                     return 0
                 end
@@ -229,7 +233,7 @@ def ThreadPool__m_runTaskWithPriority_1__pO(this, p_task)
     return 0
     return 0
 end
-def ThreadPool__m_runTask_1__pO(this, p_task)
+def ThreadPool__m_runTask_1__pO__xRunnable(this, p_task)
     l_task = 0
     l_task = p_task
         
@@ -244,7 +248,7 @@ def ThreadPool__m_runTask_1__pO(this, p_task)
                 if (jexc != 0) then
                     return 0
                 end
-                jm_notify_0(this)
+                jm_notify_0(ThreadPool__uget_lockObject(this))
                 if (jexc != 0) then
                     return 0
                 end
@@ -259,7 +263,7 @@ def ThreadPool__m_getTask_0(this)
                 if (not (ThreadPool__uget_isAlive(this) != 0)) then
                     return ThreadPool__uget_NULL_RUNNABLE(this)
                 end
-                jm_wait_0(this)
+                jm_wait_0(ThreadPool__uget_lockObject(this))
                 if (jexc != 0) then
                     break
                 end
@@ -294,6 +298,10 @@ def ThreadPool__m_close_0(this)
                 if (jexc != 0) then
                     return 0
                 end
+                jm_notifyAll_0(ThreadPool__uget_lockObject(this))
+                if (jexc != 0) then
+                    return 0
+                end
             end
     return 0
     return 0
@@ -305,7 +313,7 @@ def ThreadPool__m_join_0(this)
             if (jexc != 0) then
                 return 0
             end
-            jm_notifyAll_0(this)
+            jm_notifyAll_0(ThreadPool__uget_lockObject(this))
             if (jexc != 0) then
                 return 0
             end
@@ -341,13 +349,13 @@ def ThreadPool__m_threadStopped_0(this)
     return 0
     return 0
 end
-def ThreadPool__m_startTask_1__pO(this, p_task)
+def ThreadPool__m_startTask_1__pO__xRunnable(this, p_task)
     l_task = 0
     l_task = p_task
     return 0
     return 0
 end
-def ThreadPool__m_completedTask_1__pO(this, p_task)
+def ThreadPool__m_completedTask_1__pO__xRunnable(this, p_task)
     l_task = 0
     l_task = p_task
     return 0

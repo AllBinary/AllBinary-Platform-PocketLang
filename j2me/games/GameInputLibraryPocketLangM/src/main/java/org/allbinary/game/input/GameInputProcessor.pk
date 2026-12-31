@@ -68,7 +68,7 @@ def GameInputProcessor__new_0()
     return this
     return 0
 end
-def GameInputProcessor__m_processEvent_2__pOO(this, p_allbinaryLayerManager, p_gameKeyEvent)
+def GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_allbinaryLayerManager, p_gameKeyEvent)
     l_allbinaryLayerManager = 0
     l_gameKeyEvent = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
@@ -76,7 +76,7 @@ def GameInputProcessor__m_processEvent_2__pOO(this, p_allbinaryLayerManager, p_g
     return 0
     return 0
 end
-def GameInputProcessor__m_processReleasedEvent_2__pOO(this, p_allbinaryLayerManager, p_gameKeyEvent)
+def GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_allbinaryLayerManager, p_gameKeyEvent)
     l_allbinaryLayerManager = 0
     l_gameKeyEvent = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
@@ -84,7 +84,7 @@ def GameInputProcessor__m_processReleasedEvent_2__pOO(this, p_allbinaryLayerMana
     return 0
     return 0
 end
-def GameInputProcessor__m_processAnalog_3__pOOI(this, p_allbinaryLayerManager, p_gameKeyEvent, p_analogValue)
+def GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this, p_allbinaryLayerManager, p_gameKeyEvent, p_analogValue)
     l_allbinaryLayerManager = 0
     l_gameKeyEvent = 0
     l_analogValue = 0
@@ -94,7 +94,7 @@ def GameInputProcessor__m_processAnalog_3__pOOI(this, p_allbinaryLayerManager, p
     return 0
     return 0
 end
-def GameInputProcessor__m_process_2__pOO(this, p_allbinaryLayerManager, p_keyAsInteger)
+def GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer(this, p_allbinaryLayerManager, p_keyAsInteger)
     l_allbinaryLayerManager = 0
     l_keyAsInteger = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
@@ -102,7 +102,7 @@ def GameInputProcessor__m_process_2__pOO(this, p_allbinaryLayerManager, p_keyAsI
     return 0
     return 0
 end
-def GameInputProcessor__m_processReleased_2__pOO(this, p_allbinaryLayerManager, p_keyAsInteger)
+def GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer(this, p_allbinaryLayerManager, p_keyAsInteger)
     l_allbinaryLayerManager = 0
     l_keyAsInteger = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager

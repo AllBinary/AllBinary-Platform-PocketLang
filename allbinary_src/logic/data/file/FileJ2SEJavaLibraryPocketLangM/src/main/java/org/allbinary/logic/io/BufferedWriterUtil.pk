@@ -147,7 +147,7 @@ def BufferedWriterUtil__m_overwrite_2__pSS(this, p_path, p_data)
     return 0
     return 0
 end
-def BufferedWriterUtil__m_overwrite_2__pOS(this, p_abFile, p_data)
+def BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String(this, p_abFile, p_data)
     l_abFile = 0
     l_data = 0
     l_name = 0
@@ -205,7 +205,7 @@ def BufferedWriterUtil__m_overwrite_2__pOS(this, p_abFile, p_data)
     return 0
     return 0
 end
-def BufferedWriterUtil__m_write_2__pOS(this, p_abFile, p_data)
+def BufferedWriterUtil__m_write_2__pOS__xAbFile_String(this, p_abFile, p_data)
     l_abFile = 0
     l_data = 0
     l_fileOut = 0

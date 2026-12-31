@@ -107,18 +107,18 @@ def UpGameKeyEventHandler__new_0()
 end
 def UpGameKeyEventHandler__m_removeAllListeners_0(this)
     l_index = 0
-    jfirst_N67439 = 0
+    jfirst_N67506 = 0
         UpGameKeyEventHandlerBase__m_removeAllListeners_0(this)
         if (jexc != 0) then
             return 0
         end
         l_index = ji((jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1))
-        jfirst_N67439 = 1
+        jfirst_N67506 = 1
         while true do
-            if (not (jfirst_N67439 != 0)) then
+            if (not (jfirst_N67506 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N67439 = 0
+            jfirst_N67506 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -133,22 +133,22 @@ def UpGameKeyEventHandler__m_removeAllListeners_0(this)
     return 0
     return 0
 end
-def UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this, p_eventListenerInterface)
+def UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this, p_eventListenerInterface)
     l_eventListenerInterface = 0
     l_index = 0
-    jfirst_N67640 = 0
+    jfirst_N67707 = 0
     l_eventListenerInterface = p_eventListenerInterface
         UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if (jexc != 0) then
             return 0
         end
         l_index = ji((jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1))
-        jfirst_N67640 = 1
+        jfirst_N67707 = 1
         while true do
-            if (not (jfirst_N67640 != 0)) then
+            if (not (jfirst_N67707 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N67640 = 0
+            jfirst_N67707 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -163,22 +163,22 @@ def UpGameKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this, p_eventLis
     return 0
     return 0
 end
-def UpGameKeyEventHandler__m_removeListener_1__pO(this, p_eventListenerInterface)
+def UpGameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(this, p_eventListenerInterface)
     l_eventListenerInterface = 0
     l_index = 0
-    jfirst_N67872 = 0
+    jfirst_N67939 = 0
     l_eventListenerInterface = p_eventListenerInterface
         UpGameKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if (jexc != 0) then
             return 0
         end
         l_index = ji((jr_alen(UpGameKeyEventHandler__sget_instanceArray()) - 1))
-        jfirst_N67872 = 1
+        jfirst_N67939 = 1
         while true do
-            if (not (jfirst_N67872 != 0)) then
+            if (not (jfirst_N67939 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N67872 = 0
+            jfirst_N67939 = 0
             if (not (l_index >= 0)) then
                 break
             end

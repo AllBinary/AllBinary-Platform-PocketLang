@@ -74,7 +74,7 @@ def LoadGameForm__new_4(p_commandListener, p_title, p_backgrounBasicColor, p_for
     return this
     return 0
 end
-def LoadGameForm__m_initCommands_1__pO(this, p_cmdListener)
+def LoadGameForm__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
     l_cmdListener = 0
     l_gameCommandsFactory = 0
     l_cmdListener = p_cmdListener
@@ -135,7 +135,7 @@ def LoadGameForm__m_update_0(this)
     return 0
     return 0
 end
-def LoadGameForm__m_add_3__pOSI(this, p_list, p_name, p_option)
+def LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int(this, p_list, p_name, p_option)
     l_list = 0
     l_name = 0
     l_option = 0
@@ -160,7 +160,7 @@ def LoadGameForm__m_add_3__pOSI(this, p_list, p_name, p_option)
     return 0
     return 0
 end
-def LoadGameForm__m_getChoiceGroup_3__pOSI(this, p_list, p_name, p_option)
+def LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(this, p_list, p_name, p_option)
     l_list = 0
     l_name = 0
     l_option = 0
@@ -169,7 +169,7 @@ def LoadGameForm__m_getChoiceGroup_3__pOSI(this, p_list, p_name, p_option)
     l_choiceGroup = 0
     l_size = 0
     l_index = 0
-    jfirst_N81117 = 0
+    jfirst_N81307 = 0
     l_anyType = 0
     l_list = p_list
     l_name = p_name
@@ -185,12 +185,12 @@ def LoadGameForm__m_getChoiceGroup_3__pOSI(this, p_list, p_name, p_option)
             return 0
         end
         l_index = 0
-        jfirst_N81117 = 1
+        jfirst_N81307 = 1
         while true do
-            if (not (jfirst_N81117 != 0)) then
+            if (not (jfirst_N81307 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N81117 = 0
+            jfirst_N81307 = 0
             if (not (l_index < l_size)) then
                 break
             end

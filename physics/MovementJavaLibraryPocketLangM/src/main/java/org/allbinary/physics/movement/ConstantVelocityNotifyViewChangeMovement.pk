@@ -59,7 +59,7 @@ def ConstantVelocityNotifyViewChangeMovement__new_0()
     return this
     return 0
 end
-def ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII(this, p_speedBasicDecimal, p_angle, p_otherAngle)
+def ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int(this, p_speedBasicDecimal, p_angle, p_otherAngle)
     l_speedBasicDecimal = 0
     l_angle = 0
     l_otherAngle = 0
@@ -72,14 +72,14 @@ def ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII(this, p_speedBasicD
         if (jexc != 0) then
             return 0
         end
-        jm_setVelocityWithBigDecimal_3__hOUU(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle))
+        jm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_Angle_Angle(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle))
         if (jexc != 0) then
             return 0
         end
     return 0
     return 0
 end
-def ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII(this, p_layer, p_radius, p_angle, p_otherAngle)
+def ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int(this, p_layer, p_radius, p_angle, p_otherAngle)
     l_layer = 0
     l_radius = 0
     l_angle = 0
@@ -115,7 +115,7 @@ def ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII(this,
     return 0
     return 0
 end
-def ConstantVelocityNotifyViewChangeMovement__m_process_1__pO(this, p_layer)
+def ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer(this, p_layer)
     l_layer = 0
     l_x = 0
     l_y = 0

@@ -54,7 +54,7 @@ def DatabaseEncoder__s_encode_1__pA(p_value)
     l_array = 0
     l_stringBuffer = 0
     l_index = 0
-    jfirst_N67942 = 0
+    jfirst_N69133 = 0
     l_e = 0
     l_commonStrings = 0
     DatabaseEncoder__clinit()
@@ -66,12 +66,12 @@ def DatabaseEncoder__s_encode_1__pA(p_value)
                 break
             end
             l_index = 0
-            jfirst_N67942 = 1
+            jfirst_N69133 = 1
             while true do
-                if (not (jfirst_N67942 != 0)) then
+                if (not (jfirst_N69133 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N67942 = 0
+                jfirst_N69133 = 0
                 if (not (l_index < jr_alen(l_array))) then
                     break
                 end
@@ -89,7 +89,9 @@ def DatabaseEncoder__s_encode_1__pA(p_value)
             if (jexc != 0) then
                 break
             end
-            return jm_toString_0(l_stringBuffer)
+            jreturn_N69377 = jm_toString_0(l_stringBuffer)
+            if jexc != 0 then break end
+            return jreturn_N69377
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -119,7 +121,7 @@ def DatabaseEncoder__s_decode_1__pS(p_value)
     l_decode = 0
     l_byteOfData = 0
     l_index = 0
-    jfirst_N68725 = 0
+    jfirst_N69916 = 0
     l_e = 0
     l_commonStrings = 0
     DatabaseEncoder__clinit()
@@ -143,12 +145,12 @@ def DatabaseEncoder__s_decode_1__pS(p_value)
             end
             l_byteOfData = 0
             l_index = 0
-            jfirst_N68725 = 1
+            jfirst_N69916 = 1
             while true do
-                if (not (jfirst_N68725 != 0)) then
+                if (not (jfirst_N69916 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N68725 = 0
+                jfirst_N69916 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -164,7 +166,9 @@ def DatabaseEncoder__s_decode_1__pS(p_value)
             if (jexc != 0) then
                 break
             end
-            return l_decode
+            jreturn_N70103 = l_decode
+            if jexc != 0 then break end
+            return jreturn_N70103
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

@@ -68,13 +68,13 @@ def AllBinaryCollisionManager__s_getInstance_0()
     return 0
     return 0
 end
-def AllBinaryCollisionManager__m_process_3__pOOI(this, p_layerManager, p_collidableInterfaceCompositeInterface, p_startIndex)
+def AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int(this, p_layerManager, p_collidableInterfaceCompositeInterface, p_startIndex)
     l_layerManager = 0
     l_collidableInterfaceCompositeInterface = 0
     l_startIndex = 0
     l_size = 0
     l_index = 0
-    jfirst_N69963 = 0
+    jfirst_N69992 = 0
     l_collidableInterfaceCompositeInterface2 = 0
     l_layerManager = p_layerManager
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
@@ -84,12 +84,12 @@ def AllBinaryCollisionManager__m_process_3__pOOI(this, p_layerManager, p_collida
             return 0
         end
         l_index = ji((l_startIndex + 1))
-        jfirst_N69963 = 1
+        jfirst_N69992 = 1
         while true do
-            if (not (jfirst_N69963 != 0)) then
+            if (not (jfirst_N69992 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69963 = 0
+            jfirst_N69992 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -108,7 +108,7 @@ def AllBinaryCollisionManager__m_process_3__pOOI(this, p_layerManager, p_collida
     return 0
     return 0
 end
-def AllBinaryCollisionManager__m_collide_3__pOOO(this, p_layerManager, p_collidableInterfaceCompositeInterface, p_collidableInterfaceCompositeInterface2)
+def AllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(this, p_layerManager, p_collidableInterfaceCompositeInterface, p_collidableInterfaceCompositeInterface2)
     l_layerManager = 0
     l_collidableInterfaceCompositeInterface = 0
     l_collidableInterfaceCompositeInterface2 = 0

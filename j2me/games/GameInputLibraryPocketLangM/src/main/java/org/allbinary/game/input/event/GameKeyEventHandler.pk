@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input.event
 # jclass GameKeyEventHandler extends Object
-# jfield GameKeyEventHandler logUtil commonStrings pressGameKeyEventHandler upGameKeyEventHandler downGameKeyEventHandler
+# jfield GameKeyEventHandler lockObject logUtil commonStrings pressGameKeyEventHandler upGameKeyEventHandler downGameKeyEventHandler
 GameKeyEventHandler__sinit = 0
 GameKeyEventHandler__sv_instance = 0
 def GameKeyEventHandler__sget_instance()
@@ -40,6 +40,10 @@ def GameKeyEventHandler__clinit()
     return 0
 end
 def GameKeyEventHandler__initFields(this)
+    GameKeyEventHandler__uset_lockObject(this, SynchObject__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     GameKeyEventHandler__uset_logUtil(this, LogUtil__s_getInstance_0())
     if (jexc != 0) then
         return 0
@@ -89,22 +93,23 @@ def GameKeyEventHandler__s_getInstance_0()
     return 0
 end
 def GameKeyEventHandler__m_removeAllListeners_0(this)
-        jm_removeAllListeners_0(GameKeyEventHandler__uget_pressGameKeyEventHandler(this))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_removeAllListeners_0(GameKeyEventHandler__uget_upGameKeyEventHandler(this))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_removeAllListeners_0(GameKeyEventHandler__uget_downGameKeyEventHandler(this))
-        if (jexc != 0) then
-            return 0
-        end
+        
+            jm_removeAllListeners_0(GameKeyEventHandler__uget_pressGameKeyEventHandler(this))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_removeAllListeners_0(GameKeyEventHandler__uget_upGameKeyEventHandler(this))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_removeAllListeners_0(GameKeyEventHandler__uget_downGameKeyEventHandler(this))
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
-def GameKeyEventHandler__m_addListenerForPlayer_2__pOI(this, p_eventListenerInterface, p_playerInputId)
+def GameKeyEventHandler__m_addListenerForPlayer_2__pOI__xEventListenerInterface_int(this, p_eventListenerInterface, p_playerInputId)
     l_eventListenerInterface = 0
     l_playerInputId = 0
     l_eventListenerInterface = p_eventListenerInterface
@@ -128,7 +133,7 @@ def GameKeyEventHandler__m_addListenerForPlayer_2__pOI(this, p_eventListenerInte
     return 0
     return 0
 end
-def GameKeyEventHandler__m_addListener_1__pO(this, p_eventListenerInterface)
+def GameKeyEventHandler__m_addListener_1__pO__xEventListenerInterface(this, p_eventListenerInterface)
     l_eventListenerInterface = 0
     l_eventListenerInterface = p_eventListenerInterface
         jm_putF_3__hSOS(GameKeyEventHandler__uget_logUtil(this), jm_toString_0(l_eventListenerInterface), this, jgetf_ADD_LISTENER(GameKeyEventHandler__uget_commonStrings(this)))
@@ -150,7 +155,7 @@ def GameKeyEventHandler__m_addListener_1__pO(this, p_eventListenerInterface)
     return 0
     return 0
 end
-def GameKeyEventHandler__m_removeListener_1__pO(this, p_eventListenerInterface)
+def GameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(this, p_eventListenerInterface)
     l_eventListenerInterface = 0
     l_eventListenerInterface = p_eventListenerInterface
         jm_putF_3__hSOS(GameKeyEventHandler__uget_logUtil(this), jm_toString_0(l_eventListenerInterface), this, jgetf_REMOVE_LISTENER(GameKeyEventHandler__uget_commonStrings(this)))

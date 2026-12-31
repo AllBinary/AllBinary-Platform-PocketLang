@@ -76,7 +76,7 @@ def DemoRunnable__m_run_0(this)
             if (jexc != 0) then
                 break
             end
-            jm_setGameCanvasRunnableInterface_1__hU(DemoRunnable__uget_demoGameMidlet(this), jm_createDemoGameCanvasRunnableInterface_0(DemoRunnable__uget_demoGameMidlet(this)))
+            jm_setGameCanvasRunnableInterface_1__hU__xGameCanvasRunnableInterface(DemoRunnable__uget_demoGameMidlet(this), jm_createDemoGameCanvasRunnableInterface_0(DemoRunnable__uget_demoGameMidlet(this)))
             if (jexc != 0) then
                 break
             end

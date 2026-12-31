@@ -53,7 +53,7 @@ def SingleAnalogControllerVisitor__new_1(p_playerInputId)
     return this
     return 0
 end
-def SingleAnalogControllerVisitor__m_process_2__pOO(this, p_allbinaryLayerManager, p_analogLocationInputProcessor)
+def SingleAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(this, p_allbinaryLayerManager, p_analogLocationInputProcessor)
     l_allbinaryLayerManager = 0
     l_analogLocationInputProcessor = 0
     l_analogLocationInput = 0

@@ -57,7 +57,7 @@ def LayerProcessor__new_1(p_layerManager)
     return this
     return 0
 end
-def LayerProcessor__m_processAt_3__pOOI(this, p_allBinaryLayerManager, p_layerInterface, p_index)
+def LayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, p_allBinaryLayerManager, p_layerInterface, p_index)
     l_allBinaryLayerManager = 0
     l_layerInterface = 0
     l_index = 0
@@ -71,7 +71,7 @@ def LayerProcessor__m_processAt_3__pOOI(this, p_allBinaryLayerManager, p_layerIn
     return 0
     return 0
 end
-def LayerProcessor__m_isProcessorLayer_1__pO(this, p_layerInterface)
+def LayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(this, p_layerInterface)
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(LayerProcessor__uget_commonStrings(this))))
@@ -86,12 +86,12 @@ def LayerProcessor__m_getLayerManager_0(this)
     return 0
     return 0
 end
-def LayerProcessor__m_process_1__pO(this, p_allBinaryLayerManager)
+def LayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
     l_allBinaryLayerManager = 0
     l_layerManager = 0
     l_size = 0
     l_index = 0
-    jfirst_N69925 = 0
+    jfirst_N69964 = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
         l_layerManager = jm_getLayerManager_0(this)
         if (jexc != 0) then
@@ -102,12 +102,12 @@ def LayerProcessor__m_process_1__pO(this, p_allBinaryLayerManager)
             return 0
         end
         l_index = 0
-        jfirst_N69925 = 1
+        jfirst_N69964 = 1
         while true do
-            if (not (jfirst_N69925 != 0)) then
+            if (not (jfirst_N69964 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69925 = 0
+            jfirst_N69964 = 0
             if (not (l_index < l_size)) then
                 break
             end

@@ -110,18 +110,18 @@ def SimpleFileUtil__s_nullReader_0()
     return 0
     return 0
 end
-def SimpleFileUtil__m_loadFileAsList_3__pOIA(this, p_inputStream, p_max, p_byteArray1)
+def SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA(this, p_inputStream, p_max, p_byteArray1)
     l_inputStream = 0
     l_max = 0
     l_byteArray1 = 0
     l_inputStream = p_inputStream
     l_max = p_max
     l_byteArray1 = p_byteArray1
-        return jm_loadFileAsListReturnLine_4__hOIAI(this, l_inputStream, l_max, l_byteArray1, 0)
+        return jm_loadFileAsListReturnLine_4__hOIAI__xInputStream_int_byteA_int(this, l_inputStream, l_max, l_byteArray1, 0)
     return 0
     return 0
 end
-def SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this, p_inputStream, p_max, p_byteArray1, p_includeReturnLine)
+def SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int(this, p_inputStream, p_max, p_byteArray1, p_includeReturnLine)
     l_inputStream = 0
     l_max = 0
     l_byteArray1 = 0
@@ -152,7 +152,7 @@ def SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this, p_inputStream, p_m
             if (jexc != 0) then
                 break
             end
-            l_byteArray = jm_getByteArray_3__hOOA(SimpleFileUtil__uget_streamUtil(this), l_inputStream, l_outputStream2, l_byteArray1)
+            l_byteArray = jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(SimpleFileUtil__uget_streamUtil(this), l_inputStream, l_outputStream2, l_byteArray1)
             if (jexc != 0) then
                 break
             end
@@ -216,12 +216,12 @@ def SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI(this, p_inputStream, p_m
     return 0
     return 0
 end
-def SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(this, p_stringArray)
+def SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA(this, p_stringArray)
     l_stringArray = 0
     l_stringMaker = 0
     l_size = 0
     l_index = 0
-    jfirst_N71858 = 0
+    jfirst_N73602 = 0
     l_stringArray = p_stringArray
         l_stringMaker = StringMaker__new_0()
         if (jexc != 0) then
@@ -229,12 +229,12 @@ def SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA(this, p_stringArray)
         end
         l_size = jr_alen(l_stringArray)
         l_index = 0
-        jfirst_N71858 = 1
+        jfirst_N73602 = 1
         while true do
-            if (not (jfirst_N71858 != 0)) then
+            if (not (jfirst_N73602 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71858 = 0
+            jfirst_N73602 = 0
             if (not (l_index < l_size)) then
                 break
             end

@@ -81,14 +81,14 @@ def VectorRotationGenerator__new_0()
     return this
     return 0
 end
-def VectorRotationGenerator__m_getInstance_1__pO(this, p_vectorRotationInfo)
+def VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo(this, p_vectorRotationInfo)
     l_vectorRotationInfo = 0
     l_vectorRotationInfo = p_vectorRotationInfo
-        return jm_getInstanceFrames_4__hIIUI(this, jm_getWidth_0(l_vectorRotationInfo), jm_getHeight_0(l_vectorRotationInfo), jm_getPoints_0(l_vectorRotationInfo), jm_getTotalFrames_0(l_vectorRotationInfo))
+        return jm_getInstanceFrames_4__hIIUI__xint_int_intAA_int(this, jm_getWidth_0(l_vectorRotationInfo), jm_getHeight_0(l_vectorRotationInfo), jm_getPoints_0(l_vectorRotationInfo), jm_getTotalFrames_0(l_vectorRotationInfo))
     return 0
     return 0
 end
-def VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this, p_width, p_height, p_points, p_frames)
+def VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int(this, p_width, p_height, p_points, p_frames)
     l_width = 0
     l_height = 0
     l_points = 0
@@ -134,7 +134,7 @@ def VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this, p_width, p_heigh
                 if (not (l_index < l_size)) then
                     break
                 end
-                jm_add_1__hU(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)))
+                jm_add_1__hU__xGPoint(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)))
                 if (jexc != 0) then
                     break
                 end
@@ -144,7 +144,7 @@ def VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this, p_width, p_heigh
             end
             l_index = 0
             while (l_index < l_totalAngle) do
-                jm_add_1__hO(l_pointsBasicArrayList, jm_getListAtAngle_4__hIIOU(this, l_width, l_height, l_pointBasicArrayList, jm_getAt_1__hI(VectorRotationGenerator__uget_angleFactory(this), l_index)))
+                jm_add_1__hO(l_pointsBasicArrayList, jm_getListAtAngle_4__hIIOU__xint_int_BasicArrayList_Angle(this, l_width, l_height, l_pointBasicArrayList, jm_getAt_1__hI(VectorRotationGenerator__uget_angleFactory(this), l_index)))
                 if (jexc != 0) then
                     break
                 end
@@ -157,7 +157,9 @@ def VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this, p_width, p_heigh
             if (jexc != 0) then
                 break
             end
-            return l_newPoints
+            jreturn_N69742 = l_newPoints
+            if jexc != 0 then break end
+            return jreturn_N69742
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -179,7 +181,7 @@ def VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this, p_width, p_heigh
     return 0
     return 0
 end
-def VectorRotationGenerator__m_getListAtAngle_4__pIIOO(this, p_width, p_height, p_pointBasicArrayList, p_angle)
+def VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle(this, p_width, p_height, p_pointBasicArrayList, p_angle)
     l_width = 0
     l_height = 0
     l_pointBasicArrayList = 0

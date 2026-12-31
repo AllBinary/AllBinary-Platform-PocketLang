@@ -94,7 +94,7 @@ def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(this, p_
     return 0
     return 0
 end
-def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(this, p_imageCache, p_level)
+def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int(this, p_imageCache, p_level)
     l_imageCache = 0
     l_level = 0
     l_imageCache = p_imageCache
@@ -102,7 +102,7 @@ def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__p
     return 0
     return 0
 end
-def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO(this, p_resource, p_animationInterfaceFactoryInterface)
+def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface(this, p_resource, p_animationInterfaceFactoryInterface)
     l_resource = 0
     l_animationInterfaceFactoryInterface = 0
     l_resource = p_resource
@@ -150,7 +150,7 @@ def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS(
     return 0
     return 0
 end
-def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO(this, p_resource, p_rectangle)
+def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle(this, p_resource, p_rectangle)
     l_resource = 0
     l_rectangle = 0
     l_resource = p_resource
@@ -180,12 +180,12 @@ def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOf
     return 0
     return 0
 end
-def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA(this, p_resource, p_rectangleArrayOfArrays)
+def BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA(this, p_resource, p_rectangleArrayOfArrays)
     l_resource = 0
     l_rectangleArrayOfArrays = 0
     l_resource = p_resource
     l_rectangleArrayOfArrays = p_rectangleArrayOfArrays
-        jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays)
+        jm_put_2__hSA__xString_RectangleAA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays)
         if (jexc != 0) then
             return 0
         end

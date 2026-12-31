@@ -67,7 +67,7 @@ def AnimationFrameToImageUtil__s_getInstance_0()
     return 0
     return 0
 end
-def AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this, p_width, p_height, p_animationInterface)
+def AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation(this, p_width, p_height, p_animationInterface)
     l_width = 0
     l_height = 0
     l_animationInterface = 0
@@ -104,7 +104,7 @@ def AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this, p_width, p_h
     return 0
     return 0
 end
-def AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(this, p_width, p_height, p_animationInterface)
+def AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation(this, p_width, p_height, p_animationInterface)
     l_width = 0
     l_height = 0
     l_animationInterface = 0

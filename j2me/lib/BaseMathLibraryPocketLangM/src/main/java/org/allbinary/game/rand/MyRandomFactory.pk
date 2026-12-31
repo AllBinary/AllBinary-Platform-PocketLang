@@ -114,17 +114,17 @@ def MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI(this, p_range)
     return 0
     return 0
 end
-def MyRandomFactory__m_shuffle_1__pA(this, p_intArray)
+def MyRandomFactory__m_shuffle_1__pA__xintA(this, p_intArray)
     l_intArray = 0
     l_intArray = p_intArray
-        jm_shuffleTotal_2__hAI(this, l_intArray, ji(jr_imul(jr_alen(l_intArray), 7)))
+        jm_shuffleTotal_2__hAI__xintA_int(this, l_intArray, ji(jr_imul(jr_alen(l_intArray), 7)))
         if (jexc != 0) then
             return 0
         end
     return 0
     return 0
 end
-def MyRandomFactory__m_shuffleTotal_2__pAI(this, p_intArray, p_shuffleTotal)
+def MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int(this, p_intArray, p_shuffleTotal)
     l_intArray = 0
     l_shuffleTotal = 0
     l_size = 0
@@ -132,7 +132,7 @@ def MyRandomFactory__m_shuffleTotal_2__pAI(this, p_intArray, p_shuffleTotal)
     l_randomIndex2 = 0
     l_value = 0
     l_index = 0
-    jfirst_N68038 = 0
+    jfirst_N68541 = 0
     l_intArray = p_intArray
     l_shuffleTotal = p_shuffleTotal
         l_size = jr_alen(l_intArray)
@@ -140,12 +140,12 @@ def MyRandomFactory__m_shuffleTotal_2__pAI(this, p_intArray, p_shuffleTotal)
         l_randomIndex2 = 0
         l_value = 0
         l_index = 0
-        jfirst_N68038 = 1
+        jfirst_N68541 = 1
         while true do
-            if (not (jfirst_N68038 != 0)) then
+            if (not (jfirst_N68541 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N68038 = 0
+            jfirst_N68541 = 0
             if (not (l_index < l_shuffleTotal)) then
                 break
             end
@@ -176,19 +176,19 @@ def MyRandomFactory__m_shuffleTotal_2__pAI(this, p_intArray, p_shuffleTotal)
     return 0
     return 0
 end
-def MyRandomFactory__m_shuffle2_2__pAA(this, p_intArray, p_intArray2)
+def MyRandomFactory__m_shuffle2_2__pAA__xintA_intA(this, p_intArray, p_intArray2)
     l_intArray = 0
     l_intArray2 = 0
     l_intArray = p_intArray
     l_intArray2 = p_intArray2
-        jm_shuffle2Total_3__hAAI(this, l_intArray, l_intArray2, ji(jr_imul(jr_alen(l_intArray), 7)))
+        jm_shuffle2Total_3__hAAI__xintA_intA_int(this, l_intArray, l_intArray2, ji(jr_imul(jr_alen(l_intArray), 7)))
         if (jexc != 0) then
             return 0
         end
     return 0
     return 0
 end
-def MyRandomFactory__m_shuffle2Total_3__pAAI(this, p_intArray, p_intArray2, p_shuffleTotal)
+def MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int(this, p_intArray, p_intArray2, p_shuffleTotal)
     l_intArray = 0
     l_intArray2 = 0
     l_shuffleTotal = 0
@@ -198,7 +198,7 @@ def MyRandomFactory__m_shuffle2Total_3__pAAI(this, p_intArray, p_intArray2, p_sh
     l_value = 0
     l_value2 = 0
     l_index = 0
-    jfirst_N68683 = 0
+    jfirst_N69186 = 0
     l_intArray = p_intArray
     l_intArray2 = p_intArray2
     l_shuffleTotal = p_shuffleTotal
@@ -208,12 +208,12 @@ def MyRandomFactory__m_shuffle2Total_3__pAAI(this, p_intArray, p_intArray2, p_sh
         l_value = 0
         l_value2 = 0
         l_index = 0
-        jfirst_N68683 = 1
+        jfirst_N69186 = 1
         while true do
-            if (not (jfirst_N68683 != 0)) then
+            if (not (jfirst_N69186 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N68683 = 0
+            jfirst_N69186 = 0
             if (not (l_index < l_shuffleTotal)) then
                 break
             end
@@ -263,17 +263,17 @@ def MyRandomFactory__s_main_1__pA(p_args)
     l_commonSeps = 0
     l_size2 = 0
     l_index = 0
-    jfirst_N69370 = 0
+    jfirst_N69873 = 0
     l_intArray = 0
     l_intArray2 = 0
     l_size = 0
-    jfirst_N69761 = 0
-    jfirst_N69948 = 0
-    jfirst_N70182 = 0
+    jfirst_N70264 = 0
+    jfirst_N70451 = 0
+    jfirst_N70685 = 0
     l_found = 0
-    jfirst_N70400 = 0
+    jfirst_N70903 = 0
     l_index2 = 0
-    jfirst_N70429 = 0
+    jfirst_N70932 = 0
     MyRandomFactory__clinit()
     l_args = p_args
         l_randomFactory = MyRandomFactory__s_getInstance_0()
@@ -290,12 +290,12 @@ def MyRandomFactory__s_main_1__pA(p_args)
         end
         l_size2 = 100
         l_index = 0
-        jfirst_N69370 = 1
+        jfirst_N69873 = 1
         while true do
-            if (not (jfirst_N69370 != 0)) then
+            if (not (jfirst_N69873 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69370 = 0
+            jfirst_N69873 = 0
             if (not (l_index < l_size2)) then
                 break
             end
@@ -325,12 +325,12 @@ def MyRandomFactory__s_main_1__pA(p_args)
         end
         l_size = jr_alen(l_intArray)
         l_index = 0
-        jfirst_N69761 = 1
+        jfirst_N70264 = 1
         while true do
-            if (not (jfirst_N69761 != 0)) then
+            if (not (jfirst_N70264 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69761 = 0
+            jfirst_N70264 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -346,17 +346,17 @@ def MyRandomFactory__s_main_1__pA(p_args)
         if (jexc != 0) then
             return 0
         end
-        jm_shuffle2_2__hAA(l_randomFactory, l_intArray, l_intArray2)
+        jm_shuffle2_2__hAA__xintA_intA(l_randomFactory, l_intArray, l_intArray2)
         if (jexc != 0) then
             return 0
         end
         l_index = 0
-        jfirst_N69948 = 1
+        jfirst_N70451 = 1
         while true do
-            if (not (jfirst_N69948 != 0)) then
+            if (not (jfirst_N70451 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69948 = 0
+            jfirst_N70451 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -377,12 +377,12 @@ def MyRandomFactory__s_main_1__pA(p_args)
             return 0
         end
         l_index = 0
-        jfirst_N70182 = 1
+        jfirst_N70685 = 1
         while true do
-            if (not (jfirst_N70182 != 0)) then
+            if (not (jfirst_N70685 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70182 = 0
+            jfirst_N70685 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -400,23 +400,23 @@ def MyRandomFactory__s_main_1__pA(p_args)
         end
         l_found = 0
         l_index = 0
-        jfirst_N70400 = 1
+        jfirst_N70903 = 1
         while true do
-            if (not (jfirst_N70400 != 0)) then
+            if (not (jfirst_N70903 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70400 = 0
+            jfirst_N70903 = 0
             if (not (l_index < l_size)) then
                 break
             end
             l_found = 0
             l_index2 = 0
-            jfirst_N70429 = 1
+            jfirst_N70932 = 1
             while true do
-                if (not (jfirst_N70429 != 0)) then
+                if (not (jfirst_N70932 != 0)) then
                     l_index2 = ji((l_index2 + 1))
                 end
-                jfirst_N70429 = 0
+                jfirst_N70932 = 0
                 if (not (l_index2 < l_size)) then
                     break
                 end

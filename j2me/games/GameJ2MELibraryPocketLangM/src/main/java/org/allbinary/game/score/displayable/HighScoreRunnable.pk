@@ -78,6 +78,8 @@ def HighScoreRunnable__m_run_0(this)
             end
             if (not (l_isHTML != 0)) then
                 while (not (jgetf_hasPainted(l_highScoresCanvas) != 0)) do
+                    jr_spin(1)
+                    if jexc != 0 then break end
                 end
                 jsetf_hasPainted(l_highScoresCanvas, 0)
             end
@@ -103,6 +105,8 @@ def HighScoreRunnable__m_run_0(this)
             end
             if (not (l_isHTML != 0)) then
                 while (not (jgetf_hasPainted(l_highScoresCanvas) != 0)) do
+                    jr_spin(1)
+                    if jexc != 0 then break end
                 end
             end
             jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))

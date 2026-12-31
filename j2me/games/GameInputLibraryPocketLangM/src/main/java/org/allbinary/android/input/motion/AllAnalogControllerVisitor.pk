@@ -48,13 +48,13 @@ def AllAnalogControllerVisitor__new_0()
     return this
     return 0
 end
-def AllAnalogControllerVisitor__m_process_2__pOO(this, p_allbinaryLayerManager, p_analogLocationInputProcessor)
+def AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor(this, p_allbinaryLayerManager, p_analogLocationInputProcessor)
     l_allbinaryLayerManager = 0
     l_analogLocationInputProcessor = 0
     l_analogLocationInputList = 0
     l_analogLocationInput = 0
     l_index = 0
-    jfirst_N68345 = 0
+    jfirst_N68355 = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_analogLocationInputProcessor = p_analogLocationInputProcessor
         l_analogLocationInputList = jm_getList_0(AnalogLocationInputFactory__s_getInstance_0())
@@ -63,12 +63,12 @@ def AllAnalogControllerVisitor__m_process_2__pOO(this, p_allbinaryLayerManager, 
         end
         l_analogLocationInput = 0
         l_index = ji((jm_size_0(l_analogLocationInputList) - 1))
-        jfirst_N68345 = 1
+        jfirst_N68355 = 1
         while true do
-            if (not (jfirst_N68345 != 0)) then
+            if (not (jfirst_N68355 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N68345 = 0
+            jfirst_N68355 = 0
             if (not (l_index >= 0)) then
                 break
             end

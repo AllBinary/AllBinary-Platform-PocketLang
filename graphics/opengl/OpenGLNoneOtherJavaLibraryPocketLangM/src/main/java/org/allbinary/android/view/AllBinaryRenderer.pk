@@ -67,7 +67,7 @@ def AllBinaryRenderer__s_getInstance_0()
     return 0
     return 0
 end
-def AllBinaryRenderer__m_setRunnable_1__pO(this, p_runnable)
+def AllBinaryRenderer__m_setRunnable_1__pO__xRunnable(this, p_runnable)
     l_runnable = 0
     l_runnable = p_runnable
     return 0

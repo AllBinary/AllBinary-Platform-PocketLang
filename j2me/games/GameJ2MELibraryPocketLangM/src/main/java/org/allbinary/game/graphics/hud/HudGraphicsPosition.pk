@@ -96,7 +96,7 @@ def HudGraphicsPosition__m_getPoint_0(this)
     return 0
     return 0
 end
-def HudGraphicsPosition__m_setPoint_1__pO(this, p_point)
+def HudGraphicsPosition__m_setPoint_1__pO__xGPoint(this, p_point)
     l_point = 0
     l_point = p_point
         HudGraphicsPosition__uset_point(this, l_point)

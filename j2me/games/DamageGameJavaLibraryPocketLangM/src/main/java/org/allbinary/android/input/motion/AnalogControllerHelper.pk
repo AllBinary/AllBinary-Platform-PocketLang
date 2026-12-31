@@ -73,7 +73,7 @@ def AnalogControllerHelper__new_1(p_reduceTimeFactor)
     return this
     return 0
 end
-def AnalogControllerHelper__m_right_2__pOI(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue)
+def AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue)
     l_collidableDestroyableDamageableLayer = 0
     l_xAnalogValue = 0
     l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer
@@ -88,7 +88,7 @@ def AnalogControllerHelper__m_right_2__pOI(this, p_collidableDestroyableDamageab
     return 0
     return 0
 end
-def AnalogControllerHelper__m_left_2__pOI(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue)
+def AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue)
     l_collidableDestroyableDamageableLayer = 0
     l_xAnalogValue = 0
     l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer
@@ -103,7 +103,7 @@ def AnalogControllerHelper__m_left_2__pOI(this, p_collidableDestroyableDamageabl
     return 0
     return 0
 end
-def AnalogControllerHelper__m_up_2__pOI(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue)
+def AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue)
     l_collidableDestroyableDamageableLayer = 0
     l_xAnalogValue = 0
     l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer
@@ -118,7 +118,7 @@ def AnalogControllerHelper__m_up_2__pOI(this, p_collidableDestroyableDamageableL
     return 0
     return 0
 end
-def AnalogControllerHelper__m_down_2__pOI(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue)
+def AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int(this, p_collidableDestroyableDamageableLayer, p_xAnalogValue)
     l_collidableDestroyableDamageableLayer = 0
     l_xAnalogValue = 0
     l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer

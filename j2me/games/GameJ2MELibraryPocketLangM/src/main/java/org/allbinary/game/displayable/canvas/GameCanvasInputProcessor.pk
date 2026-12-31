@@ -150,7 +150,7 @@ def GameCanvasInputProcessor__m_keyPressedByDevice_2__pII(this, p_keyCode, p_dev
     return 0
     return 0
 end
-def GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII(this, p_canvas, p_keyCode, p_deviceId)
+def GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int(this, p_canvas, p_keyCode, p_deviceId)
     l_canvas = 0
     l_keyCode = 0
     l_deviceId = 0
@@ -164,7 +164,7 @@ def GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII(this, p_canvas, p_ke
     return 0
     return 0
 end
-def GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ(this, p_canvas, p_keyCode, p_deviceId, p_repeated)
+def GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean(this, p_canvas, p_keyCode, p_deviceId, p_repeated)
     l_canvas = 0
     l_keyCode = 0
     l_deviceId = 0

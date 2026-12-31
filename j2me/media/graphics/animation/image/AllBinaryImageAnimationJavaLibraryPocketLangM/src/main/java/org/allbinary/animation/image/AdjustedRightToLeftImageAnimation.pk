@@ -72,7 +72,7 @@ def AdjustedRightToLeftImageAnimation__m_init_2__pII(this, p_dx, p_dy)
     return 0
     return 0
 end
-def AdjustedRightToLeftImageAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+def AdjustedRightToLeftImageAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
     l_graphics = 0
     l_x = 0
     l_y = 0

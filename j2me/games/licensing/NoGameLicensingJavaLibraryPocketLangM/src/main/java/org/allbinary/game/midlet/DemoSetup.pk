@@ -48,7 +48,7 @@ def DemoSetup__new_0()
     return this
     return 0
 end
-def DemoSetup__m_init_1__pO(this, p_gameMidlet)
+def DemoSetup__m_init_1__pO__xGameMidlet(this, p_gameMidlet)
     l_gameMidlet = 0
     l_gameMidlet = p_gameMidlet
     return 0

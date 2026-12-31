@@ -48,7 +48,7 @@ def NumberLayersSequenceAIFactory__new_0()
     return this
     return 0
 end
-def NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO(this, p_numberOfEnemiesLeft, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput)
+def NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput(this, p_numberOfEnemiesLeft, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput)
     l_numberOfEnemiesLeft = 0
     l_artificialIntelligenceInterface = 0
     l_ownerLayerInterface = 0

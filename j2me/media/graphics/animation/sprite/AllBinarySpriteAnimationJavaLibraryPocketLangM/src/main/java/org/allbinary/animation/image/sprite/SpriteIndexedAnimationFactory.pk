@@ -159,7 +159,7 @@ def SpriteIndexedAnimationFactory__m_getInstance_1__pI(this, p_instanceId)
     return 0
     return 0
 end
-def SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO(this, p_animationInterface)
+def SpriteIndexedAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this, p_animationInterface)
     l_animationInterface = 0
     l_animationInterface = p_animationInterface
         return jm_getInstance_1__hI(this, 0)

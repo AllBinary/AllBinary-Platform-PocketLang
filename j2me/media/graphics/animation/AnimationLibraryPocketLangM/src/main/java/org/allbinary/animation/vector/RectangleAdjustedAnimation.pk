@@ -72,7 +72,7 @@ def RectangleAdjustedAnimation__m_nextFrame_0(this)
     return 0
     return 0
 end
-def RectangleAdjustedAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+def RectangleAdjustedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
     l_graphics = 0
     l_x = 0
     l_y = 0
@@ -123,7 +123,7 @@ def RectangleAdjustedAnimation__m_getBasicColorP_0(this)
     return 0
     return 0
 end
-def RectangleAdjustedAnimation__m_setBasicColorP_1__pO(this, p_basicColor)
+def RectangleAdjustedAnimation__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor)
     l_basicColor = 0
     l_basicColor = p_basicColor
         Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)

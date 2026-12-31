@@ -47,7 +47,9 @@ def Life__s_createLife_0()
     l_e = 0
     Life__clinit()
         while true do
-            return Life__new_2(jr_i16(0), jr_i16(0))
+            jreturn_N66089 = Life__new_2(jr_i16(0), jr_i16(0))
+            if jexc != 0 then break end
+            return jreturn_N66089
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

@@ -149,7 +149,7 @@ def InputMappingHelpPaintable__new_3(p_gameInputMappingArray, p_backgroundBasicC
     return this
     return 0
 end
-def InputMappingHelpPaintable__m_updateMeasurement_1__pO(this, p_graphics)
+def InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_font = 0
     l_updateMyFontProperties = 0
@@ -162,9 +162,9 @@ def InputMappingHelpPaintable__m_updateMeasurement_1__pO(this, p_graphics)
     l_input = 0
     l_size2 = 0
     l_index = 0
-    jfirst_N73813 = 0
+    jfirst_N73904 = 0
     l_index2 = 0
-    jfirst_N74608 = 0
+    jfirst_N74699 = 0
     l_graphics = p_graphics
         l_font = jm_getFont_0(l_graphics)
         if (jexc != 0) then
@@ -214,12 +214,12 @@ def InputMappingHelpPaintable__m_updateMeasurement_1__pO(this, p_graphics)
         l_input = 0
         l_size2 = 0
         l_index = 0
-        jfirst_N73813 = 1
+        jfirst_N73904 = 1
         while true do
-            if (not (jfirst_N73813 != 0)) then
+            if (not (jfirst_N73904 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N73813 = 0
+            jfirst_N73904 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -272,12 +272,12 @@ def InputMappingHelpPaintable__m_updateMeasurement_1__pO(this, p_graphics)
                 break
             end
             l_index2 = 0
-            jfirst_N74608 = 1
+            jfirst_N74699 = 1
             while true do
-                if (not (jfirst_N74608 != 0)) then
+                if (not (jfirst_N74699 != 0)) then
                     l_index2 = ji((l_index2 + 1))
                 end
-                jfirst_N74608 = 0
+                jfirst_N74699 = 0
                 if (not (l_index2 < l_size2)) then
                     break
                 end
@@ -335,7 +335,7 @@ def InputMappingHelpPaintable__m_updateMeasurement_1__pO(this, p_graphics)
     return 0
     return 0
 end
-def InputMappingHelpPaintable__m_update_2__pOO(this, p_selectedGameKey, p_selectedInput)
+def InputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this, p_selectedGameKey, p_selectedInput)
     l_selectedGameKey = 0
     l_selectedInput = 0
     l_stringMaker = 0
@@ -349,10 +349,10 @@ def InputMappingHelpPaintable__m_update_2__pOO(this, p_selectedGameKey, p_select
     l_gameKey = 0
     l_list = 0
     l_index = 0
-    jfirst_N76295 = 0
+    jfirst_N76386 = 0
     l_size2 = 0
     l_index2 = 0
-    jfirst_N76523 = 0
+    jfirst_N76614 = 0
     l_indexOfSelectedInput = 0
     l_selectedGameKey = p_selectedGameKey
     l_selectedInput = p_selectedInput
@@ -389,12 +389,12 @@ def InputMappingHelpPaintable__m_update_2__pOO(this, p_selectedGameKey, p_select
         l_gameKey = 0
         l_list = 0
         l_index = 0
-        jfirst_N76295 = 1
+        jfirst_N76386 = 1
         while true do
-            if (not (jfirst_N76295 != 0)) then
+            if (not (jfirst_N76386 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N76295 = 0
+            jfirst_N76386 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -419,12 +419,12 @@ def InputMappingHelpPaintable__m_update_2__pOO(this, p_selectedGameKey, p_select
                 break
             end
             l_index2 = 0
-            jfirst_N76523 = 1
+            jfirst_N76614 = 1
             while true do
-                if (not (jfirst_N76523 != 0)) then
+                if (not (jfirst_N76614 != 0)) then
                     l_index2 = ji((l_index2 + 1))
                 end
-                jfirst_N76523 = 0
+                jfirst_N76614 = 0
                 if (not (l_index2 < l_size2)) then
                     break
                 end
@@ -488,7 +488,7 @@ def InputMappingHelpPaintable__m_update_2__pOO(this, p_selectedGameKey, p_select
         InputMappingHelpPaintable__uset_keyMappingArray(this, l_keyMappingArray)
         InputMappingHelpPaintable__uset_actionBasicColor(this, l_actionBasicColor)
         InputMappingHelpPaintable__uset_inputBasicColorArray(this, l_inputBasicColorArray)
-        HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo)
+        HelpPaintable__m_setInputInfoP_1__hA__xStringA(this, l_keyInfo)
         if (jexc != 0) then
             return 0
         end
@@ -496,13 +496,13 @@ def InputMappingHelpPaintable__m_update_2__pOO(this, p_selectedGameKey, p_select
     return 0
     return 0
 end
-def InputMappingHelpPaintable__m_get_1__pO(this, p_keyList)
+def InputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(this, p_keyList)
     l_keyList = 0
     l_stringBuffer = 0
     l_key = 0
     l_size = 0
     l_index = 0
-    jfirst_N77712 = 0
+    jfirst_N77803 = 0
     l_keyList = p_keyList
         l_stringBuffer = StringMaker__new_0()
         if (jexc != 0) then
@@ -514,12 +514,12 @@ def InputMappingHelpPaintable__m_get_1__pO(this, p_keyList)
             return 0
         end
         l_index = 0
-        jfirst_N77712 = 1
+        jfirst_N77803 = 1
         while true do
-            if (not (jfirst_N77712 != 0)) then
+            if (not (jfirst_N77803 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N77712 = 0
+            jfirst_N77803 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -559,7 +559,7 @@ def InputMappingHelpPaintable__m_get_1__pO(this, p_keyList)
     return 0
     return 0
 end
-def InputMappingHelpPaintable__m_paint_1__pO(this, p_graphics)
+def InputMappingHelpPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_halfWidth = 0
     l_inputInfo = 0
@@ -573,9 +573,9 @@ def InputMappingHelpPaintable__m_paint_1__pO(this, p_graphics)
     l_sep = 0
     l_beginWidth = 0
     l_index = 0
-    jfirst_N78746 = 0
+    jfirst_N78837 = 0
     l_index2 = 0
-    jfirst_N79208 = 0
+    jfirst_N79299 = 0
     l_graphics = p_graphics
         jm_process_1__hO__xGraphics(InputMappingHelpPaintable__uget_myFontProcessor(this), l_graphics)
         if (jexc != 0) then
@@ -604,12 +604,12 @@ def InputMappingHelpPaintable__m_paint_1__pO(this, p_graphics)
         l_sep = 0
         l_beginWidth = 0
         l_index = 0
-        jfirst_N78746 = 1
+        jfirst_N78837 = 1
         while true do
-            if (not (jfirst_N78746 != 0)) then
+            if (not (jfirst_N78837 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N78746 = 0
+            jfirst_N78837 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -644,12 +644,12 @@ def InputMappingHelpPaintable__m_paint_1__pO(this, p_graphics)
                 break
             end
             l_index2 = 0
-            jfirst_N79208 = 1
+            jfirst_N79299 = 1
             while true do
-                if (not (jfirst_N79208 != 0)) then
+                if (not (jfirst_N79299 != 0)) then
                     l_index2 = ji((l_index2 + 1))
                 end
-                jfirst_N79208 = 0
+                jfirst_N79299 = 0
                 if (not (l_index2 < l_size2)) then
                     break
                 end

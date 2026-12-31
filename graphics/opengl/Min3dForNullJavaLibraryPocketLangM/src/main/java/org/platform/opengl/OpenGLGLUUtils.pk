@@ -53,7 +53,7 @@ def OpenGLGLUUtils__s_getInstance_0()
     return 0
     return 0
 end
-def OpenGLGLUUtils__m_makeByteBuffer_2__pOZ(this, p_bmp, p_flip)
+def OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean(this, p_bmp, p_flip)
     l_bmp = 0
     l_flip = 0
     l_bmp = p_bmp

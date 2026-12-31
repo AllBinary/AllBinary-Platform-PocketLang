@@ -53,7 +53,7 @@ def ThirdPartyStore__new_1(p_name)
     return this
     return 0
 end
-def ThirdPartyStore__m_authorize_1__pO(this, p_clientInformationInterface)
+def ThirdPartyStore__m_authorize_1__pO__xAbeClientInformationInterface(this, p_clientInformationInterface)
     l_clientInformationInterface = 0
     l_clientInformationInterface = p_clientInformationInterface
     return 0

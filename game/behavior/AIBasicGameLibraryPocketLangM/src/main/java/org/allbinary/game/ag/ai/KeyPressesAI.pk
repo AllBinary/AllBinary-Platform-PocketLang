@@ -41,7 +41,7 @@ def KeyPressesAI__init_3(this, p_hashtable, p_ownerLayerInterface, p_gameInput)
     l_objectArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N71134 = 0
+    jfirst_N71250 = 0
     l_hashtable = p_hashtable
     l_ownerLayerInterface = p_ownerLayerInterface
     l_gameInput = p_gameInput
@@ -60,12 +60,12 @@ def KeyPressesAI__init_3(this, p_hashtable, p_ownerLayerInterface, p_gameInput)
         end
         l_size = jr_alen(l_objectArray)
         l_index = 0
-        jfirst_N71134 = 1
+        jfirst_N71250 = 1
         while true do
-            if (not (jfirst_N71134 != 0)) then
+            if (not (jfirst_N71250 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71134 = 0
+            jfirst_N71250 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -91,19 +91,19 @@ def KeyPressesAI__new_3(p_hashtable, p_ownerLayerInterface, p_gameInput)
     return this
     return 0
 end
-def KeyPressesAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
+def KeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
     l_allBinaryLayerManager = 0
     l_index = 0
-    jfirst_N71417 = 0
+    jfirst_N71533 = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
         if (KeyPressesAI__uget_on(this) != 0) then
             l_index = 0
-            jfirst_N71417 = 1
+            jfirst_N71533 = 1
             while true do
-                if (not (jfirst_N71417 != 0)) then
+                if (not (jfirst_N71533 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N71417 = 0
+                jfirst_N71533 = 0
                 if (not (l_index < jr_alen(KeyPressesAI__uget_keys(this)))) then
                     break
                 end

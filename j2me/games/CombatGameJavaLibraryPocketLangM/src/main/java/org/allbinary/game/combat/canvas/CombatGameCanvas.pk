@@ -84,7 +84,7 @@ def CombatGameCanvas__m_CombatGameCanvas_init_0(this)
     return 0
     return 0
 end
-def CombatGameCanvas__m_initApp_1__pO(this, p_abeClientInformation)
+def CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_abeClientInformation = p_abeClientInformation
         jm_CombatGameCanvas_init_0(this)
@@ -147,15 +147,15 @@ def CombatGameCanvas__m_initConfigurablePortion_1__pI(this, p_portion)
 end
 def CombatGameCanvas__m_processPlayingGame_0(this)
     l_index = 0
-    jfirst_N84425 = 0
+    jfirst_N84603 = 0
         AllBinaryGameCanvas__m_processPlayingGame_0(this)
         if (jexc != 0) then
             return 0
         end
         l_index = jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
-        jfirst_N84425 = 1
+        jfirst_N84603 = 1
         while true do
-            jfirst_N84425 = 0
+            jfirst_N84603 = 0
             l_index = ji(l_index - 1)
             if (not (l_index >= 0)) then
                 break
@@ -173,15 +173,15 @@ def CombatGameCanvas__m_processPlayingGame_0(this)
 end
 def CombatGameCanvas__m_cleanupGame_0(this)
     l_index = 0
-    jfirst_N84620 = 0
+    jfirst_N84798 = 0
         AllBinaryGameCanvas__m_cleanupGame_0(this)
         if (jexc != 0) then
             return 0
         end
         l_index = jr_alen(CombatGameCanvas__sget_basicLayerProcessor())
-        jfirst_N84620 = 1
+        jfirst_N84798 = 1
         while true do
-            jfirst_N84620 = 0
+            jfirst_N84798 = 0
             l_index = ji(l_index - 1)
             if (not (l_index >= 0)) then
                 break

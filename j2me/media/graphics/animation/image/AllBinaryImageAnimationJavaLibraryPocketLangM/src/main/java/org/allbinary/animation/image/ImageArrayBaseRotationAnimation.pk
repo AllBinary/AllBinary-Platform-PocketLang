@@ -55,7 +55,7 @@ def ImageArrayBaseRotationAnimation__init_3(this, p_originalImageArray, p_angleI
         end
         ImageArrayBaseRotationAnimation__initFields(this)
         ImageArrayBaseRotationAnimation__uset_originalImageArray(this, l_originalImageArray)
-        jm_setImageArray_1__hU(this, jm_getImageArray_1__hA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), l_originalImageArray))
+        jm_setImageArray_1__hU__xImageA(this, jm_getImageArray_1__hA__xImageA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), l_originalImageArray))
         if (jexc != 0) then
             return 0
         end
@@ -172,7 +172,7 @@ def ImageArrayBaseRotationAnimation__m_setFrame_1__pI(this, p_index2)
     return 0
     return 0
 end
-def ImageArrayBaseRotationAnimation__m_setSequence_1__pA(this, p_sequence)
+def ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA(this, p_sequence)
     l_sequence = 0
     l_sequence = p_sequence
     return 0
@@ -183,7 +183,7 @@ def ImageArrayBaseRotationAnimation__m_getSequence_0(this)
     return 0
     return 0
 end
-def ImageArrayBaseRotationAnimation__m_setImageArray_1__pA(this, p_imageArray)
+def ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA(this, p_imageArray)
     l_imageArray = 0
     l_imageArray = p_imageArray
         ImageArrayBaseRotationAnimation__uset_imageArray(this, l_imageArray)
@@ -195,7 +195,7 @@ def ImageArrayBaseRotationAnimation__m_setImageArray_1__pA(this, p_imageArray)
     return 0
     return 0
 end
-def ImageArrayBaseRotationAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+def ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
     l_graphics = 0
     l_x = 0
     l_y = 0
@@ -213,21 +213,21 @@ def ImageArrayBaseRotationAnimation__m_close_0(this)
     l_disposalUtil = 0
     l_size2 = 0
     l_index = 0
-    jfirst_N75155 = 0
+    jfirst_N75241 = 0
     l_size = 0
-    jfirst_N75324 = 0
+    jfirst_N75410 = 0
         l_disposalUtil = DisposalUtil__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
         l_size2 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this))
         l_index = 0
-        jfirst_N75155 = 1
+        jfirst_N75241 = 1
         while true do
-            if (not (jfirst_N75155 != 0)) then
+            if (not (jfirst_N75241 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75155 = 0
+            jfirst_N75241 = 0
             if (not (l_index < l_size2)) then
                 break
             end
@@ -241,12 +241,12 @@ def ImageArrayBaseRotationAnimation__m_close_0(this)
         end
         l_size = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this))
         l_index = 0
-        jfirst_N75324 = 1
+        jfirst_N75410 = 1
         while true do
-            if (not (jfirst_N75324 != 0)) then
+            if (not (jfirst_N75410 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75324 = 0
+            jfirst_N75410 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -269,21 +269,21 @@ def ImageArrayBaseRotationAnimation__m_finalize_0(this)
     l_disposalUtil = 0
     l_size2 = 0
     l_index = 0
-    jfirst_N75613 = 0
+    jfirst_N75699 = 0
     l_size = 0
-    jfirst_N75782 = 0
+    jfirst_N75868 = 0
         l_disposalUtil = DisposalUtil__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
         l_size2 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this))
         l_index = 0
-        jfirst_N75613 = 1
+        jfirst_N75699 = 1
         while true do
-            if (not (jfirst_N75613 != 0)) then
+            if (not (jfirst_N75699 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75613 = 0
+            jfirst_N75699 = 0
             if (not (l_index < l_size2)) then
                 break
             end
@@ -297,12 +297,12 @@ def ImageArrayBaseRotationAnimation__m_finalize_0(this)
         end
         l_size = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this))
         l_index = 0
-        jfirst_N75782 = 1
+        jfirst_N75868 = 1
         while true do
-            if (not (jfirst_N75782 != 0)) then
+            if (not (jfirst_N75868 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75782 = 0
+            jfirst_N75868 = 0
             if (not (l_index < l_size)) then
                 break
             end

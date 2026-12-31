@@ -57,7 +57,7 @@ def LockablePaintable__new_1(p_lockedIndex)
     return this
     return 0
 end
-def LockablePaintable__m_paint_4__pOIII(this, p_graphics, p_currentIndex, p_x, p_y)
+def LockablePaintable__m_paint_4__pOIII__xGraphics_int_int_int(this, p_graphics, p_currentIndex, p_x, p_y)
     l_graphics = 0
     l_currentIndex = 0
     l_x = 0

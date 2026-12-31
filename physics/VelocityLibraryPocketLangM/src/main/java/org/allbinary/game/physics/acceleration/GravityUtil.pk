@@ -76,7 +76,7 @@ def GravityUtil__s_getInstance_0()
     return 0
     return 0
 end
-def GravityUtil__m_process_2__pOI(this, p_velocityProperties, p_customGravity)
+def GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int(this, p_velocityProperties, p_customGravity)
     l_velocityProperties = 0
     l_customGravity = 0
     l_velocityProperties = p_velocityProperties

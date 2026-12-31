@@ -55,12 +55,12 @@ def ComboSequenceAI__new_3(p_artificialIntelligenceInterface, p_ownerLayerInterf
     return this
     return 0
 end
-def ComboSequenceAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
+def ComboSequenceAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
     l_allBinaryLayerManager = 0
     l_artificialIntelligenceInterfaceArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N70244 = 0
+    jfirst_N70288 = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
         l_artificialIntelligenceInterfaceArray = jm_getArtificialIntelligenceInterface_0(this)
         if (jexc != 0) then
@@ -68,12 +68,12 @@ def ComboSequenceAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
         end
         l_size = jr_alen(l_artificialIntelligenceInterfaceArray)
         l_index = 0
-        jfirst_N70244 = 1
+        jfirst_N70288 = 1
         while true do
-            if (not (jfirst_N70244 != 0)) then
+            if (not (jfirst_N70288 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70244 = 0
+            jfirst_N70288 = 0
             if (not (l_index < l_size)) then
                 break
             end

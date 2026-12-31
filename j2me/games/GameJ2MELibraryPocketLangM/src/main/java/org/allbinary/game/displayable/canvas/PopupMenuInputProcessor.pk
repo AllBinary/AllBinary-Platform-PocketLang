@@ -71,7 +71,7 @@ def PopupMenuInputProcessor__new_4(p_gameKeyEventList, p_playerInputId, p_gameCa
     return this
     return 0
 end
-def PopupMenuInputProcessor__m_init_1__pO(this, p_rectangle)
+def PopupMenuInputProcessor__m_init_1__pO__xRectangle(this, p_rectangle)
     l_rectangle = 0
     l_rectangle = p_rectangle
         PopupMenuInputProcessor__uset_rectangle(this, l_rectangle)
@@ -104,7 +104,7 @@ def PopupMenuInputProcessor__m_processInputList_0(this)
     l_key = 0
     l_gameKeyEvent = 0
     l_index = 0
-    jfirst_N82819 = 0
+    jfirst_N83007 = 0
     l_e = 0
         while true do
             l_motionInputsIndex = jm_processMotionInputs_0(this)
@@ -122,12 +122,12 @@ def PopupMenuInputProcessor__m_processInputList_0(this)
             l_key = 0
             l_gameKeyEvent = 0
             l_index = 0
-            jfirst_N82819 = 1
+            jfirst_N83007 = 1
             while true do
-                if (not (jfirst_N82819 != 0)) then
+                if (not (jfirst_N83007 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N82819 = 0
+                jfirst_N83007 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -153,9 +153,13 @@ def PopupMenuInputProcessor__m_processInputList_0(this)
                 break
             end
             if ((l_size > 0) or (l_motionInputsIndex >= 0)) then
-                return 1
+                jreturn_N83325 = 1
+                if jexc != 0 then break end
+                return jreturn_N83325
             else
-                return ((-1))
+                jreturn_N83305 = ((-1))
+                if jexc != 0 then break end
+                return jreturn_N83305
             end
             break
         end
@@ -199,7 +203,7 @@ def PopupMenuInputProcessor__m_processMotionInputs_0(this)
     return 0
     return 0
 end
-def PopupMenuInputProcessor__m_processMotionInput_1__pO(this, p_motionGestureEvent)
+def PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this, p_motionGestureEvent)
     l_motionGestureEvent = 0
     l_touchMotionGestureFactory = 0
     l_motionGestureInput = 0

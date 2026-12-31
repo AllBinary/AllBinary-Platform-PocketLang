@@ -67,7 +67,7 @@ def VectorExplosionAnimationFactory__new_2(p_basicColor, p_animationBehaviorFact
     return this
     return 0
 end
-def VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(this, p_animationInterface)
+def VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this, p_animationInterface)
     l_animationInterface = 0
     l_vectorRotationAnimationInterface = 0
     l_frame = 0
@@ -91,7 +91,7 @@ def VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO(this, p_animat
     return 0
     return 0
 end
-def VectorExplosionAnimationFactory__m_setBasicColorP_1__pO(this, p_basicColor)
+def VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor)
     l_basicColor = 0
     l_basicColor = p_basicColor
         VectorExplosionAnimationFactory__uset_basicColor(this, l_basicColor)

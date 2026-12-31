@@ -113,7 +113,7 @@ def TweenedImageAnimation__m_getSize_0(this)
     return 0
     return 0
 end
-def TweenedImageAnimation__m_setSequence_1__pA(this, p_sequence)
+def TweenedImageAnimation__m_setSequence_1__pA__xintA(this, p_sequence)
     l_sequence = 0
     l_sequence = p_sequence
     return 0
@@ -124,7 +124,7 @@ def TweenedImageAnimation__m_getSequence_0(this)
     return 0
     return 0
 end
-def TweenedImageAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+def TweenedImageAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
     l_graphics = 0
     l_x = 0
     l_y = 0

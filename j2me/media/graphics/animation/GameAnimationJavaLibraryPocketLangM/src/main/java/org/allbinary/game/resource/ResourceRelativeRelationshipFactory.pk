@@ -82,7 +82,7 @@ def ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList_1
     return 0
     return 0
 end
-def ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO(this, p_resource, p_hardPoint)
+def ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship(this, p_resource, p_hardPoint)
     l_resource = 0
     l_hardPoint = 0
     l_list = 0

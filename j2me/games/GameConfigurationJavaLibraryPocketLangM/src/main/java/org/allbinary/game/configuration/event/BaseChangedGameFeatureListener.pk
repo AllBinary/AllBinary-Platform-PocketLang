@@ -65,7 +65,7 @@ def BaseChangedGameFeatureListener__new_0()
     return this
     return 0
 end
-def BaseChangedGameFeatureListener__m_onEvent_1__pO(this, p_eventObject)
+def BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this)
@@ -75,14 +75,14 @@ def BaseChangedGameFeatureListener__m_onEvent_1__pO(this, p_eventObject)
     return 0
     return 0
 end
-def BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO(this, p_gameFeatureEvent)
+def BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent(this, p_gameFeatureEvent)
     l_gameFeatureEvent = 0
     l_gameFeatureEvent = p_gameFeatureEvent
         jm_putF_3__hSOS(BaseChangedGameFeatureListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_GAME_FEATURE_CHANGED(BaseChangedGameFeatureListener__uget_gameFeatureUtil(this))), jm_getWhatChanged_0(l_gameFeatureEvent))), this, jgetf_ON_GAME_FEATURE_CHANGE(BaseChangedGameFeatureListener__uget_gameFeatureUtil(this)))
         if (jexc != 0) then
             return 0
         end
-        jm_add_1__hU(BaseChangedGameFeatureListener__uget_list(this), jm_getGameOption_0(l_gameFeatureEvent))
+        jm_add_1__hU__xAny(BaseChangedGameFeatureListener__uget_list(this), jm_getGameOption_0(l_gameFeatureEvent))
         if (jexc != 0) then
             return 0
         end
@@ -93,7 +93,7 @@ def BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO(this, p_gameFeat
     return 0
     return 0
 end
-def BaseChangedGameFeatureListener__m_add_1__pO(this, p_gameFeature)
+def BaseChangedGameFeatureListener__m_add_1__pO__xFeature(this, p_gameFeature)
     l_gameFeature = 0
     l_gameFeature = p_gameFeature
         jm_add_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature)
@@ -103,7 +103,7 @@ def BaseChangedGameFeatureListener__m_add_1__pO(this, p_gameFeature)
     return 0
     return 0
 end
-def BaseChangedGameFeatureListener__m_remove_1__pO(this, p_gameFeature)
+def BaseChangedGameFeatureListener__m_remove_1__pO__xFeature(this, p_gameFeature)
     l_gameFeature = 0
     l_gameFeature = p_gameFeature
         jm_remove_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature)
@@ -126,7 +126,7 @@ def BaseChangedGameFeatureListener__m_setChanged_1__pZ(this, p_initialized)
     return 0
     return 0
 end
-def BaseChangedGameFeatureListener__m_isChangedFeature_1__pO(this, p_gameFeature)
+def BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature(this, p_gameFeature)
     l_gameFeature = 0
     l_isChanged = 0
     l_stringBuffer = 0

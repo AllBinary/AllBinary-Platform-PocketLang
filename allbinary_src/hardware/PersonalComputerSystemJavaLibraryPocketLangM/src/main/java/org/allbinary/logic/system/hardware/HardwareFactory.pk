@@ -80,9 +80,13 @@ def HardwareFactory__s_getInstance_1__pO(p_os)
                 break
             end
             if (jm_compareTo_1__hS(jm_getName_0(l_os), jgetf_LINUX(l_operatingSystems)) == 0) then
-                return LinuxHardware__new_0()
+                jreturn_N68415 = LinuxHardware__new_0()
+                if jexc != 0 then break end
+                return jreturn_N68415
             elif (jm_indexOf_1__hS(jm_getName_0(l_os), jgetf_WINDOWS(l_operatingSystems)) >= 0) then
-                return WindowsHardware__new_0()
+                jreturn_N68379 = WindowsHardware__new_0()
+                if jexc != 0 then break end
+                return jreturn_N68379
             end
             jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_fb05a5cd33138504")), jm_getName_0(l_os))))
             if (jexc != 0) then

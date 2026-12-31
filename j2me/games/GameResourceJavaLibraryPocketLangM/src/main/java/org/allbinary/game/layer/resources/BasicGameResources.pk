@@ -75,7 +75,7 @@ def BasicGameResources__new_0()
     return this
     return 0
 end
-def BasicGameResources__m_init_2__pSA(this, p_ROOT, p_SIZE)
+def BasicGameResources__m_init_2__pSA__xString_StringA(this, p_ROOT, p_SIZE)
     l_ROOT = 0
     l_SIZE = 0
     l_scale = 0

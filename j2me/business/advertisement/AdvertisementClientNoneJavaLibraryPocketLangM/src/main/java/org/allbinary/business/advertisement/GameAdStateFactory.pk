@@ -67,7 +67,7 @@ def GameAdStateFactory__m_getCurrentInstance_0(this)
     return 0
     return 0
 end
-def GameAdStateFactory__m_getInstanceForApp_1__pO(this, p_softwareInformation)
+def GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation(this, p_softwareInformation)
     l_softwareInformation = 0
     l_softwareInformation = p_softwareInformation
         GameAdStateFactory__uset_gameAdState(this, jr_aget(GameAdStateFactory__uget_gameAdStateArray(this), 0))

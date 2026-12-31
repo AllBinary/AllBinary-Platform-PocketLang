@@ -49,7 +49,7 @@ def OptimizedTickableLayerProcessor__new_0()
     return this
     return 0
 end
-def OptimizedTickableLayerProcessor__m_processAt_3__pOOI(this, p_allBinaryLayerManager, p_layerInterface, p_index)
+def OptimizedTickableLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, p_allBinaryLayerManager, p_layerInterface, p_index)
     l_allBinaryLayerManager = 0
     l_layerInterface = 0
     l_index = 0
@@ -65,7 +65,7 @@ def OptimizedTickableLayerProcessor__m_processAt_3__pOOI(this, p_allBinaryLayerM
     return 0
     return 0
 end
-def OptimizedTickableLayerProcessor__m_isProcessorLayer_1__pO(this, p_layerInterface)
+def OptimizedTickableLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer(this, p_layerInterface)
     l_layerInterface = 0
     l_layerInterface = p_layerInterface
         if (jm_implmentsTickableInterface_0(l_layerInterface) != 0) then

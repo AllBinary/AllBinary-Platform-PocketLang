@@ -99,7 +99,7 @@ def GameInputMappingInstructionsCanvas__init_2(this, p_commandListener, p_allBin
         if (jexc != 0) then
             return 0
         end
-        GameInputMappingInstructionsCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0))
+        GameInputMappingInstructionsCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0))
         if (jexc != 0) then
             return 0
         end
@@ -117,7 +117,7 @@ def GameInputMappingInstructionsCanvas__new_2(p_commandListener, p_allBinaryGame
     return this
     return 0
 end
-def GameInputMappingInstructionsCanvas__m_initCommands_1__pO(this, p_cmdListener)
+def GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
     l_cmdListener = 0
     l_cmdListener = p_cmdListener
         jm_removeAllCommands_0(this)
@@ -135,7 +135,7 @@ def GameInputMappingInstructionsCanvas__m_initCommands_1__pO(this, p_cmdListener
     return 0
     return 0
 end
-def GameInputMappingInstructionsCanvas__m_paint_1__pO(this, p_graphics)
+def GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_halfWidth = 0
     l_beginWidth = 0

@@ -67,7 +67,7 @@ def MirrorMotionGestureEventUtil__new_0()
     return this
     return 0
 end
-def MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI(this, p_motionGestureEvent, p_halfWidth)
+def MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int(this, p_motionGestureEvent, p_halfWidth)
     l_motionGestureEvent = 0
     l_halfWidth = 0
     l_event = 0
@@ -78,7 +78,7 @@ def MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI(this, p_motionGestureE
     l_mirroredCurrentPoint = 0
     l_motionGestureEvent = p_motionGestureEvent
     l_halfWidth = p_halfWidth
-        l_event = jm_getInstance_1__hU(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(this), jm_getMotionGesture_0(l_motionGestureEvent))
+        l_event = jm_getInstance_1__hU__xMotionGestureInput(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(this), jm_getMotionGesture_0(l_motionGestureEvent))
         if (jexc != 0) then
             return 0
         end

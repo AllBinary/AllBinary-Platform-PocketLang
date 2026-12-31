@@ -15,14 +15,27 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.animation.text
 # jclass TextAnimation extends IndexedAnimation implements UpdateMyFontInterface
-# jfield TextAnimation updateMyFontProcessor myFontProcessor textArrayP anchor fontHeight offsetY textChangeListener
+# jfield TextAnimation updateMyFontProcessor myFontProcessor textArrayP anchor fontHeight offsetY textChangeListener hasTextAlpha
 TextAnimation__sinit = 0
+TextAnimation__sv_fontTextureOffset = 0
+def TextAnimation__sget_fontTextureOffset()
+    TextAnimation__clinit()
+    return TextAnimation__sv_fontTextureOffset
+    return 0
+end
+def TextAnimation__sset_fontTextureOffset(v)
+    TextAnimation__clinit()
+    TextAnimation__sv_fontTextureOffset = v
+    return v
+    return 0
+end
 def TextAnimation__clinit()
     if (TextAnimation__sinit != 0) then
         return 0
     end
     TextAnimation__sinit = 1
     IndexedAnimation__clinit()
+    TextAnimation__sv_fontTextureOffset = 1
     return 0
     return 0
 end
@@ -58,6 +71,20 @@ def TextAnimation__initFields(this)
     return 0
     return 0
 end
+def TextAnimation__s_isFontTextureOffset_0()
+    TextAnimation__clinit()
+        return TextAnimation__sget_fontTextureOffset()
+    return 0
+    return 0
+end
+def TextAnimation__s_setFontTextureOffset_1__pZ(p_fontTextureOffset)
+    l_fontTextureOffset = 0
+    TextAnimation__clinit()
+    l_fontTextureOffset = p_fontTextureOffset
+        TextAnimation__sset_fontTextureOffset(l_fontTextureOffset)
+    return 0
+    return 0
+end
 def TextAnimation__init_2(this, p_text, p_animationBehavior)
     l_text = 0
     l_animationBehavior = 0
@@ -86,11 +113,11 @@ def TextAnimation__new_2(p_text, p_animationBehavior)
     return this
     return 0
 end
-def TextAnimation__m_updateMeasurement_1__pO(this, p_graphics)
+def TextAnimation__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_font = 0
     l_adjustedFontHeight = 0
-    jtmp_N76857 = 0
+    jtmp_N77265 = 0
     l_graphics = p_graphics
         l_font = jm_getFont_0(l_graphics)
         if (jexc != 0) then
@@ -101,12 +128,12 @@ def TextAnimation__m_updateMeasurement_1__pO(this, p_graphics)
             return 0
         end
         l_adjustedFontHeight = jr_d2i((0.0 - ((TextAnimation__uget_fontHeight(this) * 2.0))))
-        if (jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0()) != 0) then
-            jtmp_N76857 = l_adjustedFontHeight
+        if ((TextAnimation__sget_fontTextureOffset() != 0) and (jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0()) != 0)) then
+            jtmp_N77265 = l_adjustedFontHeight
         else
-            jtmp_N76857 = 0
+            jtmp_N77265 = 0
         end
-        TextAnimation__uset_offsetY(this, jtmp_N76857)
+        TextAnimation__uset_offsetY(this, jtmp_N77265)
         if (jexc != 0) then
             return 0
         end
@@ -129,7 +156,7 @@ def TextAnimation__m_nextFrame_0(this)
     return 0
     return 0
 end
-def TextAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+def TextAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
     l_graphics = 0
     l_x = 0
     l_y = 0
@@ -147,28 +174,90 @@ def TextAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
     return 0
     return 0
 end
-def TextAnimation__m_paintXYNoUpdate_3__pOII(this, p_graphics, p_x, p_y)
+def TextAnimation__m_setAlpha_1__pI(this, p_alpha)
+    l_alpha = 0
+    l_alpha = p_alpha
+        IndexedAnimation__m_setAlpha_1__hI(this, l_alpha)
+        if (jexc != 0) then
+            return 0
+        end
+        TextAnimation__uset_hasTextAlpha(this, 1)
+    return 0
+    return 0
+end
+def TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
+    l_graphics = 0
+    l_x = 0
+    l_y = 0
+    l_previousColor = 0
+    l_color = 0
+    jsave_N77940 = 0
+    l_graphics = p_graphics
+    l_x = p_x
+    l_y = p_y
+        if ((not (TextAnimation__uget_hasTextAlpha(this) != 0)) or (TextAnimation__uget_alphaP(this) >= 255)) then
+            jm_setBasicColorP3_3__hOUI(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_drawLines_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
+            if (jexc != 0) then
+                return 0
+            end
+        elif (TextAnimation__uget_alphaP(this) > 0) then
+            l_previousColor = jm_getColor_0(l_graphics)
+            if (jexc != 0) then
+                return 0
+            end
+            while true do
+                l_color = (jr_or((jishl(TextAnimation__uget_alphaP(this), 24)), ((jr_and(jm_getColor_0(this), 16777215)))))
+                if (jexc != 0) then
+                    break
+                end
+                jm_setBasicColorP3_3__hOUI(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), l_color)
+                if (jexc != 0) then
+                    break
+                end
+                jm_drawLines_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y)
+                if (jexc != 0) then
+                    break
+                end
+                break
+            end
+            jsave_N77940 = jexc
+            jexc = 0
+                jm_setColor_1__hI(l_graphics, l_previousColor)
+                if (jexc != 0) then
+                    return 0
+                end
+            if (jexc == 0) then
+                jexc = jsave_N77940
+            end
+            if (jexc != 0) then
+                return 0
+            end
+        end
+    return 0
+    return 0
+end
+def TextAnimation__m_drawLines_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
     l_graphics = 0
     l_x = 0
     l_y = 0
     l_size = 0
     l_index = 0
-    jfirst_N77363 = 0
+    jfirst_N78417 = 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-        jm_setBasicColorP3_3__hOUI(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
-        if (jexc != 0) then
-            return 0
-        end
         l_size = jr_alen(TextAnimation__uget_textArrayP(this))
         l_index = 0
-        jfirst_N77363 = 1
+        jfirst_N78417 = 1
         while true do
-            if (not (jfirst_N77363 != 0)) then
+            if (not (jfirst_N78417 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N77363 = 0
+            jfirst_N78417 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -183,7 +272,7 @@ def TextAnimation__m_paintXYNoUpdate_3__pOII(this, p_graphics, p_x, p_y)
     return 0
     return 0
 end
-def TextAnimation__m_setTextWithOnMeasure_2__pSO(this, p_text, p_textChangeListener)
+def TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(this, p_text, p_textChangeListener)
     l_text = 0
     l_textChangeListener = 0
     l_text = p_text
@@ -204,7 +293,7 @@ def TextAnimation__m_setText_1__pS(this, p_text)
     l_endIndex = 0
     l_textArray = 0
     l_size = 0
-    jfirst_N78436 = 0
+    jfirst_N79511 = 0
     l_text = p_text
         l_list = BasicArrayListD__new_0()
         if (jexc != 0) then
@@ -250,12 +339,12 @@ def TextAnimation__m_setText_1__pS(this, p_text)
                 return 0
             end
             l_index = 0
-            jfirst_N78436 = 1
+            jfirst_N79511 = 1
             while true do
-                if (not (jfirst_N78436 != 0)) then
+                if (not (jfirst_N79511 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N78436 = 0
+                jfirst_N79511 = 0
                 if (not (l_index < l_size)) then
                     break
                 end

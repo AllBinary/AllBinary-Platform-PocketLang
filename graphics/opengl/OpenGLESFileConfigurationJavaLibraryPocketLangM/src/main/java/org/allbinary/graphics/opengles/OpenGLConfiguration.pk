@@ -286,7 +286,7 @@ def OpenGLConfiguration__m_write_0(this)
     l_fileOutputStream = 0
     l_dataOutputStream = 0
     l_e = 0
-    jsave_N75077 = 0
+    jsave_N75549 = 0
         l_closeable = NullCloseable__sget_NULL_CLOSEABLE()
         while true do
             PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit("jls_6bcb755cd2c2cbdb")), jm_toString_0(this)), this, jr_str(jr_lit("jls_80d0afcb851477df")))
@@ -339,22 +339,25 @@ def OpenGLConfiguration__m_write_0(this)
             end
             break
         end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             jthrow(l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N75077 = jexc
+            break
+        end
+        jsave_N75549 = jexc
         jexc = 0
             jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable)
             if (jexc != 0) then
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N75077
+            jexc = jsave_N75549
         end
         if (jexc != 0) then
             return 0
@@ -445,7 +448,7 @@ def OpenGLConfiguration__m_init_0(this)
     return 0
     return 0
 end
-def OpenGLConfiguration__m_update_2__pOZ(this, p_gameFeature, p_colorLocked)
+def OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean(this, p_gameFeature, p_colorLocked)
     l_gameFeature = 0
     l_colorLocked = 0
     l_features = 0
@@ -562,7 +565,7 @@ def OpenGLConfiguration__m_isOpenGL_0(this)
     return 0
     return 0
 end
-def OpenGLConfiguration__m_setImageColor_1__pO(this, p_imageColor)
+def OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature(this, p_imageColor)
     l_imageColor = 0
     l_imageColor = p_imageColor
         OpenGLConfiguration__uset_imageColor(this, l_imageColor)
@@ -574,7 +577,7 @@ def OpenGLConfiguration__m_getImageColor_0(this)
     return 0
     return 0
 end
-def OpenGLConfiguration__m_setColor_1__pO(this, p_color)
+def OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature(this, p_color)
     l_color = 0
     l_color = p_color
         OpenGLConfiguration__uset_color(this, l_color)
@@ -586,7 +589,7 @@ def OpenGLConfiguration__m_getColor_0(this)
     return 0
     return 0
 end
-def OpenGLConfiguration__m_setVersionSelector_1__pO(this, p_versionSelector)
+def OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature(this, p_versionSelector)
     l_versionSelector = 0
     l_versionSelector = p_versionSelector
         OpenGLConfiguration__uset_versionSelector(this, l_versionSelector)
@@ -598,7 +601,7 @@ def OpenGLConfiguration__m_getVersionSelector_0(this)
     return 0
     return 0
 end
-def OpenGLConfiguration__m_setType_1__pO(this, p_type)
+def OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature(this, p_type)
     l_type = 0
     l_type = p_type
         OpenGLConfiguration__uset_type(this, l_type)

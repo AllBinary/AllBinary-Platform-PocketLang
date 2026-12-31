@@ -117,7 +117,7 @@ def InGameOptionsForm__new_4(p_commandListener, p_title, p_backgrounBasicColor, 
     return this
     return 0
 end
-def InGameOptionsForm__m_initCommands_1__pO(this, p_cmdListener)
+def InGameOptionsForm__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
     l_cmdListener = 0
     l_cmdListener = p_cmdListener
         jm_removeAllCommands_0(this)

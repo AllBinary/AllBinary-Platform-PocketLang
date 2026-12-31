@@ -67,21 +67,21 @@ def EnumerationUtil__s_getInstance_0()
     return 0
     return 0
 end
-def EnumerationUtil__m_hasMoreElements_1__pO(this, p_enumeration)
+def EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration(this, p_enumeration)
     l_enumeration = 0
     l_enumeration = p_enumeration
         return jm_hasMoreElements_0(l_enumeration)
     return 0
     return 0
 end
-def EnumerationUtil__m_nextElement_1__pO(this, p_enumeration)
+def EnumerationUtil__m_nextElement_1__pO__xEnumeration(this, p_enumeration)
     l_enumeration = 0
     l_enumeration = p_enumeration
         return jm_nextElement_0(l_enumeration)
     return 0
     return 0
 end
-def EnumerationUtil__m_getAsArray_1__pO(this, p_enumeration)
+def EnumerationUtil__m_getAsArray_1__pO__xEnumeration(this, p_enumeration)
     l_enumeration = 0
     l_basicArrayList = 0
     l_enumeration = p_enumeration

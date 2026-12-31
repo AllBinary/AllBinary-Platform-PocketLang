@@ -126,7 +126,7 @@ def DiveAndDirectionalTrackingAI__new_4(p_ownerLayerInterface, p_artificialIntel
     return this
     return 0
 end
-def DiveAndDirectionalTrackingAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
+def DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
     l_allBinaryLayerManager = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
         if (jm_isBeyondTarget_0(this) != 0) then
@@ -174,7 +174,7 @@ def DiveAndDirectionalTrackingAI__m_init_0(this)
     return 0
     return 0
 end
-def DiveAndDirectionalTrackingAI__m_target_1__pO(this, p_allBinaryLayerManager)
+def DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
     l_allBinaryLayerManager = 0
     l_lastTrackingEvent = 0
     l_layerInterface = 0
@@ -471,7 +471,7 @@ def DiveAndDirectionalTrackingAI__m_isBeyondTarget_0(this)
     return 0
     return 0
 end
-def DiveAndDirectionalTrackingAI__m_onEvent_1__pO(this, p_eventObject)
+def DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -481,7 +481,7 @@ def DiveAndDirectionalTrackingAI__m_onEvent_1__pO(this, p_eventObject)
     return 0
     return 0
 end
-def DiveAndDirectionalTrackingAI__m_onMovement_1__pO(this, p_trackingEvent)
+def DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent(this, p_trackingEvent)
     l_trackingEvent = 0
     l_trackingEvent = p_trackingEvent
         jm_add_1__hO__xTrackingEvent(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent)
@@ -491,7 +491,7 @@ def DiveAndDirectionalTrackingAI__m_onMovement_1__pO(this, p_trackingEvent)
     return 0
     return 0
 end
-def DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO(this, p_destroyedEvent)
+def DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent(this, p_destroyedEvent)
     l_destroyedEvent = 0
     l_destroyedEvent = p_destroyedEvent
         if (jm_getOwnerLayerInterface_0(this) == jm_getLayerInterface_0(l_destroyedEvent)) then
@@ -503,11 +503,15 @@ def DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO(this, p_destroyedEvent)
             if (jexc != 0) then
                 return 0
             end
+            jm_clear_0(DiveAndDirectionalTrackingAI__uget_list(this))
+            if (jexc != 0) then
+                return 0
+            end
         end
     return 0
     return 0
 end
-def DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO(this, p_lastDirection)
+def DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection(this, p_lastDirection)
     l_lastDirection = 0
     l_value = 0
     l_lastDirection = p_lastDirection

@@ -48,19 +48,19 @@ def LayerManagerEventListener__new_0()
     return this
     return 0
 end
-def LayerManagerEventListener__m_onEvent_1__pO(this, p_eventObject)
+def LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
     return 0
     return 0
 end
-def LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO(this, p_layerManagerEvent)
+def LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent(this, p_layerManagerEvent)
     l_layerManagerEvent = 0
     l_layerManagerEvent = p_layerManagerEvent
     return 0
     return 0
 end
-def LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO(this, p_layerManagerEvent)
+def LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent(this, p_layerManagerEvent)
     l_layerManagerEvent = 0
     l_layerManagerEvent = p_layerManagerEvent
     return 0

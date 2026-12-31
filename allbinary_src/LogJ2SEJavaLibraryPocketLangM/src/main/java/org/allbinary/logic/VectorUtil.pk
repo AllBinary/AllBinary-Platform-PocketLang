@@ -67,7 +67,7 @@ def VectorUtil__s_getInstance_0()
     return 0
     return 0
 end
-def VectorUtil__m_getSize_1__pO(this, p_anyType)
+def VectorUtil__m_getSize_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_vector = 0
     l_anyType = p_anyType
@@ -76,7 +76,7 @@ def VectorUtil__m_getSize_1__pO(this, p_anyType)
     return 0
     return 0
 end
-def VectorUtil__m_elementAt_2__pOI(this, p_anyType, p_index)
+def VectorUtil__m_elementAt_2__pOI__xAny_int(this, p_anyType, p_index)
     l_anyType = 0
     l_index = 0
     l_vector = 0

@@ -69,7 +69,7 @@ def NullAllBinaryGameCanvas__m_getLayerManager_0(this)
     return 0
     return 0
 end
-def NullAllBinaryGameCanvas__m_addCommand_1__pO(this, p_cmd)
+def NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand(this, p_cmd)
     l_cmd = 0
     l_cmd = p_cmd
         jthrow(RuntimeException__new_0())
@@ -95,7 +95,7 @@ def NullAllBinaryGameCanvas__m_getWidth_0(this)
     return 0
     return 0
 end
-def NullAllBinaryGameCanvas__m_removeCommand_1__pO(this, p_cmd)
+def NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand(this, p_cmd)
     l_cmd = 0
     l_cmd = p_cmd
         jthrow(RuntimeException__new_0())
@@ -105,7 +105,7 @@ def NullAllBinaryGameCanvas__m_removeCommand_1__pO(this, p_cmd)
     return 0
     return 0
 end
-def NullAllBinaryGameCanvas__m_setCommandListener_1__pO(this, p_l)
+def NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener(this, p_l)
     l_l = 0
     l_l = p_l
         jthrow(RuntimeException__new_0())

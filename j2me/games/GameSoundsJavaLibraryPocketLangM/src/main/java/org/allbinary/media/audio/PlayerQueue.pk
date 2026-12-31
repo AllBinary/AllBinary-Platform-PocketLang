@@ -74,7 +74,7 @@ def PlayerQueue__new_1(p_max)
     return this
     return 0
 end
-def PlayerQueue__m_add_1__pO(this, p_sound)
+def PlayerQueue__m_add_1__pO__xSound(this, p_sound)
     l_sound = 0
     l_e = 0
     l_sound = p_sound
@@ -134,7 +134,9 @@ def PlayerQueue__m_process_0(this)
                 end
                 l_played = 1
             end
-            return l_played
+            jreturn_N68339 = l_played
+            if jexc != 0 then break end
+            return jreturn_N68339
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

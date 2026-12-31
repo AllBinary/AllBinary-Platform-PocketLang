@@ -119,18 +119,18 @@ def AbFileSystem__m_readAsString_1__pS(this, p_fileName)
         if (jexc != 0) then
             return 0
         end
-        return jm_readAsString_2__hSA(this, l_fileName, l_bytes)
+        return jm_readAsString_2__hSA__xString_byteA(this, l_fileName, l_bytes)
     return 0
     return 0
 end
-def AbFileSystem__m_readAsString_2__pSA(this, p_fileName, p_bytes)
+def AbFileSystem__m_readAsString_2__pSA__xString_byteA(this, p_fileName, p_bytes)
     l_fileName = 0
     l_bytes = 0
     l_closeable = 0
     l_idFile = 0
     l_size = 0
     l_e = 0
-    jsave_N70581 = 0
+    jsave_N71134 = 0
     l_fileName = p_fileName
     l_bytes = p_bytes
         l_closeable = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
@@ -143,31 +143,44 @@ def AbFileSystem__m_readAsString_2__pSA(this, p_fileName, p_bytes)
                 break
             end
             l_closeable = l_idFile
-            l_size = jm_read_1__hA(l_idFile, l_bytes)
+            l_size = jm_read_1__hA__xbyteA(l_idFile, l_bytes)
             if (jexc != 0) then
                 break
             end
             if (l_size > 0) then
-                return jr_newString3(l_bytes, 0, l_size)
+                jreturn_N71339 = jr_newString3(l_bytes, 0, l_size)
+                if jexc != 0 then break end
+                while true do
+            jm_close_1__hO__xAny(this, l_closeable)
+            if (jexc != 0) then
+                return 0
             end
             break
         end
+        if jexc != 0 then return 0 end
+                return jreturn_N71339
+            end
+            break
+        end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             jm_put_4__hSOSU(AbFileSystem__uget_logUtil(this), jgetf_EXCEPTION(AbFileSystem__uget_commonStrings(this)), this, jr_str(jr_lit("jls_44caf6cd209b48f2")), l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N70581 = jexc
+            break
+        end
+        jsave_N71134 = jexc
         jexc = 0
             jm_close_1__hO__xAny(this, l_closeable)
             if (jexc != 0) then
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N70581
+            jexc = jsave_N71134
         end
         if (jexc != 0) then
             return 0
@@ -176,7 +189,7 @@ def AbFileSystem__m_readAsString_2__pSA(this, p_fileName, p_bytes)
     return 0
     return 0
 end
-def AbFileSystem__m_close_1__pO(this, p_closeable)
+def AbFileSystem__m_close_1__pO__xAny(this, p_closeable)
     l_closeable = 0
     l_inputStream = 0
     l_e = 0
@@ -189,7 +202,9 @@ def AbFileSystem__m_close_1__pO(this, p_closeable)
                     break
                 end
             end
-            return 1
+            jreturn_N71706 = 1
+            if jexc != 0 then break end
+            return jreturn_N71706
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

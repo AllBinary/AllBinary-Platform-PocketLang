@@ -129,7 +129,7 @@ def DirectionalAnalogLocationInputProcessor__new_1(p_inputProcessorArray)
     return this
     return 0
 end
-def DirectionalAnalogLocationInputProcessor__m_process_2__pOO(this, p_allbinaryLayerManager, p_analogLocationInput)
+def DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput(this, p_allbinaryLayerManager, p_analogLocationInput)
     l_allbinaryLayerManager = 0
     l_analogLocationInput = 0
     l_customGPoint = 0

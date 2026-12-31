@@ -79,7 +79,7 @@ def AllBinaryLayer__init_3(this, p_name, p_rectangle, p_viewPosition)
         end
         AllBinaryLayer__initFields(this)
         l_localName = 0
-        l_localName = jm_toString_0(jm_append_1__hU(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))))
+        l_localName = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))))
         if (jexc != 0) then
             return 0
         end
@@ -187,7 +187,7 @@ def AllBinaryLayer__m_isVisible_0(this)
     return 0
     return 0
 end
-def AllBinaryLayer__m_paint_1__pO(this, p_graphics)
+def AllBinaryLayer__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
         Layer__m_paint_1__hO__xGraphics(this, l_graphics)
@@ -197,15 +197,19 @@ def AllBinaryLayer__m_paint_1__pO(this, p_graphics)
     return 0
     return 0
 end
-def AllBinaryLayer__m_onChangeEvent_1__pO(this, p_layerManagerEvent)
+def AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent(this, p_layerManagerEvent)
     l_layerManagerEvent = 0
     l_layerManagerEvent = p_layerManagerEvent
     return 0
     return 0
 end
-def AllBinaryLayer__m_paintThreed_1__pO(this, p_graphics)
+def AllBinaryLayer__m_paintThreed_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
+    return 0
+    return 0
+end
+def AllBinaryLayer__m_release_0(this)
     return 0
     return 0
 end
@@ -263,7 +267,7 @@ def AllBinaryLayer__m_getViewPosition_0(this)
     return 0
     return 0
 end
-def AllBinaryLayer__m_setViewPosition_1__pO(this, p_viewPosition)
+def AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase(this, p_viewPosition)
     l_viewPosition = 0
     l_viewPosition = p_viewPosition
         AllBinaryLayer__uset_viewPosition(this, l_viewPosition)
@@ -310,7 +314,7 @@ def AllBinaryLayer__m_getMultiPlayerType_0(this)
     return 0
     return 0
 end
-def AllBinaryLayer__m_toStringAppend_1__pO(this, p_stringBuffer)
+def AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker(this, p_stringBuffer)
     l_stringBuffer = 0
     l_commonSeps = 0
     l_positionStrings = 0
@@ -336,7 +340,7 @@ def AllBinaryLayer__m_toStringAppend_1__pO(this, p_stringBuffer)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1(l_stringBuffer, jr_strOf(AllBinaryLayer__sget_TYPE()))
+        jm_append_1__hO(l_stringBuffer, AllBinaryLayer__sget_TYPE())
         if (jexc != 0) then
             return 0
         end

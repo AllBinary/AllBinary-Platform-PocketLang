@@ -67,13 +67,13 @@ def ResolveCompleteMotionGestureListener__new_0()
     return this
     return 0
 end
-def ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(this, p_list)
+def ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList(this, p_list)
     l_list = 0
     l_configuration = 0
     l_commandActionsList = 0
     l_size = 0
     l_index = 0
-    jfirst_N69522 = 0
+    jfirst_N69527 = 0
     l_association = 0
     l_completeMotionGestureInputEvent = 0
     l_list = p_list
@@ -90,12 +90,12 @@ def ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(this,
             return 0
         end
         l_index = ji((l_size - 1))
-        jfirst_N69522 = 1
+        jfirst_N69527 = 1
         while true do
-            if (not (jfirst_N69522 != 0)) then
+            if (not (jfirst_N69527 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N69522 = 0
+            jfirst_N69527 = 0
             if (not (l_index >= 0)) then
                 break
             end

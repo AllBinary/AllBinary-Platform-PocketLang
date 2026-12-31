@@ -61,19 +61,19 @@ def NullEmulatorView__new_0()
     return this
     return 0
 end
-def NullEmulatorView__m_setMidlet_1__pO(this, p_midlet)
+def NullEmulatorView__m_setMidlet_1__pO__xMIDlet(this, p_midlet)
     l_midlet = 0
     l_midlet = p_midlet
     return 0
     return 0
 end
-def NullEmulatorView__m_onEmulatorInitComplete_1__pO(this, p_midletActivity)
+def NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny(this, p_midletActivity)
     l_midletActivity = 0
     l_midletActivity = p_midletActivity
     return 0
     return 0
 end
-def NullEmulatorView__m_onSetDisplayable_1__pO(this, p_displayable)
+def NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable(this, p_displayable)
     l_displayable = 0
     l_displayable = p_displayable
     return 0

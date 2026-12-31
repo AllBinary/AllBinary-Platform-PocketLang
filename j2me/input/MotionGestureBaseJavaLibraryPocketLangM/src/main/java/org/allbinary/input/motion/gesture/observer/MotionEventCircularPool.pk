@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.motion.gesture.observer
 # jclass MotionEventCircularPool extends Object
-# jfield MotionEventCircularPool MIN eventPool
+# jfield MotionEventCircularPool lockObject MIN eventPool
 MotionEventCircularPool__sinit = 0
 def MotionEventCircularPool__clinit()
     if (MotionEventCircularPool__sinit != 0) then
@@ -27,6 +27,10 @@ def MotionEventCircularPool__clinit()
     return 0
 end
 def MotionEventCircularPool__initFields(this)
+    MotionEventCircularPool__uset_lockObject(this, SynchObject__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     MotionEventCircularPool__uset_MIN(this, jm_getId_0(jgetf_LAST_MOTION(TouchMotionGestureFactory__s_getInstance_0())))
     if (jexc != 0) then
         return 0
@@ -72,10 +76,11 @@ def MotionEventCircularPool__new_1(p_id)
     return this
     return 0
 end
-def MotionEventCircularPool__m_getInstance_1__pO(this, p_motionGestureInput)
+def MotionEventCircularPool__m_getInstance_1__pO__xMotionGestureInput(this, p_motionGestureInput)
     l_motionGestureInput = 0
     l_motionGestureInput = p_motionGestureInput
-        return jm_getInstance_1__hI(MotionEventCircularPool__uget_eventPool(this), ji((jm_getId_0(l_motionGestureInput) - MotionEventCircularPool__uget_MIN(this))))
+        
+            return jm_getInstance_1__hI(MotionEventCircularPool__uget_eventPool(this), ji((jm_getId_0(l_motionGestureInput) - MotionEventCircularPool__uget_MIN(this))))
     return 0
     return 0
 end

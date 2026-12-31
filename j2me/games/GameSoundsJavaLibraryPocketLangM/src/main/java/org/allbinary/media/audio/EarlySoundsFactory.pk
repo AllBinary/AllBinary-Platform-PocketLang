@@ -64,22 +64,22 @@ end
 def EarlySoundsFactory__m_getSoundInterfaceArray_0(this)
     l_soundInterfaceArray = 0
     l_index = 0
-    jtmp_N66527 = 0
-    jtmp_N66577 = 0
+    jtmp_N66589 = 0
+    jtmp_N66639 = 0
         l_soundInterfaceArray = jr_newArray(2)
         if (jexc != 0) then
             return 0
         end
         l_index = 0
-        jtmp_N66527 = l_index
+        jtmp_N66589 = l_index
         l_index = ji(l_index + 1)
-        jr_aset(l_soundInterfaceArray, jtmp_N66527, SelectSound__s_getInstance_0())
+        jr_aset(l_soundInterfaceArray, jtmp_N66589, SelectSound__s_getInstance_0())
         if (jexc != 0) then
             return 0
         end
-        jtmp_N66577 = l_index
+        jtmp_N66639 = l_index
         l_index = ji(l_index + 1)
-        jr_aset(l_soundInterfaceArray, jtmp_N66577, ErrorSound__s_getInstance_0())
+        jr_aset(l_soundInterfaceArray, jtmp_N66639, ErrorSound__s_getInstance_0())
         if (jexc != 0) then
             return 0
         end

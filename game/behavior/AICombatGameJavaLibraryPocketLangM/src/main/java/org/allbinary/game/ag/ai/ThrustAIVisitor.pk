@@ -58,7 +58,7 @@ def ThrustAIVisitor__new_0()
     return this
     return 0
 end
-def ThrustAIVisitor__m_visit_1__pO(this, p_anyType)
+def ThrustAIVisitor__m_visit_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_basicAI = 0
     l_e = 0

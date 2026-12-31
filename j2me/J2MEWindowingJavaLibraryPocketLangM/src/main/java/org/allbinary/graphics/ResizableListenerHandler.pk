@@ -15,6 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.graphics
 # jclass ResizableListenerHandler extends Object
+# jfield ResizableListenerHandler lockObject
 ResizableListenerHandler__sinit = 0
 ResizableListenerHandler__sv_instance = 0
 def ResizableListenerHandler__sget_instance()
@@ -39,6 +40,10 @@ def ResizableListenerHandler__clinit()
     return 0
 end
 def ResizableListenerHandler__initFields(this)
+    ResizableListenerHandler__uset_lockObject(this, Object__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     return 0
     return 0
 end
@@ -67,7 +72,7 @@ def ResizableListenerHandler__s_getInstance_0()
     return 0
     return 0
 end
-def ResizableListenerHandler__m_setListener_1__pO(this, p_resizableListenerInterface)
+def ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface(this, p_resizableListenerInterface)
     l_resizableListenerInterface = 0
     l_resizableListenerInterface = p_resizableListenerInterface
     return 0
@@ -82,6 +87,7 @@ end
 def ResizableListenerHandler__m_fireEvent_1__pZ(this, p_value)
     l_value = 0
     l_value = p_value
+        
     return 0
     return 0
 end

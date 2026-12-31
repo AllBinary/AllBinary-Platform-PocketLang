@@ -82,7 +82,7 @@ def InGameOptionsFormFactory__s_getInstance_0()
     return 0
     return 0
 end
-def InGameOptionsFormFactory__m_init_5__pOOSOO(this, p_commandListener, p_initInterface, p_title, p_backgrounBasicColor, p_foregroundBasicColor)
+def InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor(this, p_commandListener, p_initInterface, p_title, p_backgrounBasicColor, p_foregroundBasicColor)
     l_commandListener = 0
     l_initInterface = 0
     l_title = 0

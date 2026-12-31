@@ -74,28 +74,28 @@ def OpenGLImageCache__new_0()
     return this
     return 0
 end
-def OpenGLImageCache__m_addListener_1__pO(this, p_renderer)
+def OpenGLImageCache__m_addListener_1__pO__xAny(this, p_renderer)
     l_renderer = 0
     l_renderer = p_renderer
         OpenGLImageCache__uset_renderer(this, l_renderer)
     return 0
     return 0
 end
-def OpenGLImageCache__m_update_1__pO(this, p_gl)
+def OpenGLImageCache__m_update_1__pO__xGL10(this, p_gl)
     l_gl = 0
     l_index = 0
-    jfirst_N77471 = 0
+    jfirst_N77684 = 0
     l_openGLESImage = 0
     l_gl = p_gl
         OpenGLImageCache__uset_gl(this, l_gl)
         
             l_index = ji((jm_size_0(OpenGLImageCache__uget_list(this)) - 1))
-            jfirst_N77471 = 1
+            jfirst_N77684 = 1
             while true do
-                if (not (jfirst_N77471 != 0)) then
+                if (not (jfirst_N77684 != 0)) then
                     l_index = ji((l_index - 1))
                 end
-                jfirst_N77471 = 0
+                jfirst_N77684 = 0
                 if (not (l_index >= 0)) then
                     break
                 end
@@ -154,7 +154,7 @@ def OpenGLImageCache__m_createImage_3__pSII(this, p_caller, p_width, p_height)
     return 0
     return 0
 end
-def OpenGLImageCache__m_createImageFromInputStream_2__pOO(this, p_key, p_inputStream)
+def OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream(this, p_key, p_inputStream)
     l_key = 0
     l_inputStream = 0
     l_cachedImage = 0
@@ -185,7 +185,7 @@ def OpenGLImageCache__m_getGlP_0(this)
     return 0
     return 0
 end
-def OpenGLImageCache__m_init_1__pO(this, p_image)
+def OpenGLImageCache__m_init_1__pO__xImage(this, p_image)
     l_image = 0
     l_e = 0
     l_image = p_image

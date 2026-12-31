@@ -87,7 +87,7 @@ def LifePickedUpLayerInterfaceFactory__s_getInstance_0()
     return 0
     return 0
 end
-def LifePickedUpLayerInterfaceFactory__m_process_1__pO(this, p_sourceLayerInterface)
+def LifePickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer(this, p_sourceLayerInterface)
     l_sourceLayerInterface = 0
     l_sourceLayerInterface = p_sourceLayerInterface
         jm_visit_1__hO__xAllBinaryLayer(LifePickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface)

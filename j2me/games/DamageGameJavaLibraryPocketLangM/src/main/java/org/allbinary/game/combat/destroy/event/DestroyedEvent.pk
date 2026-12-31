@@ -74,14 +74,14 @@ def DestroyedEvent__m_getLayerInterface_0(this)
     return 0
     return 0
 end
-def DestroyedEvent__m_setAllBinaryGameCanvas_1__pO(this, p_allBinaryGameCanvas)
+def DestroyedEvent__m_setAllBinaryGameCanvas_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas)
     l_allBinaryGameCanvas = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
         DestroyedEvent__uset_allBinaryGameCanvas(this, l_allBinaryGameCanvas)
     return 0
     return 0
 end
-def DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(this, p_allBinaryLayerInterface)
+def DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer(this, p_allBinaryLayerInterface)
     l_allBinaryLayerInterface = 0
     l_allBinaryLayerInterface = p_allBinaryLayerInterface
         DestroyedEvent__uset_allBinaryLayerInterface(this, l_allBinaryLayerInterface)

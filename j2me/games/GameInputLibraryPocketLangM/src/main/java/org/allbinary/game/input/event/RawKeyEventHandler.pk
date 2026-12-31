@@ -111,7 +111,7 @@ def RawKeyEventHandler__m_removeAllListeners_0(this)
     return 0
     return 0
 end
-def RawKeyEventHandler__m_addListeners_1__pO(this, p_vector)
+def RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList(this, p_vector)
     l_vector = 0
     l_eventListenerInterface = 0
     l_size = 0
@@ -148,7 +148,7 @@ def RawKeyEventHandler__m_addListeners_1__pO(this, p_vector)
     return 0
     return 0
 end
-def RawKeyEventHandler__m_addListenerSingleThreaded_1__pO(this, p_eventListenerInterface)
+def RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener(this, p_eventListenerInterface)
     l_eventListenerInterface = 0
     l_eventListenerInterface = p_eventListenerInterface
         if (not (jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) != 0)) then
@@ -160,7 +160,7 @@ def RawKeyEventHandler__m_addListenerSingleThreaded_1__pO(this, p_eventListenerI
     return 0
     return 0
 end
-def RawKeyEventHandler__m_addListener_1__pO(this, p_eventListenerInterface)
+def RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener(this, p_eventListenerInterface)
     l_eventListenerInterface = 0
     l_eventListenerInterface = p_eventListenerInterface
         if (not (jm_contains_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface) != 0)) then
@@ -172,7 +172,7 @@ def RawKeyEventHandler__m_addListener_1__pO(this, p_eventListenerInterface)
     return 0
     return 0
 end
-def RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this, p_eventListenerInterface)
+def RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener(this, p_eventListenerInterface)
     l_eventListenerInterface = 0
     l_eventListenerInterface = p_eventListenerInterface
         jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
@@ -182,7 +182,7 @@ def RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this, p_eventListen
     return 0
     return 0
 end
-def RawKeyEventHandler__m_removeListener_1__pO(this, p_eventListenerInterface)
+def RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener(this, p_eventListenerInterface)
     l_eventListenerInterface = 0
     l_eventListenerInterface = p_eventListenerInterface
         jm_remove_1__hO__xRawKeyEventListener(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface)
@@ -240,7 +240,7 @@ def RawKeyEventHandler__m_fireEvent_3__pIIZ(this, p_keyCode, p_deviceId, p_repea
     return 0
     return 0
 end
-def RawKeyEventHandler__m_process_4__pIIZO(this, p_keyCode, p_deviceId, p_repeated, p_eventListenerInterface)
+def RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener(this, p_keyCode, p_deviceId, p_repeated, p_eventListenerInterface)
     l_keyCode = 0
     l_deviceId = 0
     l_repeated = 0

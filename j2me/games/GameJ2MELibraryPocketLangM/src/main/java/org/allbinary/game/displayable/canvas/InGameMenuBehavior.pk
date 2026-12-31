@@ -67,7 +67,7 @@ def InGameMenuBehavior__s_getInstance_0()
     return 0
     return 0
 end
-def InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO(this, p_allBinaryGameCanvas, p_displayChangeEvent)
+def InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent(this, p_allBinaryGameCanvas, p_displayChangeEvent)
     l_allBinaryGameCanvas = 0
     l_displayChangeEvent = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
@@ -79,7 +79,7 @@ def InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO(this, p_allBinaryGameCanva
     return 0
     return 0
 end
-def InGameMenuBehavior__m_initSpecialPaint_1__pO(this, p_allBinaryGameCanvas)
+def InGameMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas)
     l_allBinaryGameCanvas = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
         jm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas))
@@ -89,7 +89,7 @@ def InGameMenuBehavior__m_initSpecialPaint_1__pO(this, p_allBinaryGameCanvas)
     return 0
     return 0
 end
-def InGameMenuBehavior__m_initMenu_1__pO(this, p_allBinaryGameCanvas)
+def InGameMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas)
     l_allBinaryGameCanvas = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
         jm_initMenu2_0(l_allBinaryGameCanvas)
@@ -99,7 +99,7 @@ def InGameMenuBehavior__m_initMenu_1__pO(this, p_allBinaryGameCanvas)
     return 0
     return 0
 end
-def InGameMenuBehavior__m_updateMenu_1__pO(this, p_allBinaryGameCanvas)
+def InGameMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas)
     l_allBinaryGameCanvas = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
         jm_initMenu2_0(l_allBinaryGameCanvas)
@@ -109,7 +109,7 @@ def InGameMenuBehavior__m_updateMenu_1__pO(this, p_allBinaryGameCanvas)
     return 0
     return 0
 end
-def InGameMenuBehavior__m_popupMenu_1__pO(this, p_allBinaryGameCanvas)
+def InGameMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas)
     l_allBinaryGameCanvas = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
         jm_popupMenu2_0(l_allBinaryGameCanvas)
@@ -119,7 +119,7 @@ def InGameMenuBehavior__m_popupMenu_1__pO(this, p_allBinaryGameCanvas)
     return 0
     return 0
 end
-def InGameMenuBehavior__m_closeMenu_1__pO(this, p_allBinaryGameCanvas)
+def InGameMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas(this, p_allBinaryGameCanvas)
     l_allBinaryGameCanvas = 0
     l_allBinaryGameCanvas = p_allBinaryGameCanvas
         jm_closeMenu2_0(l_allBinaryGameCanvas)

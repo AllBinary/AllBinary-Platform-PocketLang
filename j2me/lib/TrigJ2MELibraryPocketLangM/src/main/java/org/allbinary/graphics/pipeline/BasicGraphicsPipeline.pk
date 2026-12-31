@@ -57,7 +57,7 @@ def BasicGraphicsPipeline__new_1(p_points)
     return this
     return 0
 end
-def BasicGraphicsPipeline__m_setInitMatrix_1__pO(this, p_points)
+def BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList(this, p_points)
     l_points = 0
     l_points = p_points
         BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_points)
@@ -107,7 +107,7 @@ def BasicGraphicsPipeline__m_translate_2__pII(this, p_x, p_y)
                 break
             end
             if (jm_getX_0(l_secondPoint) != 1000) then
-                jm_add_1__hU(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji((jm_getX_0(l_secondPoint) + l_x)), ji((jm_getY_0(l_secondPoint) + l_y))))
+                jm_add_1__hU__xGPoint(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji((jm_getX_0(l_secondPoint) + l_x)), ji((jm_getY_0(l_secondPoint) + l_y))))
                 if (jexc != 0) then
                     break
                 end
@@ -125,7 +125,7 @@ def BasicGraphicsPipeline__m_translate_2__pII(this, p_x, p_y)
     return 0
     return 0
 end
-def BasicGraphicsPipeline__m_rotateToAngle_1__pO(this, p_angle)
+def BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle(this, p_angle)
     l_angle = 0
     l_angle = p_angle
         jm_rotate_1__hI(this, jm_getValue_0(l_angle))

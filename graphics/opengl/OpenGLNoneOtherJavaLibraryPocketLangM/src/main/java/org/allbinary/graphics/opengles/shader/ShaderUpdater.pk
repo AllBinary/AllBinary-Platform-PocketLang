@@ -76,7 +76,7 @@ def ShaderUpdater__s_getInstance_0()
     return 0
     return 0
 end
-def ShaderUpdater__m_onSurfaceCreated_2__pOO(this, p_gl, p_eglConfig)
+def ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig(this, p_gl, p_eglConfig)
     l_gl = 0
     l_eglConfig = 0
     l_gl = p_gl

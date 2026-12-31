@@ -54,7 +54,7 @@ def MultiPlayerGameFeatureFactory__new_0()
     return this
     return 0
 end
-def MultiPlayerGameFeatureFactory__m_addCommands_1__pO(this, p_anyType)
+def MultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_gameCommandsFactory = 0
     l_canvas = 0

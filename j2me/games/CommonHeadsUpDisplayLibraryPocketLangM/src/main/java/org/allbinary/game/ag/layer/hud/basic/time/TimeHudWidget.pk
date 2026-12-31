@@ -96,7 +96,7 @@ def TimeHudWidget__new_5(p_location, p_direction, p_bufferZone, p_basicColor, p_
     return this
     return 0
 end
-def TimeHudWidget__m_updateMeasurement_1__pO(this, p_graphics)
+def TimeHudWidget__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
@@ -148,7 +148,7 @@ def TimeHudWidget__m_getTimer_0(this)
     return 0
     return 0
 end
-def TimeHudWidget__m_paint_1__pO(this, p_graphics)
+def TimeHudWidget__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
         BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, TimeHudWidget__uget_TIME_CHAR_ARRAY(this), 0, jr_alen(TimeHudWidget__uget_TIME_CHAR_ARRAY(this)), TimeHudWidget__uget_string(this), 0, TimeHudWidget__uget_totalDigits(this), TimeHudWidget__uget_offset(this))

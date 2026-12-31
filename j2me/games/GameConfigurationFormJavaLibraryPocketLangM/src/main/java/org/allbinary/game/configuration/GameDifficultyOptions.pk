@@ -119,7 +119,7 @@ def GameDifficultyOptions__m_save_0(this)
     return 0
     return 0
 end
-def GameDifficultyOptions__m_initCommands_1__pO(this, p_cmdListener)
+def GameDifficultyOptions__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
     l_cmdListener = 0
     l_gameCommandsFactory = 0
     l_cmdListener = p_cmdListener
@@ -158,7 +158,7 @@ def GameDifficultyOptions__m_update_0(this)
     return 0
     return 0
 end
-def GameDifficultyOptions__m_add_3__pOSI(this, p_list, p_name, p_option)
+def GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int(this, p_list, p_name, p_option)
     l_list = 0
     l_name = 0
     l_option = 0
@@ -183,7 +183,7 @@ def GameDifficultyOptions__m_add_3__pOSI(this, p_list, p_name, p_option)
     return 0
     return 0
 end
-def GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this, p_list, p_name, p_option)
+def GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(this, p_list, p_name, p_option)
     l_list = 0
     l_name = 0
     l_option = 0
@@ -193,7 +193,7 @@ def GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this, p_list, p_name, p_opti
     l_size = 0
     l_anyType = 0
     l_index = 0
-    jfirst_N80069 = 0
+    jfirst_N80251 = 0
     l_list = p_list
     l_name = p_name
     l_option = p_option
@@ -209,12 +209,12 @@ def GameDifficultyOptions__m_getChoiceGroup_3__pOSI(this, p_list, p_name, p_opti
         end
         l_anyType = 0
         l_index = 0
-        jfirst_N80069 = 1
+        jfirst_N80251 = 1
         while true do
-            if (not (jfirst_N80069 != 0)) then
+            if (not (jfirst_N80251 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N80069 = 0
+            jfirst_N80251 = 0
             if (not (l_index < l_size)) then
                 break
             end

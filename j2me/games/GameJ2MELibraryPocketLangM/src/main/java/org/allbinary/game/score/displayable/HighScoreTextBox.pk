@@ -104,7 +104,7 @@ def HighScoreTextBox__new_9(p_highScoresFactoryInterface, p_highScoresHelper, p_
     return this
     return 0
 end
-def HighScoreTextBox__m_initCommands_1__pO(this, p_cmdListener)
+def HighScoreTextBox__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
     l_cmdListener = 0
     l_cmdListener = p_cmdListener
         jm_removeAllCommands_0(this)
@@ -199,7 +199,7 @@ def HighScoreTextBox__m_update_0(this)
     return 0
     return 0
 end
-def HighScoreTextBox__m_paint_1__pO(this, p_graphics)
+def HighScoreTextBox__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
         CustomTextBox__m_paint_1__hO__xGraphics(this, l_graphics)

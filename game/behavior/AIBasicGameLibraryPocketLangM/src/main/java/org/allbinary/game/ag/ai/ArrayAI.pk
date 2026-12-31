@@ -57,20 +57,20 @@ def ArrayAI__new_3(p_artificialIntelligenceInterface, p_ownerLayerInterface, p_g
     return this
     return 0
 end
-def ArrayAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
+def ArrayAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
     l_allBinaryLayerManager = 0
     l_size = 0
     l_index = 0
-    jfirst_N70194 = 0
+    jfirst_N70238 = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
         l_size = jr_alen(ArrayAI__uget_artificialIntelligenceInterfaceArray(this))
         l_index = 0
-        jfirst_N70194 = 1
+        jfirst_N70238 = 1
         while true do
-            if (not (jfirst_N70194 != 0)) then
+            if (not (jfirst_N70238 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70194 = 0
+            jfirst_N70238 = 0
             if (not (l_index < l_size)) then
                 break
             end

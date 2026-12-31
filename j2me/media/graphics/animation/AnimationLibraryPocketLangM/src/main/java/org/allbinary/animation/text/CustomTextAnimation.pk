@@ -73,7 +73,7 @@ def CustomTextAnimation__new_3(p_text, p_fontSize, p_animationBehavior)
     return this
     return 0
 end
-def CustomTextAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+def CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
     l_graphics = 0
     l_x = 0
     l_y = 0
@@ -123,7 +123,7 @@ def CustomTextAnimation__m_setScale_2__pDD(this, p_scaleX, p_scaleY)
     return 0
     return 0
 end
-def CustomTextAnimation__m_setTextWithOnMeasure_2__pSO(this, p_text, p_textChangeListener)
+def CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(this, p_text, p_textChangeListener)
     l_text = 0
     l_textChangeListener = 0
     l_text = p_text

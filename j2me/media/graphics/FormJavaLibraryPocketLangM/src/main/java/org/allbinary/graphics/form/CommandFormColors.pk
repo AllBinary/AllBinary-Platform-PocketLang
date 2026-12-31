@@ -1,0 +1,117 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.form
+# jclass CommandFormColors extends Object
+# jfield CommandFormColors textBasicColor buttonBasicColor selectedButtonBasicColor
+CommandFormColors__sinit = 0
+CommandFormColors__sv_instance = 0
+def CommandFormColors__sget_instance()
+    CommandFormColors__clinit()
+    return CommandFormColors__sv_instance
+    return 0
+end
+def CommandFormColors__sset_instance(v)
+    CommandFormColors__clinit()
+    CommandFormColors__sv_instance = v
+    return v
+    return 0
+end
+def CommandFormColors__clinit()
+    if (CommandFormColors__sinit != 0) then
+        return 0
+    end
+    CommandFormColors__sinit = 1
+    Object__clinit()
+    CommandFormColors__sv_instance = CommandFormColors__new_0()
+    return 0
+    return 0
+end
+def CommandFormColors__initFields(this)
+    CommandFormColors__uset_textBasicColor(this, jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0()))
+    if (jexc != 0) then
+        return 0
+    end
+    CommandFormColors__uset_buttonBasicColor(this, jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0()))
+    if (jexc != 0) then
+        return 0
+    end
+    CommandFormColors__uset_selectedButtonBasicColor(this, jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0()))
+    if (jexc != 0) then
+        return 0
+    end
+    return 0
+    return 0
+end
+def CommandFormColors__s_getInstance_0()
+    CommandFormColors__clinit()
+        return CommandFormColors__sget_instance()
+    return 0
+    return 0
+end
+def CommandFormColors__init_0(this)
+    Object__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end
+    CommandFormColors__initFields(this)
+    return 0
+    return 0
+end
+def CommandFormColors__new_0()
+    this = 0
+    CommandFormColors__clinit()
+    this = jnew(jcid_CommandFormColors, jsize_CommandFormColors)
+    CommandFormColors__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end
+    return this
+    return 0
+end
+def CommandFormColors__m_set_3__pOOO__xBasicColor_BasicColor_BasicColor(this, p_textBasicColor, p_buttonBasicColor, p_selectedButtonBasicColor)
+    l_textBasicColor = 0
+    l_buttonBasicColor = 0
+    l_selectedButtonBasicColor = 0
+    l_textBasicColor = p_textBasicColor
+    l_buttonBasicColor = p_buttonBasicColor
+    l_selectedButtonBasicColor = p_selectedButtonBasicColor
+        CommandFormColors__uset_textBasicColor(this, l_textBasicColor)
+        CommandFormColors__uset_buttonBasicColor(this, l_buttonBasicColor)
+        CommandFormColors__uset_selectedButtonBasicColor(this, l_selectedButtonBasicColor)
+    return 0
+    return 0
+end
+def CommandFormColors__m_isSet_0(this)
+        return ((CommandFormColors__uget_textBasicColor(this) != jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0())) + 0)
+    return 0
+    return 0
+end
+def CommandFormColors__m_getTextBasicColor_0(this)
+        return CommandFormColors__uget_textBasicColor(this)
+    return 0
+    return 0
+end
+def CommandFormColors__m_getButtonBasicColor_0(this)
+        return CommandFormColors__uget_buttonBasicColor(this)
+    return 0
+    return 0
+end
+def CommandFormColors__m_getSelectedButtonBasicColor_0(this)
+        return CommandFormColors__uget_selectedButtonBasicColor(this)
+    return 0
+    return 0
+end
+

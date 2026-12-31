@@ -82,7 +82,7 @@ def MotionGestureConfiguration__new_0()
     return this
     return 0
 end
-def MotionGestureConfiguration__m_addMotionGestureAction_2__pOO(this, p_list, p_commandAction)
+def MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent(this, p_list, p_commandAction)
     l_list = 0
     l_commandAction = 0
     l_list = p_list
@@ -172,7 +172,7 @@ def MotionGestureConfiguration__m_getColor_0(this)
     return 0
     return 0
 end
-def MotionGestureConfiguration__m_setColor_1__pO(this, p_color)
+def MotionGestureConfiguration__m_setColor_1__pO__xBasicColor(this, p_color)
     l_color = 0
     l_color = p_color
         MotionGestureConfiguration__uset_color(this, l_color)

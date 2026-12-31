@@ -60,7 +60,7 @@ def BasicArrayList__new_1(p_objectArray)
     return this
     return 0
 end
-def BasicArrayList__m_addAt_2__pIO(this, p_index, p_element)
+def BasicArrayList__m_addAt_2__pIO__xint_Any(this, p_index, p_element)
     l_index = 0
     l_element = 0
     l_stringBuffer = 0
@@ -79,7 +79,7 @@ def BasicArrayList__m_addAt_2__pIO(this, p_index, p_element)
             if (jexc != 0) then
                 return 0
             end
-            jm_append_1(l_stringBuffer, jr_strOf(BasicArrayList__sget_SIZE()))
+            jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE())
             if (jexc != 0) then
                 return 0
             end
@@ -108,7 +108,7 @@ def BasicArrayList__m_addAt_2__pIO(this, p_index, p_element)
     return 0
     return 0
 end
-def BasicArrayList__m_add_1__pO(this, p_anyType)
+def BasicArrayList__m_add_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_anyType = p_anyType
         jm_ensureCapacity_1__hI(this, ji((BasicArrayList__uget_currentIndex(this) + 1)))
@@ -142,7 +142,7 @@ def BasicArrayList__m_removeAt_1__pI(this, p_index)
             if (jexc != 0) then
                 return 0
             end
-            jm_append_1(l_stringBuffer, jr_strOf(BasicArrayList__sget_SIZE()))
+            jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE())
             if (jexc != 0) then
                 return 0
             end
@@ -174,21 +174,21 @@ def BasicArrayList__m_removeAt_1__pI(this, p_index)
     return 0
     return 0
 end
-def BasicArrayList__m_remove_1__pO(this, p_anyType)
+def BasicArrayList__m_remove_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_index = 0
-    jfirst_N68532 = 0
+    jfirst_N69451 = 0
     l_numMoved = 0
-    jfirst_N68130 = 0
+    jfirst_N69049 = 0
     l_anyType = p_anyType
         if (l_anyType == 0) then
             l_index = 0
-            jfirst_N68532 = 1
+            jfirst_N69451 = 1
             while true do
-                if (not (jfirst_N68532 != 0)) then
+                if (not (jfirst_N69451 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N68532 = 0
+                jfirst_N69451 = 0
                 if (not (l_index < BasicArrayList__uget_currentIndex(this))) then
                     break
                 end
@@ -212,12 +212,12 @@ def BasicArrayList__m_remove_1__pO(this, p_anyType)
             end
         else
             l_index = 0
-            jfirst_N68130 = 1
+            jfirst_N69049 = 1
             while true do
-                if (not (jfirst_N68130 != 0)) then
+                if (not (jfirst_N69049 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N68130 = 0
+                jfirst_N69049 = 0
                 if (not (l_index < BasicArrayList__uget_currentIndex(this))) then
                     break
                 end
@@ -244,12 +244,12 @@ def BasicArrayList__m_remove_1__pO(this, p_anyType)
     return 0
     return 0
 end
-def BasicArrayList__m_removeAll2_1__pO(this, p_list)
+def BasicArrayList__m_removeAll2_1__pO__xBasicArrayList(this, p_list)
     l_list = 0
     l_result = 0
     l_size = 0
     l_index = 0
-    jfirst_N69019 = 0
+    jfirst_N69938 = 0
     l_list = p_list
         l_result = 1
         l_size = jm_size_0(l_list)
@@ -257,16 +257,16 @@ def BasicArrayList__m_removeAll2_1__pO(this, p_list)
             return 0
         end
         l_index = 0
-        jfirst_N69019 = 1
+        jfirst_N69938 = 1
         while true do
-            if (not (jfirst_N69019 != 0)) then
+            if (not (jfirst_N69938 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69019 = 0
+            jfirst_N69938 = 0
             if (not (l_index < l_size)) then
                 break
             end
-            if (jm_remove_1__hO(this, jm_get_1__hI(l_list, l_index)) != 0) then
+            if (jm_remove_1__hO__xAny(this, jm_get_1__hI(l_list, l_index)) != 0) then
             else
                 l_result = 0
             end
@@ -278,11 +278,11 @@ def BasicArrayList__m_removeAll2_1__pO(this, p_list)
     return 0
     return 0
 end
-def BasicArrayList__m_addAll2_1__pO(this, p_list)
+def BasicArrayList__m_addAll2_1__pO__xBasicArrayList(this, p_list)
     l_list = 0
     l_listSize = 0
     l_index = 0
-    jfirst_N69334 = 0
+    jfirst_N70253 = 0
     l_list = p_list
         jm_ensureCapacity_1__hU(this, ji((BasicArrayList__uget_currentIndex(this) + jgetf_currentIndex(l_list))))
         if (jexc != 0) then
@@ -290,12 +290,12 @@ def BasicArrayList__m_addAll2_1__pO(this, p_list)
         end
         l_listSize = jgetf_currentIndex(l_list)
         l_index = 0
-        jfirst_N69334 = 1
+        jfirst_N70253 = 1
         while true do
-            if (not (jfirst_N69334 != 0)) then
+            if (not (jfirst_N70253 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69334 = 0
+            jfirst_N70253 = 0
             if (not (l_index < l_listSize)) then
                 break
             end
@@ -311,7 +311,7 @@ def BasicArrayList__m_addAll2_1__pO(this, p_list)
     return 0
     return 0
 end
-def BasicArrayList__m_addAllList_1__pO(this, p_list)
+def BasicArrayList__m_addAllList_1__pO__xBasicArrayList(this, p_list)
     l_list = 0
     l_newObjectArray = 0
     l_list = p_list
@@ -319,11 +319,11 @@ def BasicArrayList__m_addAllList_1__pO(this, p_list)
         if (jexc != 0) then
             return 0
         end
-        return jm_addAll_1__hA(this, l_newObjectArray)
+        return jm_addAll_1__hA__xAnyA(this, l_newObjectArray)
     return 0
     return 0
 end
-def BasicArrayList__m_addAll_1__pA(this, p_newObjectArray)
+def BasicArrayList__m_addAll_1__pA__xAnyA(this, p_newObjectArray)
     l_newObjectArray = 0
     l_numSize = 0
     l_newObjectArray = p_newObjectArray
@@ -372,20 +372,20 @@ def BasicArrayList__m_trimToSize_0(this)
     return 0
     return 0
 end
-def BasicArrayList__m_indexOf_1__pO(this, p_anyType)
+def BasicArrayList__m_indexOf_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_i = 0
-    jfirst_N70645 = 0
-    jfirst_N70496 = 0
+    jfirst_N71564 = 0
+    jfirst_N71415 = 0
     l_anyType = p_anyType
         if (l_anyType == 0) then
             l_i = 0
-            jfirst_N70645 = 1
+            jfirst_N71564 = 1
             while true do
-                if (not (jfirst_N70645 != 0)) then
+                if (not (jfirst_N71564 != 0)) then
                     l_i = ji((l_i + 1))
                 end
-                jfirst_N70645 = 0
+                jfirst_N71564 = 0
                 if (not (l_i < BasicArrayList__uget_currentIndex(this))) then
                     break
                 end
@@ -398,12 +398,12 @@ def BasicArrayList__m_indexOf_1__pO(this, p_anyType)
             end
         else
             l_i = 0
-            jfirst_N70496 = 1
+            jfirst_N71415 = 1
             while true do
-                if (not (jfirst_N70496 != 0)) then
+                if (not (jfirst_N71415 != 0)) then
                     l_i = ji((l_i + 1))
                 end
-                jfirst_N70496 = 0
+                jfirst_N71415 = 0
                 if (not (l_i < BasicArrayList__uget_currentIndex(this))) then
                     break
                 end
@@ -419,20 +419,20 @@ def BasicArrayList__m_indexOf_1__pO(this, p_anyType)
     return 0
     return 0
 end
-def BasicArrayList__m_lastIndexOf_1__pO(this, p_anyType)
+def BasicArrayList__m_lastIndexOf_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_i = 0
-    jfirst_N71038 = 0
-    jfirst_N70880 = 0
+    jfirst_N71957 = 0
+    jfirst_N71799 = 0
     l_anyType = p_anyType
         if (l_anyType == 0) then
             l_i = ji((BasicArrayList__uget_currentIndex(this) - 1))
-            jfirst_N71038 = 1
+            jfirst_N71957 = 1
             while true do
-                if (not (jfirst_N71038 != 0)) then
+                if (not (jfirst_N71957 != 0)) then
                     l_i = ji((l_i - 1))
                 end
-                jfirst_N71038 = 0
+                jfirst_N71957 = 0
                 if (not (l_i >= 0)) then
                     break
                 end
@@ -445,12 +445,12 @@ def BasicArrayList__m_lastIndexOf_1__pO(this, p_anyType)
             end
         else
             l_i = ji((BasicArrayList__uget_currentIndex(this) - 1))
-            jfirst_N70880 = 1
+            jfirst_N71799 = 1
             while true do
-                if (not (jfirst_N70880 != 0)) then
+                if (not (jfirst_N71799 != 0)) then
                     l_i = ji((l_i - 1))
                 end
-                jfirst_N70880 = 0
+                jfirst_N71799 = 0
                 if (not (l_i >= 0)) then
                     break
                 end
@@ -483,7 +483,7 @@ def BasicArrayList__m_get_1__pI(this, p_index)
             if (jexc != 0) then
                 return 0
             end
-            jm_append_1(l_stringBuffer, jr_strOf(BasicArrayList__sget_SIZE()))
+            jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE())
             if (jexc != 0) then
                 return 0
             end
@@ -500,7 +500,7 @@ def BasicArrayList__m_get_1__pI(this, p_index)
     return 0
     return 0
 end
-def BasicArrayList__m_set_2__pIO(this, p_index, p_element)
+def BasicArrayList__m_set_2__pIO__xint_Any(this, p_index, p_element)
     l_index = 0
     l_element = 0
     l_stringBuffer = 0
@@ -520,7 +520,7 @@ def BasicArrayList__m_set_2__pIO(this, p_index, p_element)
             if (jexc != 0) then
                 return 0
             end
-            jm_append_1(l_stringBuffer, jr_strOf(BasicArrayList__sget_SIZE()))
+            jm_append_1__hS(l_stringBuffer, BasicArrayList__sget_SIZE())
             if (jexc != 0) then
                 return 0
             end
@@ -547,14 +547,14 @@ def BasicArrayList__m_set_2__pIO(this, p_index, p_element)
 end
 def BasicArrayList__m_clear_0(this)
     l_i = 0
-    jfirst_N72080 = 0
+    jfirst_N72999 = 0
         l_i = 0
-        jfirst_N72080 = 1
+        jfirst_N72999 = 1
         while true do
-            if (not (jfirst_N72080 != 0)) then
+            if (not (jfirst_N72999 != 0)) then
                 l_i = ji((l_i + 1))
             end
-            jfirst_N72080 = 0
+            jfirst_N72999 = 0
             if (not (l_i < BasicArrayList__uget_currentIndex(this))) then
                 break
             end
@@ -580,7 +580,7 @@ def BasicArrayList__m_isEmpty_0(this)
     return 0
     return 0
 end
-def BasicArrayList__m_contains_1__pO(this, p_anyType)
+def BasicArrayList__m_contains_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_anyType = p_anyType
         return ((jm_indexOf_1__hO__xAny(this, l_anyType) >= 0) + 0)
@@ -592,7 +592,7 @@ def BasicArrayList__m_toArray_0(this)
     return 0
     return 0
 end
-def BasicArrayList__m_toArrayType_1__pA(this, p_objectArray)
+def BasicArrayList__m_toArrayType_1__pA__xAnyA(this, p_objectArray)
     l_objectArray = 0
     l_objectArray = p_objectArray
         if (jr_alen(l_objectArray) < BasicArrayList__uget_currentIndex(this)) then
@@ -617,7 +617,7 @@ def BasicArrayList__m_clone_0(this)
     l_list = 0
     l_anyType = 0
     l_index = 0
-    jfirst_N73019 = 0
+    jfirst_N73938 = 0
         l_size = jm_size_0(this)
         if (jexc != 0) then
             return 0
@@ -628,12 +628,12 @@ def BasicArrayList__m_clone_0(this)
         end
         l_anyType = 0
         l_index = 0
-        jfirst_N73019 = 1
+        jfirst_N73938 = 1
         while true do
-            if (not (jfirst_N73019 != 0)) then
+            if (not (jfirst_N73938 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N73019 = 0
+            jfirst_N73938 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -657,7 +657,7 @@ def BasicArrayList__m_toString_0(this)
     l_COMMA_SEP = 0
     l_stringBuffer = 0
     l_index = 0
-    jfirst_N73321 = 0
+    jfirst_N74240 = 0
         l_COMMA_SEP = jgetf_COMMA_SEP(CommonSeps__s_getInstance_0())
         if (jexc != 0) then
             return 0
@@ -667,12 +667,12 @@ def BasicArrayList__m_toString_0(this)
             return 0
         end
         l_index = 0
-        jfirst_N73321 = 1
+        jfirst_N74240 = 1
         while true do
-            if (not (jfirst_N73321 != 0)) then
+            if (not (jfirst_N74240 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N73321 = 0
+            jfirst_N74240 = 0
             if (not (l_index < BasicArrayList__uget_currentIndex(this))) then
                 break
             end

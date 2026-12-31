@@ -76,7 +76,7 @@ def GameFeatureFormUtil__s_getInstance_0()
     return 0
     return 0
 end
-def GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this, p_hashtable, p_name, p_option)
+def GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int(this, p_hashtable, p_name, p_option)
     l_hashtable = 0
     l_name = 0
     l_option = 0
@@ -88,7 +88,7 @@ def GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this, p_hashtable, p_name, p_o
     l_GET_CHOICE_GROUP = 0
     l_size = 0
     l_index = 0
-    jfirst_N81046 = 0
+    jfirst_N81308 = 0
     l_gameFeature = 0
     l_hashtable = p_hashtable
     l_name = p_name
@@ -116,12 +116,12 @@ def GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this, p_hashtable, p_name, p_o
             return 0
         end
         l_index = 0
-        jfirst_N81046 = 1
+        jfirst_N81308 = 1
         while true do
-            if (not (jfirst_N81046 != 0)) then
+            if (not (jfirst_N81308 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N81046 = 0
+            jfirst_N81308 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -155,7 +155,7 @@ def GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this, p_hashtable, p_name, p_o
     return 0
     return 0
 end
-def GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this, p_form, p_hashtable, p_option)
+def GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int(this, p_form, p_hashtable, p_option)
     l_form = 0
     l_hashtable = 0
     l_option = 0
@@ -166,7 +166,7 @@ def GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this, p_form, p_hashtable, p_o
     l_objectArray = 0
     l_name = 0
     l_index = 0
-    jfirst_N81863 = 0
+    jfirst_N82125 = 0
     l_form = p_form
     l_hashtable = p_hashtable
     l_option = p_option
@@ -186,12 +186,12 @@ def GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this, p_form, p_hashtable, p_o
         end
         l_name = 0
         l_index = 0
-        jfirst_N81863 = 1
+        jfirst_N82125 = 1
         while true do
-            if (not (jfirst_N81863 != 0)) then
+            if (not (jfirst_N82125 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N81863 = 0
+            jfirst_N82125 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -218,11 +218,11 @@ def GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this, p_form, p_hashtable, p_o
     return 0
     return 0
 end
-def GameFeatureFormUtil__m_setDefault_1__pO(this, p_form)
+def GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm(this, p_form)
     l_form = 0
     l_size = 0
     l_index = 0
-    jfirst_N82353 = 0
+    jfirst_N82615 = 0
     l_item = 0
     l_form = p_form
         l_size = jm_size_0(l_form)
@@ -230,12 +230,12 @@ def GameFeatureFormUtil__m_setDefault_1__pO(this, p_form)
             return 0
         end
         l_index = 0
-        jfirst_N82353 = 1
+        jfirst_N82615 = 1
         while true do
-            if (not (jfirst_N82353 != 0)) then
+            if (not (jfirst_N82615 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N82353 = 0
+            jfirst_N82615 = 0
             if (not (l_index < l_size)) then
                 break
             end

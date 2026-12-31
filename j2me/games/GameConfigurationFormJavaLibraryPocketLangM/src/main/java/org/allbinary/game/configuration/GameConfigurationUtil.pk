@@ -92,7 +92,7 @@ def GameConfigurationUtil__s_getInstance_0()
     return 0
     return 0
 end
-def GameConfigurationUtil__m_change_2__pOO(this, p_gameOptionsForm, p_gauge)
+def GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge(this, p_gameOptionsForm, p_gauge)
     l_gameOptionsForm = 0
     l_gauge = 0
     l_gameConfigurationSingleton = 0
@@ -118,7 +118,7 @@ def GameConfigurationUtil__m_change_2__pOO(this, p_gameOptionsForm, p_gauge)
     return 0
     return 0
 end
-def GameConfigurationUtil__m_update_1__pO(this, p_gauge)
+def GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge(this, p_gauge)
     l_gauge = 0
     l_gameConfigurationSingleton = 0
     l_gameConfiguration = 0
@@ -181,7 +181,7 @@ def GameConfigurationUtil__m_update_1__pO(this, p_gauge)
     return 0
     return 0
 end
-def GameConfigurationUtil__m_setDefault_1__pO(this, p_gauge)
+def GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge(this, p_gauge)
     l_gauge = 0
     l_gameConfigurationSingleton = 0
     l_gameConfiguration = 0
@@ -223,21 +223,21 @@ def GameConfigurationUtil__m_setDefault_1__pO(this, p_gauge)
         if (jexc != 0) then
             return 0
         end
-        jm_setValue_1__hU(l_gameConfiguration, jm_getDefaultValue_0(l_gameConfiguration))
+        jm_setValue_1__hU__xInteger(l_gameConfiguration, jm_getDefaultValue_0(l_gameConfiguration))
         if (jexc != 0) then
             return 0
         end
     return 0
     return 0
 end
-def GameConfigurationUtil__m_updateChallange_2__pOO(this, p_gameOptionsForm, p_gameConfiguration)
+def GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration(this, p_gameOptionsForm, p_gameConfiguration)
     l_gameOptionsForm = 0
     l_gameConfiguration = 0
     l_gameConfigurationSingleton = 0
     l_gameConfigurationCentral = 0
     l_size = 0
     l_index = 0
-    jfirst_N80197 = 0
+    jfirst_N81105 = 0
     l_item = 0
     l_gauge = 0
     l_name = 0
@@ -257,19 +257,19 @@ def GameConfigurationUtil__m_updateChallange_2__pOO(this, p_gameOptionsForm, p_g
             if (jexc != 0) then
                 return 0
             end
-            jm_setValue_1__hU(jgetf_COLLIDE_DAMAGE(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration))
+            jm_setValue_1__hU__xInteger(jgetf_COLLIDE_DAMAGE(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration))
             if (jexc != 0) then
                 return 0
             end
-            jm_setValue_1__hU(jgetf_ATTACK_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration))
+            jm_setValue_1__hU__xInteger(jgetf_ATTACK_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration))
             if (jexc != 0) then
                 return 0
             end
-            jm_setValue_1__hU(jgetf_DURABILITY_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration))
+            jm_setValue_1__hU__xInteger(jgetf_DURABILITY_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration))
             if (jexc != 0) then
                 return 0
             end
-            jm_setValue_1__hU(jgetf_SPEED_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration))
+            jm_setValue_1__hU__xInteger(jgetf_SPEED_CHALLENGE_LEVEL(l_gameConfigurationCentral), jm_getValue_0(l_gameConfiguration))
             if (jexc != 0) then
                 return 0
             end
@@ -278,12 +278,12 @@ def GameConfigurationUtil__m_updateChallange_2__pOO(this, p_gameOptionsForm, p_g
                 return 0
             end
             l_index = 0
-            jfirst_N80197 = 1
+            jfirst_N81105 = 1
             while true do
-                if (not (jfirst_N80197 != 0)) then
+                if (not (jfirst_N81105 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N80197 = 0
+                jfirst_N81105 = 0
                 if (not (l_index < l_size)) then
                     break
                 end

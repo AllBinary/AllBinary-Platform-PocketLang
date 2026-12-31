@@ -58,7 +58,7 @@ def DemoCanvasBasicStartInputProcessor__m_processInputList_0(this)
     l_size = 0
     l_gameKeyEvent = 0
     l_index = 0
-    jfirst_N76742 = 0
+    jfirst_N76865 = 0
         l_list = jm_getGameKeyEventList_0(this)
         if (jexc != 0) then
             return 0
@@ -69,12 +69,12 @@ def DemoCanvasBasicStartInputProcessor__m_processInputList_0(this)
         end
         l_gameKeyEvent = 0
         l_index = 0
-        jfirst_N76742 = 1
+        jfirst_N76865 = 1
         while true do
-            if (not (jfirst_N76742 != 0)) then
+            if (not (jfirst_N76865 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N76742 = 0
+            jfirst_N76865 = 0
             if (not (l_index < l_size)) then
                 break
             end

@@ -95,7 +95,7 @@ def MineCountedPickedUpLayerInterfaceFactory__m_getTotal_0(this)
     return 0
     return 0
 end
-def MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(this, p_hashtable, p_x, p_y, p_z)
+def MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int(this, p_hashtable, p_x, p_y, p_z)
     l_hashtable = 0
     l_x = 0
     l_y = 0

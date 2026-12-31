@@ -74,7 +74,7 @@ def ChoiceGroupImageUtil__m_init_0(this)
     l_preResourceImageUtil = 0
     l_size = 0
     l_index = 0
-    jfirst_N71876 = 0
+    jfirst_N71974 = 0
         l_features = Features__s_getInstance_0()
         if (jexc != 0) then
             return 0
@@ -94,12 +94,12 @@ def ChoiceGroupImageUtil__m_init_0(this)
             end
             l_size = jr_alen(l_imageArray)
             l_index = 0
-            jfirst_N71876 = 1
+            jfirst_N71974 = 1
             while true do
-                if (not (jfirst_N71876 != 0)) then
+                if (not (jfirst_N71974 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N71876 = 0
+                jfirst_N71974 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -111,7 +111,7 @@ def ChoiceGroupImageUtil__m_init_0(this)
             if (jexc != 0) then
                 return 0
             end
-            jm_init_1__hA(l_choiceGroupFactory, l_imageArray)
+            jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray)
             if (jexc != 0) then
                 return 0
             end
@@ -127,7 +127,7 @@ def ChoiceGroupImageUtil__m_update_1__pO__xGL(this, p_gl)
     l_preResourceImageUtil = 0
     l_size = 0
     l_index = 0
-    jfirst_N72379 = 0
+    jfirst_N72477 = 0
     l_gl = p_gl
         l_features = Features__s_getInstance_0()
         if (jexc != 0) then
@@ -148,12 +148,12 @@ def ChoiceGroupImageUtil__m_update_1__pO__xGL(this, p_gl)
             end
             l_size = jr_alen(l_imageArray)
             l_index = 0
-            jfirst_N72379 = 1
+            jfirst_N72477 = 1
             while true do
-                if (not (jfirst_N72379 != 0)) then
+                if (not (jfirst_N72477 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N72379 = 0
+                jfirst_N72477 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -166,7 +166,7 @@ def ChoiceGroupImageUtil__m_update_1__pO__xGL(this, p_gl)
                 return 0
             end
         end
-        jm_init_1__hA(l_choiceGroupFactory, l_imageArray)
+        jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray)
         if (jexc != 0) then
             return 0
         end
@@ -181,7 +181,7 @@ def ChoiceGroupImageUtil__m_update_1__pO__xGraphics(this, p_graphics)
     l_preResourceImageUtil = 0
     l_size = 0
     l_index = 0
-    jfirst_N72885 = 0
+    jfirst_N72983 = 0
     l_graphics = p_graphics
         l_features = Features__s_getInstance_0()
         if (jexc != 0) then
@@ -202,12 +202,12 @@ def ChoiceGroupImageUtil__m_update_1__pO__xGraphics(this, p_graphics)
             end
             l_size = jr_alen(l_imageArray)
             l_index = 0
-            jfirst_N72885 = 1
+            jfirst_N72983 = 1
             while true do
-                if (not (jfirst_N72885 != 0)) then
+                if (not (jfirst_N72983 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N72885 = 0
+                jfirst_N72983 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -220,7 +220,7 @@ def ChoiceGroupImageUtil__m_update_1__pO__xGraphics(this, p_graphics)
                 return 0
             end
         end
-        jm_init_1__hA(l_choiceGroupFactory, l_imageArray)
+        jm_init_1__hA__xImageA(l_choiceGroupFactory, l_imageArray)
         if (jexc != 0) then
             return 0
         end

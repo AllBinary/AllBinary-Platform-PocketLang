@@ -57,7 +57,7 @@ def CommandTextItemArrayFactory__new_1(p_visitorInterface)
     return this
     return 0
 end
-def CommandTextItemArrayFactory__m_getInstance_3__pOOO(this, p_vector, p_backgroundBasicColor, p_foregroundBasicColor)
+def CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor(this, p_vector, p_backgroundBasicColor, p_foregroundBasicColor)
     l_vector = 0
     l_backgroundBasicColor = 0
     l_foregroundBasicColor = 0
@@ -69,11 +69,11 @@ def CommandTextItemArrayFactory__m_getInstance_3__pOOO(this, p_vector, p_backgro
     l_isLargeEnoughDisplayForBigMenu = 0
     l_command = 0
     l_index = 0
-    jfirst_N73813 = 0
+    jfirst_N73931 = 0
     l_aBoolean = 0
     l_textItemArray = 0
     l_size2 = 0
-    jfirst_N74348 = 0
+    jfirst_N74466 = 0
     l_vector = p_vector
     l_backgroundBasicColor = p_backgroundBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
@@ -104,12 +104,12 @@ def CommandTextItemArrayFactory__m_getInstance_3__pOOO(this, p_vector, p_backgro
         end
         l_command = 0
         l_index = 0
-        jfirst_N73813 = 1
+        jfirst_N73931 = 1
         while true do
-            if (not (jfirst_N73813 != 0)) then
+            if (not (jfirst_N73931 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N73813 = 0
+            jfirst_N73931 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -143,12 +143,12 @@ def CommandTextItemArrayFactory__m_getInstance_3__pOOO(this, p_vector, p_backgro
         end
         l_size2 = jr_alen(l_textItemArray)
         l_index = 0
-        jfirst_N74348 = 1
+        jfirst_N74466 = 1
         while true do
-            if (not (jfirst_N74348 != 0)) then
+            if (not (jfirst_N74466 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N74348 = 0
+            jfirst_N74466 = 0
             if (not (l_index < l_size2)) then
                 break
             end

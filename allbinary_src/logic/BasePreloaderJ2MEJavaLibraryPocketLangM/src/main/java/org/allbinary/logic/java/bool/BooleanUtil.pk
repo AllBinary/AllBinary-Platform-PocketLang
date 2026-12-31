@@ -127,7 +127,7 @@ def BooleanUtil__m_isStringBoolean_1__pS(this, p_booleanString)
     return 0
     return 0
 end
-def BooleanUtil__m_toStringFromBooleanArray_1__pA(this, p_booleanArray)
+def BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA(this, p_booleanArray)
     l_booleanArray = 0
     l_stringMaker = 0
     l_size = 0

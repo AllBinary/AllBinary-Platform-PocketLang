@@ -102,7 +102,7 @@ def OpenGLUtil__s_getInstance_0()
     return 0
     return 0
 end
-def OpenGLUtil__m_onSurfaceCreated_1__pO(this, p_gl)
+def OpenGLUtil__m_onSurfaceCreated_1__pO__xGL10(this, p_gl)
     l_gl = 0
     l_e = 0
     l_gl = p_gl
@@ -130,7 +130,7 @@ def OpenGLUtil__m_onSurfaceCreated_1__pO(this, p_gl)
     return 0
     return 0
 end
-def OpenGLUtil__m_onSurfaceCreated_2__pOO(this, p_gl, p_loadTextures)
+def OpenGLUtil__m_onSurfaceCreated_2__pOO__xGL10_LoadTextures(this, p_gl, p_loadTextures)
     l_gl = 0
     l_loadTextures = 0
     l_e = 0
@@ -161,7 +161,7 @@ def OpenGLUtil__m_onSurfaceCreated_2__pOO(this, p_gl, p_loadTextures)
     return 0
     return 0
 end
-def OpenGLUtil__m_onSurfaceChanged_2__pOO(this, p_gl, p_graphics)
+def OpenGLUtil__m_onSurfaceChanged_2__pOO__xGL10_OpenGLESGraphics(this, p_gl, p_graphics)
     l_gl = 0
     l_graphics = 0
     l_progressCanvas = 0
@@ -201,7 +201,7 @@ def OpenGLUtil__m_onSurfaceChanged_2__pOO(this, p_gl, p_graphics)
     return 0
     return 0
 end
-def OpenGLUtil__m_addImage_1__pO(this, p_image)
+def OpenGLUtil__m_addImage_1__pO__xImage(this, p_image)
     l_image = 0
     l_encapsulateImage = 0
     l_image = p_image
@@ -230,7 +230,7 @@ def OpenGLUtil__m_clear_0(this)
     return 0
     return 0
 end
-def OpenGLUtil__m_addRunnable_1__pO(this, p_runnable)
+def OpenGLUtil__m_addRunnable_1__pO__xRunnable(this, p_runnable)
     l_runnable = 0
     l_runnable = p_runnable
         
@@ -251,7 +251,7 @@ def OpenGLUtil__m_processRunnables_0(this)
     l_runnable = 0
     l_size = 0
     l_index = 0
-    jfirst_N88818 = 0
+    jfirst_N89031 = 0
         
             l_runnable = 0
             l_size = jm_size_0(OpenGLUtil__uget_runnableList(this))
@@ -259,12 +259,12 @@ def OpenGLUtil__m_processRunnables_0(this)
                 return 0
             end
             l_index = 0
-            jfirst_N88818 = 1
+            jfirst_N89031 = 1
             while true do
-                if (not (jfirst_N88818 != 0)) then
+                if (not (jfirst_N89031 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N88818 = 0
+                jfirst_N89031 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -287,12 +287,12 @@ def OpenGLUtil__m_processRunnables_0(this)
     return 0
     return 0
 end
-def OpenGLUtil__m_set_1__pO(this, p_gl)
+def OpenGLUtil__m_set_1__pO__xGL10(this, p_gl)
     l_gl = 0
     l_size = 0
     l_image = 0
     l_index2 = 0
-    jfirst_N89117 = 0
+    jfirst_N89330 = 0
     l_gl = p_gl
         l_size = jm_size_0(OpenGLUtil__uget_list(this))
         if (jexc != 0) then
@@ -300,12 +300,12 @@ def OpenGLUtil__m_set_1__pO(this, p_gl)
         end
         l_image = 0
         l_index2 = 0
-        jfirst_N89117 = 1
+        jfirst_N89330 = 1
         while true do
-            if (not (jfirst_N89117 != 0)) then
+            if (not (jfirst_N89330 != 0)) then
                 l_index2 = ji((l_index2 + 1))
             end
-            jfirst_N89117 = 0
+            jfirst_N89330 = 0
             if (not (l_index2 < l_size)) then
                 break
             end

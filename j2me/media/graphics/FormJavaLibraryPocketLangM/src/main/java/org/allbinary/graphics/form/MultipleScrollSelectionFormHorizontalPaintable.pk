@@ -53,7 +53,7 @@ def MultipleScrollSelectionFormHorizontalPaintable__new_1(p_multipleScrollSelect
     return this
     return 0
 end
-def MultipleScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII(this, p_graphics, p_index, p_item, p_dx, p_dy)
+def MultipleScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int(this, p_graphics, p_index, p_item, p_dx, p_dy)
     l_graphics = 0
     l_index = 0
     l_item = 0

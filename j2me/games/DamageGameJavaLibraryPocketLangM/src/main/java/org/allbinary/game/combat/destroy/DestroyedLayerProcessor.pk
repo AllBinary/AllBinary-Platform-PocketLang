@@ -77,7 +77,7 @@ def DestroyedLayerProcessor__s_getInstance_0()
     return 0
     return 0
 end
-def DestroyedLayerProcessor__m_process_1__pO(this, p_allBinaryLayerManager)
+def DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
     l_allBinaryLayerManager = 0
     l_list = 0
     l_size = 0
@@ -86,7 +86,7 @@ def DestroyedLayerProcessor__m_process_1__pO(this, p_allBinaryLayerManager)
     l_destroyedEvent = 0
     l_layerInterface = 0
     l_index = 0
-    jfirst_N74046 = 0
+    jfirst_N74108 = 0
     l_layerInterfaceCanBeNull = 0
     l_commonStrings = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
@@ -109,12 +109,12 @@ def DestroyedLayerProcessor__m_process_1__pO(this, p_allBinaryLayerManager)
         l_destroyedEvent = 0
         l_layerInterface = 0
         l_index = 0
-        jfirst_N74046 = 1
+        jfirst_N74108 = 1
         while true do
-            if (not (jfirst_N74046 != 0)) then
+            if (not (jfirst_N74108 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N74046 = 0
+            jfirst_N74108 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -133,6 +133,10 @@ def DestroyedLayerProcessor__m_process_1__pO(this, p_allBinaryLayerManager)
                     break
                 end
                 jm_fireEvent_1__hO__xDestroyedEvent(l_destroyedEventHandler, l_destroyedEvent)
+                if (jexc != 0) then
+                    break
+                end
+                jm_release_0(l_layerInterface)
                 if (jexc != 0) then
                     break
                 end

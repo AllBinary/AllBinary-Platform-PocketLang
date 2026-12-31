@@ -67,7 +67,7 @@ def ColorFillPaintableFactory__s_getInstance_0()
     return 0
     return 0
 end
-def ColorFillPaintableFactory__m_getInstance_2__pOZ(this, p_basicColor, p_forThreedCanvas)
+def ColorFillPaintableFactory__m_getInstance_2__pOZ__xBasicColor_boolean(this, p_basicColor, p_forThreedCanvas)
     l_basicColor = 0
     l_forThreedCanvas = 0
     l_operatingSystem = 0

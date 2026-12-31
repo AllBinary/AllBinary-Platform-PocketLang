@@ -85,7 +85,7 @@ def SmallBasicColorCacheFactory__new_0()
     return this
     return 0
 end
-def SmallBasicColorCacheFactory__m_add_1__pO(this, p_basicDefaultColor)
+def SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor(this, p_basicDefaultColor)
     l_basicDefaultColor = 0
     l_basicDefaultColor = p_basicDefaultColor
         jr_aset(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this), SmallBasicColorCacheFactory__uget_colorIndex(this), l_basicDefaultColor)

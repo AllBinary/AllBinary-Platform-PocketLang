@@ -61,7 +61,7 @@ def InputProcessor__m_keyPressedByDevice_2__pII(this, p_keyCode, p_deviceId)
     return 0
     return 0
 end
-def InputProcessor__m_keyReleasedByDevice_3__pOII(this, p_canvas, p_keyCode, p_deviceId)
+def InputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int(this, p_canvas, p_keyCode, p_deviceId)
     l_canvas = 0
     l_keyCode = 0
     l_deviceId = 0

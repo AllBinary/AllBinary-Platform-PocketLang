@@ -73,7 +73,7 @@ def ImageRotationUtil__new_0()
     return this
     return 0
 end
-def ImageRotationUtil__m_createRotatedImage_2__pOI(this, p_originalImage, p_rotationInDegrees)
+def ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(this, p_originalImage, p_rotationInDegrees)
     l_originalImage = 0
     l_rotationInDegrees = 0
     l_originalImage = p_originalImage

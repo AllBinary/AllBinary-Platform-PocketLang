@@ -56,7 +56,7 @@ def KeyValuePersistance__new_1(p_recordId)
     return this
     return 0
 end
-def KeyValuePersistance__m_loadAll_1__pO(this, p_abeClientInformation)
+def KeyValuePersistance__m_loadAll_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_abeClientInformation = p_abeClientInformation
         jm_loadAllSize_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, 1)
@@ -66,7 +66,7 @@ def KeyValuePersistance__m_loadAll_1__pO(this, p_abeClientInformation)
     return 0
     return 0
 end
-def KeyValuePersistance__m_loadAllSize_2__pOI(this, p_abeClientInformation, p_size)
+def KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int(this, p_abeClientInformation, p_size)
     l_abeClientInformation = 0
     l_size = 0
     l_recordStore = 0
@@ -81,9 +81,9 @@ def KeyValuePersistance__m_loadAllSize_2__pOI(this, p_abeClientInformation, p_si
     l_inputStream = 0
     l_id = 0
     l_index = 0
-    jfirst_N72829 = 0
+    jfirst_N73419 = 0
     l_e = 0
-    jsave_N71857 = 0
+    jsave_N72447 = 0
     l_abeClientInformation = p_abeClientInformation
     l_size = p_size
         l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
@@ -141,12 +141,12 @@ def KeyValuePersistance__m_loadAllSize_2__pOI(this, p_abeClientInformation, p_si
                         break
                     end
                     l_index = 0
-                    jfirst_N72829 = 1
+                    jfirst_N73419 = 1
                     while true do
-                        if (not (jfirst_N72829 != 0)) then
+                        if (not (jfirst_N73419 != 0)) then
                             l_index = ji((l_index + 1))
                         end
-                        jfirst_N72829 = 0
+                        jfirst_N73419 = 0
                         if (not (l_index < l_size)) then
                             break
                         end
@@ -174,7 +174,7 @@ def KeyValuePersistance__m_loadAllSize_2__pOI(this, p_abeClientInformation, p_si
                     if (jexc != 0) then
                         break
                     end
-                    jm_add_1__hU(KeyValuePersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id))
+                    jm_add_1__hU__xInteger(KeyValuePersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id))
                     if (jexc != 0) then
                         break
                     end
@@ -185,15 +185,18 @@ def KeyValuePersistance__m_loadAllSize_2__pOI(this, p_abeClientInformation, p_si
             end
             break
         end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             jthrow(l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N71857 = jexc
+            break
+        end
+        jsave_N72447 = jexc
         jexc = 0
             if (l_recordStore != 0) then
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(KeyValuePersistance__uget_persistanceStrings(this)))
@@ -206,7 +209,7 @@ def KeyValuePersistance__m_loadAllSize_2__pOI(this, p_abeClientInformation, p_si
                 end
             end
         if (jexc == 0) then
-            jexc = jsave_N71857
+            jexc = jsave_N72447
         end
         if (jexc != 0) then
             return 0
@@ -214,7 +217,7 @@ def KeyValuePersistance__m_loadAllSize_2__pOI(this, p_abeClientInformation, p_si
     return 0
     return 0
 end
-def KeyValuePersistance__m_save_2__pOO(this, p_abeClientInformation, p_hashtable)
+def KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(this, p_abeClientInformation, p_hashtable)
     l_abeClientInformation = 0
     l_hashtable = 0
     l_recordStore = 0
@@ -226,11 +229,11 @@ def KeyValuePersistance__m_save_2__pOO(this, p_abeClientInformation, p_hashtable
     l_anyType = 0
     l_size = 0
     l_index = 0
-    jfirst_N73961 = 0
+    jfirst_N74551 = 0
     l_tsUtil = 0
     l_savedGameBytes = 0
     l_e = 0
-    jsave_N73302 = 0
+    jsave_N73892 = 0
     l_abeClientInformation = p_abeClientInformation
     l_hashtable = p_hashtable
         l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
@@ -263,12 +266,12 @@ def KeyValuePersistance__m_save_2__pOO(this, p_abeClientInformation, p_hashtable
             l_anyType = 0
             l_size = jr_alen(l_objectArray)
             l_index = 0
-            jfirst_N73961 = 1
+            jfirst_N74551 = 1
             while true do
-                if (not (jfirst_N73961 != 0)) then
+                if (not (jfirst_N74551 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N73961 = 0
+                jfirst_N74551 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -304,21 +307,24 @@ def KeyValuePersistance__m_save_2__pOO(this, p_abeClientInformation, p_hashtable
             if (jexc != 0) then
                 break
             end
-            jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
+            jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
             if (jexc != 0) then
                 break
             end
             break
         end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             jthrow(l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N73302 = jexc
+            break
+        end
+        jsave_N73892 = jexc
         jexc = 0
             if (l_recordStore != 0) then
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)))
@@ -331,7 +337,7 @@ def KeyValuePersistance__m_save_2__pOO(this, p_abeClientInformation, p_hashtable
                 end
             end
         if (jexc == 0) then
-            jexc = jsave_N73302
+            jexc = jsave_N73892
         end
         if (jexc != 0) then
             return 0

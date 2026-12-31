@@ -72,7 +72,7 @@ def CaptionAnimation__m_nextFrame_0(this)
     return 0
     return 0
 end
-def CaptionAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+def CaptionAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
     l_graphics = 0
     l_x = 0
     l_y = 0
@@ -90,7 +90,7 @@ def CaptionAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
     return 0
     return 0
 end
-def CaptionAnimation__m_paintThreedXYZ_4__pOIII(this, p_graphics, p_x, p_y, p_z)
+def CaptionAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this, p_graphics, p_x, p_y, p_z)
     l_graphics = 0
     l_x = 0
     l_y = 0

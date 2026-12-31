@@ -43,7 +43,7 @@ def OpenGLProcessor__new_0()
     return this
     return 0
 end
-def OpenGLProcessor__m_process_1__pO(this, p_gl)
+def OpenGLProcessor__m_process_1__pO__xGL10(this, p_gl)
     l_gl = 0
     l_gl = p_gl
     return 0

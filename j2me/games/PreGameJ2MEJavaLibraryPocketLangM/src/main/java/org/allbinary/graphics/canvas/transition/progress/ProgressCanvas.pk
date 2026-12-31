@@ -129,7 +129,7 @@ def ProgressCanvas__new_3(p_title, p_backgroundBasicColor, p_foregroundBasicColo
     return this
     return 0
 end
-def ProgressCanvas__m_updateMeasurement_1__pO(this, p_graphics)
+def ProgressCanvas__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
@@ -148,20 +148,20 @@ def ProgressCanvas__m_updateMeasurement_1__pO(this, p_graphics)
     return 0
     return 0
 end
-def ProgressCanvas__m_init_1__pO(this, p_gameMidlet)
+def ProgressCanvas__m_init_1__pO__xAllBinaryMidlet(this, p_gameMidlet)
     l_gameMidlet = 0
     l_gameMidlet = p_gameMidlet
         ProgressCanvas__uset_allbinaryMidlet(this, l_gameMidlet)
     return 0
     return 0
 end
-def ProgressCanvas__m_update_1__pO(this, p_graphics)
+def ProgressCanvas__m_update_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
     return 0
     return 0
 end
-def ProgressCanvas__m_initCommands_1__pO(this, p_cmdListener)
+def ProgressCanvas__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
     l_cmdListener = 0
     l_cmdListener = p_cmdListener
     return 0
@@ -378,7 +378,7 @@ def ProgressCanvas__m_setValue_1__pI(this, p_value)
     return 0
     return 0
 end
-def ProgressCanvas__m_paint_1__pO(this, p_graphics)
+def ProgressCanvas__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
         jm_paint_1__hO__xGraphics(ProgressCanvas__uget_paintable(this), l_graphics)
@@ -388,7 +388,7 @@ def ProgressCanvas__m_paint_1__pO(this, p_graphics)
     return 0
     return 0
 end
-def ProgressCanvas__m_paint2_1__pO(this, p_graphics)
+def ProgressCanvas__m_paint2_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
         jm_process_1__hO__xGraphics(ProgressCanvas__uget_myFontProcessor(this), l_graphics)
@@ -411,7 +411,7 @@ def ProgressCanvas__m_paint2_1__pO(this, p_graphics)
     return 0
     return 0
 end
-def ProgressCanvas__m_paintThreed_1__pO(this, p_graphics)
+def ProgressCanvas__m_paintThreed_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
     return 0

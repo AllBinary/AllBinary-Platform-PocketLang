@@ -74,7 +74,7 @@ def CollidableCompositeLayer__init_4(this, p_name, p_layerInfo, p_viewPosition, 
         end
         CollidableCompositeLayer__initFields(this)
         if (l_collidableBaseBehaviorFactory != CollidableNeverCollideBehaviorFactory__s_getInstance_0()) then
-            jm_setCollidableInferface_1__hU(this, jm_createBehavior_0(l_collidableBaseBehaviorFactory))
+            jm_setCollidableInferface_1__hU__xCollidableBaseBehavior(this, jm_createBehavior_0(l_collidableBaseBehaviorFactory))
             if (jexc != 0) then
                 return 0
             end
@@ -107,7 +107,7 @@ def CollidableCompositeLayer__m_getCollidableInferface_0(this)
     return 0
     return 0
 end
-def CollidableCompositeLayer__m_setCollidableInferface_1__pO(this, p_collidableInferface)
+def CollidableCompositeLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior(this, p_collidableInferface)
     l_collidableInferface = 0
     l_collidableInferface = p_collidableInferface
         CollidableCompositeLayer__uset_collidableInferface(this, l_collidableInferface)
@@ -119,7 +119,7 @@ def CollidableCompositeLayer__m_implmentsCollidableInterface_0(this)
     return 0
     return 0
 end
-def CollidableCompositeLayer__m_toStringAppend_1__pO(this, p_stringBuffer)
+def CollidableCompositeLayer__m_toStringAppend_1__pO__xStringMaker(this, p_stringBuffer)
     l_stringBuffer = 0
     l_commonSeps = 0
     l_stringBuffer = p_stringBuffer

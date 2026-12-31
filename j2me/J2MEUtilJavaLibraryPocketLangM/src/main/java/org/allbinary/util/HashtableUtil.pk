@@ -72,7 +72,7 @@ def HashtableUtil__s_getInstance_0()
     return 0
     return 0
 end
-def HashtableUtil__m_putAll_2__pOO(this, p_fromHashtable, p_hashtable)
+def HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable(this, p_fromHashtable, p_hashtable)
     l_fromHashtable = 0
     l_hashtable = 0
     l_enumeration = 0
@@ -109,12 +109,12 @@ def HashtableUtil__m_putAll_2__pOO(this, p_fromHashtable, p_hashtable)
     return 0
     return 0
 end
-def HashtableUtil__m_getKeysAsArray_1__pO(this, p_hashtable)
+def HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable(this, p_hashtable)
     l_hashtable = 0
     l_objectArray = 0
     l_index = 0
     l_enumeration = 0
-    jtmp_N67786 = 0
+    jtmp_N67875 = 0
     l_hashtable = p_hashtable
         l_objectArray = jr_newArray(jm_size_0(l_hashtable))
         if (jexc != 0) then
@@ -126,9 +126,9 @@ def HashtableUtil__m_getKeysAsArray_1__pO(this, p_hashtable)
             return 0
         end
         while (jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration) != 0) do
-            jtmp_N67786 = l_index
+            jtmp_N67875 = l_index
             l_index = ji(l_index + 1)
-            jr_aset(l_objectArray, jtmp_N67786, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
+            jr_aset(l_objectArray, jtmp_N67875, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
             if (jexc != 0) then
                 break
             end
@@ -140,7 +140,7 @@ def HashtableUtil__m_getKeysAsArray_1__pO(this, p_hashtable)
     return 0
     return 0
 end
-def HashtableUtil__m_getKeysAsList_1__pO(this, p_hashtable)
+def HashtableUtil__m_getKeysAsList_1__pO__xABHashtable(this, p_hashtable)
     l_hashtable = 0
     l_list = 0
     l_enumeration = 0
@@ -154,7 +154,7 @@ def HashtableUtil__m_getKeysAsList_1__pO(this, p_hashtable)
             return 0
         end
         while (jm_hasMoreElements_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration) != 0) do
-            jm_add_1__hU(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
+            jm_add_1__hU__xAny(l_list, jm_nextElement_1__hO__xEnumeration(HashtableUtil__uget_enumerationUtil(this), l_enumeration))
             if (jexc != 0) then
                 break
             end

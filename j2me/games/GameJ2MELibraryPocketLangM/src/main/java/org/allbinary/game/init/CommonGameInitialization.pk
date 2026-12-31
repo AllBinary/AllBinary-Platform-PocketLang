@@ -58,7 +58,7 @@ def CommonGameInitialization__new_2(p_resourceInitializationArray, p_portion)
     return this
     return 0
 end
-def CommonGameInitialization__m_init_3__pOOI(this, p_abeClientInformation, p_commandListener, p_level)
+def CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int(this, p_abeClientInformation, p_commandListener, p_level)
     l_abeClientInformation = 0
     l_commandListener = 0
     l_level = 0

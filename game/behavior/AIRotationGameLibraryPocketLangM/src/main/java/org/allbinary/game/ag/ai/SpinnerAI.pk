@@ -57,7 +57,7 @@ def SpinnerAI__new_3(p_direction, p_ownerLayerInterface, p_gameInput)
     return this
     return 0
 end
-def SpinnerAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
+def SpinnerAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
     l_allBinaryLayerManager = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
         if (SpinnerAI__uget_isEven(this) != 0) then

@@ -54,7 +54,7 @@ def TextItemUserIdentifierVisitor__new_0()
     return this
     return 0
 end
-def TextItemUserIdentifierVisitor__m_visit_1__pO(this, p_anyType)
+def TextItemUserIdentifierVisitor__m_visit_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_value = 0
     l_charValue = 0

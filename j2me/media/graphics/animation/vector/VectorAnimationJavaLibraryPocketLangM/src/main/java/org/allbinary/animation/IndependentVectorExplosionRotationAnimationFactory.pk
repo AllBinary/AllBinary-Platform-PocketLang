@@ -79,7 +79,7 @@ def IndependentVectorExplosionRotationAnimationFactory__m_init_0(this)
     return 0
     return 0
 end
-def IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO(this, p_animationInterface)
+def IndependentVectorExplosionRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(this, p_animationInterface)
     l_animationInterface = 0
     l_frame = 0
     l_rotationAnimationInterface = 0

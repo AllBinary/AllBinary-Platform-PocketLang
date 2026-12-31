@@ -113,7 +113,7 @@ def ImageCopyUtil__new_0()
     return this
     return 0
 end
-def ImageCopyUtil__m_createImageForRotation_1__pO(this, p_originalImage)
+def ImageCopyUtil__m_createImageForRotation_1__pO__xImage(this, p_originalImage)
     l_originalImage = 0
     l_image = 0
     l_originalImage = p_originalImage
@@ -130,7 +130,7 @@ def ImageCopyUtil__m_createImageForRotation_1__pO(this, p_originalImage)
     return 0
     return 0
 end
-def ImageCopyUtil__m_createImage_1__pO(this, p_originalImage)
+def ImageCopyUtil__m_createImage_1__pO__xImage(this, p_originalImage)
     l_originalImage = 0
     l_originalImage2 = 0
     l_openGLESImage = 0
@@ -161,13 +161,13 @@ def ImageCopyUtil__m_createImage_1__pO(this, p_originalImage)
         l_image = 0
         if (jm_isMutable_0(l_originalImage2) != 0) then
             l_originalMutableImage = l_originalImage2
-            l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalMutableImage))))
+            l_image = SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalMutableImage))))
             if (jexc != 0) then
                 return 0
             end
         else
             l_originalImmutableImage = l_originalImage2
-            l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalImmutableImage))))
+            l_image = SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1__hU(jm_getImageData_0(jgetf_image(l_originalImmutableImage))))
             if (jexc != 0) then
                 return 0
             end
@@ -180,7 +180,7 @@ def ImageCopyUtil__m_createImage_1__pO(this, p_originalImage)
     return 0
     return 0
 end
-def ImageCopyUtil__m_createImageWH_4__pOIIZ(this, p_originalImage, p_width, p_height, p_mutable)
+def ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean(this, p_originalImage, p_width, p_height, p_mutable)
     l_originalImage = 0
     l_width = 0
     l_height = 0
@@ -231,7 +231,7 @@ def ImageCopyUtil__m_createImageWH_4__pOIIZ(this, p_originalImage, p_width, p_he
                 if (jexc != 0) then
                     return 0
                 end
-                l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
+                l_image = SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                 if (jexc != 0) then
                     return 0
                 end
@@ -253,7 +253,7 @@ def ImageCopyUtil__m_createImageWH_4__pOIIZ(this, p_originalImage, p_width, p_he
                     if (jexc != 0) then
                         return 0
                     end
-                    l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
+                    l_image = SwtImmutableImage__new_b_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                     if (jexc != 0) then
                         return 0
                     end
@@ -282,7 +282,7 @@ def ImageCopyUtil__m_createImageWH_4__pOIIZ(this, p_originalImage, p_width, p_he
     return 0
     return 0
 end
-def ImageCopyUtil__m_createImage2_4__pOIIZ(this, p_originalImage, p_width, p_height, p_mutable)
+def ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean(this, p_originalImage, p_width, p_height, p_mutable)
     l_originalImage = 0
     l_width = 0
     l_height = 0
@@ -347,7 +347,7 @@ def ImageCopyUtil__m_createImage2_4__pOIIZ(this, p_originalImage, p_width, p_hei
                 end
             else
                 l_image = l_originalImage
-                l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU(SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image))
+                l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU__xImage(SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image))
                 if (jexc != 0) then
                     return 0
                 end
@@ -415,7 +415,7 @@ def ImageCopyUtil__m_createImage2_4__pOIIZ(this, p_originalImage, p_width, p_hei
                     if (jexc != 0) then
                         return 0
                     end
-                    l_image = SwtMutableImage__new_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
+                    l_image = SwtMutableImage__new_b_1(SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                     if (jexc != 0) then
                         return 0
                     end
@@ -436,7 +436,7 @@ def ImageCopyUtil__m_createImage2_4__pOIIZ(this, p_originalImage, p_width, p_hei
                     if (jexc != 0) then
                         return 0
                     end
-                    l_image = SwtImmutableImage__new_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
+                    l_image = SwtImmutableImage__new_b_2(jm_getName_0(l_originalImage), SwtDeviceComponent__s_createImage_1__hO__xImageData(l_imageData))
                     if (jexc != 0) then
                         return 0
                     end
@@ -456,7 +456,7 @@ def ImageCopyUtil__m_createImage2_4__pOIIZ(this, p_originalImage, p_width, p_hei
     return 0
     return 0
 end
-def ImageCopyUtil__m_createImageScale_3__pODZ(this, p_originalImage, p_canvasScale, p_resize)
+def ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(this, p_originalImage, p_canvasScale, p_resize)
     l_originalImage = 0
     l_canvasScale = 0
     l_resize = 0
@@ -472,15 +472,15 @@ def ImageCopyUtil__m_createImageScale_3__pODZ(this, p_originalImage, p_canvasSca
     l_width = 0
     l_height = 0
     l_i = 0
-    jfirst_N91548 = 0
+    jfirst_N92557 = 0
     l_index = 0
-    jfirst_N91698 = 0
+    jfirst_N92707 = 0
     l_index2 = 0
-    jfirst_N91706 = 0
+    jfirst_N92715 = 0
     l_originalImmutableImage = 0
-    jfirst_N90394 = 0
-    jfirst_N90544 = 0
-    jfirst_N90552 = 0
+    jfirst_N91403 = 0
+    jfirst_N91553 = 0
+    jfirst_N91561 = 0
     l_originalImage = p_originalImage
     l_canvasScale = p_canvasScale
     l_resize = p_resize
@@ -542,16 +542,16 @@ def ImageCopyUtil__m_createImageScale_3__pODZ(this, p_originalImage, p_canvasSca
                 return 0
             end
             l_i = 0
-            jfirst_N91548 = 1
+            jfirst_N92557 = 1
             while true do
-                if (not (jfirst_N91548 != 0)) then
+                if (not (jfirst_N92557 != 0)) then
                     l_i = ji((l_i + 1))
                 end
-                jfirst_N91548 = 0
+                jfirst_N92557 = 0
                 if (not (l_i < l_height)) then
                     break
                 end
-                jm_getPixels_5__hIIIAI(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji(jr_imul(l_i, l_width))))
+                jm_getPixels_5__hIIIAI__xint_int_int_intA_int(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji(jr_imul(l_i, l_width))))
                 if (jexc != 0) then
                     break
                 end
@@ -560,22 +560,22 @@ def ImageCopyUtil__m_createImageScale_3__pODZ(this, p_originalImage, p_canvasSca
                 return 0
             end
             l_index = l_halfWidthDelta
-            jfirst_N91698 = 1
+            jfirst_N92707 = 1
             while true do
-                if (not (jfirst_N91698 != 0)) then
+                if (not (jfirst_N92707 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N91698 = 0
+                jfirst_N92707 = 0
                 if (not (l_index < l_width)) then
                     break
                 end
                 l_index2 = l_halfHeightDelta
-                jfirst_N91706 = 1
+                jfirst_N92715 = 1
                 while true do
-                    if (not (jfirst_N91706 != 0)) then
+                    if (not (jfirst_N92715 != 0)) then
                         l_index2 = ji((l_index2 + 1))
                     end
-                    jfirst_N91706 = 0
+                    jfirst_N92715 = 0
                     if (not (l_index2 < l_height)) then
                         break
                     end
@@ -591,7 +591,7 @@ def ImageCopyUtil__m_createImageScale_3__pODZ(this, p_originalImage, p_canvasSca
             if (jexc != 0) then
                 return 0
             end
-            jm_setPixels_5__hIIIAI(jm_getImageData_0((jm_getImage_0(l_mutableImage2))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0)
+            jm_setPixels_5__hIIIAI__xint_int_int_intA_int(jm_getImageData_0((jm_getImage_0(l_mutableImage2))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0)
             if (jexc != 0) then
                 return 0
             end
@@ -627,16 +627,16 @@ def ImageCopyUtil__m_createImageScale_3__pODZ(this, p_originalImage, p_canvasSca
                 return 0
             end
             l_i = 0
-            jfirst_N90394 = 1
+            jfirst_N91403 = 1
             while true do
-                if (not (jfirst_N90394 != 0)) then
+                if (not (jfirst_N91403 != 0)) then
                     l_i = ji((l_i + 1))
                 end
-                jfirst_N90394 = 0
+                jfirst_N91403 = 0
                 if (not (l_i < l_height)) then
                     break
                 end
-                jm_getPixels_5__hIIIAI(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji(jr_imul(l_i, l_width))))
+                jm_getPixels_5__hIIIAI__xint_int_int_intA_int(l_originalImageData, 0, l_i, l_width, l_originalPixelArray, (ji(jr_imul(l_i, l_width))))
                 if (jexc != 0) then
                     break
                 end
@@ -645,22 +645,22 @@ def ImageCopyUtil__m_createImageScale_3__pODZ(this, p_originalImage, p_canvasSca
                 return 0
             end
             l_index = l_halfWidthDelta
-            jfirst_N90544 = 1
+            jfirst_N91553 = 1
             while true do
-                if (not (jfirst_N90544 != 0)) then
+                if (not (jfirst_N91553 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N90544 = 0
+                jfirst_N91553 = 0
                 if (not (l_index < l_width)) then
                     break
                 end
                 l_index2 = l_halfHeightDelta
-                jfirst_N90552 = 1
+                jfirst_N91561 = 1
                 while true do
-                    if (not (jfirst_N90552 != 0)) then
+                    if (not (jfirst_N91561 != 0)) then
                         l_index2 = ji((l_index2 + 1))
                     end
-                    jfirst_N90552 = 0
+                    jfirst_N91561 = 0
                     if (not (l_index2 < l_height)) then
                         break
                     end
@@ -676,7 +676,7 @@ def ImageCopyUtil__m_createImageScale_3__pODZ(this, p_originalImage, p_canvasSca
             if (jexc != 0) then
                 return 0
             end
-            jm_setPixels_5__hIIIAI(jm_getImageData_0((jm_getImage_0(l_originalImmutableImage))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0)
+            jm_setPixels_5__hIIIAI__xint_int_int_intA_int(jm_getImageData_0((jm_getImage_0(l_originalImmutableImage))), 0, 0, jm_getWidth_0(l_image), l_newPixelArray, 0)
             if (jexc != 0) then
                 return 0
             end

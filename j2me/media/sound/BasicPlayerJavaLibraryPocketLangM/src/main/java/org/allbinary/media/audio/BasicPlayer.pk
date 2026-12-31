@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.audio
 # jclass BasicPlayer extends Object implements Player Controllable2
-# jfield BasicPlayer commonStrings listenersList stateP loopCountP
+# jfield BasicPlayer lockObject commonStrings listenersList stateP loopCountP
 BasicPlayer__sinit = 0
 BasicPlayer__sv_CONTROL_TYPE = 0
 def BasicPlayer__sget_CONTROL_TYPE()
@@ -40,6 +40,10 @@ def BasicPlayer__clinit()
     return 0
 end
 def BasicPlayer__initFields(this)
+    BasicPlayer__uset_lockObject(this, Object__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     BasicPlayer__uset_commonStrings(this, CommonStrings__s_getInstance_0())
     if (jexc != 0) then
         return 0
@@ -100,19 +104,20 @@ def BasicPlayer__m_close_0(this)
     return 0
     return 0
 end
-def BasicPlayer__m_addPlayerListener_1__pO(this, p_playerListener)
+def BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener(this, p_playerListener)
     l_playerListener = 0
     l_playerListener = p_playerListener
-        if (not (jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener) != 0)) then
-            jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener)
-            if (jexc != 0) then
-                return 0
+        
+            if (not (jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener) != 0)) then
+                jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener)
+                if (jexc != 0) then
+                    return 0
+                end
             end
-        end
     return 0
     return 0
 end
-def BasicPlayer__m_removePlayerListener_1__pO(this, p_playerListener)
+def BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener(this, p_playerListener)
     l_playerListener = 0
     l_playerListener = p_playerListener
         jm_remove_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener)
@@ -130,7 +135,8 @@ end
 def BasicPlayer__m_setState_1__pI(this, p_state)
     l_state = 0
     l_state = p_state
-        BasicPlayer__uset_stateP(this, l_state)
+        
+            BasicPlayer__uset_stateP(this, l_state)
     return 0
     return 0
 end
@@ -159,7 +165,8 @@ end
 def BasicPlayer__m_setLoopCount_1__pI(this, p_count)
     l_count = 0
     l_count = p_count
-        BasicPlayer__uset_loopCountP(this, l_count)
+        
+            BasicPlayer__uset_loopCountP(this, l_count)
     return 0
     return 0
 end
@@ -171,23 +178,26 @@ end
 def BasicPlayer__m_setMediaTime_1__pL(this, p_now)
     l_now = 0
     l_now = p_now
-        return 0
+        
+            return 0
     return 0
     return 0
 end
 def BasicPlayer__m_start_0(this)
-        jm_setState_1__hU(this, Player__sget_STARTED())
-        if (jexc != 0) then
-            return 0
-        end
+        
+            jm_setState_1__hU(this, Player__sget_STARTED())
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
 def BasicPlayer__m_stop_0(this)
-        jm_setState_1__hI(this, Player__sget_PREFETCHED())
-        if (jexc != 0) then
-            return 0
-        end
+        
+            jm_setState_1__hI(this, Player__sget_PREFETCHED())
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end

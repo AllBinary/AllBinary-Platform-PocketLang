@@ -79,7 +79,7 @@ def TouchButtonInput__new_2(p_id, p_name)
     return this
     return 0
 end
-def TouchButtonInput__m_update_1__pO(this, p_inputToGameKeyMapping)
+def TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping(this, p_inputToGameKeyMapping)
     l_inputToGameKeyMapping = 0
     l_gameKey = 0
     l_e = 0

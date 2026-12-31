@@ -76,31 +76,31 @@ def MakeCountedPartsSingletonArrayFactory__s_getInstance_0()
     return 0
     return 0
 end
-def MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this, p_partInterfaceArray)
+def MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA(this, p_partInterfaceArray)
     l_partInterfaceArray = 0
     l_index = 0
-    jfirst_N69594 = 0
+    jfirst_N69617 = 0
     l_countedBasicArrayList = 0
     l_layerInterfaceFactoryInterface = 0
     l_size = 0
-    jfirst_N69846 = 0
+    jfirst_N69869 = 0
     l_stringBuffer = 0
     l_commonStrings = 0
     l_newPartInterfaceArray = 0
     l_newSize = 0
-    jfirst_N70449 = 0
+    jfirst_N70472 = 0
     l_partInterfaceArray = p_partInterfaceArray
         MakeCountedPartsSingletonArrayFactory__uset_list(this, BasicArrayListD__new_0())
         if (jexc != 0) then
             return 0
         end
         l_index = 0
-        jfirst_N69594 = 1
+        jfirst_N69617 = 1
         while true do
-            if (not (jfirst_N69594 != 0)) then
+            if (not (jfirst_N69617 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69594 = 0
+            jfirst_N69617 = 0
             if (not (l_index < jr_alen(l_partInterfaceArray))) then
                 break
             end
@@ -122,12 +122,12 @@ def MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this, p_partInterf
             return 0
         end
         l_index = 0
-        jfirst_N69846 = 1
+        jfirst_N69869 = 1
         while true do
-            if (not (jfirst_N69846 != 0)) then
+            if (not (jfirst_N69869 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69846 = 0
+            jfirst_N69869 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -177,12 +177,12 @@ def MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA(this, p_partInterf
         end
         l_newSize = jr_alen(l_newPartInterfaceArray)
         l_index = 0
-        jfirst_N70449 = 1
+        jfirst_N70472 = 1
         while true do
-            if (not (jfirst_N70449 != 0)) then
+            if (not (jfirst_N70472 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70449 = 0
+            jfirst_N70472 = 0
             if (not (l_index < l_newSize)) then
                 break
             end

@@ -15,8 +15,20 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.score
 # jclass RecordStoreHighScores extends HighScores
-# jfield RecordStoreHighScores logUtil commonStrings platformRecordIdUtil tsUtil RECORD_ID MAXHIGHSCORES gameInfo abeClientInformation recordComparatorInterface
+# jfield RecordStoreHighScores lockObject logUtil commonStrings platformRecordIdUtil tsUtil RECORD_ID MAXHIGHSCORES gameInfo abeClientInformation recordComparatorInterface
 RecordStoreHighScores__sinit = 0
+RecordStoreHighScores__sv_CLASS_LOCK_OBJECT = 0
+def RecordStoreHighScores__sget_CLASS_LOCK_OBJECT()
+    RecordStoreHighScores__clinit()
+    return RecordStoreHighScores__sv_CLASS_LOCK_OBJECT
+    return 0
+end
+def RecordStoreHighScores__sset_CLASS_LOCK_OBJECT(v)
+    RecordStoreHighScores__clinit()
+    RecordStoreHighScores__sv_CLASS_LOCK_OBJECT = v
+    return v
+    return 0
+end
 RecordStoreHighScores__sv_hashTable = 0
 def RecordStoreHighScores__sget_hashTable()
     RecordStoreHighScores__clinit()
@@ -35,11 +47,16 @@ def RecordStoreHighScores__clinit()
     end
     RecordStoreHighScores__sinit = 1
     HighScores__clinit()
+    RecordStoreHighScores__sv_CLASS_LOCK_OBJECT = SynchObject__new_0()
     RecordStoreHighScores__sv_hashTable = jm_createHashtable_0(StdUtil__s_getInstance_0())
     return 0
     return 0
 end
 def RecordStoreHighScores__initFields(this)
+    RecordStoreHighScores__uset_lockObject(this, SynchObject__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     RecordStoreHighScores__uset_logUtil(this, LogUtil__s_getInstance_0())
     if (jexc != 0) then
         return 0
@@ -122,128 +139,133 @@ def RecordStoreHighScores__s_getInstance_6__pOOSSSO(p_abeClientInformation, p_ga
     l_heading = p_heading
     l_columnTwoHeading = p_columnTwoHeading
     l_recordComparatorInterface = p_recordComparatorInterface
-        l_highScoresCanBeNull = jm_get_1__hO__xAny(RecordStoreHighScores__sget_hashTable(), l_highScoreName)
-        if (jexc != 0) then
-            return 0
-        end
-        if (l_highScoresCanBeNull == 0) then
-            l_highScores = RecordStoreHighScores__new_6(l_abeClientInformation, l_gameInfo, l_highScoreName, l_heading, l_columnTwoHeading, l_recordComparatorInterface)
+        
+            l_highScoresCanBeNull = jm_get_1__hO__xAny(RecordStoreHighScores__sget_hashTable(), l_highScoreName)
             if (jexc != 0) then
                 return 0
             end
-            jm_put_2__hSO__xString_HighScores(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores)
-            if (jexc != 0) then
-                return 0
+            if (l_highScoresCanBeNull == 0) then
+                l_highScores = RecordStoreHighScores__new_6(l_abeClientInformation, l_gameInfo, l_highScoreName, l_heading, l_columnTwoHeading, l_recordComparatorInterface)
+                if (jexc != 0) then
+                    return 0
+                end
+                jm_put_2__hSO__xString_HighScores(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores)
+                if (jexc != 0) then
+                    return 0
+                end
+                return l_highScores
             end
-            return l_highScores
-        end
-        return l_highScoresCanBeNull
+            return l_highScoresCanBeNull
     return 0
     return 0
 end
-def RecordStoreHighScores__m_getRecordId_1__pO(this, p_abeClientInformation)
+def RecordStoreHighScores__m_getRecordId_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_abeClientInformation = p_abeClientInformation
         return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))))
     return 0
     return 0
 end
-def RecordStoreHighScores__m_addHighScore_1__pO(this, p_newHighScore)
+def RecordStoreHighScores__m_addHighScore_1__pO__xHighScore(this, p_newHighScore)
     l_newHighScore = 0
     l_recordStore = 0
     l_highScoreBytes = 0
     l_recordId = 0
     l_e = 0
-    jsave_N74206 = 0
+    jsave_N75499 = 0
     l_newHighScore = p_newHighScore
-        l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
-        while true do
-            jm_putF_3__hSOS(RecordStoreHighScores__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_ab272d6eaeddae87"))), jm_getScore_0(l_newHighScore))), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)))
-            if (jexc != 0) then
-                break
-            end
-            if (jm_isTooManyHighScores_0(this) != 0) then
-                jm_putF_3__hSOS(RecordStoreHighScores__uget_logUtil(this), jr_str(jr_lit("jls_55ea2184b8e82438")), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)))
-                if (jexc != 0) then
-                    break
-                end
-                jm_removeLowestHighScore_0(this)
-                if (jexc != 0) then
-                    break
-                end
-            end
-            l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, RecordStoreHighScores__uget_abeClientInformation(this)), 1)
-            if (jexc != 0) then
-                break
-            end
-            l_highScoreBytes = jm_getAsBytes_0(l_newHighScore)
-            if (jexc != 0) then
-                break
-            end
-            l_recordId = jm_addRecord_3__hAII(l_recordStore, l_highScoreBytes, 0, jr_alen(l_highScoreBytes))
-            if (jexc != 0) then
-                break
-            end
-            jm_load_0(this)
-            if (jexc != 0) then
-                break
-            end
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_RecordStoreException)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
-            if (jexc != 0) then
-                return 0
-            end
-        elif ((jexc != 0) and ((jr_catch(jcid_IOException)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
-            if (jexc != 0) then
-                return 0
-            end
-        elif ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
-            if (jexc != 0) then
-                return 0
-            end
-        end
-        jsave_N74206 = jexc
-        jexc = 0
+        
+            l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
             while true do
-                if (l_recordStore != 0) then
-                    PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_a32d9b266c7d3474")), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)))
+                jm_putF_3__hSOS(RecordStoreHighScores__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_ab272d6eaeddae87"))), jm_getScore_0(l_newHighScore))), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)))
+                if (jexc != 0) then
+                    break
+                end
+                if (jm_isTooManyHighScores_0(this) != 0) then
+                    jm_putF_3__hSOS(RecordStoreHighScores__uget_logUtil(this), jr_str(jr_lit("jls_55ea2184b8e82438")), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)))
                     if (jexc != 0) then
                         break
                     end
-                    jm_closeRecordStore_0(l_recordStore)
+                    jm_removeLowestHighScore_0(this)
                     if (jexc != 0) then
                         break
                     end
                 end
+                l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, RecordStoreHighScores__uget_abeClientInformation(this)), 1)
+                if (jexc != 0) then
+                    break
+                end
+                l_highScoreBytes = jm_getAsBytes_0(l_newHighScore)
+                if (jexc != 0) then
+                    break
+                end
+                l_recordId = jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_highScoreBytes, 0, jr_alen(l_highScoreBytes))
+                if (jexc != 0) then
+                    break
+                end
+                jm_load_0(this)
+                if (jexc != 0) then
+                    break
+                end
                 break
             end
+            while true do
             if ((jexc != 0) and ((jr_catch(jcid_RecordStoreException)) != 0)) then
                 l_e = jexc
                 jexc = 0
                 jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
+                    break
+                end
+            elif ((jexc != 0) and ((jr_catch(jcid_IOException)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
+                if (jexc != 0) then
+                    break
+                end
+            elif ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
+                if (jexc != 0) then
+                    break
+                end
+            end
+                break
+            end
+            jsave_N75499 = jexc
+            jexc = 0
+                while true do
+                    if (l_recordStore != 0) then
+                        PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_a32d9b266c7d3474")), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)))
+                        if (jexc != 0) then
+                            break
+                        end
+                        jm_closeRecordStore_0(l_recordStore)
+                        if (jexc != 0) then
+                            break
+                        end
+                    end
+                    break
+                end
+                if ((jexc != 0) and ((jr_catch(jcid_RecordStoreException)) != 0)) then
+                    l_e = jexc
+                    jexc = 0
+                    jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
+                    if (jexc != 0) then
+                        return 0
+                    end
+                end
+                if (jexc != 0) then
                     return 0
                 end
+            if (jexc == 0) then
+                jexc = jsave_N75499
             end
             if (jexc != 0) then
                 return 0
             end
-        if (jexc == 0) then
-            jexc = jsave_N74206
-        end
-        if (jexc != 0) then
-            return 0
-        end
     return 0
     return 0
 end
@@ -260,7 +282,7 @@ def RecordStoreHighScores__m_removeLowestHighScore_0(this)
     l_nextScore = 0
     l_nextCurrentHighScore = 0
     l_e = 0
-    jsave_N75288 = 0
+    jsave_N76591 = 0
         l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
         while true do
             l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, RecordStoreHighScores__uget_abeClientInformation(this)), 1)
@@ -309,7 +331,7 @@ def RecordStoreHighScores__m_removeLowestHighScore_0(this)
                     if (jexc != 0) then
                         break
                     end
-                    if (jm_compare_2__hUU(RecordStoreHighScores__uget_recordComparatorInterface(this), jm_getAsBytes_0(l_nextCurrentHighScore), jm_getAsBytes_0(l_bestHighScore)) == RecordComparator__sget_FOLLOWS()) then
+                    if (jm_compare_2__hUU__xbyteA_byteA(RecordStoreHighScores__uget_recordComparatorInterface(this), jm_getAsBytes_0(l_nextCurrentHighScore), jm_getAsBytes_0(l_bestHighScore)) == RecordComparator__sget_FOLLOWS()) then
                         l_bestHighScore = l_nextCurrentHighScore
                     end
                 end
@@ -329,22 +351,25 @@ def RecordStoreHighScores__m_removeLowestHighScore_0(this)
             end
             break
         end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_RecordStoreException)) != 0)) then
             l_e = jexc
             jexc = 0
             jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jr_str(jr_lit("jls_95fd211ca7c345e3")), l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         elif ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jr_str(jr_lit("jls_95fd211ca7c345e3")), l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N75288 = jexc
+            break
+        end
+        jsave_N76591 = jexc
         jexc = 0
             while true do
                 if (l_recordStore != 0) then
@@ -371,7 +396,7 @@ def RecordStoreHighScores__m_removeLowestHighScore_0(this)
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N75288
+            jexc = jsave_N76591
         end
         if (jexc != 0) then
             return 0
@@ -393,10 +418,10 @@ def RecordStoreHighScores__m_load_0(this)
     l_size = 0
     l_lastIndex = 0
     l_index = 0
-    jfirst_N77882 = 0
+    jfirst_N79185 = 0
     l_highScore = 0
     l_e = 0
-    jsave_N76851 = 0
+    jsave_N78154 = 0
         l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
         while true do
             l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, RecordStoreHighScores__uget_abeClientInformation(this)), 1)
@@ -455,12 +480,12 @@ def RecordStoreHighScores__m_load_0(this)
                         end
                         l_lastIndex = l_size
                         l_index = 0
-                        jfirst_N77882 = 1
+                        jfirst_N79185 = 1
                         while true do
-                            if (not (jfirst_N77882 != 0)) then
+                            if (not (jfirst_N79185 != 0)) then
                                 l_index = ji((l_index + 1))
                             end
-                            jfirst_N77882 = 0
+                            jfirst_N79185 = 0
                             if (not (l_index < l_size)) then
                                 break
                             end
@@ -468,7 +493,7 @@ def RecordStoreHighScores__m_load_0(this)
                             if (jexc != 0) then
                                 break
                             end
-                            if (jm_compare_2__hUU(RecordStoreHighScores__uget_recordComparatorInterface(this), jm_getAsBytes_0(l_newHighScore), jm_getAsBytes_0(l_highScore)) == RecordComparator__sget_PRECEDES()) then
+                            if (jm_compare_2__hUU__xbyteA_byteA(RecordStoreHighScores__uget_recordComparatorInterface(this), jm_getAsBytes_0(l_newHighScore), jm_getAsBytes_0(l_highScore)) == RecordComparator__sget_PRECEDES()) then
                                 l_lastIndex = l_index
                                 break
                             end
@@ -504,36 +529,39 @@ def RecordStoreHighScores__m_load_0(this)
             end
             break
         end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_RecordStoreNotFoundException)) != 0)) then
             l_e = jexc
             jexc = 0
             jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jr_str(jr_lit("jls_19d405fec29eb164")), this, jgetf_LOAD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         elif ((jexc != 0) and ((jr_catch(jcid_RecordStoreException)) != 0)) then
             l_e = jexc
             jexc = 0
             jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_UNKNOWN(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_LOAD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         elif ((jexc != 0) and ((jr_catch(jcid_IOException)) != 0)) then
             l_e = jexc
             jexc = 0
             jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_UNKNOWN(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_LOAD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         elif ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_UNKNOWN(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_LOAD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N76851 = jexc
+            break
+        end
+        jsave_N78154 = jexc
         jexc = 0
             while true do
                 if (l_recordStore != 0) then
@@ -560,7 +588,7 @@ def RecordStoreHighScores__m_load_0(this)
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N76851
+            jexc = jsave_N78154
         end
         if (jexc != 0) then
             return 0
@@ -581,79 +609,86 @@ def RecordStoreHighScores__m_isTooManyHighScores_0(this)
     return 0
     return 0
 end
-def RecordStoreHighScores__m_isBestScore_1__pO(this, p_newHighScore)
+def RecordStoreHighScores__m_isBestScore_1__pO__xHighScore(this, p_newHighScore)
     l_newHighScore = 0
     l_list = 0
     l_size = 0
     l_index = 0
-    jfirst_N79105 = 0
+    jfirst_N80416 = 0
     l_highScore = 0
     l_e = 0
     l_newHighScore = p_newHighScore
-        while true do
-            if (not (jm_isTooManyHighScores_0(this) != 0)) then
-                jm_putF_3__hSOS(RecordStoreHighScores__uget_logUtil(this), jr_str(jr_lit("jls_54a1805c159bc930")), this, jr_str(jr_lit("jls_6bee4b1a6cba0d78")))
-                if (jexc != 0) then
-                    break
-                end
-                return 1
-            else
-                l_list = jm_getList_0(this)
-                if (jexc != 0) then
-                    break
-                end
-                l_size = jm_size_0(l_list)
-                if (jexc != 0) then
-                    break
-                end
-                l_index = 0
-                jfirst_N79105 = 1
-                while true do
-                    if (not (jfirst_N79105 != 0)) then
-                        l_index = ji((l_index + 1))
-                    end
-                    jfirst_N79105 = 0
-                    if (not (l_index < l_size)) then
-                        break
-                    end
-                    l_highScore = jr_aget(jgetf_objectArray(l_list), l_index)
+        
+            while true do
+                if (not (jm_isTooManyHighScores_0(this) != 0)) then
+                    jm_putF_3__hSOS(RecordStoreHighScores__uget_logUtil(this), jr_str(jr_lit("jls_54a1805c159bc930")), this, jr_str(jr_lit("jls_6bee4b1a6cba0d78")))
                     if (jexc != 0) then
                         break
                     end
-                    if (jm_compare_2__hUU(RecordStoreHighScores__uget_recordComparatorInterface(this), jm_getAsBytes_0(l_newHighScore), jm_getAsBytes_0(l_highScore)) == RecordComparator__sget_FOLLOWS()) then
-                        jm_putF_3__hSOS(RecordStoreHighScores__uget_logUtil(this), jr_str(jr_lit("jls_327f9ec4c8fcf42e")), this, jr_str(jr_lit("jls_6bee4b1a6cba0d78")))
+                    jreturn_N80743 = 1
+                    if jexc != 0 then break end
+                    return jreturn_N80743
+                else
+                    l_list = jm_getList_0(this)
+                    if (jexc != 0) then
+                        break
+                    end
+                    l_size = jm_size_0(l_list)
+                    if (jexc != 0) then
+                        break
+                    end
+                    l_index = 0
+                    jfirst_N80416 = 1
+                    while true do
+                        if (not (jfirst_N80416 != 0)) then
+                            l_index = ji((l_index + 1))
+                        end
+                        jfirst_N80416 = 0
+                        if (not (l_index < l_size)) then
+                            break
+                        end
+                        l_highScore = jr_aget(jgetf_objectArray(l_list), l_index)
                         if (jexc != 0) then
                             break
                         end
-                        return 1
+                        if (jm_compare_2__hUU__xbyteA_byteA(RecordStoreHighScores__uget_recordComparatorInterface(this), jm_getAsBytes_0(l_newHighScore), jm_getAsBytes_0(l_highScore)) == RecordComparator__sget_FOLLOWS()) then
+                            jm_putF_3__hSOS(RecordStoreHighScores__uget_logUtil(this), jr_str(jr_lit("jls_327f9ec4c8fcf42e")), this, jr_str(jr_lit("jls_6bee4b1a6cba0d78")))
+                            if (jexc != 0) then
+                                break
+                            end
+                            jreturn_N80622 = 1
+                            if jexc != 0 then break end
+                            return jreturn_N80622
+                        end
+                    end
+                    if (jexc != 0) then
+                        break
                     end
                 end
+                jm_putF_3__hSOS(RecordStoreHighScores__uget_logUtil(this), jr_str(jr_lit("jls_21f338c472127f3a")), this, jr_str(jr_lit("jls_6bee4b1a6cba0d78")))
                 if (jexc != 0) then
                     break
                 end
-            end
-            jm_putF_3__hSOS(RecordStoreHighScores__uget_logUtil(this), jr_str(jr_lit("jls_21f338c472127f3a")), this, jr_str(jr_lit("jls_6bee4b1a6cba0d78")))
-            if (jexc != 0) then
+                jreturn_N80795 = 0
+                if jexc != 0 then break end
+                return jreturn_N80795
                 break
             end
-            return 0
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                jm_put_4__hSOSU(RecordStoreHighScores__uget_logUtil(this), jgetf_EXCEPTION(RecordStoreHighScores__uget_commonStrings(this)), this, jgetf_ADD(RecordStoreHighScores__uget_commonStrings(this)), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+                jthrow(l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
             if (jexc != 0) then
                 return 0
             end
-            jthrow(l_e)
-            if (jexc != 0) then
-                return 0
-            end
-        end
-        if (jexc != 0) then
-            return 0
-        end
     return 0
     return 0
 end
@@ -662,7 +697,7 @@ def RecordStoreHighScores__m_toString_0(this)
     l_list = 0
     l_size = 0
     l_index = 0
-    jfirst_N79856 = 0
+    jfirst_N81177 = 0
     l_highScore = 0
         l_stringBuffer = StringMaker__new_0()
         if (jexc != 0) then
@@ -681,12 +716,12 @@ def RecordStoreHighScores__m_toString_0(this)
             return 0
         end
         l_index = 0
-        jfirst_N79856 = 1
+        jfirst_N81177 = 1
         while true do
-            if (not (jfirst_N79856 != 0)) then
+            if (not (jfirst_N81177 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N79856 = 0
+            jfirst_N81177 = 0
             if (not (l_index < l_size)) then
                 break
             end

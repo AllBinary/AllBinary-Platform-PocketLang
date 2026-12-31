@@ -67,7 +67,7 @@ def ImageCompleteUtil__s_getInstance_0()
     return 0
     return 0
 end
-def ImageCompleteUtil__m_waitForImage_2__pOS(this, p_image, p_name)
+def ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String(this, p_image, p_name)
     l_image = 0
     l_name = 0
     l_image = p_image

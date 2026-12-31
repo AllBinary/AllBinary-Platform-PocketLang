@@ -51,7 +51,7 @@ def SpecialAnalogLeftGameInputProcessor__new_1(p_collidableDestroyableDamageable
     return this
     return 0
 end
-def SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI(this, p_allbinaryLayerManager, p_gameKeyEvent, p_xAnalogValue)
+def SpecialAnalogLeftGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int(this, p_allbinaryLayerManager, p_gameKeyEvent, p_xAnalogValue)
     l_allbinaryLayerManager = 0
     l_gameKeyEvent = 0
     l_xAnalogValue = 0

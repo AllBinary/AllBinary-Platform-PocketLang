@@ -53,7 +53,7 @@ def NumberOnOwnGroupSequenceAIFactory__new_0()
     return this
     return 0
 end
-def NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this, p_hashtable, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput)
+def NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO__xABHashtable_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput(this, p_hashtable, p_artificialIntelligenceInterface, p_ownerLayerInterface, p_gameInput)
     l_hashtable = 0
     l_artificialIntelligenceInterface = 0
     l_ownerLayerInterface = 0
@@ -61,12 +61,12 @@ def NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this, p_hashtable,
     l_integerArray = 0
     l_list = 0
     l_index = 0
-    jfirst_N71220 = 0
+    jfirst_N71334 = 0
     l_integerCanBeNull = 0
     l_stringBuffer = 0
     l_commonStrings = 0
     l_numberOnSameTeam = 0
-    jfirst_N71984 = 0
+    jfirst_N72098 = 0
     l_hashtable = p_hashtable
     l_artificialIntelligenceInterface = p_artificialIntelligenceInterface
     l_ownerLayerInterface = p_ownerLayerInterface
@@ -80,12 +80,12 @@ def NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this, p_hashtable,
             return 0
         end
         l_index = 0
-        jfirst_N71220 = 1
+        jfirst_N71334 = 1
         while true do
-            if (not (jfirst_N71220 != 0)) then
+            if (not (jfirst_N71334 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71220 = 0
+            jfirst_N71334 = 0
             if (not (l_index < jr_alen(l_integerArray))) then
                 break
             end
@@ -153,12 +153,12 @@ def NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this, p_hashtable,
             return 0
         end
         l_index = 0
-        jfirst_N71984 = 1
+        jfirst_N72098 = 1
         while true do
-            if (not (jfirst_N71984 != 0)) then
+            if (not (jfirst_N72098 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71984 = 0
+            jfirst_N72098 = 0
             if (not (l_index < jr_alen(l_numberOnSameTeam))) then
                 break
             end

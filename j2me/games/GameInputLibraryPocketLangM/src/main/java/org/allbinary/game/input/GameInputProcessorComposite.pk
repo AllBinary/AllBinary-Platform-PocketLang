@@ -63,28 +63,29 @@ end
 def GameInputProcessorComposite__m_update_0(this)
     l_list = 0
     l_e = 0
-        while true do
-            l_list = jm_getGameKeyEventList_0(this)
-            if (jexc != 0) then
+        
+            while true do
+                l_list = jm_getGameKeyEventList_0(this)
+                if (jexc != 0) then
+                    break
+                end
+                jm_onInput_1__hO__xBasicArrayList(GameInputProcessorComposite__uget_gameInputProcessorInterface(this), l_list)
+                if (jexc != 0) then
+                    break
+                end
                 break
             end
-            jm_onInput_1__hO__xBasicArrayList(GameInputProcessorComposite__uget_gameInputProcessorInterface(this), l_list)
-            if (jexc != 0) then
-                break
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                jm_put_4__hSOSU(GameInputProcessorComposite__uget_logUtil(this), jgetf_EXCEPTION(GameInputProcessorComposite__uget_commonStrings(this)), this, jgetf_UPDATE(GameInputProcessorComposite__uget_commonStrings(this)), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
             end
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            jm_put_4__hSOSU(GameInputProcessorComposite__uget_logUtil(this), jgetf_EXCEPTION(GameInputProcessorComposite__uget_commonStrings(this)), this, jgetf_UPDATE(GameInputProcessorComposite__uget_commonStrings(this)), l_e)
             if (jexc != 0) then
                 return 0
             end
-        end
-        if (jexc != 0) then
-            return 0
-        end
     return 0
     return 0
 end

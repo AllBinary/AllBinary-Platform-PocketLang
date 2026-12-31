@@ -84,7 +84,7 @@ def FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII(
     l_scale = 0
     l_size = 0
     l_index = 0
-    jfirst_N69182 = 0
+    jfirst_N69202 = 0
     l_featureInterface = 0
     l_rectangle = 0
     l_resource = p_resource
@@ -107,12 +107,12 @@ def FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getRectangleXY_3__pSII(
             return 0
         end
         l_index = 0
-        jfirst_N69182 = 1
+        jfirst_N69202 = 1
         while true do
-            if (not (jfirst_N69182 != 0)) then
+            if (not (jfirst_N69202 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69182 = 0
+            jfirst_N69202 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -162,7 +162,7 @@ def FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterf
     l_featureInterface = 0
     l_animationInterfaceFactoryInterface = 0
     l_index = 0
-    jfirst_N70174 = 0
+    jfirst_N70194 = 0
     l_NO_ANIMATION_AVAILABLE_FROM = 0
     l_FOR_FACTORIES = 0
     l_FOR_RESOURCE = 0
@@ -170,9 +170,9 @@ def FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterf
     l_RESOURCES_LABEL = 0
     l_stringBuffer = 0
     l_size2 = 0
-    jfirst_N71419 = 0
-    jfirst_N71660 = 0
-    jfirst_N70538 = 0
+    jfirst_N71439 = 0
+    jfirst_N71680 = 0
+    jfirst_N70558 = 0
     l_result = 0
     l_resource = p_resource
         l_list = jm_getList_0(this)
@@ -190,12 +190,12 @@ def FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterf
         l_featureInterface = 0
         l_animationInterfaceFactoryInterface = 0
         l_index = 0
-        jfirst_N70174 = 1
+        jfirst_N70194 = 1
         while true do
-            if (not (jfirst_N70174 != 0)) then
+            if (not (jfirst_N70194 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70174 = 0
+            jfirst_N70194 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -255,12 +255,12 @@ def FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterf
                 return 0
             end
             l_index = 0
-            jfirst_N71419 = 1
+            jfirst_N71439 = 1
             while true do
-                if (not (jfirst_N71419 != 0)) then
+                if (not (jfirst_N71439 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N71419 = 0
+                jfirst_N71439 = 0
                 if (not (l_index < l_size2)) then
                     break
                 end
@@ -285,12 +285,12 @@ def FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterf
                 return 0
             end
             l_index = 0
-            jfirst_N71660 = 1
+            jfirst_N71680 = 1
             while true do
-                if (not (jfirst_N71660 != 0)) then
+                if (not (jfirst_N71680 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N71660 = 0
+                jfirst_N71680 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -334,12 +334,12 @@ def FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterf
                 return 0
             end
             l_index = 0
-            jfirst_N70538 = 1
+            jfirst_N70558 = 1
             while true do
-                if (not (jfirst_N70538 != 0)) then
+                if (not (jfirst_N70558 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N70538 = 0
+                jfirst_N70558 = 0
                 if (not (l_index < l_size)) then
                     break
                 end

@@ -106,7 +106,7 @@ def CompleteMotionGestureInputEvent__m_getName_0(this)
     return 0
     return 0
 end
-def CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO(this, p_motionGestureInput)
+def CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput(this, p_motionGestureInput)
     l_motionGestureInput = 0
     l_motionGestureInput = p_motionGestureInput
         CompleteMotionGestureInputEvent__uset_motionGestureInput(this, l_motionGestureInput)

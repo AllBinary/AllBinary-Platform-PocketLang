@@ -58,17 +58,17 @@ def ScoreComparator__new_1(p_isHighestBest)
     return 0
 end
 def ScoreComparator__m_getBestScore_0(this)
-    jtmp_N69378 = 0
+    jtmp_N69768 = 0
         if (ScoreComparator__uget_isHighestBest(this) != 0) then
-            jtmp_N69378 = Long__sget_MAX_VALUE()
+            jtmp_N69768 = Long__sget_MAX_VALUE()
         else
-            jtmp_N69378 = 0
+            jtmp_N69768 = 0
         end
-        return jtmp_N69378
+        return jtmp_N69768
     return 0
     return 0
 end
-def ScoreComparator__m_compare_2__pAA(this, p_recordOne, p_recordTwo)
+def ScoreComparator__m_compare_2__pAA__xbyteA_byteA(this, p_recordOne, p_recordTwo)
     l_recordOne = 0
     l_recordTwo = 0
     l_byteArrayInputStreamOne = 0

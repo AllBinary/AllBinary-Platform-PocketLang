@@ -61,13 +61,13 @@ def NullInputMappingEventListener__new_0()
     return this
     return 0
 end
-def NullInputMappingEventListener__m_onInputMappingEvent_1__pO(this, p_inputMappingEvent)
+def NullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent(this, p_inputMappingEvent)
     l_inputMappingEvent = 0
     l_inputMappingEvent = p_inputMappingEvent
     return 0
     return 0
 end
-def NullInputMappingEventListener__m_onEvent_1__pO(this, p_eventObject)
+def NullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
     return 0

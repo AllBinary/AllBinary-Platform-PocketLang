@@ -57,7 +57,7 @@ def HighScoresHelperBase__new_0()
     return this
     return 0
 end
-def HighScoresHelperBase__m_setHighScoresArray_1__pA(this, p_highScoresArrayP)
+def HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA(this, p_highScoresArrayP)
     l_highScoresArrayP = 0
     l_commonStrings = 0
     l_highScoresArrayP = p_highScoresArrayP
@@ -97,7 +97,7 @@ def HighScoresHelperBase__m_isAnyHighScores_0(this)
     return 0
     return 0
 end
-def HighScoresHelperBase__m_setSelectedHighScores_1__pO(this, p_selectedHighScores)
+def HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores(this, p_selectedHighScores)
     l_selectedHighScores = 0
     l_selectedHighScores = p_selectedHighScores
     return 0

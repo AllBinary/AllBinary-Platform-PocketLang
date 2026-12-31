@@ -129,7 +129,7 @@ def AdjustedCircleAnimation__m_init_1__pI(this, p_innerWidth)
     return 0
     return 0
 end
-def AdjustedCircleAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+def AdjustedCircleAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
     l_graphics = 0
     l_x = 0
     l_y = 0

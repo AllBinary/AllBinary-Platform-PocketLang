@@ -67,7 +67,7 @@ def NullOutputStream__m_write_1__pI(this, p_b)
     return 0
     return 0
 end
-def NullOutputStream__m_write_3__pAII(this, p_b, p_off, p_len)
+def NullOutputStream__m_write_3__pAII__xbyteA_int_int(this, p_b, p_off, p_len)
     l_b = 0
     l_off = 0
     l_len = 0

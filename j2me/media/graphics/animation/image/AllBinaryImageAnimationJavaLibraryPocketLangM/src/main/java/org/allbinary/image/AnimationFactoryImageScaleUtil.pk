@@ -72,7 +72,7 @@ def AnimationFactoryImageScaleUtil__s_getInstance_0()
     return 0
     return 0
 end
-def AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(this, p_image, p_width, p_height, p_scaleWidth, p_scaleHeight)
+def AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int(this, p_image, p_width, p_height, p_scaleWidth, p_scaleHeight)
     l_image = 0
     l_width = 0
     l_height = 0
@@ -109,7 +109,7 @@ def AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII(this, p_image, p_wid
     return 0
     return 0
 end
-def AnimationFactoryImageScaleUtil__m_processAdjust_1__pO(this, p_baseImageAnimationFactory)
+def AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory(this, p_baseImageAnimationFactory)
     l_baseImageAnimationFactory = 0
     l_scaleProperties = 0
     l_animationFactoryInitializationVisitor = 0

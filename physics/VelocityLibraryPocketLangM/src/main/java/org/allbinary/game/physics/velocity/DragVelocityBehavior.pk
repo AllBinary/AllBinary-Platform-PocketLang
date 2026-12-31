@@ -61,7 +61,7 @@ def DragVelocityBehavior__new_0()
     return this
     return 0
 end
-def DragVelocityBehavior__m_reduce_3__pOII(this, p_velocityProperties, p_nominator, p_denominator)
+def DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int(this, p_velocityProperties, p_nominator, p_denominator)
     l_velocityProperties = 0
     l_nominator = 0
     l_denominator = 0
@@ -100,7 +100,7 @@ def DragVelocityBehavior__m_reduce_3__pOII(this, p_velocityProperties, p_nominat
     return 0
     return 0
 end
-def DragVelocityBehavior__m_reduceX_3__pOII(this, p_velocityProperties, p_nominator, p_denominator)
+def DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int(this, p_velocityProperties, p_nominator, p_denominator)
     l_velocityProperties = 0
     l_nominator = 0
     l_denominator = 0
@@ -125,7 +125,7 @@ def DragVelocityBehavior__m_reduceX_3__pOII(this, p_velocityProperties, p_nomina
     return 0
     return 0
 end
-def DragVelocityBehavior__m_reduceY_3__pOII(this, p_velocityProperties, p_nominator, p_denominator)
+def DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int(this, p_velocityProperties, p_nominator, p_denominator)
     l_velocityProperties = 0
     l_nominator = 0
     l_denominator = 0

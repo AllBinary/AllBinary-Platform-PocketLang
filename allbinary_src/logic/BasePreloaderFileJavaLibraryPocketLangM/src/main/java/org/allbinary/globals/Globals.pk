@@ -73,7 +73,7 @@ def Globals__new_0()
     return this
     return 0
 end
-def Globals__m_init_2__pOS(this, p_classLoader, p_pathString)
+def Globals__m_init_2__pOS__xClassLoader_String(this, p_classLoader, p_pathString)
     l_classLoader = 0
     l_pathString = 0
     l_commonStrings = 0

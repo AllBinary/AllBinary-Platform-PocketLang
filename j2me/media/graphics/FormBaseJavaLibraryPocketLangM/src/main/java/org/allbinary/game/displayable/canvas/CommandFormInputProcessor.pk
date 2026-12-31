@@ -99,7 +99,7 @@ def CommandFormInputProcessor__m_processInput_1__pI(this, p_key)
     l_key = 0
     l_key = p_key
         if ((((l_key == Canvas__sget_LEFT()) or (l_key == Canvas__sget_RIGHT())) or (l_key == Canvas__sget_UP())) or (l_key == Canvas__sget_DOWN())) then
-            jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+            jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
             if (jexc != 0) then
                 return 0
             end
@@ -109,7 +109,7 @@ def CommandFormInputProcessor__m_processInput_1__pI(this, p_key)
             end
             return 1
         elif (l_key == Canvas__sget_FIRE()) then
-            jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+            jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
             if (jexc != 0) then
                 return 0
             end
@@ -167,7 +167,7 @@ def CommandFormInputProcessor__m_processInputList_0(this)
     l_key = 0
     l_gameKeyEvent = 0
     l_index = 0
-    jfirst_N83522 = 0
+    jfirst_N83831 = 0
     l_e = 0
         while true do
             l_motionInputsIndex = jm_processMotionInputs_0(this)
@@ -185,12 +185,12 @@ def CommandFormInputProcessor__m_processInputList_0(this)
             l_key = 0
             l_gameKeyEvent = 0
             l_index = 0
-            jfirst_N83522 = 1
+            jfirst_N83831 = 1
             while true do
-                if (not (jfirst_N83522 != 0)) then
+                if (not (jfirst_N83831 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N83522 = 0
+                jfirst_N83831 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -216,9 +216,13 @@ def CommandFormInputProcessor__m_processInputList_0(this)
                 break
             end
             if ((l_size > 0) or (l_motionInputsIndex >= 0)) then
-                return 1
+                jreturn_N84169 = 1
+                if jexc != 0 then break end
+                return jreturn_N84169
             else
-                return ((-1))
+                jreturn_N84149 = ((-1))
+                if jexc != 0 then break end
+                return jreturn_N84149
             end
             break
         end
@@ -262,7 +266,7 @@ def CommandFormInputProcessor__m_processMotionInputs_0(this)
     return 0
     return 0
 end
-def CommandFormInputProcessor__m_processMotionInput_1__pO(this, p_motionGestureEvent)
+def CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent(this, p_motionGestureEvent)
     l_motionGestureEvent = 0
     l_touchMotionGestureFactory = 0
     l_motionGestureInput = 0
@@ -288,7 +292,7 @@ def CommandFormInputProcessor__m_processMotionInput_1__pO(this, p_motionGestureE
                     return 0
                 end
                 if (l_index != ((-1))) then
-                    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
+                    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0())
                     if (jexc != 0) then
                         return 0
                     end

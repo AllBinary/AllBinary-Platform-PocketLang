@@ -90,7 +90,7 @@ def LayerCollisionUtil__new_0()
     return this
     return 0
 end
-def LayerCollisionUtil__m_isCollision_2__pOO(this, p_myLayer, p_myLayer2)
+def LayerCollisionUtil__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer(this, p_myLayer, p_myLayer2)
     l_myLayer = 0
     l_myLayer2 = 0
     l_myLayer = p_myLayer

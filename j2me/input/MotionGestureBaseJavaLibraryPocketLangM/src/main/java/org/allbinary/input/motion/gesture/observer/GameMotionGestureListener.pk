@@ -73,7 +73,7 @@ def GameMotionGestureListener__new_1(p_signed)
     return this
     return 0
 end
-def GameMotionGestureListener__m_onEvent_1__pO(this, p_eventObject)
+def GameMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(GameMotionGestureListener__uget_commonStrings(this)), this)
@@ -83,7 +83,7 @@ def GameMotionGestureListener__m_onEvent_1__pO(this, p_eventObject)
     return 0
     return 0
 end
-def GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO(this, p_ev)
+def GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev)
     l_ev = 0
     l_ev = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
@@ -93,7 +93,7 @@ def GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO(this, p_ev)
     return 0
     return 0
 end
-def GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO(this, p_ev)
+def GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev)
     l_ev = 0
     l_ev = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
@@ -103,7 +103,7 @@ def GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO(this, p_ev)
     return 0
     return 0
 end
-def GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(this, p_ev)
+def GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev)
     l_ev = 0
     l_ev = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
@@ -113,7 +113,7 @@ def GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO(this, p_ev)
     return 0
     return 0
 end
-def GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO(this, p_ev)
+def GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev)
     l_ev = 0
     l_ev = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
@@ -123,7 +123,7 @@ def GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO(this, p_ev)
     return 0
     return 0
 end
-def GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(this, p_ev)
+def GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev)
     l_ev = 0
     l_ev = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
@@ -133,7 +133,7 @@ def GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO(thi
     return 0
     return 0
 end
-def GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(this, p_ev)
+def GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev)
     l_ev = 0
     l_ev = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
@@ -143,7 +143,7 @@ def GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO(this
     return 0
     return 0
 end
-def GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(this, p_ev)
+def GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev)
     l_ev = 0
     l_ev = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
@@ -153,7 +153,7 @@ def GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO(this,
     return 0
     return 0
 end
-def GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(this, p_ev)
+def GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev)
     l_ev = 0
     l_ev = p_ev
         jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_ev)
@@ -163,23 +163,23 @@ def GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO(this, 
     return 0
     return 0
 end
-def GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO(this, p_ev)
+def GameMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev)
     l_ev = 0
     l_ev = p_ev
-        jm_add_1__hU(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev))
+        jm_add_1__hU__xMotionGestureInput(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev))
         if (jexc != 0) then
             return 0
         end
     return 0
     return 0
 end
-def GameMotionGestureListener__m_released_1__pO(this, p_ev)
+def GameMotionGestureListener__m_released_1__pO__xMotionGestureEvent(this, p_ev)
     l_ev = 0
     l_e = 0
     l_stringBuffer = 0
     l_ev = p_ev
         while true do
-            jm_add_1__hU(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev))
+            jm_add_1__hU__xMotionGestureInput(GameMotionGestureListener__uget_touchGestureCollection(this), jm_getMotionGesture_0(l_ev))
             if (jexc != 0) then
                 break
             end
@@ -204,7 +204,7 @@ def GameMotionGestureListener__m_released_1__pO(this, p_ev)
             if (jexc != 0) then
                 return 0
             end
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))
+            jm_append_1__hS(l_stringBuffer, jm_toString_1__hU__xMotionGestureInput(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))
             if (jexc != 0) then
                 return 0
             end
@@ -219,13 +219,13 @@ def GameMotionGestureListener__m_released_1__pO(this, p_ev)
     return 0
     return 0
 end
-def GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO(this, p_motionGestureEvent)
+def GameMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_motionGestureEvent)
     l_motionGestureEvent = 0
     l_motionGestureEvent = p_motionGestureEvent
     return 0
     return 0
 end
-def GameMotionGestureListener__m_onMotionGestureEvent_1__pO(this, p_ev)
+def GameMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent(this, p_ev)
     l_ev = 0
     l_motionGestureInput = 0
     l_e = 0
@@ -277,7 +277,7 @@ def GameMotionGestureListener__m_onMotionGestureEvent_1__pO(this, p_ev)
             if (jexc != 0) then
                 return 0
             end
-            jm_append_1__hS(l_stringBuffer, jm_toString_1__hU(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))
+            jm_append_1__hS(l_stringBuffer, jm_toString_1__hU__xMotionGestureInput(StringUtil__s_getInstance_0(), jm_getMotionGesture_0(l_ev)))
             if (jexc != 0) then
                 return 0
             end

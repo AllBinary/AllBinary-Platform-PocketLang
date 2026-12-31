@@ -51,7 +51,7 @@ def StupidTimer__new_0()
     return this
     return 0
 end
-def StupidTimer__m_visitBool_1__pO(this, p_visitorInterface)
+def StupidTimer__m_visitBool_1__pO__xVisitor(this, p_visitorInterface)
     l_visitorInterface = 0
     l_result = 0
     l_result2 = 0
@@ -68,7 +68,7 @@ def StupidTimer__m_visitBool_1__pO(this, p_visitorInterface)
     return 0
     return 0
 end
-def StupidTimer__m_visit_2__pOO(this, p_visitorInterface, p_timeDelayHelper)
+def StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper(this, p_visitorInterface, p_timeDelayHelper)
     l_visitorInterface = 0
     l_timeDelayHelper = 0
     l_tookTooLong = 0

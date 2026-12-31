@@ -116,11 +116,13 @@ def WeakCrypt__m_encrypt_1__pS(this, p_value)
     l_e = 0
     l_value = p_value
         while true do
-            l_crypted = jm_encrypt_1__hU(WeakCrypt__uget_abCrypt(this), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(this), l_value))
+            l_crypted = jm_encrypt_1__hU__xbyteA(WeakCrypt__uget_abCrypt(this), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(this), l_value))
             if (jexc != 0) then
                 break
             end
-            return DatabaseEncoder__s_encode_1__hA(l_crypted)
+            jreturn_N67684 = DatabaseEncoder__s_encode_1__hA__xbyteA(l_crypted)
+            if jexc != 0 then break end
+            return jreturn_N67684
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -144,11 +146,13 @@ def WeakCrypt__m_decrypt_1__pS(this, p_value)
     l_e = 0
     l_value = p_value
         while true do
-            l_decrypted = jm_decrypt_1__hU(WeakCrypt__uget_abCrypt(this), DatabaseEncoder__s_decode_1__hS(l_value))
+            l_decrypted = jm_decrypt_1__hU__xbyteA(WeakCrypt__uget_abCrypt(this), DatabaseEncoder__s_decode_1__hS(l_value))
             if (jexc != 0) then
                 break
             end
-            return jr_newString1(l_decrypted)
+            jreturn_N67977 = jr_newString1(l_decrypted)
+            if jexc != 0 then break end
+            return jreturn_N67977
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

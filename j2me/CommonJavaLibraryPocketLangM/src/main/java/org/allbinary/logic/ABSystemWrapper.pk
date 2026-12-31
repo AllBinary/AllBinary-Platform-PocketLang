@@ -67,7 +67,7 @@ def ABSystemWrapper__s_getInstance_0()
     return 0
     return 0
 end
-def ABSystemWrapper__m_arraycopy_5__pOIOII(this, p_src, p_srcPos, p_dest, p_destPos, p_length)
+def ABSystemWrapper__m_arraycopy_5__pOIOII__xAny_int_Any_int_int(this, p_src, p_srcPos, p_dest, p_destPos, p_length)
     l_src = 0
     l_srcPos = 0
     l_dest = 0

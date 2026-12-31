@@ -109,7 +109,7 @@ def BasicWeaponPart__new_5(p_animationInterface, p_sourceLayerInterface, p_weapo
     return this
     return 0
 end
-def BasicWeaponPart__m_init_4__pOOOO(this, p_sourceLayerInterface, p_weaponProperties, p_scoreableInterface, p_relativeRelationship)
+def BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(this, p_sourceLayerInterface, p_weaponProperties, p_scoreableInterface, p_relativeRelationship)
     l_sourceLayerInterface = 0
     l_weaponProperties = 0
     l_scoreableInterface = 0
@@ -131,7 +131,7 @@ def BasicWeaponPart__m_init_4__pOOOO(this, p_sourceLayerInterface, p_weaponPrope
     return 0
     return 0
 end
-def BasicWeaponPart__m_process_3__pOII(this, p_allbinaryLayerManager, p_angle, p_otherAngle)
+def BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short(this, p_allbinaryLayerManager, p_angle, p_otherAngle)
     l_allbinaryLayerManager = 0
     l_angle = 0
     l_otherAngle = 0
@@ -145,7 +145,7 @@ def BasicWeaponPart__m_process_3__pOII(this, p_allbinaryLayerManager, p_angle, p
     return 0
     return 0
 end
-def BasicWeaponPart__m_processScore_5__pOIIOO(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface)
+def BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this, p_allbinaryLayerManager, p_angle, p_otherAngle, p_weaponProperties, p_scoreableInterface)
     l_allbinaryLayerManager = 0
     l_angle = 0
     l_otherAngle = 0
@@ -168,7 +168,7 @@ def BasicWeaponPart__m_getOwnerLayerInterface_0(this)
     return 0
     return 0
 end
-def BasicWeaponPart__m_setOwnerLayerInterface_1__pO(this, p_ownerLayerInterface)
+def BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this, p_ownerLayerInterface)
     l_ownerLayerInterface = 0
     l_ownerLayerInterface = p_ownerLayerInterface
         BasicWeaponPart__uset_ownerLayerInterface(this, l_ownerLayerInterface)
@@ -180,14 +180,14 @@ def BasicWeaponPart__m_getAnimationInterface_0(this)
     return 0
     return 0
 end
-def BasicWeaponPart__m_setAnimationInterface_1__pO(this, p_animationInterface)
+def BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation(this, p_animationInterface)
     l_animationInterface = 0
     l_animationInterface = p_animationInterface
         BasicWeaponPart__uset_animationInterface(this, l_animationInterface)
     return 0
     return 0
 end
-def BasicWeaponPart__m_paint_1__pO(this, p_graphics)
+def BasicWeaponPart__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_viewPosition = 0
     l_viewX = 0
@@ -212,7 +212,7 @@ def BasicWeaponPart__m_paint_1__pO(this, p_graphics)
     return 0
     return 0
 end
-def BasicWeaponPart__m_paintThreed_1__pO(this, p_graphics)
+def BasicWeaponPart__m_paintThreed_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
     return 0
@@ -223,7 +223,7 @@ def BasicWeaponPart__m_getWeaponProperties_0(this)
     return 0
     return 0
 end
-def BasicWeaponPart__m_setWeaponProperties_1__pO(this, p_weaponProperties)
+def BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties(this, p_weaponProperties)
     l_weaponProperties = 0
     l_weaponProperties = p_weaponProperties
         BasicWeaponPart__uset_weaponProperties(this, l_weaponProperties)

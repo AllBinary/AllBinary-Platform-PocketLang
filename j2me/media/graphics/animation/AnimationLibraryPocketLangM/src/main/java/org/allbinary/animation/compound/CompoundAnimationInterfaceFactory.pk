@@ -86,7 +86,7 @@ def CompoundAnimationInterfaceFactory__m_getInstance_1__pI(this, p_instanceId)
         if (jexc != 0) then
             return 0
         end
-        return jm_createAnimation_1__hA(this, l_animationInterfaceArray)
+        return jm_createAnimation_1__hA__xAnimationA(this, l_animationInterfaceArray)
     return 0
     return 0
 end
@@ -97,7 +97,7 @@ def CompoundAnimationInterfaceFactory__m_createArray_1__pI(this, p_size)
     return 0
     return 0
 end
-def CompoundAnimationInterfaceFactory__m_createAnimation_1__pA(this, p_animationInterfaceArray)
+def CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA(this, p_animationInterfaceArray)
     l_animationInterfaceArray = 0
     l_animationInterfaceArray = p_animationInterfaceArray
         return jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
@@ -109,7 +109,7 @@ def CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterf
     return 0
     return 0
 end
-def CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO(this, p_scaleProperties)
+def CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties)
     l_scaleProperties = 0
     l_size = 0
     l_index = 0

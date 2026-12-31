@@ -96,7 +96,7 @@ def HealthIncludingLifeBar__m_onHealthChange_0(this)
     return 0
     return 0
 end
-def HealthIncludingLifeBar__m_paint_1__pO(this, p_graphics)
+def HealthIncludingLifeBar__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
         jm_paintXY_3__hOII__xGraphics_int_int(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0)
@@ -106,7 +106,7 @@ def HealthIncludingLifeBar__m_paint_1__pO(this, p_graphics)
     return 0
     return 0
 end
-def HealthIncludingLifeBar__m_paintThreed_1__pO(this, p_graphics)
+def HealthIncludingLifeBar__m_paintThreed_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
         jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0, 0)

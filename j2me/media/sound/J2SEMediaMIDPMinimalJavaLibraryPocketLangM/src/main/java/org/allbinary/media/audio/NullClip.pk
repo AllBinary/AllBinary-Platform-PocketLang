@@ -61,7 +61,7 @@ def NullClip__new_0()
     return this
     return 0
 end
-def NullClip__m_open_4__pOAII(this, p_format, p_data, p_offset, p_bufferSize)
+def NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int(this, p_format, p_data, p_offset, p_bufferSize)
     l_format = 0
     l_data = 0
     l_offset = 0
@@ -73,7 +73,7 @@ def NullClip__m_open_4__pOAII(this, p_format, p_data, p_offset, p_bufferSize)
     return 0
     return 0
 end
-def NullClip__m_open_1__pO(this, p_stream)
+def NullClip__m_open_1__pO__xAudioInputStream(this, p_stream)
     l_stream = 0
     l_stream = p_stream
     return 0
@@ -199,27 +199,27 @@ def NullClip__m_getControls_0(this)
     return 0
     return 0
 end
-def NullClip__m_isControlSupported_1__pO(this, p_control)
+def NullClip__m_isControlSupported_1__pO__xType(this, p_control)
     l_control = 0
     l_control = p_control
         return 0
     return 0
     return 0
 end
-def NullClip__m_getControl_1__pO(this, p_control)
+def NullClip__m_getControl_1__pO__xType(this, p_control)
     l_control = 0
     l_control = p_control
         return NullClip__sget_NULL_CONTROL()
     return 0
     return 0
 end
-def NullClip__m_addLineListener_1__pO(this, p_listener)
+def NullClip__m_addLineListener_1__pO__xLineListener(this, p_listener)
     l_listener = 0
     l_listener = p_listener
     return 0
     return 0
 end
-def NullClip__m_removeLineListener_1__pO(this, p_listener)
+def NullClip__m_removeLineListener_1__pO__xLineListener(this, p_listener)
     l_listener = 0
     l_listener = p_listener
     return 0

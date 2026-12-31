@@ -48,14 +48,14 @@ def ThirdPartyInApplicationPurchase__new_0()
     return this
     return 0
 end
-def ThirdPartyInApplicationPurchase__m_isPurchased_1__pO(this, p_lockableFeature)
+def ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature(this, p_lockableFeature)
     l_lockableFeature = 0
     l_lockableFeature = p_lockableFeature
         return 0
     return 0
     return 0
 end
-def ThirdPartyInApplicationPurchase__m_onCreate_2__pOO(this, p_anyType, p_stateObject)
+def ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any(this, p_anyType, p_stateObject)
     l_anyType = 0
     l_stateObject = 0
     l_anyType = p_anyType
@@ -71,7 +71,7 @@ def ThirdPartyInApplicationPurchase__m_onStart_0(this)
     return 0
     return 0
 end
-def ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO(this, p_requestCode, p_resultCode, p_dataObject)
+def ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any(this, p_requestCode, p_resultCode, p_dataObject)
     l_requestCode = 0
     l_resultCode = 0
     l_dataObject = 0
@@ -81,7 +81,7 @@ def ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO(this, p_requestC
     return 0
     return 0
 end
-def ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO(this, p_anyType)
+def ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_anyType = p_anyType
     return 0
@@ -91,7 +91,7 @@ def ThirdPartyInApplicationPurchase__m_onStop_0(this)
     return 0
     return 0
 end
-def ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO(this, p_lockableFeature)
+def ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature(this, p_lockableFeature)
     l_lockableFeature = 0
     l_lockableFeature = p_lockableFeature
     return 0
@@ -101,7 +101,7 @@ def ThirdPartyInApplicationPurchase__m_requestReceipts_0(this)
     return 0
     return 0
 end
-def ThirdPartyInApplicationPurchase__m_add_1__pO(this, p_lockableFeature)
+def ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature(this, p_lockableFeature)
     l_lockableFeature = 0
     l_lockableFeature = p_lockableFeature
     return 0

@@ -57,18 +57,18 @@ def HighScoreCommandsBaseFactory__new_1(p_HIGH_SCORE_COMMANDS)
     return this
     return 0
 end
-def HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO(this, p_command)
+def HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand(this, p_command)
     l_command = 0
     l_index = 0
-    jfirst_N69092 = 0
+    jfirst_N69193 = 0
     l_command = p_command
         l_index = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1))
-        jfirst_N69092 = 1
+        jfirst_N69193 = 1
         while true do
-            if (not (jfirst_N69092 != 0)) then
+            if (not (jfirst_N69193 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N69092 = 0
+            jfirst_N69193 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -83,18 +83,18 @@ def HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO(this, p_command)
     return 0
     return 0
 end
-def HighScoreCommandsBaseFactory__m_getIndex_1__pO(this, p_command)
+def HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand(this, p_command)
     l_command = 0
     l_index = 0
-    jfirst_N69295 = 0
+    jfirst_N69396 = 0
     l_command = p_command
         l_index = ji((jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1))
-        jfirst_N69295 = 1
+        jfirst_N69396 = 1
         while true do
-            if (not (jfirst_N69295 != 0)) then
+            if (not (jfirst_N69396 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N69295 = 0
+            jfirst_N69396 = 0
             if (not (l_index >= 0)) then
                 break
             end

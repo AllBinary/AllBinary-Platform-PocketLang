@@ -73,7 +73,7 @@ def StreamUtil__new_0()
     return this
     return 0
 end
-def StreamUtil__m_get_3__pOOA(this, p_inputStream, p_outputStream, p_buffer)
+def StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA(this, p_inputStream, p_outputStream, p_buffer)
     l_inputStream = 0
     l_outputStream = 0
     l_buffer = 0
@@ -83,7 +83,7 @@ def StreamUtil__m_get_3__pOOA(this, p_inputStream, p_outputStream, p_buffer)
     l_buffer = p_buffer
         l_len = 0
         while (1 != 0) do
-            l_len = jm_read_3__hAII(l_inputStream, l_buffer, 0, jr_alen(l_buffer))
+            l_len = jm_read_3__hAII__xbyteA_int_int(l_inputStream, l_buffer, 0, jr_alen(l_buffer))
             if (jexc != 0) then
                 break
             end
@@ -91,7 +91,7 @@ def StreamUtil__m_get_3__pOOA(this, p_inputStream, p_outputStream, p_buffer)
             else
                 break
             end
-            jm_write_3__hAII(l_outputStream, l_buffer, 0, l_len)
+            jm_write_3__hAII__xbyteA_int_int(l_outputStream, l_buffer, 0, l_len)
             if (jexc != 0) then
                 break
             end
@@ -103,41 +103,54 @@ def StreamUtil__m_get_3__pOOA(this, p_inputStream, p_outputStream, p_buffer)
     return 0
     return 0
 end
-def StreamUtil__m_getByteArray_3__pOOA(this, p_inputStream, p_outputStream2, p_byteArray)
+def StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA(this, p_inputStream, p_outputStream2, p_byteArray)
     l_inputStream = 0
     l_outputStream2 = 0
     l_byteArray = 0
     l_outputStream = 0
     l_e = 0
-    jsave_N69233 = 0
+    jsave_N69318 = 0
     l_inputStream = p_inputStream
     l_outputStream2 = p_outputStream2
     l_byteArray = p_byteArray
         l_outputStream = l_outputStream2
         while true do
-            jm_get_3__hOOA(this, l_inputStream, l_outputStream, l_byteArray)
+            jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA(this, l_inputStream, l_outputStream, l_byteArray)
             if (jexc != 0) then
                 break
             end
-            return jm_toByteArray_0(l_outputStream)
+            jreturn_N69401 = jm_toByteArray_0(l_outputStream)
+            if jexc != 0 then break end
+            while true do
+            jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream)
+            if (jexc != 0) then
+                return 0
+            end
             break
         end
+        if jexc != 0 then return 0 end
+            return jreturn_N69401
+            break
+        end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             jthrow(l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N69233 = jexc
+            break
+        end
+        jsave_N69318 = jexc
         jexc = 0
             jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream)
             if (jexc != 0) then
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N69233
+            jexc = jsave_N69318
         end
         if (jexc != 0) then
             return 0
@@ -145,7 +158,7 @@ def StreamUtil__m_getByteArray_3__pOOA(this, p_inputStream, p_outputStream2, p_b
     return 0
     return 0
 end
-def StreamUtil__m_close_1__pO(this, p_closeable)
+def StreamUtil__m_close_1__pO__xCloseable(this, p_closeable)
     l_closeable = 0
     l_e = 0
     l_commonStrings = 0
@@ -157,7 +170,9 @@ def StreamUtil__m_close_1__pO(this, p_closeable)
                     break
                 end
             end
-            return 1
+            jreturn_N69648 = 1
+            if jexc != 0 then break end
+            return jreturn_N69648
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

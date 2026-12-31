@@ -111,7 +111,7 @@ def GroupFactory__m_getNextGroupByName_1__pS(this, p_name)
     return 0
     return 0
 end
-def GroupFactory__m_init_2__pIA(this, p_groups, p_nameArray)
+def GroupFactory__m_init_2__pIA__xshort_StringA(this, p_groups, p_nameArray)
     l_groups = 0
     l_nameArray = 0
     l_stringMaker = 0

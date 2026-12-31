@@ -125,7 +125,7 @@ def Tokenizer__m_getInsideSep_1__pS(this, p_string)
     return 0
     return 0
 end
-def Tokenizer__m_getTokensFromString_2__pSO(this, p_string, p_tokenVector)
+def Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList(this, p_string, p_tokenVector)
     l_string = 0
     l_tokenVector = 0
     l_index = 0
@@ -163,14 +163,14 @@ def Tokenizer__m_getTokensFromString_2__pSO(this, p_string, p_tokenVector)
     return 0
     return 0
 end
-def Tokenizer__m_getTokens_1__pO(this, p_stringVector)
+def Tokenizer__m_getTokens_1__pO__xBasicArrayList(this, p_stringVector)
     l_stringVector = 0
     l_tokenHashtable = 0
     l_string = 0
     l_end = 0
     l_size = 0
     l_index = 0
-    jfirst_N69647 = 0
+    jfirst_N71571 = 0
     l_stringVector = p_stringVector
         l_tokenHashtable = jm_createHashtable_0(StdUtil__s_getInstance_0())
         if (jexc != 0) then
@@ -186,12 +186,12 @@ def Tokenizer__m_getTokens_1__pO(this, p_stringVector)
             return 0
         end
         l_index = 0
-        jfirst_N69647 = 1
+        jfirst_N71571 = 1
         while true do
-            if (not (jfirst_N69647 != 0)) then
+            if (not (jfirst_N71571 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69647 = 0
+            jfirst_N71571 = 0
             if (not (l_index < l_size)) then
                 break
             end

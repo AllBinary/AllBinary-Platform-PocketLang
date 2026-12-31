@@ -93,7 +93,7 @@ def InputMapping__m_removeAll_0(this)
     return 0
     return 0
 end
-def InputMapping__m_remove_2__pOO(this, p_input, p_mappedToInput)
+def InputMapping__m_remove_2__pOO__xInput_Input(this, p_input, p_mappedToInput)
     l_input = 0
     l_mappedToInput = 0
     l_stringBuffer = 0
@@ -195,7 +195,7 @@ def InputMapping__m_remove_2__pOO(this, p_input, p_mappedToInput)
     return 0
     return 0
 end
-def InputMapping__m_addMapping_1__pO(this, p_inputToGameKeyMapping)
+def InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping(this, p_inputToGameKeyMapping)
     l_inputToGameKeyMapping = 0
     l_inputToGameKeyMapping = p_inputToGameKeyMapping
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(InputMapping__uget_commonStrings(this))))
@@ -205,7 +205,7 @@ def InputMapping__m_addMapping_1__pO(this, p_inputToGameKeyMapping)
     return 0
     return 0
 end
-def InputMapping__m_add_2__pOO(this, p_input, p_mappedToInput)
+def InputMapping__m_add_2__pOO__xInput_Input(this, p_input, p_mappedToInput)
     l_input = 0
     l_mappedToInput = 0
     l_list = 0
@@ -228,14 +228,14 @@ def InputMapping__m_add_2__pOO(this, p_input, p_mappedToInput)
     return 0
     return 0
 end
-def InputMapping__m_isMapped_1__pO(this, p_input)
+def InputMapping__m_isMapped_1__pO__xInput(this, p_input)
     l_input = 0
     l_input = p_input
         return jm_contains_1__hO__xInput(InputMapping__uget_mappedList(this), l_input)
     return 0
     return 0
 end
-def InputMapping__m_getMappedInput_1__pO(this, p_id)
+def InputMapping__m_getMappedInput_1__pO__xInput(this, p_id)
     l_id = 0
     l_mappingInputCanBeNullList = 0
     l_list = 0

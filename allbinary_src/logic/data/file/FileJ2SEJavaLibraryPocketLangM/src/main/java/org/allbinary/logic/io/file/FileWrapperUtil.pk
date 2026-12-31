@@ -52,7 +52,7 @@ def FileWrapperUtil__s_wrapFiles_1__pA(p_files)
     l_files = 0
     l_abFileArray = 0
     l_index = 0
-    jfirst_N67319 = 0
+    jfirst_N67620 = 0
     l_e = 0
     FileWrapperUtil__clinit()
     l_files = p_files
@@ -62,12 +62,12 @@ def FileWrapperUtil__s_wrapFiles_1__pA(p_files)
                 break
             end
             l_index = ji((jr_alen(l_files) - 1))
-            jfirst_N67319 = 1
+            jfirst_N67620 = 1
             while true do
-                if (not (jfirst_N67319 != 0)) then
+                if (not (jfirst_N67620 != 0)) then
                     l_index = ji((l_index - 1))
                 end
-                jfirst_N67319 = 0
+                jfirst_N67620 = 0
                 if (not (l_index >= 0)) then
                     break
                 end
@@ -79,7 +79,9 @@ def FileWrapperUtil__s_wrapFiles_1__pA(p_files)
             if (jexc != 0) then
                 break
             end
-            return l_abFileArray
+            jreturn_N67787 = l_abFileArray
+            if jexc != 0 then break end
+            return jreturn_N67787
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -103,7 +105,9 @@ def FileWrapperUtil__s_wrapFile_1__pO(p_file)
     FileWrapperUtil__clinit()
     l_file = p_file
         while true do
-            return AbFile__new_1(l_file)
+            jreturn_N67979 = AbFile__new_1(l_file)
+            if jexc != 0 then break end
+            return jreturn_N67979
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

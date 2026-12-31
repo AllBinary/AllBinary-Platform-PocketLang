@@ -40,7 +40,7 @@ def AnimationDamageFloaters__init_4(this, p_layerInterface, p_animationInterface
     l_dx = 0
     l_dy = 0
     l_index = 0
-    jfirst_N71420 = 0
+    jfirst_N71527 = 0
     l_layerInterface = p_layerInterface
     l_animationInterfaceArray = p_animationInterfaceArray
     l_dx = p_dx
@@ -52,12 +52,12 @@ def AnimationDamageFloaters__init_4(this, p_layerInterface, p_animationInterface
     AnimationDamageFloaters__initFields(this)
         AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray)
         l_index = ji((jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1))
-        jfirst_N71420 = 1
+        jfirst_N71527 = 1
         while true do
-            if (not (jfirst_N71420 != 0)) then
+            if (not (jfirst_N71527 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N71420 = 0
+            jfirst_N71527 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -109,13 +109,13 @@ def AnimationDamageFloaters__m_add_1__pI(this, p_damage)
     return 0
     return 0
 end
-def AnimationDamageFloaters__m_paint_1__pO(this, p_graphics)
+def AnimationDamageFloaters__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_viewPosition = 0
     l_x = 0
     l_y = 0
     l_index = 0
-    jfirst_N72148 = 0
+    jfirst_N72255 = 0
     l_animationInterface = 0
     l_delta = 0
     l_e = 0
@@ -136,12 +136,12 @@ def AnimationDamageFloaters__m_paint_1__pO(this, p_graphics)
                 break
             end
             l_index = 0
-            jfirst_N72148 = 1
+            jfirst_N72255 = 1
             while true do
-                if (not (jfirst_N72148 != 0)) then
+                if (not (jfirst_N72255 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N72148 = 0
+                jfirst_N72255 = 0
                 if (not (l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)))) then
                     break
                 end

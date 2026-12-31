@@ -57,7 +57,7 @@ def GameFeatureItemCommandListener__new_1(p_gameOptionsForm)
     return this
     return 0
 end
-def GameFeatureItemCommandListener__m_commandAction_2__pOO(this, p_command, p_item)
+def GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem(this, p_command, p_item)
     l_command = 0
     l_item = 0
     l_itemLabel = 0

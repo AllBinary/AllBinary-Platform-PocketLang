@@ -81,7 +81,7 @@ def SystemHardwareFactory__new_0()
     return this
     return 0
 end
-def SystemHardwareFactory__m_getInstance_1__pO(this, p_operatingSystemInterface)
+def SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem(this, p_operatingSystemInterface)
     l_operatingSystemInterface = 0
     l_e = 0
     l_operatingSystemInterface = p_operatingSystemInterface

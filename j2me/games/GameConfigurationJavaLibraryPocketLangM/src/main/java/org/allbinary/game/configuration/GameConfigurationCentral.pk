@@ -148,7 +148,7 @@ def GameConfigurationCentral__new_0()
     return this
     return 0
 end
-def GameConfigurationCentral__m_load_1__pO(this, p_abeClientInformation)
+def GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_commonStrings = 0
     l_smallIntegerSingletonFactory = 0
@@ -197,7 +197,7 @@ def GameConfigurationCentral__m_load_1__pO(this, p_abeClientInformation)
                 if (jexc != 0) then
                     break
                 end
-                jm_setValue_1__hU(GameConfigurationCentral__uget_SCALE(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(Integer__s_valueOfString_1(l_value))))
+                jm_setValue_1__hU__xInteger(GameConfigurationCentral__uget_SCALE(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(Integer__s_valueOfString_1(l_value))))
                 if (jexc != 0) then
                     break
                 end

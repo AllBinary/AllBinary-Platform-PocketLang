@@ -53,7 +53,7 @@ def UniformLightColorOpenGLProcessor__new_2(p_shaderComposite, p_handleIndex)
     return this
     return 0
 end
-def UniformLightColorOpenGLProcessor__m_process_2__pOO(this, p_gl, p_unused)
+def UniformLightColorOpenGLProcessor__m_process_2__pOO__xGL10_Any(this, p_gl, p_unused)
     l_gl = 0
     l_unused = 0
     l_gl = p_gl

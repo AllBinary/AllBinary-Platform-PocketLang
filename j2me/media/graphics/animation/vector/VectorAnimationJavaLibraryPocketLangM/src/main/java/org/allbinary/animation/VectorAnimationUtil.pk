@@ -68,7 +68,7 @@ def VectorAnimationUtil__new_0()
     return this
     return 0
 end
-def VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI(this, p_vector, p_pointsPerFrame)
+def VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int(this, p_vector, p_pointsPerFrame)
     l_vector = 0
     l_pointsPerFrame = 0
     l_size = 0
@@ -139,7 +139,7 @@ def VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame
     return 0
     return 0
 end
-def VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this, p_vector)
+def VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList(this, p_vector)
     l_vector = 0
     l_size = 0
     l_points = 0
@@ -212,7 +212,7 @@ def VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO(this, p_vec
     return 0
     return 0
 end
-def VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO(this, p_list)
+def VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList(this, p_list)
     l_list = 0
     l_points = 0
     l_size = 0

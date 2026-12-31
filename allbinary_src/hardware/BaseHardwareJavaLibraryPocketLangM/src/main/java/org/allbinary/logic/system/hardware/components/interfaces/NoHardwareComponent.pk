@@ -67,7 +67,7 @@ def NoHardwareComponent__s_getInstance_0()
     return 0
     return 0
 end
-def NoHardwareComponent__m_compareTo_1__pO(this, p_componentInterface)
+def NoHardwareComponent__m_compareTo_1__pO__xHardwareComponentInterface(this, p_componentInterface)
     l_componentInterface = 0
     l_componentInterface = p_componentInterface
         if (this == l_componentInterface) then

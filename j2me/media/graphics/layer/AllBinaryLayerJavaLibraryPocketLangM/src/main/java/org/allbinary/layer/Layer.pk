@@ -165,7 +165,7 @@ def Layer__m_isVisible_0(this)
     return 0
     return 0
 end
-def Layer__m_paint_1__pO(this, p_graphics)
+def Layer__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_commonStrings = 0
     l_canvasStrings = 0
@@ -211,7 +211,7 @@ def Layer__m_setLayerHeight_1__pI(this, p_height)
     return 0
     return 0
 end
-def Layer__m_toStringAppend_1__pO(this, p_stringBuffer)
+def Layer__m_toStringAppend_1__pO__xStringMaker(this, p_stringBuffer)
     l_stringBuffer = 0
     l_stringBuffer = p_stringBuffer
     return 0

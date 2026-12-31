@@ -39,7 +39,7 @@ def OpenGLBitmap__new_1(p_bitmap)
     return this
     return 0
 end
-def OpenGLBitmap__m_getPixels_7__pAIIIIII(this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height)
+def OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height)
     l_pixels = 0
     l_offset = 0
     l_stride = 0
@@ -57,7 +57,7 @@ def OpenGLBitmap__m_getPixels_7__pAIIIIII(this, p_pixels, p_offset, p_stride, p_
     return 0
     return 0
 end
-def OpenGLBitmap__m_setPixels_7__pAIIIIII(this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height)
+def OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int(this, p_pixels, p_offset, p_stride, p_x, p_y, p_width, p_height)
     l_pixels = 0
     l_offset = 0
     l_stride = 0

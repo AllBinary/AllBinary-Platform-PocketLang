@@ -60,7 +60,7 @@ def InputPersistance__new_1(p_name)
     return this
     return 0
 end
-def InputPersistance__m_loadAll_1__pO(this, p_abeClientInformation)
+def InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_recordStore = 0
     l_recordEnum = 0
@@ -81,7 +81,7 @@ def InputPersistance__m_loadAll_1__pO(this, p_abeClientInformation)
     l_value = 0
     l_gameActionInputIdAsString = 0
     l_e = 0
-    jsave_N72849 = 0
+    jsave_N74100 = 0
     l_abeClientInformation = p_abeClientInformation
         l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
         while true do
@@ -246,7 +246,7 @@ def InputPersistance__m_loadAll_1__pO(this, p_abeClientInformation)
                     if (jexc != 0) then
                         break
                     end
-                    jm_add_1__hU(InputPersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id))
+                    jm_add_1__hU__xInteger(InputPersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id))
                     if (jexc != 0) then
                         break
                     end
@@ -258,15 +258,18 @@ def InputPersistance__m_loadAll_1__pO(this, p_abeClientInformation)
             end
             break
         end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             jthrow(l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N72849 = jexc
+            break
+        end
+        jsave_N74100 = jexc
         jexc = 0
             if (l_recordStore != 0) then
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(InputPersistance__uget_persistanceStrings(this)))
@@ -279,7 +282,7 @@ def InputPersistance__m_loadAll_1__pO(this, p_abeClientInformation)
                 end
             end
         if (jexc == 0) then
-            jexc = jsave_N72849
+            jexc = jsave_N74100
         end
         if (jexc != 0) then
             return 0
@@ -287,7 +290,7 @@ def InputPersistance__m_loadAll_1__pO(this, p_abeClientInformation)
     return 0
     return 0
 end
-def InputPersistance__m_save_2__pOO(this, p_abeClientInformation, p_hashtable)
+def InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(this, p_abeClientInformation, p_hashtable)
     l_abeClientInformation = 0
     l_hashtable = 0
     l_recordStore = 0
@@ -303,13 +306,13 @@ def InputPersistance__m_save_2__pOO(this, p_abeClientInformation, p_hashtable)
     l_inputObjectArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N76155 = 0
+    jfirst_N77406 = 0
     l_index2 = 0
-    jfirst_N76292 = 0
+    jfirst_N77543 = 0
     l_gameActionInputIdAsString = 0
     l_inputIdAsString = 0
     l_e = 0
-    jsave_N75367 = 0
+    jsave_N76618 = 0
     l_abeClientInformation = p_abeClientInformation
     l_hashtable = p_hashtable
         l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
@@ -352,12 +355,12 @@ def InputPersistance__m_save_2__pOO(this, p_abeClientInformation, p_hashtable)
             end
             l_size = jr_alen(l_inputObjectArray)
             l_index = 0
-            jfirst_N76155 = 1
+            jfirst_N77406 = 1
             while true do
-                if (not (jfirst_N76155 != 0)) then
+                if (not (jfirst_N77406 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N76155 = 0
+                jfirst_N77406 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -370,12 +373,12 @@ def InputPersistance__m_save_2__pOO(this, p_abeClientInformation, p_hashtable)
                     break
                 end
                 l_index2 = 0
-                jfirst_N76292 = 1
+                jfirst_N77543 = 1
                 while true do
-                    if (not (jfirst_N76292 != 0)) then
+                    if (not (jfirst_N77543 != 0)) then
                         l_index2 = ji((l_index2 + 1))
                     end
-                    jfirst_N76292 = 0
+                    jfirst_N77543 = 0
                     if (not (l_index2 < jm_size_0(l_list))) then
                         break
                     end
@@ -415,21 +418,24 @@ def InputPersistance__m_save_2__pOO(this, p_abeClientInformation, p_hashtable)
             if (jexc != 0) then
                 break
             end
-            jm_addRecord_3__hAII(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
+            jm_addRecord_3__hAII__xbyteA_int_int(l_recordStore, l_savedGameBytes, 0, jr_alen(l_savedGameBytes))
             if (jexc != 0) then
                 break
             end
             break
         end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             jthrow(l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N75367 = jexc
+            break
+        end
+        jsave_N76618 = jexc
         jexc = 0
             if (l_recordStore != 0) then
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(InputPersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)))
@@ -442,7 +448,7 @@ def InputPersistance__m_save_2__pOO(this, p_abeClientInformation, p_hashtable)
                 end
             end
         if (jexc == 0) then
-            jexc = jsave_N75367
+            jexc = jsave_N76618
         end
         if (jexc != 0) then
             return 0

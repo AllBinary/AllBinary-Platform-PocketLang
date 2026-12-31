@@ -71,19 +71,19 @@ def ImageCache__new_0()
     return this
     return 0
 end
-def ImageCache__m_addListener_1__pO(this, p_renderer)
+def ImageCache__m_addListener_1__pO__xAny(this, p_renderer)
     l_renderer = 0
     l_renderer = p_renderer
     return 0
     return 0
 end
-def ImageCache__m_getIndex_1__pO(this, p_key)
+def ImageCache__m_getIndex_1__pO__xAny(this, p_key)
     l_key = 0
     l_gdResources = 0
     l_resourceStringArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N75331 = 0
+    jfirst_N75664 = 0
     l_key = p_key
         l_gdResources = GDResources__s_getInstance_0()
         if (jexc != 0) then
@@ -92,12 +92,12 @@ def ImageCache__m_getIndex_1__pO(this, p_key)
         l_resourceStringArray = jgetf_resourceStringArray(l_gdResources)
         l_size = jr_alen(l_resourceStringArray)
         l_index = 0
-        jfirst_N75331 = 1
+        jfirst_N75664 = 1
         while true do
-            if (not (jfirst_N75331 != 0)) then
+            if (not (jfirst_N75664 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75331 = 0
+            jfirst_N75664 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -174,7 +174,7 @@ def ImageCache__m_get_3__pSII(this, p_caller, p_width, p_height)
     return 0
     return 0
 end
-def ImageCache__m_getWithKey_1__pO(this, p_key)
+def ImageCache__m_getWithKey_1__pO__xAny(this, p_key)
     l_key = 0
     l_image = 0
     l_resourceUtil = 0

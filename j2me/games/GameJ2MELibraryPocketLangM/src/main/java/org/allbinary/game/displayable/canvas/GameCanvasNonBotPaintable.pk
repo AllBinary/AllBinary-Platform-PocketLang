@@ -53,7 +53,7 @@ def GameCanvasNonBotPaintable__new_1(p_gameCanvas)
     return this
     return 0
 end
-def GameCanvasNonBotPaintable__m_paint_1__pO(this, p_graphics)
+def GameCanvasNonBotPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
         jm_nonBotPaint_1__hO__xGraphics(GameCanvasNonBotPaintable__uget_gameCanvas(this), l_graphics)

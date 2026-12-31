@@ -169,7 +169,9 @@ def CellPositionFactory__m_getInstanceColRow_2__pII(this, p_i_column, p_i_row)
     l_i_column = p_i_column
     l_i_row = p_i_row
         while true do
-            return jr_aget(jr_aget(CellPositionFactory__uget_cellPositionArray(this), l_i_column), l_i_row)
+            jreturn_N68405 = jr_aget(jr_aget(CellPositionFactory__uget_cellPositionArray(this), l_i_column), l_i_row)
+            if jexc != 0 then break end
+            return jreturn_N68405
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

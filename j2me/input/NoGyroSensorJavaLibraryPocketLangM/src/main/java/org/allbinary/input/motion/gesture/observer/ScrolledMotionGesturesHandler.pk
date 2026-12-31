@@ -68,7 +68,7 @@ def ScrolledMotionGesturesHandler__new_0()
     return this
     return 0
 end
-def ScrolledMotionGesturesHandler__m_process_2__pOO(this, p_eventObject, p_eventListenerInterface)
+def ScrolledMotionGesturesHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this, p_eventObject, p_eventListenerInterface)
     l_eventObject = 0
     l_eventListenerInterface = 0
     l_baseMotionGestureEventListener = 0

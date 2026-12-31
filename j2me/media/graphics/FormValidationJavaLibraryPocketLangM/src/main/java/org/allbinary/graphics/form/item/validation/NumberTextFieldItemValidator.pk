@@ -62,14 +62,14 @@ def NumberTextFieldItemValidator__new_4(p_textFieldItem, p_maxChars, p_min, p_ma
     return this
     return 0
 end
-def NumberTextFieldItemValidator__m_isNumberValid_1__pO(this, p_value)
+def NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger(this, p_value)
     l_value = 0
     l_value = p_value
         return jgetf_TRUE(BooleanFactory__s_getInstance_0())
     return 0
     return 0
 end
-def NumberTextFieldItemValidator__m_toNumberVector_1__pO(this, p_value)
+def NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger(this, p_value)
     l_value = 0
     l_value = p_value
         return BasicArrayListD__new_0()

@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.input
 # jclass GameInput extends Object
-# jfield GameInput logUtil commonStrings gameKeyEventList removalGameKeyEventList isRemoveDuplicateKeyPresses
+# jfield GameInput lockObject logUtil commonStrings gameKeyEventList removalGameKeyEventList isRemoveDuplicateKeyPresses
 GameInput__sinit = 0
 def GameInput__clinit()
     if (GameInput__sinit != 0) then
@@ -27,6 +27,10 @@ def GameInput__clinit()
     return 0
 end
 def GameInput__initFields(this)
+    GameInput__uset_lockObject(this, SynchObject__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     GameInput__uset_logUtil(this, LogUtil__s_getInstance_0())
     if (jexc != 0) then
         return 0
@@ -68,48 +72,52 @@ def GameInput__new_2(p_gameKeyEventList, p_removalGameKeyEventList)
     return this
     return 0
 end
-def GameInput__m_add_1__pO(this, p_gameKeyEvent)
+def GameInput__m_add_1__pO__xGameKeyEvent(this, p_gameKeyEvent)
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
-        if ((GameInput__uget_isRemoveDuplicateKeyPresses(this) != 0) and (jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent) != 0)) then
-            return 0
-        end
-        if (l_gameKeyEvent != 0) then
-            jm_add_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)
-            if (jexc != 0) then
+        
+            if ((GameInput__uget_isRemoveDuplicateKeyPresses(this) != 0) and (jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent) != 0)) then
                 return 0
             end
-        else
-            jm_putF_3__hSOS(GameInput__uget_logUtil(this), jr_str(jr_lit("jls_ee8277e1d312862f")), this, jgetf_ADD(GameInput__uget_commonStrings(this)))
-            if (jexc != 0) then
-                return 0
+            if (l_gameKeyEvent != 0) then
+                jm_add_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent)
+                if (jexc != 0) then
+                    return 0
+                end
+            else
+                jm_putF_3__hSOS(GameInput__uget_logUtil(this), jr_str(jr_lit("jls_ee8277e1d312862f")), this, jgetf_ADD(GameInput__uget_commonStrings(this)))
+                if (jexc != 0) then
+                    return 0
+                end
             end
-        end
     return 0
     return 0
 end
-def GameInput__m_addForRemoval_1__pO(this, p_gameKeyEvent)
+def GameInput__m_addForRemoval_1__pO__xGameKeyEvent(this, p_gameKeyEvent)
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
-        jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
-        if (jexc != 0) then
-            return 0
-        end
+        
+            jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
-def GameInput__m_isForRemoval_1__pO(this, p_gameKeyEvent)
+def GameInput__m_isForRemoval_1__pO__xGameKeyEvent(this, p_gameKeyEvent)
     l_gameKeyEvent = 0
     l_gameKeyEvent = p_gameKeyEvent
-        return jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
+        
+            return jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent)
     return 0
     return 0
 end
 def GameInput__m_clear_0(this)
-        jm_clear_0(GameInput__uget_gameKeyEventList(this))
-        if (jexc != 0) then
-            return 0
-        end
+        
+            jm_clear_0(GameInput__uget_gameKeyEventList(this))
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
@@ -117,31 +125,32 @@ def GameInput__m_removeNonAIInputGameKeyEvents_0(this)
     l_list = 0
     l_gameKeyEvent = 0
     l_index = 0
-    jfirst_N69046 = 0
-        l_list = GameInput__uget_gameKeyEventList(this)
-        l_gameKeyEvent = 0
-        l_index = jm_size_0(l_list)
-        jfirst_N69046 = 1
-        while true do
-            jfirst_N69046 = 0
-            l_index = ji(l_index - 1)
-            if (not (l_index >= 0)) then
-                break
-            end
-            l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index)
-            if (jexc != 0) then
-                break
-            end
-            if (jm_getSourceId_0(l_gameKeyEvent) != 1) then
-                jm_removeAt_1__hI(l_list, l_index)
+    jfirst_N69210 = 0
+        
+            l_list = GameInput__uget_gameKeyEventList(this)
+            l_gameKeyEvent = 0
+            l_index = jm_size_0(l_list)
+            jfirst_N69210 = 1
+            while true do
+                jfirst_N69210 = 0
+                l_index = ji(l_index - 1)
+                if (not (l_index >= 0)) then
+                    break
+                end
+                l_gameKeyEvent = jr_aget(jgetf_objectArray(l_list), l_index)
                 if (jexc != 0) then
                     break
                 end
+                if (jm_getSourceId_0(l_gameKeyEvent) != 1) then
+                    jm_removeAt_1__hI(l_list, l_index)
+                    if (jexc != 0) then
+                        break
+                    end
+                end
             end
-        end
-        if (jexc != 0) then
-            return 0
-        end
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
@@ -150,56 +159,57 @@ def GameInput__m_update_0(this)
     l_list = 0
     l_size = 0
     l_index = 0
-    jfirst_N69389 = 0
+    jfirst_N69571 = 0
     l_anyType = 0
     l_index2 = 0
-    jfirst_N69452 = 0
-        l_removeList = GameInput__uget_removalGameKeyEventList(this)
-        l_list = GameInput__uget_gameKeyEventList(this)
-        l_size = jm_size_0(l_removeList)
-        if (jexc != 0) then
-            return 0
-        end
-        l_index = 0
-        jfirst_N69389 = 1
-        while true do
-            if (not (jfirst_N69389 != 0)) then
-                l_index = ji((l_index + 1))
-            end
-            jfirst_N69389 = 0
-            if (not (l_index < l_size)) then
-                break
-            end
-            l_anyType = jr_aget(jgetf_objectArray(l_removeList), l_index)
+    jfirst_N69634 = 0
+        
+            l_removeList = GameInput__uget_removalGameKeyEventList(this)
+            l_list = GameInput__uget_gameKeyEventList(this)
+            l_size = jm_size_0(l_removeList)
             if (jexc != 0) then
-                break
+                return 0
             end
-            l_index2 = jm_size_0(l_list)
-            jfirst_N69452 = 1
+            l_index = 0
+            jfirst_N69571 = 1
             while true do
-                jfirst_N69452 = 0
-                l_index2 = ji(l_index2 - 1)
-                if (not (l_index2 >= 0)) then
+                if (not (jfirst_N69571 != 0)) then
+                    l_index = ji((l_index + 1))
+                end
+                jfirst_N69571 = 0
+                if (not (l_index < l_size)) then
                     break
                 end
-                if (jr_aget(jgetf_objectArray(l_list), l_index2) == l_anyType) then
-                    jm_removeAt_1__hI(l_list, l_index2)
-                    if (jexc != 0) then
+                l_anyType = jr_aget(jgetf_objectArray(l_removeList), l_index)
+                if (jexc != 0) then
+                    break
+                end
+                l_index2 = jm_size_0(l_list)
+                jfirst_N69634 = 1
+                while true do
+                    jfirst_N69634 = 0
+                    l_index2 = ji(l_index2 - 1)
+                    if (not (l_index2 >= 0)) then
                         break
                     end
+                    if (jr_aget(jgetf_objectArray(l_list), l_index2) == l_anyType) then
+                        jm_removeAt_1__hI(l_list, l_index2)
+                        if (jexc != 0) then
+                            break
+                        end
+                    end
+                end
+                if (jexc != 0) then
+                    break
                 end
             end
             if (jexc != 0) then
-                break
+                return 0
             end
-        end
-        if (jexc != 0) then
-            return 0
-        end
-        jm_clear_0(l_removeList)
-        if (jexc != 0) then
-            return 0
-        end
+            jm_clear_0(l_removeList)
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end

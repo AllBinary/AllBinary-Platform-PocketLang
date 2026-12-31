@@ -77,7 +77,7 @@ def BasicPersitance__new_1(p_recordId)
     return this
     return 0
 end
-def BasicPersitance__m_deleteRecoreStore_1__pO(this, p_abeClientInformation)
+def BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_abeClientInformation = p_abeClientInformation
         RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation))
@@ -87,11 +87,11 @@ def BasicPersitance__m_deleteRecoreStore_1__pO(this, p_abeClientInformation)
     return 0
     return 0
 end
-def BasicPersitance__m_deleteAll_1__pO(this, p_abeClientInformation)
+def BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_size = 0
     l_index = 0
-    jfirst_N69509 = 0
+    jfirst_N69517 = 0
     l_integer = 0
     l_abeClientInformation = p_abeClientInformation
         l_size = jm_size_0(BasicPersitance__uget_idList(this))
@@ -99,12 +99,12 @@ def BasicPersitance__m_deleteAll_1__pO(this, p_abeClientInformation)
             return 0
         end
         l_index = 0
-        jfirst_N69509 = 1
+        jfirst_N69517 = 1
         while true do
-            if (not (jfirst_N69509 != 0)) then
+            if (not (jfirst_N69517 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69509 = 0
+            jfirst_N69517 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -127,12 +127,12 @@ def BasicPersitance__m_deleteAll_1__pO(this, p_abeClientInformation)
     return 0
     return 0
 end
-def BasicPersitance__m_delete_2__pOI(this, p_abeClientInformation, p_deleteId)
+def BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int(this, p_abeClientInformation, p_deleteId)
     l_abeClientInformation = 0
     l_deleteId = 0
     l_recordStore = 0
     l_e = 0
-    jsave_N69820 = 0
+    jsave_N69828 = 0
     l_abeClientInformation = p_abeClientInformation
     l_deleteId = p_deleteId
         l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
@@ -151,15 +151,18 @@ def BasicPersitance__m_delete_2__pOI(this, p_abeClientInformation, p_deleteId)
             end
             break
         end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             jthrow(l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N69820 = jexc
+            break
+        end
+        jsave_N69828 = jexc
         jexc = 0
             if (l_recordStore != 0) then
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(BasicPersitance__uget_persistanceStrings(this)), this, jgetf_delete(BasicPersitance__uget_commonStrings(this)))
@@ -172,7 +175,7 @@ def BasicPersitance__m_delete_2__pOI(this, p_abeClientInformation, p_deleteId)
                 end
             end
         if (jexc == 0) then
-            jexc = jsave_N69820
+            jexc = jsave_N69828
         end
         if (jexc != 0) then
             return 0
@@ -180,7 +183,7 @@ def BasicPersitance__m_delete_2__pOI(this, p_abeClientInformation, p_deleteId)
     return 0
     return 0
 end
-def BasicPersitance__m_getRecordId_1__pO(this, p_abeClientInformation)
+def BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_abeClientInformation = p_abeClientInformation
         return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this))

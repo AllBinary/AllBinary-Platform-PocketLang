@@ -49,7 +49,7 @@ def NoBasicConstantVelocityMovement__new_0()
     return this
     return 0
 end
-def NoBasicConstantVelocityMovement__m_process_1__pO(this, p_layer)
+def NoBasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(this, p_layer)
     l_layer = 0
     l_layer = p_layer
     return 0

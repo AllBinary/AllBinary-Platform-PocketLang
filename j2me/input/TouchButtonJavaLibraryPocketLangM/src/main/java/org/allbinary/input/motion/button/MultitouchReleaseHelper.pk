@@ -51,14 +51,14 @@ def MultitouchReleaseHelper__new_1(p_touchButtonRecognizer)
     return this
     return 0
 end
-def MultitouchReleaseHelper__m_release_2__pOI(this, p_touchButtonInput, p_deviceId)
+def MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int(this, p_touchButtonInput, p_deviceId)
     l_touchButtonInput = 0
     l_deviceId = 0
     l_cancelTouchButtonInput = 0
     l_nextTouchButtonInput = 0
     l_gameKeyEvent = 0
     l_index = 0
-    jfirst_N67291 = 0
+    jfirst_N67309 = 0
     l_touchButtonInput = p_touchButtonInput
     l_deviceId = p_deviceId
         l_cancelTouchButtonInput = jm_getCancel_1__hO__xTouchButtonInput(CancelTouchButtonInputFactory__s_getInstance_0(), l_touchButtonInput)
@@ -68,12 +68,12 @@ def MultitouchReleaseHelper__m_release_2__pOI(this, p_touchButtonInput, p_device
         l_nextTouchButtonInput = 0
         l_gameKeyEvent = 0
         l_index = ji((jm_size_0(jgetf_currentlyPressedTouchButtonSingleton(MultitouchReleaseHelper__uget_touchButtonRecognizer(this))) - 1))
-        jfirst_N67291 = 1
+        jfirst_N67309 = 1
         while true do
-            if (not (jfirst_N67291 != 0)) then
+            if (not (jfirst_N67309 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N67291 = 0
+            jfirst_N67309 = 0
             if (not (l_index >= 0)) then
                 break
             end

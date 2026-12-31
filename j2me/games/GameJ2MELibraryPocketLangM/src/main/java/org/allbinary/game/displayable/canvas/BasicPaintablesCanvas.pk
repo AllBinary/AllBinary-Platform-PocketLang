@@ -45,7 +45,7 @@ def BasicPaintablesCanvas__init_4(this, p_cmdListener, p_name, p_allBinaryGameLa
         end
         BasicPaintablesCanvas__initFields(this)
         BasicPaintablesCanvas__uset_paintableArray(this, l_paintableArray)
-        BasicPaintablesCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0))
+        BasicPaintablesCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0))
         if (jexc != 0) then
             return 0
         end
@@ -63,10 +63,10 @@ def BasicPaintablesCanvas__new_4(p_cmdListener, p_name, p_allBinaryGameLayerMana
     return this
     return 0
 end
-def BasicPaintablesCanvas__m_paint_1__pO(this, p_graphics)
+def BasicPaintablesCanvas__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_index = 0
-    jfirst_N78999 = 0
+    jfirst_N79195 = 0
     l_graphics = p_graphics
         jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics)
         if (jexc != 0) then
@@ -77,12 +77,12 @@ def BasicPaintablesCanvas__m_paint_1__pO(this, p_graphics)
             return 0
         end
         l_index = ji((jr_alen(BasicPaintablesCanvas__uget_paintableArray(this)) - 1))
-        jfirst_N78999 = 1
+        jfirst_N79195 = 1
         while true do
-            if (not (jfirst_N78999 != 0)) then
+            if (not (jfirst_N79195 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N78999 = 0
+            jfirst_N79195 = 0
             if (not (l_index >= 0)) then
                 break
             end

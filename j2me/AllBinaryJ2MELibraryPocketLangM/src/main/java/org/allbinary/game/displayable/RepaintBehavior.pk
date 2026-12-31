@@ -76,13 +76,13 @@ def RepaintBehavior__s_getInstance_0()
     return 0
     return 0
 end
-def RepaintBehavior__m_repaint_1__pO(this, p_canvas)
+def RepaintBehavior__m_repaint_1__pO__xCanvas(this, p_canvas)
     l_canvas = 0
     l_canvas = p_canvas
     return 0
     return 0
 end
-def RepaintBehavior__m_onChangeRepaint_1__pO(this, p_canvas)
+def RepaintBehavior__m_onChangeRepaint_1__pO__xCanvas(this, p_canvas)
     l_canvas = 0
     l_features = 0
     l_openGLFeatureFactory = 0

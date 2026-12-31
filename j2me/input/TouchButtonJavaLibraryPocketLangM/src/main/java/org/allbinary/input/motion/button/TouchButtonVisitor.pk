@@ -48,7 +48,7 @@ def TouchButtonVisitor__new_0()
     return this
     return 0
 end
-def TouchButtonVisitor__m_process_2__pOS(this, p_touchButtonInput, p_string)
+def TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String(this, p_touchButtonInput, p_string)
     l_touchButtonInput = 0
     l_string = 0
     l_touchButtonInput = p_touchButtonInput

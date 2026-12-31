@@ -75,13 +75,13 @@ def GameScrollMenuPaintable__m_setState_1__pI(this, p_state)
     return 0
     return 0
 end
-def GameScrollMenuPaintable__m_onEvent_1__pO(this, p_eventObject)
+def GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
     return 0
     return 0
 end
-def GameScrollMenuPaintable__m_setColor_1__pO(this, p_basicColor)
+def GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor(this, p_basicColor)
     l_basicColor = 0
     l_mainGameDemoStatePaintable = 0
     l_formPaintable = 0
@@ -89,7 +89,7 @@ def GameScrollMenuPaintable__m_setColor_1__pO(this, p_basicColor)
     l_item = 0
     l_stringComponent = 0
     l_index = 0
-    jfirst_N74560 = 0
+    jfirst_N74656 = 0
     l_basicColor = p_basicColor
         l_mainGameDemoStatePaintable = jm_getMainDemoStatePaintable_0(this)
         if (jexc != 0) then
@@ -114,12 +114,12 @@ def GameScrollMenuPaintable__m_setColor_1__pO(this, p_basicColor)
         l_item = 0
         l_stringComponent = 0
         l_index = ji((jm_size_0(l_scrollSelectionForm) - 1))
-        jfirst_N74560 = 1
+        jfirst_N74656 = 1
         while true do
-            if (not (jfirst_N74560 != 0)) then
+            if (not (jfirst_N74656 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N74560 = 0
+            jfirst_N74656 = 0
             if (not (l_index >= 0)) then
                 break
             end

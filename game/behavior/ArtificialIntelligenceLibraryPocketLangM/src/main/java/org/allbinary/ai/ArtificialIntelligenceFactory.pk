@@ -48,7 +48,7 @@ def ArtificialIntelligenceFactory__new_0()
     return this
     return 0
 end
-def ArtificialIntelligenceFactory__m_getInstance_1__pO(this, p_anyType)
+def ArtificialIntelligenceFactory__m_getInstance_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_anyType = p_anyType
         jthrow(RuntimeException__new_0())

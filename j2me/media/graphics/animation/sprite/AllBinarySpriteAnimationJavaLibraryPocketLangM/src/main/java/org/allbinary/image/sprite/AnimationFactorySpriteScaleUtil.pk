@@ -88,7 +88,7 @@ def AnimationFactorySpriteScaleUtil__s_getInstance_0()
     return 0
     return 0
 end
-def AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII(this, p_image, p_width, p_height, p_scaleWidth, p_scaleHeight)
+def AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int(this, p_image, p_width, p_height, p_scaleWidth, p_scaleHeight)
     l_image = 0
     l_width = 0
     l_height = 0

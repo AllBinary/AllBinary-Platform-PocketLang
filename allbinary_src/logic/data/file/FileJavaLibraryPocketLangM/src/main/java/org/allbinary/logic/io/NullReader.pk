@@ -66,7 +66,7 @@ def NullReader__m_read_0(this)
     return 0
     return 0
 end
-def NullReader__m_read_3__pAII(this, p_cbuf, p_off, p_len)
+def NullReader__m_read_3__pAII__xcharA_int_int(this, p_cbuf, p_off, p_len)
     l_cbuf = 0
     l_off = 0
     l_len = 0

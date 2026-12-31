@@ -67,7 +67,7 @@ def ItemPaintableFactory__s_getInstance_0()
     return 0
     return 0
 end
-def ItemPaintableFactory__m_getInstanceItemPaintable_1__pO(this, p_paintableForm)
+def ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm(this, p_paintableForm)
     l_paintableForm = 0
     l_paintableForm = p_paintableForm
         return ItemPaintableFactory__sget_instance()

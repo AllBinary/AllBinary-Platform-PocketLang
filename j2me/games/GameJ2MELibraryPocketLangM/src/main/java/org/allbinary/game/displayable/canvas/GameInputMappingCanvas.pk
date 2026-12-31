@@ -119,7 +119,7 @@ def GameInputMappingCanvas__init_4(this, p_abeClientInformation, p_commandListen
         if (jexc != 0) then
             return 0
         end
-        GameInputMappingCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0))
+        GameInputMappingCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0))
         if (jexc != 0) then
             return 0
         end
@@ -155,7 +155,7 @@ def GameInputMappingCanvas__m_close_0(this)
     return 0
     return 0
 end
-def GameInputMappingCanvas__m_initCommands_1__pO(this, p_cmdListener)
+def GameInputMappingCanvas__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
     l_cmdListener = 0
     l_cmdListener = p_cmdListener
         jm_removeAllCommands_0(this)
@@ -268,7 +268,7 @@ def GameInputMappingCanvas__m_addGameKey_2__pIZ(this, p_keyCode, p_repeated)
     return 0
     return 0
 end
-def GameInputMappingCanvas__m_processInputMapping_2__pOO(this, p_gameKey, p_input)
+def GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input(this, p_gameKey, p_input)
     l_gameKey = 0
     l_input = 0
     l_stringBuffer = 0
@@ -312,7 +312,7 @@ def GameInputMappingCanvas__m_processInputMapping_2__pOO(this, p_gameKey, p_inpu
     return 0
     return 0
 end
-def GameInputMappingCanvas__m_setSelectedAction_1__pO(this, p_gameKey)
+def GameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey(this, p_gameKey)
     l_gameKey = 0
     l_gameKey = p_gameKey
         jm_putF_3__hSOS(GameInputMappingCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_a73ca26510fbf00d"))), jm_toString_1__hO__xGameKey(GameInputMappingCanvas__uget_stringUtil(this), l_gameKey))), this, jr_str(jr_lit("jls_6cdf79cbe24dc9a3")))
@@ -332,7 +332,7 @@ def GameInputMappingCanvas__m_setSelectedAction_1__pO(this, p_gameKey)
     return 0
     return 0
 end
-def GameInputMappingCanvas__m_gameActionCrud_2__pOO(this, p_gameKey, p_input)
+def GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input(this, p_gameKey, p_input)
     l_gameKey = 0
     l_input = 0
     l_stringBuffer = 0
@@ -407,7 +407,7 @@ def GameInputMappingCanvas__m_gameActionCrud_2__pOO(this, p_gameKey, p_input)
     return 0
     return 0
 end
-def GameInputMappingCanvas__m_addNewMapping_2__pOO(this, p_gameKey, p_input)
+def GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input(this, p_gameKey, p_input)
     l_gameKey = 0
     l_input = 0
     l_METHOD_NAME = 0
@@ -559,7 +559,7 @@ def GameInputMappingCanvas__m_update_0(this)
     return 0
     return 0
 end
-def GameInputMappingCanvas__m_paint_1__pO(this, p_graphics)
+def GameInputMappingCanvas__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
         jm_paint_1__hO__xGraphics(GameInputMappingCanvas__uget_colorFillPaintable(this), l_graphics)

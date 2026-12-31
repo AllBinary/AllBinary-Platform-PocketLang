@@ -80,13 +80,13 @@ def MyFormUtil__s_getInstance_0()
     return 0
     return 0
 end
-def MyFormUtil__m_updateMeasurement_1__pO(this, p_graphics)
+def MyFormUtil__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_font = 0
     l_displayInfo = 0
     l_features = 0
     l_isOpenGL = 0
-    jtmp_N77289 = 0
+    jtmp_N77490 = 0
     l_TOTAL_CHAR_WIDTH = 0
     l_width = 0
     l_pointFactory = 0
@@ -107,12 +107,12 @@ def MyFormUtil__m_updateMeasurement_1__pO(this, p_graphics)
         if (jexc != 0) then
             return 0
         end
-        if ((jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0()) != 0) and (l_isOpenGL != 0)) then
-            jtmp_N77289 = 2
+        if ((((jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0()) != 0) and (l_isOpenGL != 0))) or (jm_isFontLoaded_0(MyFontProcessor__s_getInstance_0()) != 0)) then
+            jtmp_N77490 = 2
         else
-            jtmp_N77289 = 3
+            jtmp_N77490 = 3
         end
-        l_TOTAL_CHAR_WIDTH = jtmp_N77289
+        l_TOTAL_CHAR_WIDTH = jtmp_N77490
         if (jexc != 0) then
             return 0
         end

@@ -95,7 +95,7 @@ def GameOptionsForm__new_4(p_commandListener, p_title, p_backgrounBasicColor, p_
     return this
     return 0
 end
-def GameOptionsForm__m_closeClientInformation_1__pO(this, p_abeClientInformation)
+def GameOptionsForm__m_closeClientInformation_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_abeClientInformation = p_abeClientInformation
         CommandForm__m_close_0(this)
@@ -147,7 +147,7 @@ def GameOptionsForm__m_addTextFields_0(this)
     l_gameConfigurationTextInput = 0
     l_textField = 0
     l_index = 0
-    jfirst_N82791 = 0
+    jfirst_N84276 = 0
         l_hashtable = GameConfigurationTextInput__s_getHashtable_0()
         if (jexc != 0) then
             return 0
@@ -163,12 +163,12 @@ def GameOptionsForm__m_addTextFields_0(this)
         l_gameConfigurationTextInput = 0
         l_textField = 0
         l_index = 0
-        jfirst_N82791 = 1
+        jfirst_N84276 = 1
         while true do
-            if (not (jfirst_N82791 != 0)) then
+            if (not (jfirst_N84276 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N82791 = 0
+            jfirst_N84276 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -201,7 +201,7 @@ def GameOptionsForm__m_addConfiguration_0(this)
     l_gameConfiguration = 0
     l_gauge = 0
     l_index = 0
-    jfirst_N83429 = 0
+    jfirst_N84914 = 0
         l_METHOD_NAME = jr_str(jr_lit("jls_8ee8583bf83f6331"))
         l_NAME = jr_str(jr_lit("jls_5e76f9640107b2bb"))
         l_list = jm_getOptionsBasicArrayList_0(GameConfigurationSingleton__s_getInstance_0())
@@ -223,12 +223,12 @@ def GameOptionsForm__m_addConfiguration_0(this)
         l_gameConfiguration = 0
         l_gauge = 0
         l_index = 0
-        jfirst_N83429 = 1
+        jfirst_N84914 = 1
         while true do
-            if (not (jfirst_N83429 != 0)) then
+            if (not (jfirst_N84914 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N83429 = 0
+            jfirst_N84914 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -267,7 +267,7 @@ def GameOptionsForm__m_addConfiguration_0(this)
     return 0
     return 0
 end
-def GameOptionsForm__m_initCommands_1__pO(this, p_cmdListener)
+def GameOptionsForm__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
     l_cmdListener = 0
     l_gameCommandsFactory = 0
     l_cmdListener = p_cmdListener
@@ -294,19 +294,19 @@ def GameOptionsForm__m_initCommands_1__pO(this, p_cmdListener)
     return 0
     return 0
 end
-def GameOptionsForm__m_save_1__pO(this, p_abeClientInformation)
+def GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_size = 0
     l_item = 0
     l_index = 0
-    jfirst_N84170 = 0
+    jfirst_N85655 = 0
     l_hashtable = 0
     l_SCALE = 0
     l_keyValuePersistance = 0
     l_list = 0
     l_size2 = 0
     l_integer = 0
-    jfirst_N84947 = 0
+    jfirst_N86432 = 0
     l_abeClientInformation = p_abeClientInformation
         l_size = jm_size_0(this)
         if (jexc != 0) then
@@ -314,12 +314,12 @@ def GameOptionsForm__m_save_1__pO(this, p_abeClientInformation)
         end
         l_item = 0
         l_index = 0
-        jfirst_N84170 = 1
+        jfirst_N85655 = 1
         while true do
-            if (not (jfirst_N84170 != 0)) then
+            if (not (jfirst_N85655 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N84170 = 0
+            jfirst_N85655 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -384,12 +384,12 @@ def GameOptionsForm__m_save_1__pO(this, p_abeClientInformation)
         end
         l_integer = 0
         l_index = 0
-        jfirst_N84947 = 1
+        jfirst_N86432 = 1
         while true do
-            if (not (jfirst_N84947 != 0)) then
+            if (not (jfirst_N86432 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N84947 = 0
+            jfirst_N86432 = 0
             if (not (l_index < l_size2)) then
                 break
             end

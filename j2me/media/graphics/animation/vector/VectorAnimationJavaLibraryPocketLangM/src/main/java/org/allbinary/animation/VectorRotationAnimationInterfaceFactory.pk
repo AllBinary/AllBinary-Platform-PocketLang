@@ -77,7 +77,7 @@ def VectorRotationAnimationInterfaceFactory__m_getInstance_1__pI(this, p_instanc
     return 0
     return 0
 end
-def VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO(this, p_basicColor)
+def VectorRotationAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor)
     l_basicColor = 0
     l_basicColor = p_basicColor
         VectorRotationAnimationInterfaceFactory__uset_basicColor(this, l_basicColor)
@@ -89,7 +89,7 @@ def VectorRotationAnimationInterfaceFactory__m_getBasicColorP_0(this)
     return 0
     return 0
 end
-def VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO(this, p_scaleProperties)
+def VectorRotationAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties)
     l_scaleProperties = 0
     l_scaleProperties = p_scaleProperties
     return 0

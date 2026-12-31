@@ -70,7 +70,7 @@ def GameInputMapping__new_2(p_name, p_gameKey)
     return this
     return 0
 end
-def GameInputMapping__m_setGameKey_1__pO(this, p_gameKey)
+def GameInputMapping__m_setGameKey_1__pO__xGameKey(this, p_gameKey)
     l_gameKey = 0
     l_gameKey = p_gameKey
         GameInputMapping__uset_gameKey(this, l_gameKey)

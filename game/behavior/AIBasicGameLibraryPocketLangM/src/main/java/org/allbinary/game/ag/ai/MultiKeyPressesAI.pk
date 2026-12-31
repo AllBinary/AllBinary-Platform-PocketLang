@@ -68,7 +68,7 @@ def MultiKeyPressesAI__new_3(p_hashtable, p_ownerLayerInterface, p_gameInput)
     return this
     return 0
 end
-def MultiKeyPressesAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
+def MultiKeyPressesAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
     l_allBinaryLayerManager = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     return 0
@@ -79,9 +79,9 @@ def MultiKeyPressesAI__m_update_0(this)
     l_keys = 0
     l_size = 0
     l_index = 0
-    jfirst_N71785 = 0
+    jfirst_N71901 = 0
     l_key = 0
-    jfirst_N71564 = 0
+    jfirst_N71680 = 0
         l_gameInput = jm_getGameInput_0(this)
         if (jexc != 0) then
             return 0
@@ -90,12 +90,12 @@ def MultiKeyPressesAI__m_update_0(this)
         l_size = jr_alen(l_keys)
         if (jm_isOn_0(this) != 0) then
             l_index = 0
-            jfirst_N71785 = 1
+            jfirst_N71901 = 1
             while true do
-                if (not (jfirst_N71785 != 0)) then
+                if (not (jfirst_N71901 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N71785 = 0
+                jfirst_N71901 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -115,12 +115,12 @@ def MultiKeyPressesAI__m_update_0(this)
             end
         else
             l_index = 0
-            jfirst_N71564 = 1
+            jfirst_N71680 = 1
             while true do
-                if (not (jfirst_N71564 != 0)) then
+                if (not (jfirst_N71680 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N71564 = 0
+                jfirst_N71680 = 0
                 if (not (l_index < l_size)) then
                     break
                 end

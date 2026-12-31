@@ -149,7 +149,7 @@ def TitleAnimation__m_isComplete_0(this)
     return 0
     return 0
 end
-def TitleAnimation__m_setSequence_1__pA(this, p_sequence)
+def TitleAnimation__m_setSequence_1__pA__xintA(this, p_sequence)
     l_sequence = 0
     l_sequence = p_sequence
     return 0
@@ -173,15 +173,15 @@ end
 def TitleAnimation__m_setFrame_1__pI(this, p_frame)
     l_frame = 0
     l_index = 0
-    jfirst_N71363 = 0
+    jfirst_N71441 = 0
     l_frame = p_frame
         l_index = 0
-        jfirst_N71363 = 1
+        jfirst_N71441 = 1
         while true do
-            if (not (jfirst_N71363 != 0)) then
+            if (not (jfirst_N71441 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71363 = 0
+            jfirst_N71441 = 0
             if (not (l_index < TitleAnimation__uget_sizeP(this))) then
                 break
             end
@@ -223,14 +223,14 @@ def TitleAnimation__m_reset_0(this)
 end
 def TitleAnimation__m_previousFrame_0(this)
     l_index = 0
-    jfirst_N71755 = 0
+    jfirst_N71833 = 0
         l_index = 0
-        jfirst_N71755 = 1
+        jfirst_N71833 = 1
         while true do
-            if (not (jfirst_N71755 != 0)) then
+            if (not (jfirst_N71833 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71755 = 0
+            jfirst_N71833 = 0
             if (not (l_index < TitleAnimation__uget_sizeP(this))) then
                 break
             end
@@ -245,7 +245,7 @@ def TitleAnimation__m_previousFrame_0(this)
     return 0
     return 0
 end
-def TitleAnimation__m_paintFrameXY_4__pOIII(this, p_graphics, p_frame, p_x, p_y)
+def TitleAnimation__m_paintFrameXY_4__pOIII__xGraphics_int_int_int(this, p_graphics, p_frame, p_x, p_y)
     l_graphics = 0
     l_frame = 0
     l_x = 0
@@ -265,7 +265,7 @@ def TitleAnimation__m_paintFrameXY_4__pOIII(this, p_graphics, p_frame, p_x, p_y)
     return 0
     return 0
 end
-def TitleAnimation__m_paintXY_3__pOII(this, p_graphics, p_ax, p_ay)
+def TitleAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_ax, p_ay)
     l_graphics = 0
     l_ax = 0
     l_ay = 0
@@ -273,7 +273,7 @@ def TitleAnimation__m_paintXY_3__pOII(this, p_graphics, p_ax, p_ay)
     l_deltaX = 0
     l_deltaY = 0
     l_index = 0
-    jfirst_N72338 = 0
+    jfirst_N72416 = 0
     l_graphics = p_graphics
     l_ax = p_ax
     l_ay = p_ay
@@ -287,12 +287,12 @@ def TitleAnimation__m_paintXY_3__pOII(this, p_graphics, p_ax, p_ay)
         l_deltaX = 0
         l_deltaY = 0
         l_index = 0
-        jfirst_N72338 = 1
+        jfirst_N72416 = 1
         while true do
-            if (not (jfirst_N72338 != 0)) then
+            if (not (jfirst_N72416 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72338 = 0
+            jfirst_N72416 = 0
             if (not (l_index < TitleAnimation__uget_sizeP(this))) then
                 break
             end

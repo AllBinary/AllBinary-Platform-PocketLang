@@ -107,18 +107,18 @@ def DownKeyEventHandler__new_0()
 end
 def DownKeyEventHandler__m_removeAllListeners_0(this)
     l_index = 0
-    jfirst_N67451 = 0
+    jfirst_N67518 = 0
         DownKeyEventHandlerBase__m_removeAllListeners_0(this)
         if (jexc != 0) then
             return 0
         end
         l_index = ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1))
-        jfirst_N67451 = 1
+        jfirst_N67518 = 1
         while true do
-            if (not (jfirst_N67451 != 0)) then
+            if (not (jfirst_N67518 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N67451 = 0
+            jfirst_N67518 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -133,22 +133,22 @@ def DownKeyEventHandler__m_removeAllListeners_0(this)
     return 0
     return 0
 end
-def DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this, p_eventListenerInterface)
+def DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this, p_eventListenerInterface)
     l_eventListenerInterface = 0
     l_index = 0
-    jfirst_N67652 = 0
+    jfirst_N67719 = 0
     l_eventListenerInterface = p_eventListenerInterface
         DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
         if (jexc != 0) then
             return 0
         end
         l_index = ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1))
-        jfirst_N67652 = 1
+        jfirst_N67719 = 1
         while true do
-            if (not (jfirst_N67652 != 0)) then
+            if (not (jfirst_N67719 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N67652 = 0
+            jfirst_N67719 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -163,33 +163,34 @@ def DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this, p_eventListe
     return 0
     return 0
 end
-def DownKeyEventHandler__m_removeListener_1__pO(this, p_eventListenerInterface)
+def DownKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(this, p_eventListenerInterface)
     l_eventListenerInterface = 0
     l_index = 0
-    jfirst_N67884 = 0
+    jfirst_N67959 = 0
     l_eventListenerInterface = p_eventListenerInterface
-        DownKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
-        if (jexc != 0) then
-            return 0
-        end
-        l_index = ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1))
-        jfirst_N67884 = 1
-        while true do
-            if (not (jfirst_N67884 != 0)) then
-                l_index = ji((l_index - 1))
-            end
-            jfirst_N67884 = 0
-            if (not (l_index >= 0)) then
-                break
-            end
-            jm_removeListener_1__hO__xEventListenerInterface(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+        
+            DownKeyEventHandlerBase__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface)
             if (jexc != 0) then
-                break
+                return 0
             end
-        end
-        if (jexc != 0) then
-            return 0
-        end
+            l_index = ji((jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1))
+            jfirst_N67959 = 1
+            while true do
+                if (not (jfirst_N67959 != 0)) then
+                    l_index = ji((l_index - 1))
+                end
+                jfirst_N67959 = 0
+                if (not (l_index >= 0)) then
+                    break
+                end
+                jm_removeListener_1__hO__xEventListenerInterface(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface)
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
