@@ -131,7 +131,7 @@ def GameDifficultyOptions__m_initCommands_1__pO__xCommandListener(this, p_cmdLis
         if (jexc != 0) then
             return 0
         end
-        jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
+        jm_addCommand_1__hU__xCommand(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
         if (jexc != 0) then
             return 0
         end
@@ -193,7 +193,7 @@ def GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(
     l_size = 0
     l_anyType = 0
     l_index = 0
-    jfirst_N80251 = 0
+    jfirst_N80221 = 0
     l_list = p_list
     l_name = p_name
     l_option = p_option
@@ -209,12 +209,12 @@ def GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(
         end
         l_anyType = 0
         l_index = 0
-        jfirst_N80251 = 1
+        jfirst_N80221 = 1
         while true do
-            if (not (jfirst_N80251 != 0)) then
+            if (not (jfirst_N80221 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N80251 = 0
+            jfirst_N80221 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -226,7 +226,7 @@ def GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(
             if (jexc != 0) then
                 break
             end
-            jm_append_2__hSU(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE())
+            jm_append_2__hSU__xString_Image(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE())
             if (jexc != 0) then
                 break
             end

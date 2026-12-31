@@ -91,7 +91,7 @@ def LayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this, p_allBinaryLay
     l_layerManager = 0
     l_size = 0
     l_index = 0
-    jfirst_N69964 = 0
+    jfirst_N69961 = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
         l_layerManager = jm_getLayerManager_0(this)
         if (jexc != 0) then
@@ -102,12 +102,12 @@ def LayerProcessor__m_process_1__pO__xAllBinaryLayerManager(this, p_allBinaryLay
             return 0
         end
         l_index = 0
-        jfirst_N69964 = 1
+        jfirst_N69961 = 1
         while true do
-            if (not (jfirst_N69964 != 0)) then
+            if (not (jfirst_N69961 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69964 = 0
+            jfirst_N69961 = 0
             if (not (l_index < l_size)) then
                 break
             end

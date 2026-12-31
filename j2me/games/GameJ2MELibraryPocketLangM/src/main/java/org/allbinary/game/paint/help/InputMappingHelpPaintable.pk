@@ -247,7 +247,7 @@ def InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_grap
             if (jexc != 0) then
                 break
             end
-            jr_aset(jgetf_keymappingBeginWidthArray(l_updateMyFontProperties), l_index, (jishr(jm_stringWidth_1__hS(l_font, jm_toString_0(jm_append_1__hS(jm_append_1__hU(l_stringMaker, jr_aget(jgetf_actionStringArray(l_updateMyFontProperties), l_index)), l_keyMappings))), 1)))
+            jr_aset(jgetf_keymappingBeginWidthArray(l_updateMyFontProperties), l_index, (jishr(jm_stringWidth_1__hS(l_font, jm_toString_0(jm_append_1__hS(jm_append_1__hU__xString(l_stringMaker, jr_aget(jgetf_actionStringArray(l_updateMyFontProperties), l_index)), l_keyMappings))), 1)))
             if (jexc != 0) then
                 break
             end
@@ -314,7 +314,7 @@ def InputMappingHelpPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_grap
                     end
                 end
                 if (jr_aget(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2) != InputMappingHelpPaintable__uget_EMPTY_STRING(this)) then
-                    jr_aset(jr_aget(jgetf_sepWidthArray(l_updateMyFontProperties), l_index), l_index2, jm_stringWidth_1__hU(l_font, jr_aget(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2)))
+                    jr_aset(jr_aget(jgetf_sepWidthArray(l_updateMyFontProperties), l_index), l_index2, jm_stringWidth_1__hU__xString(l_font, jr_aget(jr_aget(jgetf_sepArray(l_updateMyFontProperties), l_index), l_index2)))
                     if (jexc != 0) then
                         break
                     end
@@ -589,7 +589,7 @@ def InputMappingHelpPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
         if (jexc != 0) then
             return 0
         end
-        jm_drawString_4__hUUIU(l_graphics, InputMappingHelpPaintable__uget_title(this), ji((l_halfWidth - InputMappingHelpPaintable__uget_titleBeginWidth(this))), jgetf_charHeight(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), InputMappingHelpPaintable__uget_anchor(this))
+        jm_drawString_4__hUPIU__xString_int_int_int(l_graphics, InputMappingHelpPaintable__uget_title(this), ji((l_halfWidth - InputMappingHelpPaintable__uget_titleBeginWidth(this))), jgetf_charHeight(InputMappingHelpPaintable__uget_updateMyFontProperties(this)), InputMappingHelpPaintable__uget_anchor(this))
         if (jexc != 0) then
             return 0
         end
@@ -635,7 +635,7 @@ def InputMappingHelpPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
             if (jexc != 0) then
                 break
             end
-            jm_drawString_4__hSIIU(l_graphics, l_actionString, ji((ji((l_halfWidth - l_beginWidth)) + l_deltaX)), l_y, InputMappingHelpPaintable__uget_anchor(this))
+            jm_drawString_4__hSIIU__xString_int_int_int(l_graphics, l_actionString, ji((ji((l_halfWidth - l_beginWidth)) + l_deltaX)), l_y, InputMappingHelpPaintable__uget_anchor(this))
             if (jexc != 0) then
                 break
             end
@@ -661,7 +661,7 @@ def InputMappingHelpPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
                 if (jexc != 0) then
                     break
                 end
-                jm_drawString_4__hSIIU(l_graphics, jm_getName_0(l_input), ji((ji((l_halfWidth - l_beginWidth)) + l_deltaX)), l_y, InputMappingHelpPaintable__uget_anchor(this))
+                jm_drawString_4__hSIIU__xString_int_int_int(l_graphics, jm_getName_0(l_input), ji((ji((l_halfWidth - l_beginWidth)) + l_deltaX)), l_y, InputMappingHelpPaintable__uget_anchor(this))
                 if (jexc != 0) then
                     break
                 end
@@ -677,7 +677,7 @@ def InputMappingHelpPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
                 if (jexc != 0) then
                     break
                 end
-                jm_drawString_4__hSIIU(l_graphics, l_sep, ji((ji((l_halfWidth - l_beginWidth)) + l_deltaX)), l_y, InputMappingHelpPaintable__uget_anchor(this))
+                jm_drawString_4__hSIIU__xString_int_int_int(l_graphics, l_sep, ji((ji((l_halfWidth - l_beginWidth)) + l_deltaX)), l_y, InputMappingHelpPaintable__uget_anchor(this))
                 if (jexc != 0) then
                     break
                 end

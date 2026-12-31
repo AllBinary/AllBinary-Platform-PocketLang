@@ -120,7 +120,7 @@ end
 def ThreadPool__m_init_0(this)
     l_pooledThread = 0
     l_i = 0
-    jfirst_N70843 = 0
+    jfirst_N70840 = 0
         if (not (ThreadPool__uget_isAlive(this) != 0)) then
             ThreadPool__uset_isAlive(this, 1)
             ThreadPool__uset_taskQueue(this, BasicArrayListD__new_0())
@@ -129,12 +129,12 @@ def ThreadPool__m_init_0(this)
             end
             l_pooledThread = 0
             l_i = 0
-            jfirst_N70843 = 1
+            jfirst_N70840 = 1
             while true do
-                if (not (jfirst_N70843 != 0)) then
+                if (not (jfirst_N70840 != 0)) then
                     l_i = ji((l_i + 1))
                 end
-                jfirst_N70843 = 0
+                jfirst_N70840 = 0
                 if (not (l_i < ThreadPool__uget_numThreads(this))) then
                     break
                 end
@@ -172,7 +172,7 @@ def ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(this, p_task)
     l_runnable = 0
     l_lowerPriorityRunnable = 0
     l_index = 0
-    jfirst_N71289 = 0
+    jfirst_N71286 = 0
     l_task = p_task
         
             if (not (ThreadPool__uget_isAlive(this) != 0)) then
@@ -189,12 +189,12 @@ def ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(this, p_task)
                 l_runnable = 0
                 l_lowerPriorityRunnable = jgetf_NULL_PRIORITY_RUNNABLE(ThreadPool__uget_threadObjectUtil(this))
                 l_index = 0
-                jfirst_N71289 = 1
+                jfirst_N71286 = 1
                 while true do
-                    if (not (jfirst_N71289 != 0)) then
+                    if (not (jfirst_N71286 != 0)) then
                         l_index = ji((l_index + 1))
                     end
-                    jfirst_N71289 = 0
+                    jfirst_N71286 = 0
                     if (not (l_index < l_size)) then
                         break
                     end

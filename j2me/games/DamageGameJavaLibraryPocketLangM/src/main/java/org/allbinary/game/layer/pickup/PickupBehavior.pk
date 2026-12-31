@@ -227,9 +227,9 @@ def PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPick
     l_nextCountedLayerInterfaceFactory = 0
     l_countedPickedUpLayerInterfaceFactory = 0
     l_index = 0
-    jfirst_N74728 = 0
+    jfirst_N74725 = 0
     l_index2 = 0
-    jfirst_N74826 = 0
+    jfirst_N74823 = 0
     l_pickedUpLayerTypeArray = p_pickedUpLayerTypeArray
         l_collidableDestroyableDamageableLayer = PickupBehavior__uget_ownerLayerInterface(this)
         l_partInterfaceArray = jm_getPartInterfaceArray_0(l_collidableDestroyableDamageableLayer)
@@ -240,12 +240,12 @@ def PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPick
         l_nextCountedLayerInterfaceFactory = 0
         l_countedPickedUpLayerInterfaceFactory = 0
         l_index = PickupBehavior__uget_countedIndex(this)
-        jfirst_N74728 = 1
+        jfirst_N74725 = 1
         while true do
-            if (not (jfirst_N74728 != 0)) then
+            if (not (jfirst_N74725 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N74728 = 0
+            jfirst_N74725 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -258,9 +258,9 @@ def PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPick
                 break
             end
             l_index2 = jr_alen(l_pickedUpLayerTypeArray)
-            jfirst_N74826 = 1
+            jfirst_N74823 = 1
             while true do
-                jfirst_N74826 = 0
+                jfirst_N74823 = 0
                 l_index2 = ji(l_index2 - 1)
                 if (not (l_index2 >= 0)) then
                     break
@@ -290,7 +290,7 @@ def PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(this, p_slotI
     l_size = 0
     l_nextCountedLayerInterfaceFactory = 0
     l_index = 0
-    jfirst_N75361 = 0
+    jfirst_N75358 = 0
     l_slotIndex = p_slotIndex
         l_currentSlot = 0
         l_collidableDestroyableDamageableLayer = PickupBehavior__uget_ownerLayerInterface(this)
@@ -301,12 +301,12 @@ def PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(this, p_slotI
         l_size = jr_alen(l_partInterfaceArray)
         l_nextCountedLayerInterfaceFactory = 0
         l_index = PickupBehavior__uget_countedIndex(this)
-        jfirst_N75361 = 1
+        jfirst_N75358 = 1
         while true do
-            if (not (jfirst_N75361 != 0)) then
+            if (not (jfirst_N75358 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75361 = 0
+            jfirst_N75358 = 0
             if (not (l_index < l_size)) then
                 break
             end

@@ -93,7 +93,7 @@ def SpecialMessageUtil__m_get_0(this)
         if (jexc != 0) then
             return 0
         end
-        if (jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL_AUTO_SELECT(OpenGLFeatureFactory__s_getInstance_0())) != 0) then
+        if (jm_isDefault_1__hU__xOpenGLFeature(Features__s_getInstance_0(), jgetf_OPENGL_AUTO_SELECT(OpenGLFeatureFactory__s_getInstance_0())) != 0) then
             jm_append_1__hS(l_stringBuffer, jm_getName_0(jgetf_OPENGL_AUTO_SELECT(OpenGLFeatureFactory__s_getInstance_0())))
             if (jexc != 0) then
                 return 0

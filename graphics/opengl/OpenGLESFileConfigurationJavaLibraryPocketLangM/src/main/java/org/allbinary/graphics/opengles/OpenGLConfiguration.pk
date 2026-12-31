@@ -188,12 +188,12 @@ def OpenGLConfiguration__m_read_0(this)
             return 0
         end
         if (jm_compareTo_2__hSS(OpenGLConfiguration__uget_tsUtil(this), l_version, jm_getName_0(jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory))) == 0) then
-            jm_setVersionSelector_1__hU(this, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory))
+            jm_setVersionSelector_1__hU__xOpenGLFeature(this, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory))
             if (jexc != 0) then
                 return 0
             end
         elif (jm_compareTo_2__hSS(OpenGLConfiguration__uget_tsUtil(this), l_version, jm_getName_0(jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory))) == 0) then
-            jm_setVersionSelector_1__hU(this, jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory))
+            jm_setVersionSelector_1__hU__xOpenGLFeature(this, jgetf_OPENGL_MINIMUM(l_openGLFeatureFactory))
             if (jexc != 0) then
                 return 0
             end
@@ -208,12 +208,12 @@ def OpenGLConfiguration__m_read_0(this)
             return 0
         end
         if (jm_compareTo_2__hSS(OpenGLConfiguration__uget_tsUtil(this), l_type, jm_getName_0(jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory))) == 0) then
-            jm_setType_1__hU(this, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory))
+            jm_setType_1__hU__xOpenGLFeature(this, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory))
             if (jexc != 0) then
                 return 0
             end
         elif (jm_compareTo_2__hSS(OpenGLConfiguration__uget_tsUtil(this), l_type, jm_getName_0(jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(l_openGLFeatureFactory))) == 0) then
-            jm_setType_1__hU(this, jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(l_openGLFeatureFactory))
+            jm_setType_1__hU__xOpenGLFeature(this, jgetf_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(l_openGLFeatureFactory))
             if (jexc != 0) then
                 return 0
             end
@@ -228,17 +228,17 @@ def OpenGLConfiguration__m_read_0(this)
             return 0
         end
         if (jm_compareTo_2__hSS(OpenGLConfiguration__uget_tsUtil(this), l_imageColor, jm_getName_0(jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory))) == 0) then
-            jm_setImageColor_1__hU(this, jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory))
+            jm_setImageColor_1__hU__xOpenGLFeature(this, jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory))
             if (jexc != 0) then
                 return 0
             end
         elif (jm_compareTo_2__hSS(OpenGLConfiguration__uget_tsUtil(this), l_imageColor, jm_getName_0(jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory))) == 0) then
-            jm_setImageColor_1__hU(this, jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory))
+            jm_setImageColor_1__hU__xOpenGLFeature(this, jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory))
             if (jexc != 0) then
                 return 0
             end
         elif (jm_compareTo_2__hSS(OpenGLConfiguration__uget_tsUtil(this), l_imageColor, jm_getName_0(jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory))) == 0) then
-            jm_setImageColor_1__hU(this, jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory))
+            jm_setImageColor_1__hU__xOpenGLFeature(this, jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory))
             if (jexc != 0) then
                 return 0
             end
@@ -253,17 +253,17 @@ def OpenGLConfiguration__m_read_0(this)
             return 0
         end
         if (jm_compareTo_2__hSS(OpenGLConfiguration__uget_tsUtil(this), l_color, jm_getName_0(jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory))) == 0) then
-            jm_setColor_1__hU(this, jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory))
+            jm_setColor_1__hU__xOpenGLFeature(this, jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory))
             if (jexc != 0) then
                 return 0
             end
         elif (jm_compareTo_2__hSS(OpenGLConfiguration__uget_tsUtil(this), l_color, jm_getName_0(jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory))) == 0) then
-            jm_setColor_1__hU(this, jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory))
+            jm_setColor_1__hU__xOpenGLFeature(this, jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory))
             if (jexc != 0) then
                 return 0
             end
         elif (jm_compareTo_2__hSS(OpenGLConfiguration__uget_tsUtil(this), l_color, jm_getName_0(jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory))) == 0) then
-            jm_setColor_1__hU(this, jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory))
+            jm_setColor_1__hU__xOpenGLFeature(this, jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory))
             if (jexc != 0) then
                 return 0
             end
@@ -286,7 +286,7 @@ def OpenGLConfiguration__m_write_0(this)
     l_fileOutputStream = 0
     l_dataOutputStream = 0
     l_e = 0
-    jsave_N75549 = 0
+    jsave_N75537 = 0
         l_closeable = NullCloseable__sget_NULL_CLOSEABLE()
         while true do
             PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit("jls_6bcb755cd2c2cbdb")), jm_toString_0(this)), this, jr_str(jr_lit("jls_80d0afcb851477df")))
@@ -350,14 +350,14 @@ def OpenGLConfiguration__m_write_0(this)
         end
             break
         end
-        jsave_N75549 = jexc
+        jsave_N75537 = jexc
         jexc = 0
             jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable)
             if (jexc != 0) then
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N75549
+            jexc = jsave_N75537
         end
         if (jexc != 0) then
             return 0
@@ -372,19 +372,19 @@ def OpenGLConfiguration__m_init_0(this)
         if (jexc != 0) then
             return 0
         end
-        if (jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0())) != 0) then
+        if (jm_isChangedFeature_1__hU__xFeature(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0())) != 0) then
             l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0()
             if (jexc != 0) then
                 return 0
             end
             if (jm_isOpenGL_0(this) != 0) then
-                if (((jm_isFeature_1__hU(l_features, jgetf_OPENGL_2D(l_openGLFeatureFactory)) != 0) or (jm_isFeature_1__hU(l_features, jgetf_OPENGL_3D(l_openGLFeatureFactory)) != 0)) or (jm_isFeature_1__hU(l_features, jgetf_OPENGL_2D_AND_3D(l_openGLFeatureFactory)) != 0)) then
-                    if (not (jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0)) then
+                if (((jm_isFeature_1__hU__xOpenGLFeature(l_features, jgetf_OPENGL_2D(l_openGLFeatureFactory)) != 0) or (jm_isFeature_1__hU__xOpenGLFeature(l_features, jgetf_OPENGL_3D(l_openGLFeatureFactory)) != 0)) or (jm_isFeature_1__hU__xOpenGLFeature(l_features, jgetf_OPENGL_2D_AND_3D(l_openGLFeatureFactory)) != 0)) then
+                    if (not (jm_isDefault_1__hU__xOpenGLFeature(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0)) then
                         jm_putF_3__hSOS(OpenGLConfiguration__uget_logUtil(this), jr_str(jr_lit("jls_70c06d349db19bbc")), this, jgetf_INIT(OpenGLConfiguration__uget_commonStrings(this)))
                         if (jexc != 0) then
                             return 0
                         end
-                        jm_addDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))
+                        jm_addDefault_1__hU__xOpenGLFeature(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))
                         if (jexc != 0) then
                             return 0
                         end
@@ -434,7 +434,7 @@ def OpenGLConfiguration__m_init_0(this)
                 end
             end
         else
-            if ((jm_isOpenGL_0(this) != 0) and (not (jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0))) then
+            if ((jm_isOpenGL_0(this) != 0) and (not (jm_isDefault_1__hU__xOpenGLFeature(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0))) then
                 PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_50592375a94d8c79")), this, jgetf_INIT(OpenGLConfiguration__uget_commonStrings(this)))
                 if (jexc != 0) then
                     return 0
@@ -504,17 +504,17 @@ def OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean(this, p_gameFeature, 
                     end
                     if (l_colorLocked != 0) then
                         if (l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory)) then
-                            jm_setColor_1__hU(this, jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory))
+                            jm_setColor_1__hU__xOpenGLFeature(this, jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory))
                             if (jexc != 0) then
                                 return 0
                             end
                         elif (l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_565(l_openGLFeatureFactory)) then
-                            jm_setColor_1__hU(this, jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory))
+                            jm_setColor_1__hU__xOpenGLFeature(this, jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory))
                             if (jexc != 0) then
                                 return 0
                             end
                         elif (l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory)) then
-                            jm_setColor_1__hU(this, jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory))
+                            jm_setColor_1__hU__xOpenGLFeature(this, jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory))
                             if (jexc != 0) then
                                 return 0
                             end

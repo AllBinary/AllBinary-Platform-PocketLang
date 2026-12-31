@@ -55,7 +55,7 @@ def IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width, p_height, p
     l_size = 0
     l_imageArray = 0
     l_index = 0
-    jfirst_N71315 = 0
+    jfirst_N71309 = 0
     IndexedAnimationToImageArrayUtil__clinit()
     l_width = p_width
     l_height = p_height
@@ -69,12 +69,12 @@ def IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO(p_width, p_height, p
             return 0
         end
         l_index = 0
-        jfirst_N71315 = 1
+        jfirst_N71309 = 1
         while true do
-            if (not (jfirst_N71315 != 0)) then
+            if (not (jfirst_N71309 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71315 = 0
+            jfirst_N71309 = 0
             if (not (l_index < l_size)) then
                 break
             end

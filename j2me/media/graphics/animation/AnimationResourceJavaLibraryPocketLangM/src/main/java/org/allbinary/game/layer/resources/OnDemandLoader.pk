@@ -72,7 +72,7 @@ def OnDemandLoader__m_init_3__pOIS__xImageCache_int_String(this, p_imageCache, p
         if (jexc != 0) then
             return 0
         end
-        if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_LOAD_ALL(MainFeatureFactory__s_getInstance_0())) != 0) then
+        if (jm_isFeature_1__hU__xFeature(Features__s_getInstance_0(), jgetf_LOAD_ALL(MainFeatureFactory__s_getInstance_0())) != 0) then
             if (jm_isInitialized_0(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this)) != 0) then
                 return 0
             end
@@ -100,16 +100,16 @@ def OnDemandLoader__m_initAll_2__pOS__xImageCache_String(this, p_imageCache, p_l
     l_portion = 0
     l_onDemandResources = 0
     l_onDemandIndex = 0
-    jfirst_N70827 = 0
+    jfirst_N70824 = 0
     l_imageCache = p_imageCache
     l_loadingString = p_loadingString
         l_index = 0
         l_portion = 120
         l_onDemandResources = 0
         l_onDemandIndex = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this))
-        jfirst_N70827 = 1
+        jfirst_N70824 = 1
         while true do
-            jfirst_N70827 = 0
+            jfirst_N70824 = 0
             l_onDemandIndex = ji(l_onDemandIndex - 1)
             if (not (l_onDemandIndex >= 0)) then
                 break
@@ -142,7 +142,7 @@ def OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayList
     l_onDemandArray = 0
     l_onDemandResources = 0
     l_onDemandIndex = 0
-    jfirst_N71451 = 0
+    jfirst_N71448 = 0
     l_layerPlacementInterfaceBasicArrayListFactoryInterface = p_layerPlacementInterfaceBasicArrayListFactoryInterface
     l_imageCache = p_imageCache
     l_level = p_level
@@ -163,9 +163,9 @@ def OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayList
         end
         l_onDemandResources = 0
         l_onDemandIndex = jr_alen(l_onDemandArray)
-        jfirst_N71451 = 1
+        jfirst_N71448 = 1
         while true do
-            jfirst_N71451 = 0
+            jfirst_N71448 = 0
             l_onDemandIndex = ji(l_onDemandIndex - 1)
             if (not (l_onDemandIndex >= 0)) then
                 break

@@ -178,7 +178,7 @@ def DemoCanvas__initFields(this)
     if (jexc != 0) then
         return 0
     end
-    DemoCanvas__uset_isSingleKeyRepeatableProcessing(this, jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SINGLE_KEY_REPEAT_PRESS(InputFeatureFactory__s_getInstance_0())))
+    DemoCanvas__uset_isSingleKeyRepeatableProcessing(this, jm_isFeature_1__hU__xInputFeature(Features__s_getInstance_0(), jgetf_SINGLE_KEY_REPEAT_PRESS(InputFeatureFactory__s_getInstance_0())))
     if (jexc != 0) then
         return 0
     end
@@ -250,12 +250,12 @@ def DemoCanvas__init_7(this, p_abeClientInformation, p_commandListener, p_highSc
             return 0
         end
         if (l_isContinue != 0) then
-            jm_addCommand_1__hU(this, jgetf_CONTINUE_COMMAND(GameCommandsFactory__s_getInstance_0()))
+            jm_addCommand_1__hU__xCommand(this, jgetf_CONTINUE_COMMAND(GameCommandsFactory__s_getInstance_0()))
             if (jexc != 0) then
                 return 0
             end
         end
-        if (jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0())) != 0) then
+        if (jm_isChangedFeature_1__hU__xGameFeature(ChangedGameFeatureListener__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0())) != 0) then
             jm_mediaInit_0(this)
             if (jexc != 0) then
                 return 0
@@ -366,7 +366,7 @@ def DemoCanvas__m_getCustomCommands_0(this)
             if (jexc != 0) then
                 return 0
             end
-            jm_add_1__hU(l_commandList, jgetf_START_COMMAND(l_gameCommandsFactory))
+            jm_add_1__hU__xCommand(l_commandList, jgetf_START_COMMAND(l_gameCommandsFactory))
             if (jexc != 0) then
                 return 0
             end
@@ -380,13 +380,13 @@ def DemoCanvas__m_getCustomCommands_0(this)
                     return 0
                 end
                 if ((jm_size_0(l_list) > 0) and (not (jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0)) != 0))) then
-                    jm_add_1__hU(l_commandList, jgetf_BUY_COMMAND(l_gameCommandsFactory))
+                    jm_add_1__hU__xCommand(l_commandList, jgetf_BUY_COMMAND(l_gameCommandsFactory))
                     if (jexc != 0) then
                         return 0
                     end
                 end
             end
-            jm_add_1__hU(l_commandList, jgetf_DISPLAY(HighScoreCommands__s_getInstance_0()))
+            jm_add_1__hU__xCommand(l_commandList, jgetf_DISPLAY(HighScoreCommands__s_getInstance_0()))
             if (jexc != 0) then
                 return 0
             end
@@ -396,20 +396,20 @@ def DemoCanvas__m_getCustomCommands_0(this)
                     break
                 end
                 if (SWTUtil__sget_isSWT() != 0) then
-                    jm_add_1__hU(l_commandList, GameInputMappingCanvas__sget_DISPLAY())
+                    jm_add_1__hU__xCommand(l_commandList, GameInputMappingCanvas__sget_DISPLAY())
                     if (jexc != 0) then
                         break
                     end
                 elif (not (l_isOverScan != 0)) then
-                    jm_add_1__hU(l_commandList, jgetf_DISPLAY_OPTIONS(l_gameCommandsFactory))
+                    jm_add_1__hU__xCommand(l_commandList, jgetf_DISPLAY_OPTIONS(l_gameCommandsFactory))
                     if (jexc != 0) then
                         break
                     end
-                    jm_add_1__hU(l_commandList, jgetf_DISPLAY_LOAD_FORM(l_gameCommandsFactory))
+                    jm_add_1__hU__xCommand(l_commandList, jgetf_DISPLAY_LOAD_FORM(l_gameCommandsFactory))
                     if (jexc != 0) then
                         break
                     end
-                    jm_add_1__hU(l_commandList, GameInputMappingCanvas__sget_DISPLAY())
+                    jm_add_1__hU__xCommand(l_commandList, GameInputMappingCanvas__sget_DISPLAY())
                     if (jexc != 0) then
                         break
                     end
@@ -423,7 +423,7 @@ def DemoCanvas__m_getCustomCommands_0(this)
             if (jexc != 0) then
                 return 0
             end
-            jm_add_1__hU(l_commandList, jgetf_DISPLAY_ABOUT(l_gameCommandsFactory))
+            jm_add_1__hU__xCommand(l_commandList, jgetf_DISPLAY_ABOUT(l_gameCommandsFactory))
             if (jexc != 0) then
                 return 0
             end
@@ -441,7 +441,7 @@ def DemoCanvas__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
     l_commandArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N106982 = 0
+    jfirst_N106949 = 0
     l_cmdListener = p_cmdListener
         jm_removeAllCommands_0(this)
         if (jexc != 0) then
@@ -453,12 +453,12 @@ def DemoCanvas__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
         end
         l_size = jr_alen(l_commandArray)
         l_index = 0
-        jfirst_N106982 = 1
+        jfirst_N106949 = 1
         while true do
-            if (not (jfirst_N106982 != 0)) then
+            if (not (jfirst_N106949 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N106982 = 0
+            jfirst_N106949 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -519,7 +519,7 @@ def DemoCanvas__m_initMenu_0(this)
         if (jexc != 0) then
             return 0
         end
-        l_items = jm_getInstance_3__hUUU(l_commandTextItemArrayFactory, jm_getCommandStack_0(this), jgetf_BLACK(DemoCanvas__uget_basicColorFactory(this)), jgetf_WHITE(DemoCanvas__uget_basicColorFactory(this)))
+        l_items = jm_getInstance_3__hUUU__xABStack_BasicColor_BasicColor(l_commandTextItemArrayFactory, jm_getCommandStack_0(this), jgetf_BLACK(DemoCanvas__uget_basicColorFactory(this)), jgetf_WHITE(DemoCanvas__uget_basicColorFactory(this)))
         if (jexc != 0) then
             return 0
         end
@@ -535,7 +535,7 @@ def DemoCanvas__m_initMenu_0(this)
         if (jexc != 0) then
             return 0
         end
-        l_scrollSelectionForm = CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_items, l_rectangle, l_formType, 15, 1, jgetf_BLACK(DemoCanvas__uget_basicColorFactory(this)), jgetf_WHITE(DemoCanvas__uget_basicColorFactory(this)))
+        l_scrollSelectionForm = CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU__xString_ABCustomItemA_Rectangle_FormType_int_boolean_BasicColor_BasicColor(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_items, l_rectangle, l_formType, 15, 1, jgetf_BLACK(DemoCanvas__uget_basicColorFactory(this)), jgetf_WHITE(DemoCanvas__uget_basicColorFactory(this)))
         if (jexc != 0) then
             return 0
         end
@@ -1319,7 +1319,7 @@ def DemoCanvas__m_run_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_isFeature_1__hU(l_features, jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0())) != 0) then
+            if (jm_isFeature_1__hU__xFeature(l_features, jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0())) != 0) then
                 jm_end_0(l_progressCanvas)
                 if (jexc != 0) then
                     break
@@ -1346,7 +1346,7 @@ def DemoCanvas__m_run_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory)) != 0) then
+            if (jm_isDefault_1__hU__xOpenGLFeature(l_features, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory)) != 0) then
                 while ((DemoCanvas__uget_gameCanvas(this) == NullGameCanvas__s_getInstance_0()) or (not (jm_isInitialized_0(DemoCanvas__uget_gameCanvas(this)) != 0))) do
                     jm_setStartTimeTNT_0(DemoCanvas__uget_loopTimeHelper(this))
                     if (jexc != 0) then
@@ -1385,7 +1385,7 @@ def DemoCanvas__m_run_0(this)
                     break
                 end
             end
-            if ((jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory)) != 0) or (J2MEUtil__s_isHTML_0() != 0)) then
+            if ((jm_isDefault_1__hU__xOpenGLFeature(l_features, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory)) != 0) or (J2MEUtil__s_isHTML_0() != 0)) then
                 l_demoGameRunnable = DemoGameRunnable__new_1(this)
                 if (jexc != 0) then
                     break
@@ -1487,7 +1487,7 @@ def DemoCanvas__m_setRunning_1__pZ(this, p_running)
             end
             if (l_running != 0) then
             else
-                if ((((jm_isDefault_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory)) != 0) or (J2MEUtil__s_isHTML_0() != 0))) or (SWTUtil__sget_isSWT() != 0)) then
+                if ((((jm_isDefault_1__hU__xOpenGLFeature(l_features, jgetf_OPENGL(l_openGLFeatureFactory)) != 0) or (J2MEUtil__s_isHTML_0() != 0))) or (SWTUtil__sget_isSWT() != 0)) then
                     l_currentDisplayableFactory = CurrentDisplayableFactory__s_getInstance_0()
                     if (jexc != 0) then
                         break
@@ -1542,7 +1542,7 @@ def DemoCanvas__m_end_0(this)
         if (jexc != 0) then
             return 0
         end
-        if (jm_isFeature_1__hU(l_features, jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0())) != 0) then
+        if (jm_isFeature_1__hU__xFeature(l_features, jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0())) != 0) then
             jm_start_0(l_progressCanvas)
             if (jexc != 0) then
                 return 0
@@ -1740,7 +1740,7 @@ def DemoCanvas__m_isRunningInAnotherThread_0(this)
         if (jexc != 0) then
             return 0
         end
-        if (jm_isDefault_1__hU(l_features, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory)) != 0) then
+        if (jm_isDefault_1__hU__xOpenGLFeature(l_features, jgetf_OPENGL_AS_GAME_THREAD(l_openGLFeatureFactory)) != 0) then
             return 1
         else
             return jm_isRunning_0(this)

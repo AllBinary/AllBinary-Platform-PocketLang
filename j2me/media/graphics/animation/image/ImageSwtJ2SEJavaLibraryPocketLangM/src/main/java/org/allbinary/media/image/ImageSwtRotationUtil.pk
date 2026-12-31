@@ -98,7 +98,7 @@ def ImageSwtRotationUtil__m_getRotatedImage_2__pOI__xSwtGraphicsImage_int(this, 
     l_totalAngle = 0
     l_bufferedImage = p_bufferedImage
     l_totalAngle = p_totalAngle
-        if (not (jm_isFeature_1__hU(ImageSwtRotationUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageSwtRotationUtil__uget_gameFeatureFactory(this))) != 0)) then
+        if (not (jm_isFeature_1__hU__xFeature(ImageSwtRotationUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageSwtRotationUtil__uget_gameFeatureFactory(this))) != 0)) then
             jm_putF_3__hSOS(ImageSwtRotationUtil__uget_logUtil(this), ImageSwtRotationUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageSwtRotationUtil__uget_commonStrings(this)))
             if (jexc != 0) then
                 return 0
@@ -118,7 +118,7 @@ def ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD__xSwtGraphicsImage_SwtGrap
     l_newBufferedImage = p_newBufferedImage
     l_gc = p_gc
     l_angle = p_angle
-        if (not (jm_isFeature_1__hU(ImageSwtRotationUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageSwtRotationUtil__uget_gameFeatureFactory(this))) != 0)) then
+        if (not (jm_isFeature_1__hU__xFeature(ImageSwtRotationUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageSwtRotationUtil__uget_gameFeatureFactory(this))) != 0)) then
             jm_putF_3__hSOS(ImageSwtRotationUtil__uget_logUtil(this), ImageSwtRotationUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageSwtRotationUtil__uget_commonStrings(this)))
             if (jexc != 0) then
                 return 0
@@ -163,7 +163,7 @@ def ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int(
     l_angle = 0
     l_size = 0
     l_index = 0
-    jfirst_N76841 = 0
+    jfirst_N76835 = 0
     l_bufferedImage = p_bufferedImage
     l_numberOfFrames = p_numberOfFrames
     l_totalAngle = p_totalAngle
@@ -174,12 +174,12 @@ def ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int(
         l_angle = 0
         l_size = jr_alen(l_bufferedImageArray)
         l_index = 0
-        jfirst_N76841 = 1
+        jfirst_N76835 = 1
         while true do
-            if (not (jfirst_N76841 != 0)) then
+            if (not (jfirst_N76835 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N76841 = 0
+            jfirst_N76835 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -209,7 +209,7 @@ def ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA(this, p_
     l_rowIndex = 0
     l_nextBufferedImage = 0
     l_index = 0
-    jfirst_N77831 = 0
+    jfirst_N77825 = 0
     l_bufferedImageArray = p_bufferedImageArray
         l_columns = 9
         l_rows = 0
@@ -249,12 +249,12 @@ def ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA(this, p_
         l_rowIndex = 0
         l_nextBufferedImage = 0
         l_index = 0
-        jfirst_N77831 = 1
+        jfirst_N77825 = 1
         while true do
-            if (not (jfirst_N77831 != 0)) then
+            if (not (jfirst_N77825 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N77831 = 0
+            jfirst_N77825 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -270,7 +270,7 @@ def ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA(this, p_
             if (jexc != 0) then
                 break
             end
-            jm_drawImage_9__hOIIUIIIII(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), ji(jr_imul(jgetf_width(l_imageData), l_columnIndex)), ji(jr_imul(jgetf_height(l_imageData), l_rowIndex)), jgetf_width(l_imageData), jgetf_height(l_imageData))
+            jm_drawImage_9__hOIIUIIIII__xSwtGraphicsImage_int_int_int_int_int_int_int_int(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), ji(jr_imul(jgetf_width(l_imageData), l_columnIndex)), ji(jr_imul(jgetf_height(l_imageData), l_rowIndex)), jgetf_width(l_imageData), jgetf_height(l_imageData))
             if (jexc != 0) then
                 break
             end

@@ -133,7 +133,7 @@ def TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_Bas
     l_gameKeyEvent = 0
     l_size = 0
     l_index = 0
-    jfirst_N79359 = 0
+    jfirst_N79347 = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_list = p_list
         
@@ -144,12 +144,12 @@ def TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_Bas
                 return 0
             end
             l_index = 0
-            jfirst_N79359 = 1
+            jfirst_N79347 = 1
             while true do
-                if (not (jfirst_N79359 != 0)) then
+                if (not (jfirst_N79347 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N79359 = 0
+                jfirst_N79347 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -161,7 +161,7 @@ def TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_Bas
                 if (jexc != 0) then
                     break
                 end
-                jm_processEvent_2__hOU(jr_aget(TestingInputSingleton__uget_inputProcessorArray(this), l_key), l_allbinaryLayerManager, GameKeyEvent__sget_NONE())
+                jm_processEvent_2__hOU__xAllBinaryLayerManager_GameKeyEvent(jr_aget(TestingInputSingleton__uget_inputProcessorArray(this), l_key), l_allbinaryLayerManager, GameKeyEvent__sget_NONE())
                 if (jexc != 0) then
                     break
                 end
@@ -176,7 +176,7 @@ def TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager(this, p_
     l_allbinaryLayerManager = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
         
-            jm_processInputList_2__hOU(this, l_allbinaryLayerManager, jm_getGameKeyEventList_0(this))
+            jm_processInputList_2__hOU__xAllBinaryLayerManager_BasicArrayList(this, l_allbinaryLayerManager, jm_getGameKeyEventList_0(this))
             if (jexc != 0) then
                 return 0
             end

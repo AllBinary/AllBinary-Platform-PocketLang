@@ -141,7 +141,7 @@ def CommandFormInputProcessor__m_processCommand_0(this)
         if (jexc != 0) then
             return 0
         end
-        if (((SWTUtil__sget_isSWT() != 0) and (jm_isFeature_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory)) != 0)) and (l_command != jgetf_EXIT_COMMAND(GameCommandsFactory__s_getInstance_0()))) then
+        if (((SWTUtil__sget_isSWT() != 0) and (jm_isFeature_1__hU__xOpenGLFeature(l_features, jgetf_OPENGL(l_openGLFeatureFactory)) != 0)) and (l_command != jgetf_EXIT_COMMAND(GameCommandsFactory__s_getInstance_0()))) then
             jm_run_0(CommandRunnable__new_2(this, l_command))
             if (jexc != 0) then
                 return 0
@@ -167,7 +167,7 @@ def CommandFormInputProcessor__m_processInputList_0(this)
     l_key = 0
     l_gameKeyEvent = 0
     l_index = 0
-    jfirst_N83831 = 0
+    jfirst_N83807 = 0
     l_e = 0
         while true do
             l_motionInputsIndex = jm_processMotionInputs_0(this)
@@ -185,12 +185,12 @@ def CommandFormInputProcessor__m_processInputList_0(this)
             l_key = 0
             l_gameKeyEvent = 0
             l_index = 0
-            jfirst_N83831 = 1
+            jfirst_N83807 = 1
             while true do
-                if (not (jfirst_N83831 != 0)) then
+                if (not (jfirst_N83807 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N83831 = 0
+                jfirst_N83807 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -216,13 +216,13 @@ def CommandFormInputProcessor__m_processInputList_0(this)
                 break
             end
             if ((l_size > 0) or (l_motionInputsIndex >= 0)) then
-                jreturn_N84169 = 1
+                jreturn_N84145 = 1
                 if jexc != 0 then break end
-                return jreturn_N84169
+                return jreturn_N84145
             else
-                jreturn_N84149 = ((-1))
+                jreturn_N84125 = ((-1))
                 if jexc != 0 then break end
-                return jreturn_N84149
+                return jreturn_N84125
             end
             break
         end

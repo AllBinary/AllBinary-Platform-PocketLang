@@ -108,7 +108,7 @@ def ImageCopyUtil__m_createImage_1__pO__xImage(this, p_originalImage)
     l_originalImage = 0
     l_image = 0
     l_originalImage = p_originalImage
-        if (not (jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))) != 0)) then
+        if (not (jm_isFeature_1__hU__xFeature(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))) != 0)) then
             jm_put_4__hSOSO(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)), Exception__new_0())
             if (jexc != 0) then
                 return 0
@@ -147,7 +147,7 @@ def ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(this, p_orig
     l_originalImage = p_originalImage
     l_canvasScale = p_canvasScale
     l_resize = p_resize
-        if (not (jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))) != 0)) then
+        if (not (jm_isFeature_1__hU__xFeature(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))) != 0)) then
             jm_put_4__hSOSO(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)), Exception__new_0())
             if (jexc != 0) then
                 return 0

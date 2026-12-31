@@ -131,7 +131,7 @@ def ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean(thi
     l_bufferedImage = 0
     l_imageData = 0
     l_index = 0
-    jfirst_N102028 = 0
+    jfirst_N101986 = 0
     l_newWidth = 0
     l_newHeight = 0
     l_bufferedImageArray = p_bufferedImageArray
@@ -145,12 +145,12 @@ def ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean(thi
         l_bufferedImage = 0
         l_imageData = 0
         l_index = 0
-        jfirst_N102028 = 1
+        jfirst_N101986 = 1
         while true do
-            if (not (jfirst_N102028 != 0)) then
+            if (not (jfirst_N101986 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N102028 = 0
+            jfirst_N101986 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -185,7 +185,7 @@ def ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean(
     l_bufferedImage = 0
     l_imageData = 0
     l_index = 0
-    jfirst_N102703 = 0
+    jfirst_N102661 = 0
     l_newWidth = 0
     l_newHeight = 0
     l_bufferedImageArray = p_bufferedImageArray
@@ -199,12 +199,12 @@ def ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean(
         l_bufferedImage = 0
         l_imageData = 0
         l_index = 0
-        jfirst_N102703 = 1
+        jfirst_N102661 = 1
         while true do
-            if (not (jfirst_N102703 != 0)) then
+            if (not (jfirst_N102661 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N102703 = 0
+            jfirst_N102661 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -238,7 +238,7 @@ def ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boole
     l_size = 0
     l_scaledBufferedImageArray = 0
     l_index = 0
-    jfirst_N103306 = 0
+    jfirst_N103264 = 0
     l_bufferedImageArray = p_bufferedImageArray
     l_width = p_width
     l_height = p_height
@@ -249,12 +249,12 @@ def ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boole
             return 0
         end
         l_index = 0
-        jfirst_N103306 = 1
+        jfirst_N103264 = 1
         while true do
-            if (not (jfirst_N103306 != 0)) then
+            if (not (jfirst_N103264 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N103306 = 0
+            jfirst_N103264 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -381,7 +381,7 @@ def ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boole
         if (jexc != 0) then
             return 0
         end
-        jm_drawImage_9__hOIIUUIIII(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), 0, 0, l_newWidth, l_newHeight)
+        jm_drawImage_9__hOIIUUIIII__xSwtGraphicsImage_int_int_int_int_int_int_int_int(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), 0, 0, l_newWidth, l_newHeight)
         if (jexc != 0) then
             return 0
         end
@@ -522,7 +522,7 @@ def ImageUtil_1__m_paintControl_1__pO__xPaintEvent(this, p_event)
                 if (jexc != 0) then
                     return 0
                 end
-                jm_drawImage_9__hOIIUUIIII(l_gc, ImageUtil_1__uget_c_image(this), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), 0, 0, ImageUtil_1__uget_c_width(this), ImageUtil_1__uget_c_height(this))
+                jm_drawImage_9__hOIIUUIIII__xSwtGraphicsImage_int_int_int_int_int_int_int_int(l_gc, ImageUtil_1__uget_c_image(this), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), 0, 0, ImageUtil_1__uget_c_width(this), ImageUtil_1__uget_c_height(this))
                 if (jexc != 0) then
                     return 0
                 end

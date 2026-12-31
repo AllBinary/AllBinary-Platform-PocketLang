@@ -90,7 +90,7 @@ def DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager
     return 0
 end
 def DemoGameMidlet__m_createGameCanvasRunnableInterface_0(this)
-        return jm_createGameCanvasRunnable_1__hU(this, jm_createGameLayerManager_0(this))
+        return jm_createGameCanvasRunnable_1__hU__xAllBinaryGameLayerManager(this, jm_createGameLayerManager_0(this))
     return 0
     return 0
 end
@@ -146,7 +146,7 @@ def DemoGameMidlet__m_createGame_0(this)
             if (jexc != 0) then
                 return 0
             end
-            jm_setStartStateHashtable_1__hU(this, jgetf_NULL_TABLE(StdUtil__s_getInstance_0()))
+            jm_setStartStateHashtable_1__hU__xABHashtable(this, jgetf_NULL_TABLE(StdUtil__s_getInstance_0()))
             if (jexc != 0) then
                 return 0
             end

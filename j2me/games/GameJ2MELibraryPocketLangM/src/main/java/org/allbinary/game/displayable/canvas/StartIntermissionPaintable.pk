@@ -142,7 +142,7 @@ def StartIntermissionPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
     l_displayInfo = 0
     l_beginWidth = 0
     l_index = 0
-    jfirst_N83959 = 0
+    jfirst_N83953 = 0
     l_graphics = p_graphics
         jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics)
         if (jexc != 0) then
@@ -166,12 +166,12 @@ def StartIntermissionPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
         end
         l_beginWidth = 0
         l_index = ji((jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(this)) - 1))
-        jfirst_N83959 = 1
+        jfirst_N83953 = 1
         while true do
-            if (not (jfirst_N83959 != 0)) then
+            if (not (jfirst_N83953 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N83959 = 0
+            jfirst_N83953 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -204,7 +204,7 @@ end
 def StartIntermissionPaintable__m_update_0(this)
     l_level = 0
     l_index = 0
-    jfirst_N84705 = 0
+    jfirst_N84699 = 0
         l_level = jm_getCurrentLevel_0(jm_getGameInfo_0(jm_getLayerManager_0(StartIntermissionPaintable__uget_gameCanvas(this))))
         if (jexc != 0) then
             return 0
@@ -214,12 +214,12 @@ def StartIntermissionPaintable__m_update_0(this)
             return 0
         end
         l_index = ji((jr_alen(StartIntermissionPaintable__uget_stringArray(this)) - 1))
-        jfirst_N84705 = 1
+        jfirst_N84699 = 1
         while true do
-            if (not (jfirst_N84705 != 0)) then
+            if (not (jfirst_N84699 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N84705 = 0
+            jfirst_N84699 = 0
             if (not (l_index >= 1)) then
                 break
             end

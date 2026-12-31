@@ -186,7 +186,7 @@ def WeaponLayer__m_setGroupInterfaces_0(this)
             return 0
         end
         if (jr_aget(jm_getGroupInterface_0(WeaponLayer__uget_sourceLayerInterface(this)), 0) == jgetf_ENEMY(l_basicGroupFactory)) then
-            jm_setGroupInterface_1__hU(this, jgetf_ENEMY_ARRAY(l_basicGroupFactory))
+            jm_setGroupInterface_1__hU__xGroupA(this, jgetf_ENEMY_ARRAY(l_basicGroupFactory))
             if (jexc != 0) then
                 return 0
             end

@@ -138,7 +138,7 @@ def VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int(this, p_points, p_w
                     if (not (l_index < l_size2)) then
                         break
                     end
-                    jm_add_1__hU__xGPoint(l_pointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_nextPoints, l_index), 0), jr_aget(jr_aget(l_nextPoints, l_index), 1)))
+                    jm_add_1__hU__xGPoint(l_pointBasicArrayList, jm_createXY_2__hUU__xint_int(l_pointFactory, jr_aget(jr_aget(l_nextPoints, l_index), 0), jr_aget(jr_aget(l_nextPoints, l_index), 1)))
                     if (jexc != 0) then
                         break
                     end

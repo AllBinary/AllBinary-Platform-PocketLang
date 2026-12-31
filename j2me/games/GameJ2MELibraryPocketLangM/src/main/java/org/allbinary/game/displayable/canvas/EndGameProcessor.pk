@@ -81,7 +81,7 @@ def EndGameProcessor__m_process_0(this)
                         if (jexc != 0) then
                             return 0
                         end
-                        jm_setGameState_1__hU(EndGameProcessor__uget_gameCanvas(this), jgetf_SHOW_HIGH_SCORE_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)))
+                        jm_setGameState_1__hU__xGameState(EndGameProcessor__uget_gameCanvas(this), jgetf_SHOW_HIGH_SCORE_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)))
                         if (jexc != 0) then
                             return 0
                         end
@@ -91,7 +91,7 @@ def EndGameProcessor__m_process_0(this)
                         end
                     end
                 elif (jm_getGameState_0(EndGameProcessor__uget_gameCanvas(this)) == jgetf_SHOW_HIGH_SCORE_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this))) then
-                    jm_setGameState_1__hU(EndGameProcessor__uget_gameCanvas(this), jgetf_SHOW_END_RESULT_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)))
+                    jm_setGameState_1__hU__xGameState(EndGameProcessor__uget_gameCanvas(this), jgetf_SHOW_END_RESULT_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)))
                     if (jexc != 0) then
                         return 0
                     end

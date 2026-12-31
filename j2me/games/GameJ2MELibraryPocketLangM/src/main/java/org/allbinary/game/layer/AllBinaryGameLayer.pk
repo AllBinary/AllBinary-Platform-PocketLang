@@ -135,7 +135,7 @@ def AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObje
     return 0
 end
 def AllBinaryGameLayer__m_onViewPositionChangeEvent_0(this)
-        jm_onChangeEvent_1__hU(this, AllBinaryGameLayer__uget_viewPositionEvent(this))
+        jm_onChangeEvent_1__hU__xViewPositionEvent(this, AllBinaryGameLayer__uget_viewPositionEvent(this))
         if (jexc != 0) then
             return 0
         end

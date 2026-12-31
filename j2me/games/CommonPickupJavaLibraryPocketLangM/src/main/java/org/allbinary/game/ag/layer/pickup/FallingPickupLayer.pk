@@ -67,7 +67,7 @@ end
 def FallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
     l_allBinaryLayerManager = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
-        jm_setPosition_3__hUUU(this, FallingPickupLayer__uget_x(this), ji((FallingPickupLayer__uget_y(this) + 1)), FallingPickupLayer__uget_z(this))
+        jm_setPosition_3__hUPU__xint_int_int(this, FallingPickupLayer__uget_x(this), ji((FallingPickupLayer__uget_y(this) + 1)), FallingPickupLayer__uget_z(this))
         if (jexc != 0) then
             return 0
         end

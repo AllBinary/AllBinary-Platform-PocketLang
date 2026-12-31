@@ -61,35 +61,35 @@ def GameFeatureItemStateListener__init_1(this, p_gameOptionsForm)
         if (jexc != 0) then
             return 0
         end
-        GameFeatureItemStateListener__s_add_1__hU(jgetf_ARTIFICIAL_INTELLEGENCE_PROCESSOR(l_gameFeatureFactory))
+        GameFeatureItemStateListener__s_add_1__hU__xGameFeature(jgetf_ARTIFICIAL_INTELLEGENCE_PROCESSOR(l_gameFeatureFactory))
         if (jexc != 0) then
             return 0
         end
-        GameFeatureItemStateListener__s_add_1__hU(jgetf_COLLIDABLE_INTERFACE_LAYER_PROCESSOR(l_gameFeatureFactory))
+        GameFeatureItemStateListener__s_add_1__hU__xGameFeature(jgetf_COLLIDABLE_INTERFACE_LAYER_PROCESSOR(l_gameFeatureFactory))
         if (jexc != 0) then
             return 0
         end
-        GameFeatureItemStateListener__s_add_1__hU(jgetf_DAMAGE_FLOATERS(l_gameFeatureFactory))
+        GameFeatureItemStateListener__s_add_1__hU__xGameFeature(jgetf_DAMAGE_FLOATERS(l_gameFeatureFactory))
         if (jexc != 0) then
             return 0
         end
-        GameFeatureItemStateListener__s_add_1__hU(jgetf_DROPPED_ITEMS(l_gameFeatureFactory))
+        GameFeatureItemStateListener__s_add_1__hU__xGameFeature(jgetf_DROPPED_ITEMS(l_gameFeatureFactory))
         if (jexc != 0) then
             return 0
         end
-        GameFeatureItemStateListener__s_add_1__hU(jgetf_GAME_INPUT_LAYER_PROCESSOR(l_gameFeatureFactory))
+        GameFeatureItemStateListener__s_add_1__hU__xGameFeature(jgetf_GAME_INPUT_LAYER_PROCESSOR(l_gameFeatureFactory))
         if (jexc != 0) then
             return 0
         end
-        GameFeatureItemStateListener__s_add_1__hU(jgetf_HEALTH_BARS(l_gameFeatureFactory))
+        GameFeatureItemStateListener__s_add_1__hU__xGameFeature(jgetf_HEALTH_BARS(l_gameFeatureFactory))
         if (jexc != 0) then
             return 0
         end
-        GameFeatureItemStateListener__s_add_1__hU(jgetf_SOUND(l_gameFeatureFactory))
+        GameFeatureItemStateListener__s_add_1__hU__xGameFeature(jgetf_SOUND(l_gameFeatureFactory))
         if (jexc != 0) then
             return 0
         end
-        GameFeatureItemStateListener__s_add_1__hU(jgetf_TICKABLE_LAYER_PROCESSOR(l_gameFeatureFactory))
+        GameFeatureItemStateListener__s_add_1__hU__xGameFeature(jgetf_TICKABLE_LAYER_PROCESSOR(l_gameFeatureFactory))
         if (jexc != 0) then
             return 0
         end

@@ -96,7 +96,7 @@ def BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterf
     l_portion = 0
     l_abeClientInformation = p_abeClientInformation
     l_portion = p_portion
-        if (jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0())) != 0) then
+        if (jm_isChangedFeature_1__hU__xInputFeature(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0())) != 0) then
             jm_init_1__hO__xAbeClientInformationInterface(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0()), l_abeClientInformation)
             if (jexc != 0) then
                 return 0
@@ -105,7 +105,7 @@ def BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterf
             if (jexc != 0) then
                 return 0
             end
-            jm_remove_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0()))
+            jm_remove_1__hU__xInputFeature(ChangedGameFeatureListener__s_getInstance_0(), jgetf_INPUT_MAPPING(InputFeatureFactory__s_getInstance_0()))
             if (jexc != 0) then
                 return 0
             end
@@ -156,7 +156,7 @@ def BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_Comma
             if (jexc != 0) then
                 return 0
             end
-            jm_init_1__hU(BasicTouchInputFactory__s_getInstance_0(), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
+            jm_init_1__hU__xInputToGameKeyMapping(BasicTouchInputFactory__s_getInstance_0(), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())))
             if (jexc != 0) then
                 return 0
             end
@@ -243,10 +243,10 @@ def BaseGameInitialization__m_resourceAnimationChange_0(this)
         if (jexc != 0) then
             return 0
         end
-        if (jm_isChangedGameConfiguration_1__hU(l_changedGameFeatureListener, jgetf_SCALE(l_gameConfigurationCentral)) != 0) then
+        if (jm_isChangedGameConfiguration_1__hU__xGameConfiguration(l_changedGameFeatureListener, jgetf_SCALE(l_gameConfigurationCentral)) != 0) then
             return 1
         end
-        if (jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0())) != 0) then
+        if (jm_isChangedFeature_1__hU__xFeature(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0())) != 0) then
             return 1
         end
         return 0

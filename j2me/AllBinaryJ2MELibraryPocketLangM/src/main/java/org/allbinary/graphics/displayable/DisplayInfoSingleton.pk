@@ -180,7 +180,7 @@ end
 def DisplayInfoSingleton__init_0(this)
     l_size = 0
     l_index = 0
-    jfirst_N79055 = 0
+    jfirst_N79049 = 0
     Object__init_0(this)
     if (jexc != 0) then
         return 0
@@ -188,12 +188,12 @@ def DisplayInfoSingleton__init_0(this)
     DisplayInfoSingleton__initFields(this)
         l_size = jr_alen(DisplayInfoSingleton__uget_last(this))
         l_index = 0
-        jfirst_N79055 = 1
+        jfirst_N79049 = 1
         while true do
-            if (not (jfirst_N79055 != 0)) then
+            if (not (jfirst_N79049 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N79055 = 0
+            jfirst_N79049 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -578,7 +578,7 @@ def DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String(this, p_displayab
             if (jexc != 0) then
                 return 0
             end
-            if (((not (jm_isDefault_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory)) != 0)) or (jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_WIDTH(this)) != l_aLastWidth)) or (jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_HEIGHT(this)) != l_aLastHeight)) then
+            if (((not (jm_isDefault_1__hU__xOpenGLFeature(l_features, jgetf_OPENGL(l_openGLFeatureFactory)) != 0)) or (jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_WIDTH(this)) != l_aLastWidth)) or (jr_aget(DisplayInfoSingleton__uget_last(this), DisplayInfoSingleton__uget_HEIGHT(this)) != l_aLastHeight)) then
                 jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker))
                 if (jexc != 0) then
                     return 0
@@ -721,7 +721,7 @@ def DisplayInfoSingleton__m_toString_0(this)
 end
 def DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker(this, p_stringBuffer)
     l_stringBuffer = 0
-    jtmp_N88348 = 0
+    jtmp_N88342 = 0
     l_stringBuffer = p_stringBuffer
         jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO(this))
         if (jexc != 0) then
@@ -824,11 +824,11 @@ def DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker(this, p_stringBuf
             return 0
         end
         if (jm_isPortrait_0(this) != 0) then
-            jtmp_N88348 = DisplayInfoSingleton__uget_PORTRAIT(this)
+            jtmp_N88342 = DisplayInfoSingleton__uget_PORTRAIT(this)
         else
-            jtmp_N88348 = DisplayInfoSingleton__uget_LANDSCAPE(this)
+            jtmp_N88342 = DisplayInfoSingleton__uget_LANDSCAPE(this)
         end
-        jm_append_1__hO(l_stringBuffer, jtmp_N88348)
+        jm_append_1__hO(l_stringBuffer, jtmp_N88342)
         if (jexc != 0) then
             return 0
         end

@@ -81,18 +81,18 @@ def KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_in
     l_inputStream = 0
     l_id = 0
     l_index = 0
-    jfirst_N73419 = 0
+    jfirst_N73413 = 0
     l_e = 0
-    jsave_N72447 = 0
+    jsave_N72441 = 0
     l_abeClientInformation = p_abeClientInformation
     l_size = p_size
         l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
         while true do
-            l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
+            l_recordStore = RecordStore__s_openRecordStore_2__hUZ__xString_boolean(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
             if (jexc != 0) then
                 break
             end
-            l_recordEnum = jm_enumerateRecords_3__hUUZ(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1)
+            l_recordEnum = jm_enumerateRecords_3__hUUZ__xNullRecordFilter_NullRecordComparator_boolean(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1)
             if (jexc != 0) then
                 break
             end
@@ -141,12 +141,12 @@ def KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_in
                         break
                     end
                     l_index = 0
-                    jfirst_N73419 = 1
+                    jfirst_N73413 = 1
                     while true do
-                        if (not (jfirst_N73419 != 0)) then
+                        if (not (jfirst_N73413 != 0)) then
                             l_index = ji((l_index + 1))
                         end
-                        jfirst_N73419 = 0
+                        jfirst_N73413 = 0
                         if (not (l_index < l_size)) then
                             break
                         end
@@ -196,7 +196,7 @@ def KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_in
         end
             break
         end
-        jsave_N72447 = jexc
+        jsave_N72441 = jexc
         jexc = 0
             if (l_recordStore != 0) then
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_LOAD_ALL(KeyValuePersistance__uget_persistanceStrings(this)))
@@ -209,7 +209,7 @@ def KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_in
                 end
             end
         if (jexc == 0) then
-            jexc = jsave_N72447
+            jexc = jsave_N72441
         end
         if (jexc != 0) then
             return 0
@@ -229,11 +229,11 @@ def KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtab
     l_anyType = 0
     l_size = 0
     l_index = 0
-    jfirst_N74551 = 0
+    jfirst_N74545 = 0
     l_tsUtil = 0
     l_savedGameBytes = 0
     l_e = 0
-    jsave_N73892 = 0
+    jsave_N73886 = 0
     l_abeClientInformation = p_abeClientInformation
     l_hashtable = p_hashtable
         l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE()
@@ -242,7 +242,7 @@ def KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtab
             if (jexc != 0) then
                 break
             end
-            l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
+            l_recordStore = RecordStore__s_openRecordStore_2__hUZ__xString_boolean(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
             if (jexc != 0) then
                 break
             end
@@ -266,12 +266,12 @@ def KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtab
             l_anyType = 0
             l_size = jr_alen(l_objectArray)
             l_index = 0
-            jfirst_N74551 = 1
+            jfirst_N74545 = 1
             while true do
-                if (not (jfirst_N74551 != 0)) then
+                if (not (jfirst_N74545 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N74551 = 0
+                jfirst_N74545 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -324,7 +324,7 @@ def KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtab
         end
             break
         end
-        jsave_N73892 = jexc
+        jsave_N73886 = jexc
         jexc = 0
             if (l_recordStore != 0) then
                 PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(KeyValuePersistance__uget_persistanceStrings(this)), this, jgetf_SAVE(KeyValuePersistance__uget_commonStrings(this)))
@@ -337,7 +337,7 @@ def KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtab
                 end
             end
         if (jexc == 0) then
-            jexc = jsave_N73892
+            jexc = jsave_N73886
         end
         if (jexc != 0) then
             return 0

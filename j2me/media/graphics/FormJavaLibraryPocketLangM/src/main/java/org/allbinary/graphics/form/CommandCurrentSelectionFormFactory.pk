@@ -67,7 +67,7 @@ def CommandCurrentSelectionFormFactory__s_getInstance_8__pSAOOIZOO(p_title, p_it
     l_moveForSmallScreen = p_moveForSmallScreen
     l_backgroundBasicColor = p_backgroundBasicColor
     l_foregroundBasicColor = p_foregroundBasicColor
-        if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_TOUCH_ENABLED(TouchFeatureFactory__s_getInstance_0())) != 0) then
+        if (jm_isFeature_1__hU__xTouchFeature(Features__s_getInstance_0(), jgetf_TOUCH_ENABLED(TouchFeatureFactory__s_getInstance_0())) != 0) then
             l_scrollSelectionForm = CommandCurrentSelectionForm__new_6(l_title, l_items, l_border, l_moveForSmallScreen, l_backgroundBasicColor, l_foregroundBasicColor)
             if (jexc != 0) then
                 return 0

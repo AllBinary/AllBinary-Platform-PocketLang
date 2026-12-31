@@ -101,14 +101,14 @@ def InputToGameKeyMapping__new_0()
 end
 def InputToGameKeyMapping__m_clear_0(this)
     l_index = 0
-    jfirst_N75600 = 0
+    jfirst_N75594 = 0
         l_index = ji((jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)) - 1))
-        jfirst_N75600 = 1
+        jfirst_N75594 = 1
         while true do
-            if (not (jfirst_N75600 != 0)) then
+            if (not (jfirst_N75594 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N75600 = 0
+            jfirst_N75594 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -138,16 +138,16 @@ end
 def InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping(this, p_inputToGameKeyMapping)
     l_inputToGameKeyMapping = 0
     l_index = 0
-    jfirst_N75836 = 0
+    jfirst_N75830 = 0
     l_input = 0
     l_inputToGameKeyMapping = p_inputToGameKeyMapping
         l_index = ji((jm_getMaxMappable_0(l_inputToGameKeyMapping) - 1))
-        jfirst_N75836 = 1
+        jfirst_N75830 = 1
         while true do
-            if (not (jfirst_N75836 != 0)) then
+            if (not (jfirst_N75830 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N75836 = 0
+            jfirst_N75830 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -156,7 +156,7 @@ def InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping(this, p_in
                 break
             end
             if (l_input != jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this))) then
-                jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO__xInput(l_inputToGameKeyMapping, l_input))
+                jm_addAll_2__hOU__xInput_BasicArrayList(this, l_input, jm_getMappedInput_1__hO__xInput(l_inputToGameKeyMapping, l_input))
                 if (jexc != 0) then
                     break
                 end
@@ -172,17 +172,17 @@ def InputToGameKeyMapping__m_addAll_2__pOO__xInput_BasicArrayList(this, p_input,
     l_input = 0
     l_list = 0
     l_index = 0
-    jfirst_N76155 = 0
+    jfirst_N76149 = 0
     l_mappedToInput = 0
     l_input = p_input
     l_list = p_list
         l_index = ji((jm_size_0(l_list) - 1))
-        jfirst_N76155 = 1
+        jfirst_N76149 = 1
         while true do
-            if (not (jfirst_N76155 != 0)) then
+            if (not (jfirst_N76149 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N76155 = 0
+            jfirst_N76149 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -230,7 +230,7 @@ def InputToGameKeyMapping__m_remove_2__pOO__xInput_Input(this, p_input, p_mapped
         if (jexc != 0) then
             return 0
         end
-        jm_set_2__hOU(this, l_input, jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this)))
+        jm_set_2__hOU__xInput_GameKey(this, l_input, jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this)))
         if (jexc != 0) then
             return 0
         end
@@ -266,7 +266,7 @@ def InputToGameKeyMapping__m_getReverseInstance_1__pI(this, p_id)
     l_list = 0
     l_inputFactory = 0
     l_index = 0
-    jfirst_N77269 = 0
+    jfirst_N77263 = 0
     l_input = 0
     l_id = p_id
         l_list = BasicArrayListD__new_0()
@@ -278,12 +278,12 @@ def InputToGameKeyMapping__m_getReverseInstance_1__pI(this, p_id)
             return 0
         end
         l_index = 0
-        jfirst_N77269 = 1
+        jfirst_N77263 = 1
         while true do
-            if (not (jfirst_N77269 != 0)) then
+            if (not (jfirst_N77263 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N77269 = 0
+            jfirst_N77263 = 0
             if (not (l_index < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)))) then
                 break
             end
@@ -343,14 +343,14 @@ def InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas(this, p
     l_nextKey = 0
     l_smallestKey = 0
     l_index = 0
-    jfirst_N78178 = 0
+    jfirst_N78172 = 0
     l_canvas = p_canvas
         l_nextKey = 0
         l_smallestKey = 0
         l_index = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this))
-        jfirst_N78178 = 1
+        jfirst_N78172 = 1
         while true do
-            jfirst_N78178 = 0
+            jfirst_N78172 = 0
             l_index = ji(l_index - 1)
             if (not (l_index >= 0)) then
                 break
@@ -375,8 +375,8 @@ def InputToGameKeyMapping__m_init_1__pO__xCanvas(this, p_canvas)
     l_negativePlatformToGameKeyMapping = 0
     l_smallestKey = 0
     l_index = 0
-    jfirst_N78703 = 0
-    jfirst_N78853 = 0
+    jfirst_N78697 = 0
+    jfirst_N78847 = 0
     l_t = 0
     l_canvas = p_canvas
         while true do
@@ -398,9 +398,9 @@ def InputToGameKeyMapping__m_init_1__pO__xCanvas(this, p_canvas)
                     break
                 end
                 l_index = jr_alen(l_negativePlatformToGameKeyMapping)
-                jfirst_N78703 = 1
+                jfirst_N78697 = 1
                 while true do
-                    jfirst_N78703 = 0
+                    jfirst_N78697 = 0
                     l_index = ji(l_index - 1)
                     if (not (l_index >= 0)) then
                         break
@@ -416,9 +416,9 @@ def InputToGameKeyMapping__m_init_1__pO__xCanvas(this, p_canvas)
                 InputToGameKeyMapping__uset_negativePlatformToGameKeyMapping(this, l_negativePlatformToGameKeyMapping)
             end
             l_index = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this))
-            jfirst_N78853 = 1
+            jfirst_N78847 = 1
             while true do
-                jfirst_N78853 = 0
+                jfirst_N78847 = 0
                 l_index = ji(l_index - 1)
                 if (not (l_index >= 0)) then
                     break

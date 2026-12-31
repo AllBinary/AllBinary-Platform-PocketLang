@@ -58,13 +58,13 @@ def ScoreComparator__new_1(p_isHighestBest)
     return 0
 end
 def ScoreComparator__m_getBestScore_0(this)
-    jtmp_N69768 = 0
+    jtmp_N69765 = 0
         if (ScoreComparator__uget_isHighestBest(this) != 0) then
-            jtmp_N69768 = Long__sget_MAX_VALUE()
+            jtmp_N69765 = Long__sget_MAX_VALUE()
         else
-            jtmp_N69768 = 0
+            jtmp_N69765 = 0
         end
-        return jtmp_N69768
+        return jtmp_N69765
     return 0
     return 0
 end

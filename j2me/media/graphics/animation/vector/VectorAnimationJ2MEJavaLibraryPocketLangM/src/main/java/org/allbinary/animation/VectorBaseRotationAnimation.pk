@@ -137,7 +137,7 @@ def VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_gr
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-        jm_setBasicColorP_2__hOU(VectorBaseRotationAnimation__uget_basicSetColorUtil(this), l_graphics, VectorBaseRotationAnimation__uget_basicColor(this))
+        jm_setBasicColorP_2__hOU__xGraphics_BasicColor(VectorBaseRotationAnimation__uget_basicSetColorUtil(this), l_graphics, VectorBaseRotationAnimation__uget_basicColor(this))
         if (jexc != 0) then
             return 0
         end

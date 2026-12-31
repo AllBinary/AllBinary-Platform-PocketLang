@@ -60,7 +60,7 @@ def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__
     l_collidableInterfaceCompositeInterface2 = 0
     l_collidableBase2 = 0
     l_index = 0
-    jfirst_N70608 = 0
+    jfirst_N70605 = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_layerInterface = p_layerInterface
     l_startIndex = p_startIndex
@@ -81,12 +81,12 @@ def OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__
             l_collidableInterfaceCompositeInterface2 = 0
             l_collidableBase2 = 0
             l_index = ji((l_startIndex + 1))
-            jfirst_N70608 = 1
+            jfirst_N70605 = 1
             while true do
-                if (not (jfirst_N70608 != 0)) then
+                if (not (jfirst_N70605 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N70608 = 0
+                jfirst_N70605 = 0
                 if (not (l_index < l_size)) then
                     break
                 end

@@ -291,15 +291,15 @@ def OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float
             if (jexc != 0) then
                 return 0
             end
-            jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 0, jidiv(l_x_src, l_imageWidth))
+            jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 0, jr_f32(jr_ddiv(l_x_src, l_imageWidth)))
             if (jexc != 0) then
                 return 0
             end
-            jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 1, jidiv((ji((l_y_src + l_height))), l_imageHeight))
+            jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 1, jr_f32(jr_ddiv((jr_f32((l_y_src + l_height))), l_imageHeight)))
             if (jexc != 0) then
                 return 0
             end
-            jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 2, jidiv((ji((l_x_src + l_width))), l_imageWidth))
+            jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 2, jr_f32(jr_ddiv((jr_f32((l_x_src + l_width))), l_imageWidth)))
             if (jexc != 0) then
                 return 0
             end
@@ -311,7 +311,7 @@ def OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float
             if (jexc != 0) then
                 return 0
             end
-            jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 5, jidiv(l_y_src, l_imageHeight))
+            jr_aset(OpenGLESGL10Image_1__uget_regionTextureRectangleFloatArray(this), 5, jr_f32(jr_ddiv(l_y_src, l_imageHeight)))
             if (jexc != 0) then
                 return 0
             end

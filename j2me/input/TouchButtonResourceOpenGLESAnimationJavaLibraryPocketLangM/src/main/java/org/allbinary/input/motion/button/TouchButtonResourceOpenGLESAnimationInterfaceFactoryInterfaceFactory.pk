@@ -60,7 +60,7 @@ def TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__m_init
     return 0
 end
 def TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__m_isFeature_0(this)
-        if (jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0) then
+        if (jm_isDefault_1__hU__xOpenGLFeature(Features__s_getInstance_0(), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0) then
             return 1
         else
             return 0

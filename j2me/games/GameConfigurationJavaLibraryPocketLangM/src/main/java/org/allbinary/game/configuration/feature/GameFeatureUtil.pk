@@ -98,7 +98,7 @@ def GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup(this, p_choiceGroup)
     l_total = 0
     l_features = 0
     l_index = 0
-    jfirst_N75330 = 0
+    jfirst_N75306 = 0
     l_isSelected = 0
     l_selectedChoiceLabel = 0
     l_gameFeature = 0
@@ -135,12 +135,12 @@ def GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup(this, p_choiceGroup)
             return 0
         end
         l_index = 0
-        jfirst_N75330 = 1
+        jfirst_N75306 = 1
         while true do
-            if (not (jfirst_N75330 != 0)) then
+            if (not (jfirst_N75306 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75330 = 0
+            jfirst_N75306 = 0
             if (not (l_index < jr_alen(l_selectedArray_return))) then
                 break
             end
@@ -216,7 +216,7 @@ def GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup(this, p_choiceGroup)
     l_total = 0
     l_features = 0
     l_index = 0
-    jfirst_N76432 = 0
+    jfirst_N76408 = 0
     l_isSelected = 0
     l_selectedChoiceLabel = 0
     l_gameFeature = 0
@@ -253,12 +253,12 @@ def GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup(this, p_choiceGroup)
             return 0
         end
         l_index = 0
-        jfirst_N76432 = 1
+        jfirst_N76408 = 1
         while true do
-            if (not (jfirst_N76432 != 0)) then
+            if (not (jfirst_N76408 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N76432 = 0
+            jfirst_N76408 = 0
             if (not (l_index < jr_alen(l_selectedArray_return))) then
                 break
             end
@@ -325,7 +325,7 @@ def GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup(this, p
     l_selectedArray_return = 0
     l_total = 0
     l_index = 0
-    jfirst_N77488 = 0
+    jfirst_N77464 = 0
     l_isSelected = 0
     l_selectedChoiceLabel = 0
     l_choiceGroup = p_choiceGroup
@@ -357,12 +357,12 @@ def GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup(this, p
             return 0
         end
         l_index = 0
-        jfirst_N77488 = 1
+        jfirst_N77464 = 1
         while true do
-            if (not (jfirst_N77488 != 0)) then
+            if (not (jfirst_N77464 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N77488 = 0
+            jfirst_N77464 = 0
             if (not (l_index < jr_alen(l_selectedArray_return))) then
                 break
             end
@@ -446,7 +446,7 @@ def GameFeatureUtil__m_updateExclusive_1__pS(this, p_selectedChoiceLabel)
     l_anyType = 0
     l_size = 0
     l_index = 0
-    jfirst_N78713 = 0
+    jfirst_N78689 = 0
     l_selectedChoiceLabel = p_selectedChoiceLabel
         jm_putF_3__hSOS(GameFeatureUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_ITEM_LABEL(CommonLabels__s_getInstance_0())), l_selectedChoiceLabel)), this, jr_str(jr_lit("jls_94b34c037bbcf145")))
         if (jexc != 0) then
@@ -468,12 +468,12 @@ def GameFeatureUtil__m_updateExclusive_1__pS(this, p_selectedChoiceLabel)
         l_anyType = 0
         l_size = jr_alen(l_objectArray)
         l_index = 0
-        jfirst_N78713 = 1
+        jfirst_N78689 = 1
         while true do
-            if (not (jfirst_N78713 != 0)) then
+            if (not (jfirst_N78689 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N78713 = 0
+            jfirst_N78689 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -503,7 +503,7 @@ def GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList(this,
     l_addIndex = 0
     l_size = 0
     l_index = 0
-    jfirst_N79156 = 0
+    jfirst_N79132 = 0
     l_gameFeature = p_gameFeature
     l_list = p_list
         if (jm_contains_1__hO__xFeature(l_list, l_gameFeature) != 0) then
@@ -520,12 +520,12 @@ def GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList(this,
                 return 0
             end
             l_index = 0
-            jfirst_N79156 = 1
+            jfirst_N79132 = 1
             while true do
-                if (not (jfirst_N79156 != 0)) then
+                if (not (jfirst_N79132 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N79156 = 0
+                jfirst_N79132 = 0
                 if (not (l_index < l_size)) then
                     break
                 end

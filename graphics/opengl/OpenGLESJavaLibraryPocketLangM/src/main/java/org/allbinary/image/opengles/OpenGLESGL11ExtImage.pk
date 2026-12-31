@@ -46,7 +46,7 @@ def OpenGLESGL11ExtImage__init_3(this, p_image, p_bitmapFactory, p_textureFactor
             return 0
         end
         OpenGLESGL11ExtImage__initFields(this)
-        jm_onDisplayChangeEvent_1__hU(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()))
+        jm_onDisplayChangeEvent_1__hU__xDisplayChangeEvent(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()))
         if (jexc != 0) then
             return 0
         end
@@ -101,7 +101,7 @@ def OpenGLESGL11ExtImage__m_set_1__pO__xGL(this, p_gl)
     l_gl = 0
     l_gl11 = 0
     l_gl = p_gl
-        jm_onDisplayChangeEvent_1__hU(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()))
+        jm_onDisplayChangeEvent_1__hU__xDisplayChangeEvent(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()))
         if (jexc != 0) then
             return 0
         end

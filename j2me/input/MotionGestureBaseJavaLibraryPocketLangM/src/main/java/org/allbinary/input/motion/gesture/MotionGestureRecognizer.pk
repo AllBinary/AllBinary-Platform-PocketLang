@@ -134,7 +134,7 @@ def MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_in
     l_button = p_button
         MotionGestureRecognizer__uset_intermediate(this, MotionGestureRecognizer__uget_origin(this))
         MotionGestureRecognizer__uset_previous(this, MotionGestureRecognizer__uget_origin(this))
-        l_event = jm_getInstance_1__hU(MotionGestureRecognizer__uget_motionEventCircularPool(this), jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0()))
+        l_event = jm_getInstance_1__hU__xMotionGestureInput(MotionGestureRecognizer__uget_motionEventCircularPool(this), jgetf_PRESSED(TouchMotionGestureFactory__s_getInstance_0()))
         if (jexc != 0) then
             return 0
         end
@@ -162,7 +162,7 @@ def MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_i
     l_current = p_current
     l_deviceId = p_deviceId
     l_button = p_button
-        l_event = jm_getInstance_1__hU(MotionGestureRecognizer__uget_motionEventCircularPool(this), jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0()))
+        l_event = jm_getInstance_1__hU__xMotionGestureInput(MotionGestureRecognizer__uget_motionEventCircularPool(this), jgetf_RELEASED(TouchMotionGestureFactory__s_getInstance_0()))
         if (jexc != 0) then
             return 0
         end
@@ -307,7 +307,7 @@ def MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int(
     l_current = p_current
     l_deviceId = p_deviceId
     l_button = p_button
-        l_event = jm_getInstance_1__hU(MotionGestureRecognizer__uget_motionEventCircularPool(this), jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()))
+        l_event = jm_getInstance_1__hU__xMotionGestureInput(MotionGestureRecognizer__uget_motionEventCircularPool(this), jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0()))
         if (jexc != 0) then
             return 0
         end

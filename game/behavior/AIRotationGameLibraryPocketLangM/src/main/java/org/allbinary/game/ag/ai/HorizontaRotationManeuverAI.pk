@@ -176,7 +176,7 @@ def HorizontaRotationManeuverAI__m_processAI_1__pO__xAllBinaryLayerManager(this,
             return 0
         end
         if ((jirem(l_index, HorizontaRotationManeuverAI__uget_currentSpeedDivisor(this)) == 0) and (jirem(l_index, 2) == 0)) then
-            BasicAI__m_processKeyAI_1__hU(this, Canvas__sget_UP())
+            BasicAI__m_processKeyAI_1__hU__xint(this, Canvas__sget_UP())
             if (jexc != 0) then
                 return 0
             end

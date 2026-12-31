@@ -138,7 +138,7 @@ def GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge(this, p_gauge
         if (jexc != 0) then
             return 0
         end
-        l_value = jm_getAt_1__hU(l_smallIntegerSingletonFactory, ji((jm_getValue_0(l_gauge) + jm_intValue_0(jm_getMinValue_0(l_gameConfiguration)))))
+        l_value = jm_getAt_1__hP(l_smallIntegerSingletonFactory, ji((jm_getValue_0(l_gauge) + jm_intValue_0(jm_getMinValue_0(l_gameConfiguration)))))
         if (jexc != 0) then
             return 0
         end
@@ -237,7 +237,7 @@ def GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfig
     l_gameConfigurationCentral = 0
     l_size = 0
     l_index = 0
-    jfirst_N81105 = 0
+    jfirst_N81078 = 0
     l_item = 0
     l_gauge = 0
     l_name = 0
@@ -278,12 +278,12 @@ def GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfig
                 return 0
             end
             l_index = 0
-            jfirst_N81105 = 1
+            jfirst_N81078 = 1
             while true do
-                if (not (jfirst_N81105 != 0)) then
+                if (not (jfirst_N81078 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N81105 = 0
+                jfirst_N81078 = 0
                 if (not (l_index < l_size)) then
                     break
                 end

@@ -135,11 +135,11 @@ def SwtResourceFont__m_getFile_1__pS(this, p_resource)
     l_inputStream = 0
     l_buffer = 0
     l_size = 0
-    jsave_N93040 = 0
+    jsave_N93004 = 0
     l_fontAsBytes = 0
     l_file = 0
     l_fileOutputStream = 0
-    jsave_N93563 = 0
+    jsave_N93527 = 0
     l_resource = p_resource
         l_outputStream = ByteArrayOutputStream__new_0()
         if (jexc != 0) then
@@ -173,14 +173,14 @@ def SwtResourceFont__m_getFile_1__pS(this, p_resource)
             end
             break
         end
-        jsave_N93040 = jexc
+        jsave_N93004 = jexc
         jexc = 0
             jm_close_0(l_inputStream)
             if (jexc != 0) then
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N93040
+            jexc = jsave_N93004
         end
         if (jexc != 0) then
             return 0
@@ -205,14 +205,14 @@ def SwtResourceFont__m_getFile_1__pS(this, p_resource)
                 end
                 break
             end
-            jsave_N93563 = jexc
+            jsave_N93527 = jexc
             jexc = 0
                 jm_close_0(l_fileOutputStream)
                 if (jexc != 0) then
                     return 0
                 end
             if (jexc == 0) then
-                jexc = jsave_N93563
+                jexc = jsave_N93527
             end
             if (jexc != 0) then
                 return 0

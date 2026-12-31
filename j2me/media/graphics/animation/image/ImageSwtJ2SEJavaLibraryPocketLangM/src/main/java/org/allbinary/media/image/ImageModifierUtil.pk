@@ -105,9 +105,9 @@ def ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(this, p_
     l_bx = 0
     l_index3 = 0
     l_index = 0
-    jfirst_N75272 = 0
+    jfirst_N75266 = 0
     l_index2 = 0
-    jfirst_N75280 = 0
+    jfirst_N75274 = 0
     l_unusedOriginalImage = p_unusedOriginalImage
     l_image = p_image
     l_imageIndex = p_imageIndex
@@ -142,22 +142,22 @@ def ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(this, p_
             l_bx = 0
             l_index3 = 0
             l_index = 0
-            jfirst_N75272 = 1
+            jfirst_N75266 = 1
             while true do
-                if (not (jfirst_N75272 != 0)) then
+                if (not (jfirst_N75266 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N75272 = 0
+                jfirst_N75266 = 0
                 if (not (l_index < l_width)) then
                     break
                 end
                 l_index2 = 0
-                jfirst_N75280 = 1
+                jfirst_N75274 = 1
                 while true do
-                    if (not (jfirst_N75280 != 0)) then
+                    if (not (jfirst_N75274 != 0)) then
                         l_index2 = ji((l_index2 + 1))
                     end
-                    jfirst_N75280 = 0
+                    jfirst_N75274 = 0
                     if (not (l_index2 < l_height)) then
                         break
                     end
@@ -218,12 +218,12 @@ def ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(this,
     l_imageData = 0
     l_size = 0
     l_index = 0
-    jfirst_N77271 = 0
+    jfirst_N77265 = 0
     l_unusedOriginalImage = p_unusedOriginalImage
     l_image = p_image
     l_imageIndex = p_imageIndex
     l_basicColor = p_basicColor
-        if (jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0) then
+        if (jm_isFeature_1__hU__xOpenGLFeature(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0) then
             if (jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()) then
                 l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
                 if (jexc != 0) then
@@ -276,12 +276,12 @@ def ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(this,
         if (jgetf_depth(l_imageData) == 24) then
             l_size = jr_alen(jgetf_data(l_imageData))
             l_index = 0
-            jfirst_N77271 = 1
+            jfirst_N77265 = 1
             while true do
-                if (not (jfirst_N77271 != 0)) then
+                if (not (jfirst_N77265 != 0)) then
                     l_index = ji((l_index + 4))
                 end
-                jfirst_N77271 = 0
+                jfirst_N77265 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -330,7 +330,7 @@ def ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int(this, p_unusedO
     l_image = p_image
     l_imageIndex = p_imageIndex
     l_alphaInt = p_alphaInt
-        if (jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0) then
+        if (jm_isFeature_1__hU__xOpenGLFeature(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0) then
             if (jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()) then
                 l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
                 if (jexc != 0) then
@@ -387,7 +387,7 @@ def ImageModifierUtil__m_getImageArray_1__pA__xImageA(this, p_originalImageArray
     l_size = 0
     l_originalImage = 0
     l_index = 0
-    jfirst_N79034 = 0
+    jfirst_N79028 = 0
     l_image = 0
     l_e = 0
     l_commonStrings = 0
@@ -400,12 +400,12 @@ def ImageModifierUtil__m_getImageArray_1__pA__xImageA(this, p_originalImageArray
             l_size = jr_alen(l_newImageArray)
             l_originalImage = 0
             l_index = 0
-            jfirst_N79034 = 1
+            jfirst_N79028 = 1
             while true do
-                if (not (jfirst_N79034 != 0)) then
+                if (not (jfirst_N79028 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N79034 = 0
+                jfirst_N79028 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -425,9 +425,9 @@ def ImageModifierUtil__m_getImageArray_1__pA__xImageA(this, p_originalImageArray
             if (jexc != 0) then
                 break
             end
-            jreturn_N79250 = l_newImageArray
+            jreturn_N79244 = l_newImageArray
             if jexc != 0 then break end
-            return jreturn_N79250
+            return jreturn_N79244
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

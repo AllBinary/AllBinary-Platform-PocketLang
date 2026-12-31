@@ -315,7 +315,7 @@ def VectorAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x,
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-        jm_setBasicColorP_2__hOU(VectorAnimation__uget_basicSetColorUtil(this), l_graphics, VectorAnimation__uget_basicColor(this))
+        jm_setBasicColorP_2__hOU__xGraphics_BasicColor(VectorAnimation__uget_basicSetColorUtil(this), l_graphics, VectorAnimation__uget_basicColor(this))
         if (jexc != 0) then
             return 0
         end

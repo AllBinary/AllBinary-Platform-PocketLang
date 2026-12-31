@@ -88,7 +88,7 @@ def GameCommandCanvas__initFields(this)
     if (jexc != 0) then
         return 0
     end
-    GameCommandCanvas__uset_isSingleKeyRepeatableProcessing(this, jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SINGLE_KEY_REPEAT_PRESS(InputFeatureFactory__s_getInstance_0())))
+    GameCommandCanvas__uset_isSingleKeyRepeatableProcessing(this, jm_isFeature_1__hU__xInputFeature(Features__s_getInstance_0(), jgetf_SINGLE_KEY_REPEAT_PRESS(InputFeatureFactory__s_getInstance_0())))
     if (jexc != 0) then
         return 0
     end
@@ -193,7 +193,7 @@ def GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
             if (jexc != 0) then
                 break
             end
-            jm_init_2__hOU(GameCommandCanvas__uget_menuForm(this), l_rectangle, jgetf_VERTICAL_CENTER_FORM(FormTypeFactory__s_getInstance_0()))
+            jm_init_2__hOU__xRectangle_FormType(GameCommandCanvas__uget_menuForm(this), l_rectangle, jgetf_VERTICAL_CENTER_FORM(FormTypeFactory__s_getInstance_0()))
             if (jexc != 0) then
                 break
             end
@@ -249,7 +249,7 @@ def GameCommandCanvas__m_initCommands_1__pO__xCommandListener(this, p_cmdListene
         if (jexc != 0) then
             return 0
         end
-        jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()))
+        jm_addCommand_1__hU__xCommand(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()))
         if (jexc != 0) then
             return 0
         end
@@ -287,7 +287,7 @@ end
 def GameCommandCanvas__m_createForm_0(this)
     l_items = 0
     l_rectangle = 0
-        l_items = jm_getInstance_3__hUOO(CommandTextItemArrayFactory__new_1(AllCommandsVisitor__new_0()), jm_getCommandStack_0(this), GameCommandCanvas__uget_backgroundBasicColor(this), GameCommandCanvas__uget_foregroundBasicColor(this))
+        l_items = jm_getInstance_3__hUOO__xABStack_BasicColor_BasicColor(CommandTextItemArrayFactory__new_1(AllCommandsVisitor__new_0()), jm_getCommandStack_0(this), GameCommandCanvas__uget_backgroundBasicColor(this), GameCommandCanvas__uget_foregroundBasicColor(this))
         if (jexc != 0) then
             return 0
         end
@@ -295,7 +295,7 @@ def GameCommandCanvas__m_createForm_0(this)
         if (jexc != 0) then
             return 0
         end
-        return CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOUIZOO(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_items, l_rectangle, jgetf_VERTICAL_CENTER_FORM(FormTypeFactory__s_getInstance_0()), 15, 0, GameCommandCanvas__uget_backgroundBasicColor(this), GameCommandCanvas__uget_foregroundBasicColor(this))
+        return CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOUIZOO__xString_ABCustomItemA_Rectangle_FormType_int_boolean_BasicColor_BasicColor(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_items, l_rectangle, jgetf_VERTICAL_CENTER_FORM(FormTypeFactory__s_getInstance_0()), 15, 0, GameCommandCanvas__uget_backgroundBasicColor(this), GameCommandCanvas__uget_foregroundBasicColor(this))
     return 0
     return 0
 end

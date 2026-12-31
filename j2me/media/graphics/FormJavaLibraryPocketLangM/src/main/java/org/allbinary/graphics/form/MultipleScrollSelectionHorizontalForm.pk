@@ -115,7 +115,7 @@ def MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics(this, p_g
         if (jexc != 0) then
             return 0
         end
-        jm_fillRect_4__hUUII(l_graphics, MultipleScrollSelectionHorizontalForm__uget_x(this), MultipleScrollSelectionHorizontalForm__uget_y(this), jm_getWidth_0(MultipleScrollSelectionHorizontalForm__uget_rectangle(this)), jm_getHeight_0(MultipleScrollSelectionHorizontalForm__uget_rectangle(this)))
+        jm_fillRect_4__hUUII__xint_int_int_int(l_graphics, MultipleScrollSelectionHorizontalForm__uget_x(this), MultipleScrollSelectionHorizontalForm__uget_y(this), jm_getWidth_0(MultipleScrollSelectionHorizontalForm__uget_rectangle(this)), jm_getHeight_0(MultipleScrollSelectionHorizontalForm__uget_rectangle(this)))
         if (jexc != 0) then
             return 0
         end
@@ -236,7 +236,7 @@ def MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics(this, p_grap
     l_dy = 0
     l_item = 0
     l_index = 0
-    jfirst_N77663 = 0
+    jfirst_N77648 = 0
     l_e = 0
     l_graphics = p_graphics
         while true do
@@ -258,18 +258,18 @@ def MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics(this, p_grap
             if (jexc != 0) then
                 break
             end
-            jm_drawString_4__hUUUI(l_graphics, jm_getTitle_0(this), MultipleScrollSelectionHorizontalForm__uget_x(this), ji((MultipleScrollSelectionHorizontalForm__uget_y(this) - MultipleScrollSelectionHorizontalForm__uget_fontHeight(this))), 0)
+            jm_drawString_4__hUUPI__xString_int_int_int(l_graphics, jm_getTitle_0(this), MultipleScrollSelectionHorizontalForm__uget_x(this), ji((MultipleScrollSelectionHorizontalForm__uget_y(this) - MultipleScrollSelectionHorizontalForm__uget_fontHeight(this))), 0)
             if (jexc != 0) then
                 break
             end
             l_item = 0
             l_index = l_start
-            jfirst_N77663 = 1
+            jfirst_N77648 = 1
             while true do
-                if (not (jfirst_N77663 != 0)) then
+                if (not (jfirst_N77648 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N77663 = 0
+                jfirst_N77648 = 0
                 if (not (l_index < l_size)) then
                     break
                 end

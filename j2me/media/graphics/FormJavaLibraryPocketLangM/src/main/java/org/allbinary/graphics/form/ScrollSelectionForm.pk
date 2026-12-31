@@ -130,9 +130,9 @@ def ScrollSelectionForm__s_createForm_6__pSAOIOO(p_title, p_items, p_formPaintab
     l_foregroundBasicColor = p_foregroundBasicColor
         while true do
             if (l_formPaintableFactory == ItemPaintableFactory__s_getInstance_0()) then
-                jreturn_N80584 = ScrollSelectionForm__new_7(l_title, l_items, l_formPaintableFactory, l_border, ((-3)), l_backgroundBasicColor, l_foregroundBasicColor)
+                jreturn_N80563 = ScrollSelectionForm__new_7(l_title, l_items, l_formPaintableFactory, l_border, ((-3)), l_backgroundBasicColor, l_foregroundBasicColor)
                 if jexc != 0 then break end
-                return jreturn_N80584
+                return jreturn_N80563
             else
                 l_commonStrings = CommonStrings__s_getInstance_0()
                 if (jexc != 0) then
@@ -146,9 +146,9 @@ def ScrollSelectionForm__s_createForm_6__pSAOIOO(p_title, p_items, p_formPaintab
                 if (jexc != 0) then
                     break
                 end
-                jreturn_N80553 = PaintableForm__s_getNullPaintableForm_0()
+                jreturn_N80532 = PaintableForm__s_getNullPaintableForm_0()
                 if jexc != 0 then break end
-                return jreturn_N80553
+                return jreturn_N80532
             end
             break
         end
@@ -163,7 +163,7 @@ def ScrollSelectionForm__s_createForm_6__pSAOIOO(p_title, p_items, p_formPaintab
             if (jexc != 0) then
                 return 0
             end
-            jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_e)
+            jm_put_4__hSOSU__xString_LogUtil_String_Exception(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_e)
             if (jexc != 0) then
                 return 0
             end
@@ -178,7 +178,7 @@ end
 def ScrollSelectionForm__s_getNullScrollSelectionForm_0()
     ScrollSelectionForm__clinit()
         if (ScrollSelectionForm__sget_NULL_SCROLL_SELECTION_FORM() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
-            ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_FORM(ScrollSelectionForm__s_createForm_6__hSAUIUU(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_newArray(0), ItemPaintableFactory__s_getInstance_0(), 0, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
+            ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_FORM(ScrollSelectionForm__s_createForm_6__hSAUIUU__xString_ABCustomItemA_ItemPaintableFactory_int_BasicColor_BasicColor(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_newArray(0), ItemPaintableFactory__s_getInstance_0(), 0, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
             if (jexc != 0) then
                 return 0
             end
@@ -190,7 +190,7 @@ end
 def ScrollSelectionForm__s_getNullScrollSelectionFormHorizontal_0()
     ScrollSelectionForm__clinit()
         if (ScrollSelectionForm__sget_NULL_SCROLL_SELECTION_HORIZONTAL_FORM() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) then
-            ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_HORIZONTAL_FORM(ScrollSelectionForm__s_createForm_6__hSAUIUU(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_newArray(0), ItemPaintableFactory__s_getInstance_0(), 0, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
+            ScrollSelectionForm__sset_NULL_SCROLL_SELECTION_HORIZONTAL_FORM(ScrollSelectionForm__s_createForm_6__hSAUIUU__xString_ABCustomItemA_ItemPaintableFactory_int_BasicColor_BasicColor(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_newArray(0), ItemPaintableFactory__s_getInstance_0(), 0, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())))
             if (jexc != 0) then
                 return 0
             end
@@ -414,7 +414,7 @@ def ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem(this, p_item)
     l_nextItem = 0
     l_size = 0
     l_index = 0
-    jfirst_N84546 = 0
+    jfirst_N84525 = 0
     l_item = p_item
         l_nextItem = 0
         l_size = jm_size_0(this)
@@ -422,12 +422,12 @@ def ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem(this, p_item)
             return 0
         end
         l_index = 0
-        jfirst_N84546 = 1
+        jfirst_N84525 = 1
         while true do
-            if (not (jfirst_N84546 != 0)) then
+            if (not (jfirst_N84525 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N84546 = 0
+            jfirst_N84525 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -465,7 +465,7 @@ def ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint(this, p_point
     l_height = 0
     l_diffX = 0
     l_index = 0
-    jfirst_N85508 = 0
+    jfirst_N85487 = 0
     l_point = p_point
         l_start = jm_getStartIndex_0(this)
         if (jexc != 0) then
@@ -524,12 +524,12 @@ def ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint(this, p_point
         l_height = 0
         l_diffX = 0
         l_index = l_start
-        jfirst_N85508 = 1
+        jfirst_N85487 = 1
         while true do
-            if (not (jfirst_N85508 != 0)) then
+            if (not (jfirst_N85487 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N85508 = 0
+            jfirst_N85487 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -668,7 +668,7 @@ end
 def ScrollSelectionForm__m_isInForm_1__pO__xGPoint(this, p_point)
     l_point = 0
     l_point = p_point
-        if (jm_isInside_6__hUUIIII(ScrollSelectionForm__uget_rectangleCollisionUtil(this), ScrollSelectionForm__uget_x(this), ji((ScrollSelectionForm__uget_y(this) - ScrollSelectionForm__uget_halfBorder(this))), ji((jm_getMaxX_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this))), ji((jm_getMaxY_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this))), jm_getX_0(l_point), jm_getY_0(l_point)) != 0) then
+        if (jm_isInside_6__hUPIIII__xint_int_int_int_int_int(ScrollSelectionForm__uget_rectangleCollisionUtil(this), ScrollSelectionForm__uget_x(this), ji((ScrollSelectionForm__uget_y(this) - ScrollSelectionForm__uget_halfBorder(this))), ji((jm_getMaxX_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this))), ji((jm_getMaxY_0(ScrollSelectionForm__uget_rectangle(this)) + ScrollSelectionForm__uget_border(this))), jm_getX_0(l_point), jm_getY_0(l_point)) != 0) then
             jm_putF_3__hSOS(ScrollSelectionForm__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point)), ScrollSelectionForm__sget_INSIDE_FORM())), this, ScrollSelectionForm__sget_IS_IN_FORM())
             if (jexc != 0) then
                 return 0

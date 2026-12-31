@@ -99,7 +99,7 @@ def ImageArrayBaseRotationAnimation__m_setAlpha_1__pI(this, p_alpha)
             if (jexc != 0) then
                 return 0
             end
-            jm_setAlpha_4__hOOIU(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this))
+            jm_setAlpha_4__hOOIU__xImage_Image_int_int(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this))
             if (jexc != 0) then
                 return 0
             end
@@ -117,7 +117,7 @@ def ImageArrayBaseRotationAnimation__m_nextRotation_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_setAlpha_4__hOOIU(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this))
+        jm_setAlpha_4__hOOIU__xImage_Image_int_int(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this))
         if (jexc != 0) then
             return 0
         end
@@ -138,7 +138,7 @@ def ImageArrayBaseRotationAnimation__m_previousRotation_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_setAlpha_4__hOOIU(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this))
+        jm_setAlpha_4__hOOIU__xImage_Image_int_int(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this))
         if (jexc != 0) then
             return 0
         end
@@ -161,7 +161,7 @@ def ImageArrayBaseRotationAnimation__m_setFrame_1__pI(this, p_index2)
         if (jexc != 0) then
             return 0
         end
-        jm_setAlpha_4__hOOIU(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this))
+        jm_setAlpha_4__hOOIU__xImage_Image_int_int(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), jr_aget(ImageArrayBaseRotationAnimation__uget_originalImageArray(this), l_index), jr_aget(ImageArrayBaseRotationAnimation__uget_imageArray(this), l_index), l_index, ImageArrayBaseRotationAnimation__uget_alphaP(this))
         if (jexc != 0) then
             return 0
         end
@@ -213,21 +213,21 @@ def ImageArrayBaseRotationAnimation__m_close_0(this)
     l_disposalUtil = 0
     l_size2 = 0
     l_index = 0
-    jfirst_N75241 = 0
+    jfirst_N75235 = 0
     l_size = 0
-    jfirst_N75410 = 0
+    jfirst_N75404 = 0
         l_disposalUtil = DisposalUtil__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
         l_size2 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this))
         l_index = 0
-        jfirst_N75241 = 1
+        jfirst_N75235 = 1
         while true do
-            if (not (jfirst_N75241 != 0)) then
+            if (not (jfirst_N75235 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75241 = 0
+            jfirst_N75235 = 0
             if (not (l_index < l_size2)) then
                 break
             end
@@ -241,12 +241,12 @@ def ImageArrayBaseRotationAnimation__m_close_0(this)
         end
         l_size = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this))
         l_index = 0
-        jfirst_N75410 = 1
+        jfirst_N75404 = 1
         while true do
-            if (not (jfirst_N75410 != 0)) then
+            if (not (jfirst_N75404 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75410 = 0
+            jfirst_N75404 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -269,21 +269,21 @@ def ImageArrayBaseRotationAnimation__m_finalize_0(this)
     l_disposalUtil = 0
     l_size2 = 0
     l_index = 0
-    jfirst_N75699 = 0
+    jfirst_N75693 = 0
     l_size = 0
-    jfirst_N75868 = 0
+    jfirst_N75862 = 0
         l_disposalUtil = DisposalUtil__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
         l_size2 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this))
         l_index = 0
-        jfirst_N75699 = 1
+        jfirst_N75693 = 1
         while true do
-            if (not (jfirst_N75699 != 0)) then
+            if (not (jfirst_N75693 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75699 = 0
+            jfirst_N75693 = 0
             if (not (l_index < l_size2)) then
                 break
             end
@@ -297,12 +297,12 @@ def ImageArrayBaseRotationAnimation__m_finalize_0(this)
         end
         l_size = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this))
         l_index = 0
-        jfirst_N75868 = 1
+        jfirst_N75862 = 1
         while true do
-            if (not (jfirst_N75868 != 0)) then
+            if (not (jfirst_N75862 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75868 = 0
+            jfirst_N75862 = 0
             if (not (l_index < l_size)) then
                 break
             end

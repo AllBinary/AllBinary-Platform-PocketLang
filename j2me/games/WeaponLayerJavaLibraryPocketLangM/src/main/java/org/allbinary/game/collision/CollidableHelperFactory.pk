@@ -50,7 +50,7 @@ def CollidableHelperFactory__new_0()
 end
 def CollidableHelperFactory__s_getInstance_0()
     CollidableHelperFactory__clinit()
-        if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_COLLISIONS_WITH_SOURCE(GameFeatureFactory__s_getInstance_0())) != 0) then
+        if (jm_isFeature_1__hU__xGameFeature(Features__s_getInstance_0(), jgetf_COLLISIONS_WITH_SOURCE(GameFeatureFactory__s_getInstance_0())) != 0) then
             return CollisionHelper__new_1(AllBinaryLayer__sget_NULL_ALLBINARY_LAYER())
         else
             return SourceCollisionHelper__new_1(AllBinaryLayer__sget_NULL_ALLBINARY_LAYER())

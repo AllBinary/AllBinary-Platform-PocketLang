@@ -71,7 +71,7 @@ def PtsDamageFloaters__init_1(this, p_layerInterface)
     l_layerInterface = 0
     l_CHAR_ARRAY = 0
     l_index = 0
-    jfirst_N70763 = 0
+    jfirst_N70760 = 0
     l_layerInterface = p_layerInterface
     DamageFloaters__init_0(this)
     if (jexc != 0) then
@@ -88,12 +88,12 @@ def PtsDamageFloaters__init_1(this, p_layerInterface)
             return 0
         end
         l_index = ji((jr_alen(PtsDamageFloaters__uget_lastDamageString(this)) - 1))
-        jfirst_N70763 = 1
+        jfirst_N70760 = 1
         while true do
-            if (not (jfirst_N70763 != 0)) then
+            if (not (jfirst_N70760 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N70763 = 0
+            jfirst_N70760 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -152,7 +152,7 @@ def PtsDamageFloaters__m_paint_1__pO__xGraphics(this, p_graphics)
     l_x = 0
     l_y = 0
     l_index = 0
-    jfirst_N71423 = 0
+    jfirst_N71420 = 0
     l_delta = 0
     l_graphics = p_graphics
         l_viewPosition = jm_getViewPosition_0(PtsDamageFloaters__uget_layerInterface(this))
@@ -168,18 +168,18 @@ def PtsDamageFloaters__m_paint_1__pO__xGraphics(this, p_graphics)
             return 0
         end
         l_index = ji((jr_alen(PtsDamageFloaters__uget_lastDamage(this)) - 1))
-        jfirst_N71423 = 1
+        jfirst_N71420 = 1
         while true do
-            if (not (jfirst_N71423 != 0)) then
+            if (not (jfirst_N71420 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N71423 = 0
+            jfirst_N71420 = 0
             if (not (l_index >= 0)) then
                 break
             end
             if (jr_aget(PtsDamageFloaters__uget_lastDamage(this), l_index) != 0) then
                 l_delta = ji(jr_imul(10, (ji((l_index + 2)))))
-                jm_setBasicColorP_2__hOU(PtsDamageFloaters__uget_basicSetColorUtil(this), l_graphics, jm_get_0(PtsDamageFloaters__sget_basicColorArrayIndexer()))
+                jm_setBasicColorP_2__hOU__xGraphics_BasicColor(PtsDamageFloaters__uget_basicSetColorUtil(this), l_graphics, jm_get_0(PtsDamageFloaters__sget_basicColorArrayIndexer()))
                 if (jexc != 0) then
                     break
                 end

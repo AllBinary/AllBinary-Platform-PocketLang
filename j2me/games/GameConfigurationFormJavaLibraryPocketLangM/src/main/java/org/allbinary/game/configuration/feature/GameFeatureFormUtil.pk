@@ -88,7 +88,7 @@ def GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int(this,
     l_GET_CHOICE_GROUP = 0
     l_size = 0
     l_index = 0
-    jfirst_N81308 = 0
+    jfirst_N81275 = 0
     l_gameFeature = 0
     l_hashtable = p_hashtable
     l_name = p_name
@@ -116,12 +116,12 @@ def GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int(this,
             return 0
         end
         l_index = 0
-        jfirst_N81308 = 1
+        jfirst_N81275 = 1
         while true do
-            if (not (jfirst_N81308 != 0)) then
+            if (not (jfirst_N81275 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N81308 = 0
+            jfirst_N81275 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -137,7 +137,7 @@ def GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int(this,
             if (jexc != 0) then
                 break
             end
-            jm_append_2__hSU(l_choiceGroup, jm_toString_0(l_gameFeature), NullImage__sget_NULL_IMAGE())
+            jm_append_2__hSU__xString_Image(l_choiceGroup, jm_toString_0(l_gameFeature), NullImage__sget_NULL_IMAGE())
             if (jexc != 0) then
                 break
             end
@@ -166,7 +166,7 @@ def GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int(
     l_objectArray = 0
     l_name = 0
     l_index = 0
-    jfirst_N82125 = 0
+    jfirst_N82092 = 0
     l_form = p_form
     l_hashtable = p_hashtable
     l_option = p_option
@@ -186,12 +186,12 @@ def GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int(
         end
         l_name = 0
         l_index = 0
-        jfirst_N82125 = 1
+        jfirst_N82092 = 1
         while true do
-            if (not (jfirst_N82125 != 0)) then
+            if (not (jfirst_N82092 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N82125 = 0
+            jfirst_N82092 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -222,7 +222,7 @@ def GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm(this, p_form)
     l_form = 0
     l_size = 0
     l_index = 0
-    jfirst_N82615 = 0
+    jfirst_N82582 = 0
     l_item = 0
     l_form = p_form
         l_size = jm_size_0(l_form)
@@ -230,12 +230,12 @@ def GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm(this, p_form)
             return 0
         end
         l_index = 0
-        jfirst_N82615 = 1
+        jfirst_N82582 = 1
         while true do
-            if (not (jfirst_N82615 != 0)) then
+            if (not (jfirst_N82582 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N82615 = 0
+            jfirst_N82582 = 0
             if (not (l_index < l_size)) then
                 break
             end

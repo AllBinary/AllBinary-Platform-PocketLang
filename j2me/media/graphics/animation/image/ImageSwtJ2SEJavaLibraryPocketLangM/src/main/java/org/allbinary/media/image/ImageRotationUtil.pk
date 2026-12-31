@@ -91,7 +91,7 @@ def ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int(this, p_originalI
     l_image = p_image
     l_totalAngle = p_totalAngle
         l_originalImage2 = l_originalImage
-        if (jm_isFeature_1__hU(ImageRotationUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0) then
+        if (jm_isFeature_1__hU__xOpenGLFeature(ImageRotationUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0) then
             if (jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()) then
                 l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image)
                 if (jexc != 0) then

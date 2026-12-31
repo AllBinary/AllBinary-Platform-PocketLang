@@ -174,7 +174,7 @@ def NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x,
         l_len = jr_alen(NumberStringHud__uget_PREPEND_STRING(this))
         l_charArray2 = NumberStringHud__uget_valueString(this)
         l_len2 = NumberStringHud__uget_valueTotalDigits(this)
-        jm_setBasicColorP_2__hOU(NumberStringHud__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this))
+        jm_setBasicColorP_2__hOU__xGraphics_BasicColor(NumberStringHud__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this))
         if (jexc != 0) then
             return 0
         end

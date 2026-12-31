@@ -83,7 +83,7 @@ def VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation(th
         if (jexc != 0) then
             return 0
         end
-        l_points = jm_getInstance_3__hAIU(VectorExplosionAnimationFactory__uget_vectorExplosionGenerator(this), l_framePoints, 6, jgetf_ROTATION(VectorExplosionAnimationFactory__uget_vectorExplosionGenerator(this)))
+        l_points = jm_getInstance_3__hAIU__xintAA_int_VectorExplosionType(VectorExplosionAnimationFactory__uget_vectorExplosionGenerator(this), l_framePoints, 6, jgetf_ROTATION(VectorExplosionAnimationFactory__uget_vectorExplosionGenerator(this)))
         if (jexc != 0) then
             return 0
         end

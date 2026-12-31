@@ -89,7 +89,7 @@ def CommandCurrentSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__
     l_item = p_item
     l_dx = p_dx
     l_dy = p_dy
-        return jm_centeredLeft_1__hU(this, ji((jm_getMinimumWidth_0(l_item) + CommandCurrentSelectionForm__uget_border(this))))
+        return jm_centeredLeft_1__hP(this, ji((jm_getMinimumWidth_0(l_item) + CommandCurrentSelectionForm__uget_border(this))))
     return 0
     return 0
 end
@@ -136,7 +136,7 @@ end
 def CommandCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
-        jm_updateAll_2__hOU(this, l_graphics, jm_getAllitems_0(this))
+        jm_updateAll_2__hOU__xGraphics_ABCustomItemA(this, l_graphics, jm_getAllitems_0(this))
         if (jexc != 0) then
             return 0
         end
@@ -150,16 +150,16 @@ end
 def CommandCurrentSelectionForm__m_initAnimations_0(this)
     l_nullAnimation = 0
     l_index = 0
-    jfirst_N76238 = 0
-    jfirst_N76352 = 0
+    jfirst_N76220 = 0
+    jfirst_N76334 = 0
         l_nullAnimation = jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0)
         if (jexc != 0) then
             return 0
         end
         l_index = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this))
-        jfirst_N76238 = 1
+        jfirst_N76220 = 1
         while true do
-            jfirst_N76238 = 0
+            jfirst_N76220 = 0
             l_index = ji(l_index - 1)
             if (not (l_index >= 0)) then
                 break
@@ -173,9 +173,9 @@ def CommandCurrentSelectionForm__m_initAnimations_0(this)
             return 0
         end
         l_index = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this))
-        jfirst_N76352 = 1
+        jfirst_N76334 = 1
         while true do
-            jfirst_N76352 = 0
+            jfirst_N76334 = 0
             l_index = ji(l_index - 1)
             if (not (l_index >= 0)) then
                 break
@@ -194,12 +194,12 @@ end
 def CommandCurrentSelectionForm__m_addAll_1__pA__xABCustomItemA(this, p_items)
     l_items = 0
     l_index = 0
-    jfirst_N76491 = 0
+    jfirst_N76473 = 0
     l_items = p_items
         l_index = jr_alen(l_items)
-        jfirst_N76491 = 1
+        jfirst_N76473 = 1
         while true do
-            jfirst_N76491 = 0
+            jfirst_N76473 = 0
             l_index = ji(l_index - 1)
             if (not (l_index >= 0)) then
                 break
@@ -277,13 +277,13 @@ def CommandCurrentSelectionForm__m_updateAll_2__pOA__xGraphics_ABCustomItemA(thi
     l_graphics = 0
     l_items = 0
     l_index = 0
-    jfirst_N77688 = 0
+    jfirst_N77670 = 0
     l_graphics = p_graphics
     l_items = p_items
         l_index = jr_alen(l_items)
-        jfirst_N77688 = 1
+        jfirst_N77670 = 1
         while true do
-            jfirst_N77688 = 0
+            jfirst_N77670 = 0
             l_index = ji(l_index - 1)
             if (not (l_index >= 0)) then
                 break

@@ -84,18 +84,18 @@ end
 def OpenGLImageCache__m_update_1__pO__xGL10(this, p_gl)
     l_gl = 0
     l_index = 0
-    jfirst_N77684 = 0
+    jfirst_N77678 = 0
     l_openGLESImage = 0
     l_gl = p_gl
         OpenGLImageCache__uset_gl(this, l_gl)
         
             l_index = ji((jm_size_0(OpenGLImageCache__uget_list(this)) - 1))
-            jfirst_N77684 = 1
+            jfirst_N77678 = 1
             while true do
-                if (not (jfirst_N77684 != 0)) then
+                if (not (jfirst_N77678 != 0)) then
                     l_index = ji((l_index - 1))
                 end
-                jfirst_N77684 = 0
+                jfirst_N77678 = 0
                 if (not (l_index >= 0)) then
                     break
                 end

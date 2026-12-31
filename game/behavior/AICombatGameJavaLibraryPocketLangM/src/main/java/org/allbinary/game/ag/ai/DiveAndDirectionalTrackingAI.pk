@@ -346,7 +346,7 @@ def DiveAndDirectionalTrackingAI__m_setDive_0(this)
     return 0
 end
 def DiveAndDirectionalTrackingAI__m_moveRight_0(this)
-        jm_setLastDirection_1__hU(this, jgetf_RIGHT(DiveAndDirectionalTrackingAI__uget_directionFactory(this)))
+        jm_setLastDirection_1__hU__xDirection(this, jgetf_RIGHT(DiveAndDirectionalTrackingAI__uget_directionFactory(this)))
         if (jexc != 0) then
             return 0
         end
@@ -362,7 +362,7 @@ def DiveAndDirectionalTrackingAI__m_moveRight_0(this)
     return 0
 end
 def DiveAndDirectionalTrackingAI__m_moveLeft_0(this)
-        jm_setLastDirection_1__hU(this, jgetf_LEFT(DiveAndDirectionalTrackingAI__uget_directionFactory(this)))
+        jm_setLastDirection_1__hU__xDirection(this, jgetf_LEFT(DiveAndDirectionalTrackingAI__uget_directionFactory(this)))
         if (jexc != 0) then
             return 0
         end
@@ -378,7 +378,7 @@ def DiveAndDirectionalTrackingAI__m_moveLeft_0(this)
     return 0
 end
 def DiveAndDirectionalTrackingAI__m_moveDown_0(this)
-        jm_setLastDirection_1__hU(this, jgetf_DOWN(DiveAndDirectionalTrackingAI__uget_directionFactory(this)))
+        jm_setLastDirection_1__hU__xDirection(this, jgetf_DOWN(DiveAndDirectionalTrackingAI__uget_directionFactory(this)))
         if (jexc != 0) then
             return 0
         end
@@ -394,7 +394,7 @@ def DiveAndDirectionalTrackingAI__m_moveDown_0(this)
     return 0
 end
 def DiveAndDirectionalTrackingAI__m_moveUp_0(this)
-        jm_setLastDirection_1__hU(this, jgetf_UP(DiveAndDirectionalTrackingAI__uget_directionFactory(this)))
+        jm_setLastDirection_1__hU__xDirection(this, jgetf_UP(DiveAndDirectionalTrackingAI__uget_directionFactory(this)))
         if (jexc != 0) then
             return 0
         end

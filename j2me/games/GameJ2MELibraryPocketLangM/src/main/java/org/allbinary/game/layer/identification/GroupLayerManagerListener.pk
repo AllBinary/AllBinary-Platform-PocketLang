@@ -85,19 +85,19 @@ def GroupLayerManagerListener__m_clear_0(this)
     l_groupList = 0
     l_size = 0
     l_index = 0
-    jfirst_N72586 = 0
+    jfirst_N72580 = 0
         l_groupList = 0
         l_size = jm_size_0(GroupLayerManagerListener__uget_list(this))
         if (jexc != 0) then
             return 0
         end
         l_index = ji((l_size - 1))
-        jfirst_N72586 = 1
+        jfirst_N72580 = 1
         while true do
-            if (not (jfirst_N72586 != 0)) then
+            if (not (jfirst_N72580 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N72586 = 0
+            jfirst_N72580 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -186,7 +186,7 @@ def GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup(this, p_gr
     l_id = 0
     l_size = 0
     l_index = 0
-    jfirst_N73619 = 0
+    jfirst_N73613 = 0
     l_groupSize = 0
     l_groupInterface = p_groupInterface
         l_id = jm_getGroupId_0(l_groupInterface)
@@ -198,12 +198,12 @@ def GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup(this, p_gr
             return 0
         end
         l_index = ji((l_size - 1))
-        jfirst_N73619 = 1
+        jfirst_N73613 = 1
         while true do
-            if (not (jfirst_N73619 != 0)) then
+            if (not (jfirst_N73613 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N73619 = 0
+            jfirst_N73613 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -236,10 +236,10 @@ def GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList(this, p_
     l_groupInterface = 0
     l_groupId = 0
     l_index = 0
-    jfirst_N74091 = 0
+    jfirst_N74085 = 0
     l_size2 = 0
     l_index2 = 0
-    jfirst_N74207 = 0
+    jfirst_N74201 = 0
     l_id = p_id
     l_excludeGroupList = p_excludeGroupList
         l_size = jm_size_0(l_excludeGroupList)
@@ -250,12 +250,12 @@ def GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList(this, p_
         l_groupInterface = 0
         l_groupId = 0
         l_index = ji((l_size - 1))
-        jfirst_N74091 = 1
+        jfirst_N74085 = 1
         while true do
-            if (not (jfirst_N74091 != 0)) then
+            if (not (jfirst_N74085 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N74091 = 0
+            jfirst_N74085 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -265,12 +265,12 @@ def GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList(this, p_
             end
             l_size2 = jr_alen(l_groupInterfaceArray)
             l_index2 = 0
-            jfirst_N74207 = 1
+            jfirst_N74201 = 1
             while true do
-                if (not (jfirst_N74207 != 0)) then
+                if (not (jfirst_N74201 != 0)) then
                     l_index2 = ji((l_index2 + 1))
                 end
-                jfirst_N74207 = 0
+                jfirst_N74201 = 0
                 if (not (l_index2 < l_size2)) then
                     break
                 end
@@ -302,7 +302,7 @@ def GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayLi
     l_maxSize = 0
     l_size = 0
     l_index = 0
-    jfirst_N74608 = 0
+    jfirst_N74602 = 0
     l_groupSize = 0
     l_excludeGroupList = p_excludeGroupList
     l_maxSize = p_maxSize
@@ -311,12 +311,12 @@ def GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayLi
             return 0
         end
         l_index = ji((l_size - 1))
-        jfirst_N74608 = 1
+        jfirst_N74602 = 1
         while true do
-            if (not (jfirst_N74608 != 0)) then
+            if (not (jfirst_N74602 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N74608 = 0
+            jfirst_N74602 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -370,7 +370,7 @@ def GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerE
     l_id = 0
     l_groupList = 0
     l_index = 0
-    jfirst_N75360 = 0
+    jfirst_N75354 = 0
     l_layerManagerEvent = p_layerManagerEvent
         l_layerInterface = jm_getLayerInterface_0(l_layerManagerEvent)
         if (jexc != 0) then
@@ -384,12 +384,12 @@ def GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerE
         l_id = 0
         l_groupList = 0
         l_index = 0
-        jfirst_N75360 = 1
+        jfirst_N75354 = 1
         while true do
-            if (not (jfirst_N75360 != 0)) then
+            if (not (jfirst_N75354 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75360 = 0
+            jfirst_N75354 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -429,7 +429,7 @@ def GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerE
     l_id = 0
     l_groupList = 0
     l_index = 0
-    jfirst_N76025 = 0
+    jfirst_N76019 = 0
     l_layerManagerEvent = p_layerManagerEvent
         l_layerInterface = jm_getLayerInterface_0(l_layerManagerEvent)
         if (jexc != 0) then
@@ -443,12 +443,12 @@ def GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerE
         l_id = 0
         l_groupList = 0
         l_index = 0
-        jfirst_N76025 = 1
+        jfirst_N76019 = 1
         while true do
-            if (not (jfirst_N76025 != 0)) then
+            if (not (jfirst_N76019 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N76025 = 0
+            jfirst_N76019 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -478,7 +478,7 @@ def GroupLayerManagerListener__m_log_0(this)
     l_TOTAL_LABEL = 0
     l_size = 0
     l_index = 0
-    jfirst_N76563 = 0
+    jfirst_N76557 = 0
     l_groupList = 0
         l_stringBuffer = StringMaker__new_0()
         if (jexc != 0) then
@@ -498,12 +498,12 @@ def GroupLayerManagerListener__m_log_0(this)
             return 0
         end
         l_index = ji((l_size - 1))
-        jfirst_N76563 = 1
+        jfirst_N76557 = 1
         while true do
-            if (not (jfirst_N76563 != 0)) then
+            if (not (jfirst_N76557 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N76563 = 0
+            jfirst_N76557 = 0
             if (not (l_index >= 0)) then
                 break
             end

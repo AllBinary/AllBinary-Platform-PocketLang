@@ -170,7 +170,7 @@ def Tokenizer__m_getTokens_1__pO__xBasicArrayList(this, p_stringVector)
     l_end = 0
     l_size = 0
     l_index = 0
-    jfirst_N71571 = 0
+    jfirst_N71565 = 0
     l_stringVector = p_stringVector
         l_tokenHashtable = jm_createHashtable_0(StdUtil__s_getInstance_0())
         if (jexc != 0) then
@@ -186,12 +186,12 @@ def Tokenizer__m_getTokens_1__pO__xBasicArrayList(this, p_stringVector)
             return 0
         end
         l_index = 0
-        jfirst_N71571 = 1
+        jfirst_N71565 = 1
         while true do
-            if (not (jfirst_N71571 != 0)) then
+            if (not (jfirst_N71565 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71571 = 0
+            jfirst_N71565 = 0
             if (not (l_index < l_size)) then
                 break
             end

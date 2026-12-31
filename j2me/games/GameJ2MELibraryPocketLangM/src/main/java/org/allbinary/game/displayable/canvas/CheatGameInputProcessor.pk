@@ -79,7 +79,7 @@ def CheatGameInputProcessor__m_update_0(this)
     l_list = 0
     l_size = 0
     l_index = 0
-    jfirst_N83312 = 0
+    jfirst_N83306 = 0
     l_anyType = 0
     l_key = 0
     l_e = 0
@@ -98,12 +98,12 @@ def CheatGameInputProcessor__m_update_0(this)
                     break
                 end
                 l_index = 0
-                jfirst_N83312 = 1
+                jfirst_N83306 = 1
                 while true do
-                    if (not (jfirst_N83312 != 0)) then
+                    if (not (jfirst_N83306 != 0)) then
                         l_index = ji((l_index + 1))
                     end
-                    jfirst_N83312 = 0
+                    jfirst_N83306 = 0
                     if (not (l_index < l_size)) then
                         break
                     end
@@ -153,13 +153,13 @@ def CheatGameInputProcessor__m_update_0(this)
                         end
                         break
                     elif (l_key == jm_getId_0(jgetf_KEY_NUM1(CheatGameInputProcessor__uget_gameKeyFactory(this)))) then
-                        jm_special1_2__hOU(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE())
+                        jm_special1_2__hOU__xAllBinaryGameLayerManager_GameKeyEvent(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE())
                         if (jexc != 0) then
                             break
                         end
                         break
                     elif (l_key == jm_getId_0(jgetf_KEY_NUM3(CheatGameInputProcessor__uget_gameKeyFactory(this)))) then
-                        jm_special2_2__hOU(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE())
+                        jm_special2_2__hOU__xAllBinaryGameLayerManager_GameKeyEvent(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE())
                         if (jexc != 0) then
                             break
                         end

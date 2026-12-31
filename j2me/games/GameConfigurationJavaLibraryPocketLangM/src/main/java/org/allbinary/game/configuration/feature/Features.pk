@@ -193,35 +193,35 @@ def Features__m_init_0(this)
             if (jexc != 0) then
                 break
             end
-            jm_addDefault_1__hU(this, jgetf_ARTIFICIAL_INTELLEGENCE_PROCESSOR(l_gameFeatureFactory))
+            jm_addDefault_1__hU__xGameFeature(this, jgetf_ARTIFICIAL_INTELLEGENCE_PROCESSOR(l_gameFeatureFactory))
             if (jexc != 0) then
                 break
             end
-            jm_addDefault_1__hU(this, jgetf_COLLIDABLE_INTERFACE_LAYER_PROCESSOR(l_gameFeatureFactory))
+            jm_addDefault_1__hU__xGameFeature(this, jgetf_COLLIDABLE_INTERFACE_LAYER_PROCESSOR(l_gameFeatureFactory))
             if (jexc != 0) then
                 break
             end
-            jm_addDefault_1__hU(this, jgetf_GAME_INPUT_LAYER_PROCESSOR(l_gameFeatureFactory))
+            jm_addDefault_1__hU__xGameFeature(this, jgetf_GAME_INPUT_LAYER_PROCESSOR(l_gameFeatureFactory))
             if (jexc != 0) then
                 break
             end
-            jm_addDefault_1__hU(this, jgetf_TICKABLE_LAYER_PROCESSOR(l_gameFeatureFactory))
+            jm_addDefault_1__hU__xGameFeature(this, jgetf_TICKABLE_LAYER_PROCESSOR(l_gameFeatureFactory))
             if (jexc != 0) then
                 break
             end
-            jm_addDefault_1__hU(this, jgetf_MULTI_KEY_PRESS(l_inputFeatureFactory))
+            jm_addDefault_1__hU__xInputFeature(this, jgetf_MULTI_KEY_PRESS(l_inputFeatureFactory))
             if (jexc != 0) then
                 break
             end
-            jm_addDefault_1__hU(this, jgetf_REMOVE_DUPLICATE_KEY_PRESSES(l_inputFeatureFactory))
+            jm_addDefault_1__hU__xInputFeature(this, jgetf_REMOVE_DUPLICATE_KEY_PRESSES(l_inputFeatureFactory))
             if (jexc != 0) then
                 break
             end
-            jm_addDefault_1__hU(this, jgetf_SCREEN_SHAKE(l_gameFeatureFactory))
+            jm_addDefault_1__hU__xFeature(this, jgetf_SCREEN_SHAKE(l_gameFeatureFactory))
             if (jexc != 0) then
                 break
             end
-            jm_addDefault_1__hU(this, jgetf_POST_IMAGE_LOADING_MODIFICATION(l_gameFeatureFactory))
+            jm_addDefault_1__hU__xFeature(this, jgetf_POST_IMAGE_LOADING_MODIFICATION(l_gameFeatureFactory))
             if (jexc != 0) then
                 break
             end
@@ -230,33 +230,33 @@ def Features__m_init_0(this)
                 break
             end
             if (jm_isOverScan_0(l_operatingSystemInterface) != 0) then
-                jm_addDefault_1__hU(this, jgetf_NO_ORIENTATION(l_sensorFeatureFactory))
+                jm_addDefault_1__hU__xSensorFeature(this, jgetf_NO_ORIENTATION(l_sensorFeatureFactory))
                 if (jexc != 0) then
                     break
                 end
-                jm_addDefault_1__hU(this, jgetf_HIDE_SCREEN_BUTTONS(l_touchFeatureFactory))
+                jm_addDefault_1__hU__xTouchFeature(this, jgetf_HIDE_SCREEN_BUTTONS(l_touchFeatureFactory))
                 if (jexc != 0) then
                     break
                 end
             else
-                jm_addDefault_1__hU(this, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))
+                jm_addDefault_1__hU__xSensorFeature(this, jgetf_ORIENTATION_SENSORS(l_sensorFeatureFactory))
                 if (jexc != 0) then
                     break
                 end
-                jm_addDefault_1__hU(this, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(l_touchFeatureFactory))
+                jm_addDefault_1__hU__xTouchFeature(this, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(l_touchFeatureFactory))
                 if (jexc != 0) then
                     break
                 end
             end
-            jm_addDefault_1__hU(this, jgetf_TOUCH_ENABLED(l_touchFeatureFactory))
+            jm_addDefault_1__hU__xTouchFeature(this, jgetf_TOUCH_ENABLED(l_touchFeatureFactory))
             if (jexc != 0) then
                 break
             end
-            jm_addDefault_1__hU(this, jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()))
+            jm_addDefault_1__hU__xFeature(this, jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()))
             if (jexc != 0) then
                 break
             end
-            jm_addDefault_1__hU(this, jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0()))
+            jm_addDefault_1__hU__xFeature(this, jgetf_LOAD_ONDEMAND(MainFeatureFactory__s_getInstance_0()))
             if (jexc != 0) then
                 break
             end

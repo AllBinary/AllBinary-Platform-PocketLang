@@ -90,7 +90,7 @@ def AbeClientInformation__m_init_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getLicenseId_0(this)) != 0) then
+            if (jm_isEmpty_1__hU__xString(l_stringValidationUtil, jm_getLicenseId_0(this)) != 0) then
                 l_NONE = jr_str(jr_lit("jls_e8f10a4bbd08c5e5"))
                 jm_setLicenseId_1__hS(this, l_NONE)
                 if (jexc != 0) then
@@ -101,7 +101,7 @@ def AbeClientInformation__m_init_0(this)
             if (jexc != 0) then
                 break
             end
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hU(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_5ee0621ace0f8c81"))), jm_getSpecialName_0(this))), this, jgetf_CONSTRUCTOR(l_commonStrings))
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hU__xString(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_5ee0621ace0f8c81"))), jm_getSpecialName_0(this))), this, jgetf_CONSTRUCTOR(l_commonStrings))
             if (jexc != 0) then
                 break
             end

@@ -83,7 +83,7 @@ def ImageCache__m_getIndex_1__pO__xAny(this, p_key)
     l_resourceStringArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N75664 = 0
+    jfirst_N75649 = 0
     l_key = p_key
         l_gdResources = GDResources__s_getInstance_0()
         if (jexc != 0) then
@@ -92,12 +92,12 @@ def ImageCache__m_getIndex_1__pO__xAny(this, p_key)
         l_resourceStringArray = jgetf_resourceStringArray(l_gdResources)
         l_size = jr_alen(l_resourceStringArray)
         l_index = 0
-        jfirst_N75664 = 1
+        jfirst_N75649 = 1
         while true do
-            if (not (jfirst_N75664 != 0)) then
+            if (not (jfirst_N75649 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75664 = 0
+            jfirst_N75649 = 0
             if (not (l_index < l_size)) then
                 break
             end

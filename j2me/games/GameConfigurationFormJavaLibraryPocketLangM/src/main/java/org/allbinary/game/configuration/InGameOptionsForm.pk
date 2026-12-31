@@ -124,7 +124,7 @@ def InGameOptionsForm__m_initCommands_1__pO__xCommandListener(this, p_cmdListene
         if (jexc != 0) then
             return 0
         end
-        jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()))
+        jm_addCommand_1__hU__xCommand(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()))
         if (jexc != 0) then
             return 0
         end

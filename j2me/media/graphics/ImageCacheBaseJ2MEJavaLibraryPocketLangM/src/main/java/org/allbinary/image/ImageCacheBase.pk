@@ -72,20 +72,20 @@ def ImageCacheBase__initFields(this)
 end
 def ImageCacheBase__init_0(this)
     l_index = 0
-    jfirst_N75692 = 0
-    jfirst_N75834 = 0
+    jfirst_N75683 = 0
+    jfirst_N75825 = 0
     Object__init_0(this)
     if (jexc != 0) then
         return 0
     end
     ImageCacheBase__initFields(this)
         l_index = ji((jr_alen(ImageCacheBase__uget_listOfList(this)) - 1))
-        jfirst_N75692 = 1
+        jfirst_N75683 = 1
         while true do
-            if (not (jfirst_N75692 != 0)) then
+            if (not (jfirst_N75683 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N75692 = 0
+            jfirst_N75683 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -98,12 +98,12 @@ def ImageCacheBase__init_0(this)
             return 0
         end
         l_index = ji((jr_alen(ImageCacheBase__uget_availableListOfList(this)) - 1))
-        jfirst_N75834 = 1
+        jfirst_N75825 = 1
         while true do
-            if (not (jfirst_N75834 != 0)) then
+            if (not (jfirst_N75825 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N75834 = 0
+            jfirst_N75825 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -146,14 +146,14 @@ def ImageCacheBase__m_getImage_1__pO__xAny(this, p_resourceId)
 end
 def ImageCacheBase__m_releaseAll_0(this)
     l_index = 0
-    jfirst_N76190 = 0
+    jfirst_N76181 = 0
         l_index = ji((jr_alen(ImageCacheBase__uget_listOfList(this)) - 1))
-        jfirst_N76190 = 1
+        jfirst_N76181 = 1
         while true do
-            if (not (jfirst_N76190 != 0)) then
+            if (not (jfirst_N76181 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N76190 = 0
+            jfirst_N76181 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -182,18 +182,18 @@ def ImageCacheBase__m_getIndexWH_2__pII(this, p_width, p_height)
     l_foundIndex = 0
     l_size = 0
     l_index = 0
-    jfirst_N76569 = 0
+    jfirst_N76560 = 0
     l_width = p_width
     l_height = p_height
         l_foundIndex = ((-1))
         l_size = jr_alen(ImageCacheBase__uget_widths(this))
         l_index = 0
-        jfirst_N76569 = 1
+        jfirst_N76560 = 1
         while true do
-            if (not (jfirst_N76569 != 0)) then
+            if (not (jfirst_N76560 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N76569 = 0
+            jfirst_N76560 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -277,7 +277,7 @@ end
 def ImageCacheBase__m_toString_0(this)
     l_stringBuffer = 0
     l_index = 0
-    jfirst_N77710 = 0
+    jfirst_N77701 = 0
     l_width = 0
     l_height = 0
     l_total = 0
@@ -287,12 +287,12 @@ def ImageCacheBase__m_toString_0(this)
             return 0
         end
         l_index = ji((ImageCacheBase__uget_nextIndex(this) - 1))
-        jfirst_N77710 = 1
+        jfirst_N77701 = 1
         while true do
-            if (not (jfirst_N77710 != 0)) then
+            if (not (jfirst_N77701 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N77710 = 0
+            jfirst_N77701 = 0
             if (not (l_index >= 0)) then
                 break
             end

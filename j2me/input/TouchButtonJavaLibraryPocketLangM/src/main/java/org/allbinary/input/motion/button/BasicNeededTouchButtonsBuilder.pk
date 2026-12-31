@@ -121,9 +121,9 @@ def BasicNeededTouchButtonsBuilder__m_getList_0(this)
             if (jexc != 0) then
                 break
             end
-            jreturn_N70476 = l_list
+            jreturn_N70473 = l_list
             if jexc != 0 then break end
-            return jreturn_N70476
+            return jreturn_N70473
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

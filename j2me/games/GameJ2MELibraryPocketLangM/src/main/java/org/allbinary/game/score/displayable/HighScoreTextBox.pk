@@ -115,7 +115,7 @@ def HighScoreTextBox__m_initCommands_1__pO__xCommandListener(this, p_cmdListener
         if (jexc != 0) then
             return 0
         end
-        jm_addCommand_1__hU(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND())
+        jm_addCommand_1__hU__xCommand(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND())
         if (jexc != 0) then
             return 0
         end
@@ -156,7 +156,7 @@ def HighScoreTextBox__m_close_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_removeCommand_1__hU(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND())
+        jm_removeCommand_1__hU__xCommand(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND())
         if (jexc != 0) then
             return 0
         end

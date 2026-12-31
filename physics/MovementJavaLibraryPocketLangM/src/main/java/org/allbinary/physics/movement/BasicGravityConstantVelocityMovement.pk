@@ -63,7 +63,7 @@ def BasicGravityConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer(t
         if (jexc != 0) then
             return 0
         end
-        jm_process_2__hUI(BasicGravityConstantVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), jgetf_GAME_GRAVITY_VELOCITY(BasicGravityConstantVelocityMovement__uget_gravityUtil(this)))
+        jm_process_2__hUI__xBasicVelocityProperties_int(BasicGravityConstantVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), jgetf_GAME_GRAVITY_VELOCITY(BasicGravityConstantVelocityMovement__uget_gravityUtil(this)))
         if (jexc != 0) then
             return 0
         end

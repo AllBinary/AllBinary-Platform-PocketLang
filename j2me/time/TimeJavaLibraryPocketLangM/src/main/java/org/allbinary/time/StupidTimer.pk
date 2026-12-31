@@ -56,7 +56,7 @@ def StupidTimer__m_visitBool_1__pO__xVisitor(this, p_visitorInterface)
     l_result = 0
     l_result2 = 0
     l_visitorInterface = p_visitorInterface
-        l_result = jm_visit_1__hU(l_visitorInterface, jgetf_NULL_OBJECT(StupidTimer__uget_nullUtil(this)))
+        l_result = jm_visit_1__hU__xAny(l_visitorInterface, jgetf_NULL_OBJECT(StupidTimer__uget_nullUtil(this)))
         if (jexc != 0) then
             return 0
         end

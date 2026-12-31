@@ -65,7 +65,7 @@ def ForcedLogUtil__s_log_2__pSO(p_message, p_anyType)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), l_anyType, jr_str(jr_lit("jls_1e40a02eb4fde725")), l_e)
+            PreLogUtil__s_putOE_4__hSOSU__xString_Any_String_Exception(jgetf_EXCEPTION(CommonStrings__s_getInstance_0()), l_anyType, jr_str(jr_lit("jls_1e40a02eb4fde725")), l_e)
             if (jexc != 0) then
                 return 0
             end

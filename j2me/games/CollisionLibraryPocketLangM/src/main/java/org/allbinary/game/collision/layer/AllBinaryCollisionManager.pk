@@ -74,7 +74,7 @@ def AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterf
     l_startIndex = 0
     l_size = 0
     l_index = 0
-    jfirst_N69992 = 0
+    jfirst_N69989 = 0
     l_collidableInterfaceCompositeInterface2 = 0
     l_layerManager = p_layerManager
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface
@@ -84,12 +84,12 @@ def AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterf
             return 0
         end
         l_index = ji((l_startIndex + 1))
-        jfirst_N69992 = 1
+        jfirst_N69989 = 1
         while true do
-            if (not (jfirst_N69992 != 0)) then
+            if (not (jfirst_N69989 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69992 = 0
+            jfirst_N69989 = 0
             if (not (l_index < l_size)) then
                 break
             end

@@ -75,7 +75,7 @@ def WeakCrypt__init_1(this, p_key)
     end
     WeakCrypt__initFields(this)
         while true do
-            jm_init_1__hU(WeakCrypt__uget_abCrypt(this), jr_aget(WeakCrypt__sget_keys(), l_key))
+            jm_init_1__hU__xString(WeakCrypt__uget_abCrypt(this), jr_aget(WeakCrypt__sget_keys(), l_key))
             if (jexc != 0) then
                 break
             end

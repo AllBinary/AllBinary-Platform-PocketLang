@@ -98,7 +98,7 @@ def FullScreenUtil__m_init_1__pO__xCanvas(this, p_fullScreenInterface)
         if (jexc != 0) then
             return 0
         end
-        if (jm_isFeature_1__hU(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory)) != 0) then
+        if (jm_isFeature_1__hU__xFeature(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory)) != 0) then
             jm_setFullScreenMode_1__hZ(l_fullScreenInterface, 1)
             if (jexc != 0) then
                 return 0
@@ -125,7 +125,7 @@ def FullScreenUtil__m_isScreenChange_1__pZ(this, p_isFullScreen)
         if (jexc != 0) then
             return 0
         end
-        if (jm_isFeature_1__hU(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory)) != l_isFullScreen) then
+        if (jm_isFeature_1__hU__xFeature(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory)) != l_isFullScreen) then
             return 1
         end
         return 0

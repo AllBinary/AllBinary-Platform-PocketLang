@@ -184,19 +184,19 @@ end
 def MyCanvas__m_removeAllCommands_0(this)
     l_size = 0
     l_index = 0
-    jfirst_N81554 = 0
+    jfirst_N81533 = 0
         
             l_size = jm_size_0(MyCanvas__uget_commandStack(this))
             if (jexc != 0) then
                 return 0
             end
             l_index = 0
-            jfirst_N81554 = 1
+            jfirst_N81533 = 1
             while true do
-                if (not (jfirst_N81554 != 0)) then
+                if (not (jfirst_N81533 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N81554 = 0
+                jfirst_N81533 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -234,7 +234,7 @@ def MyCanvas__m_isPaused_0(this)
     return 0
 end
 def MyCanvas__m_removePauseCommand_0(this)
-        jm_removeCommand_1__hU(this, jgetf_PAUSE_COMMAND(MyCommandsFactory__s_getInstance_0()))
+        jm_removeCommand_1__hU__xCommand(this, jgetf_PAUSE_COMMAND(MyCommandsFactory__s_getInstance_0()))
         if (jexc != 0) then
             return 0
         end
@@ -251,7 +251,7 @@ def MyCanvas__m_pause_0(this)
             if (jexc != 0) then
                 return 0
             end
-            jm_addCommand_1__hU(this, jgetf_RESUME_COMMAND(MyCommandsFactory__s_getInstance_0()))
+            jm_addCommand_1__hU__xCommand(this, jgetf_RESUME_COMMAND(MyCommandsFactory__s_getInstance_0()))
             if (jexc != 0) then
                 return 0
             end
@@ -268,11 +268,11 @@ def MyCanvas__m_unPause_0(this)
             if (jexc != 0) then
                 return 0
             end
-            jm_removeCommand_1__hU(this, jgetf_RESUME_COMMAND(MyCommandsFactory__s_getInstance_0()))
+            jm_removeCommand_1__hU__xCommand(this, jgetf_RESUME_COMMAND(MyCommandsFactory__s_getInstance_0()))
             if (jexc != 0) then
                 return 0
             end
-            jm_addCommand_1__hU(this, jgetf_PAUSE_COMMAND(MyCommandsFactory__s_getInstance_0()))
+            jm_addCommand_1__hU__xCommand(this, jgetf_PAUSE_COMMAND(MyCommandsFactory__s_getInstance_0()))
             if (jexc != 0) then
                 return 0
             end

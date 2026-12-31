@@ -66,7 +66,7 @@ end
 def PCClipWavPlayer__m_getMediaTime_0(this)
     l_position = 0
     l_duration = 0
-    jtmp_N85118 = 0
+    jtmp_N85109 = 0
     l_offset = 0
         
             l_position = jm_getMicrosecondPosition_0(PCClipWavPlayer__uget_clip(this))
@@ -78,11 +78,11 @@ def PCClipWavPlayer__m_getMediaTime_0(this)
                 return 0
             end
             if ((jm_getLoopCount_0(this) < 0) and (l_duration > 0)) then
-                jtmp_N85118 = jlrem(l_position, l_duration)
+                jtmp_N85109 = jlrem(l_position, l_duration)
             else
-                jtmp_N85118 = l_position
+                jtmp_N85109 = l_position
             end
-            l_offset = jtmp_N85118
+            l_offset = jtmp_N85109
             if (jexc != 0) then
                 return 0
             end
@@ -112,6 +112,7 @@ def PCClipWavPlayer__m_setMediaTime_1__pL(this, p_micros)
 end
 def PCClipWavPlayer__init_1(this, p_inputStream)
     l_inputStream = 0
+    l_audio = 0
     l_bytes = 0
     l_buffer = 0
     l_count = 0
@@ -122,7 +123,10 @@ def PCClipWavPlayer__init_1(this, p_inputStream)
         return 0
     end
     PCClipWavPlayer__initFields(this)
+        l_audio = 0
         while true do
+            l_audio = AudioSystem__s_getAudioInputStream_1__hO__xInputStream(l_inputStream)
+            if (jexc != 0) then break end
             PCClipWavPlayer__uset_sourceFormat(this, jm_getFormat_0(l_audio))
             if (jexc != 0) then
                 break
@@ -157,6 +161,8 @@ def PCClipWavPlayer__init_1(this, p_inputStream)
             end
             break
         end
+        jr_closeResource(l_audio)
+        l_audio = 0
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_failure = jexc
             jexc = 0
@@ -187,9 +193,11 @@ def PCClipWavPlayer__m_open_1__pI(this, p_newRate)
     l_frequency = 0
     l_playback = 0
     l_raw = 0
-    jtmp_N86674 = 0
+    jtmp_N86665 = 0
     l_output = 0
     l_opened = 0
+    l_stream = 0
+    jtmp_N87278 = 0
     l_failure = 0
     l_newRate = p_newRate
         l_frequency = jr_f32(jr_ddiv(jr_f32((jm_getSampleRate_0(PCClipWavPlayer__uget_sourceFormat(this)) * jr_f32(l_newRate))), jr_f32(PCClipWavPlayer__sget_NORMAL_RATE())))
@@ -205,11 +213,11 @@ def PCClipWavPlayer__m_open_1__pI(this, p_newRate)
             return 0
         end
         if ((jm_getChannels_0(PCClipWavPlayer__uget_sourceFormat(this)) == 1) and (jm_getSampleSizeInBits_0(PCClipWavPlayer__uget_sourceFormat(this)) == 16)) then
-            jtmp_N86674 = AudioFormat__new_7(jm_getEncoding_0(PCClipWavPlayer__uget_sourceFormat(this)), jm_getSampleRate_0(PCClipWavPlayer__uget_sourceFormat(this)), 16, 2, 4, jm_getFrameRate_0(PCClipWavPlayer__uget_sourceFormat(this)), jm_isBigEndian_0(PCClipWavPlayer__uget_sourceFormat(this)))
+            jtmp_N86665 = AudioFormat__new_7(jm_getEncoding_0(PCClipWavPlayer__uget_sourceFormat(this)), jm_getSampleRate_0(PCClipWavPlayer__uget_sourceFormat(this)), 16, 2, 4, jm_getFrameRate_0(PCClipWavPlayer__uget_sourceFormat(this)), jm_isBigEndian_0(PCClipWavPlayer__uget_sourceFormat(this)))
         else
-            jtmp_N86674 = PCClipWavPlayer__uget_sourceFormat(this)
+            jtmp_N86665 = PCClipWavPlayer__uget_sourceFormat(this)
         end
-        l_output = jtmp_N86674
+        l_output = jtmp_N86665
         if (jexc != 0) then
             return 0
         end
@@ -217,7 +225,15 @@ def PCClipWavPlayer__m_open_1__pI(this, p_newRate)
         if (jexc != 0) then
             return 0
         end
+        l_stream = 0
         while true do
+            if ((l_newRate == PCClipWavPlayer__sget_NORMAL_RATE()) and (l_output == PCClipWavPlayer__uget_sourceFormat(this))) then
+                jtmp_N87278 = l_raw
+            else
+                jtmp_N87278 = AudioSystem__s_getAudioInputStream_2__hOO__xAudioFormat_AudioInputStream(l_output, l_raw)
+            end
+            l_stream = jtmp_N87278
+            if (jexc != 0) then break end
             jm_open_1__hO__xAudioInputStream(l_opened, l_stream)
             if (jexc != 0) then
                 break
@@ -238,11 +254,17 @@ def PCClipWavPlayer__m_open_1__pI(this, p_newRate)
             if (jexc != 0) then
                 break
             end
-            jreturn_N87186 = l_opened
+            jreturn_N87177 = l_opened
             if jexc != 0 then break end
-            return jreturn_N87186
+            jr_closeResource(l_stream)
+        l_stream = 0
+        if jexc != 0 then break end
+        if jexc != 0 then return 0 end
+            return jreturn_N87177
             break
         end
+        jr_closeResource(l_stream)
+        l_stream = 0
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_failure = jexc
             jexc = 0
@@ -327,7 +349,7 @@ def PCClipWavPlayer__m_setRate_1__pI(this, p_requested)
                 if (jexc != 0) then
                     break
                 end
-                jm_setVolumeF_1__hU(this, jr_dmin(1.0, l_volume))
+                jm_setVolumeF_1__hP(this, jr_dmin(1.0, l_volume))
                 if (jexc != 0) then
                     break
                 end
@@ -382,7 +404,7 @@ def PCClipWavPlayer__m_close_0(this)
             if (jexc != 0) then
                 return 0
             end
-            jm_setState_1__hU(this, Player__sget_CLOSED())
+            jm_setState_1__hU__xint(this, Player__sget_CLOSED())
             if (jexc != 0) then
                 return 0
             end
@@ -397,7 +419,7 @@ end
 def PCClipWavPlayer__m_start_0(this)
     l_token = 0
         
-            jm_setState_1__hU(this, Player__sget_STARTED())
+            jm_setState_1__hU__xint(this, Player__sget_STARTED())
             if (jexc != 0) then
                 return 0
             end
@@ -411,17 +433,17 @@ def PCClipWavPlayer__m_start_0(this)
 end
 def PCClipWavPlayer__m_clipRepeatCount_0(this)
     l_count = 0
-    jtmp_N89326 = 0
+    jtmp_N89317 = 0
         l_count = jm_getLoopCount_0(this)
         if (jexc != 0) then
             return 0
         end
         if (l_count < 0) then
-            jtmp_N89326 = Clip__sget_LOOP_CONTINUOUSLY()
+            jtmp_N89317 = Clip__sget_LOOP_CONTINUOUSLY()
         else
-            jtmp_N89326 = jr_lmax(0, ji((l_count - 1)))
+            jtmp_N89317 = jr_lmax(0, ji((l_count - 1)))
         end
-        return jtmp_N89326
+        return jtmp_N89317
     return 0
     return 0
 end
@@ -486,7 +508,7 @@ def PCClipWavPlayer__m_setVolume_2__pII(this, p_leftVolume, p_rightVolume)
     l_rightVolume = 0
     l_louder = 0
     l_balance = 0
-    jtmp_N90346 = 0
+    jtmp_N90337 = 0
     l_leftVolume = p_leftVolume
     l_rightVolume = p_rightVolume
         l_louder = jr_lmax(l_leftVolume, l_rightVolume)
@@ -503,11 +525,11 @@ def PCClipWavPlayer__m_setVolume_2__pII(this, p_leftVolume, p_rightVolume)
                 return 0
             end
             if (l_louder == 0) then
-                jtmp_N90346 = 0
+                jtmp_N90337 = 0
             else
-                jtmp_N90346 = jr_f32(jr_ddiv(jr_f32((ji((l_rightVolume - l_leftVolume)))), jr_f32(l_louder)))
+                jtmp_N90337 = jr_f32(jr_ddiv(jr_f32((ji((l_rightVolume - l_leftVolume)))), jr_f32(l_louder)))
             end
-            jm_setValue_1__hU(l_balance, jtmp_N90346)
+            jm_setValue_1__hU__xfloat(l_balance, jtmp_N90337)
             if (jexc != 0) then
                 return 0
             end
@@ -528,7 +550,7 @@ end
 def PCClipWavPlayer__m_setVolumeF_1__pD(this, p_volume)
     l_volume = 0
     l_masterGainFloatControl = 0
-    jtmp_N90876 = 0
+    jtmp_N90867 = 0
     l_gain = 0
     l_volume = p_volume
         if ((l_volume < 0.0) or (l_volume > 1.0)) then
@@ -542,15 +564,15 @@ def PCClipWavPlayer__m_setVolumeF_1__pD(this, p_volume)
             return 0
         end
         if jr_dceq(l_volume, 0.0) then
-            jtmp_N90876 = jm_getMinimum_0(l_masterGainFloatControl)
+            jtmp_N90867 = jm_getMinimum_0(l_masterGainFloatControl)
         else
-            jtmp_N90876 = jr_f32((20.0 * jr_f32(Math__s_log10_1(l_volume))))
+            jtmp_N90867 = jr_f32((20.0 * jr_f32(Math__s_log10_1(l_volume))))
         end
-        l_gain = jtmp_N90876
+        l_gain = jtmp_N90867
         if (jexc != 0) then
             return 0
         end
-        jm_setValue_1__hU(l_masterGainFloatControl, jr_dmax(jm_getMinimum_0(l_masterGainFloatControl), jr_dmin(l_gain, jm_getMaximum_0(l_masterGainFloatControl))))
+        jm_setValue_1__hP(l_masterGainFloatControl, jr_dmax(jm_getMinimum_0(l_masterGainFloatControl), jr_dmin(l_gain, jm_getMaximum_0(l_masterGainFloatControl))))
         if (jexc != 0) then
             return 0
         end
@@ -566,7 +588,7 @@ def PCClipWavPlayer__m_update_1__pO__xLineEvent(this, p_event)
     l_event = 0
     l_size = 0
     l_index = 0
-    jfirst_N91501 = 0
+    jfirst_N91492 = 0
     l_listener = 0
     l_event = p_event
         
@@ -586,12 +608,12 @@ def PCClipWavPlayer__m_update_1__pO__xLineEvent(this, p_event)
                     return 0
                 end
                 l_index = 0
-                jfirst_N91501 = 1
+                jfirst_N91492 = 1
                 while true do
-                    if (not (jfirst_N91501 != 0)) then
+                    if (not (jfirst_N91492 != 0)) then
                         l_index = ji((l_index + 1))
                     end
-                    jfirst_N91501 = 0
+                    jfirst_N91492 = 0
                     if (not (l_index < l_size)) then
                         break
                     end

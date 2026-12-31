@@ -99,7 +99,7 @@ def StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayer
     l_increment = 0
     l_next = 0
     l_index = 0
-    jfirst_N74398 = 0
+    jfirst_N74392 = 0
     l_allbinaryLayerManager = p_allbinaryLayerManager
     l_angle = p_angle
     l_otherAngle = p_otherAngle
@@ -130,12 +130,12 @@ def StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayer
         l_increment = jidiv(l_reducedWidth, (ji((StraightMultiProjectileWeaponPart__uget_total(this) - 1))))
         l_next = ji((0 - l_halfWidth))
         l_index = 0
-        jfirst_N74398 = 1
+        jfirst_N74392 = 1
         while true do
-            if (not (jfirst_N74398 != 0)) then
+            if (not (jfirst_N74392 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N74398 = 0
+            jfirst_N74392 = 0
             if (not (l_index < StraightMultiProjectileWeaponPart__uget_total(this))) then
                 break
             end

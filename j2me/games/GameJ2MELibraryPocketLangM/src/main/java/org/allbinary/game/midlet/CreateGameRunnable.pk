@@ -80,7 +80,7 @@ def CreateGameRunnable__m_run_0(this)
             if (jexc != 0) then
                 break
             end
-            jm_commandAction_2__hUO(CreateGameRunnable__uget_demoGameMidlet(this), jgetf_SET_DISPLAYABLE(MyCommandsFactory__s_getInstance_0()), l_progressCanvas)
+            jm_commandAction_2__hUO__xCommand_ProgressCanvas(CreateGameRunnable__uget_demoGameMidlet(this), jgetf_SET_DISPLAYABLE(MyCommandsFactory__s_getInstance_0()), l_progressCanvas)
             if (jexc != 0) then
                 break
             end

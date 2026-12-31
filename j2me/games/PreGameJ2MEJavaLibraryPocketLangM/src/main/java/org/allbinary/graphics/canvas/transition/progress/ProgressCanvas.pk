@@ -239,7 +239,7 @@ def ProgressCanvas__m_startBackground_1__pZ(this, p_background)
     return 0
 end
 def ProgressCanvas__m_endActual_0(this)
-        jm_commandAction_2__hUU(ProgressCanvas__uget_allbinaryMidlet(this), jgetf_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()), NullCanvas__sget_NULL_CANVAS())
+        jm_commandAction_2__hUU__xCommand_NullCanvas(ProgressCanvas__uget_allbinaryMidlet(this), jgetf_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()), NullCanvas__sget_NULL_CANVAS())
         if (jexc != 0) then
             return 0
         end
@@ -316,7 +316,7 @@ def ProgressCanvas__m_addEarlyPortion_3__pISI(this, p_value, p_text, p_index)
         if (jexc != 0) then
             return 0
         end
-        jm_setValue_1__hU(ProgressCanvas__uget_gauge(this), jr_f32((jm_getValue_0(ProgressCanvas__uget_gauge(this)) + jr_f32(jr_ddiv(jm_getMaxValue_0(this), jr_f32(l_value))))))
+        jm_setValue_1__hP(ProgressCanvas__uget_gauge(this), jr_f32((jm_getValue_0(ProgressCanvas__uget_gauge(this)) + jr_f32(jr_ddiv(jm_getMaxValue_0(this), jr_f32(l_value))))))
         if (jexc != 0) then
             return 0
         end
@@ -338,7 +338,7 @@ def ProgressCanvas__m_addPortion_3__pISI(this, p_value, p_text, p_index)
         if (jexc != 0) then
             return 0
         end
-        jm_setValue_1__hU(ProgressCanvas__uget_gauge(this), jr_f32((jm_getValue_0(ProgressCanvas__uget_gauge(this)) + jr_f32(jr_ddiv(jm_getMaxValue_0(this), jr_f32(l_value))))))
+        jm_setValue_1__hP(ProgressCanvas__uget_gauge(this), jr_f32((jm_getValue_0(ProgressCanvas__uget_gauge(this)) + jr_f32(jr_ddiv(jm_getMaxValue_0(this), jr_f32(l_value))))))
         if (jexc != 0) then
             return 0
         end
@@ -360,7 +360,7 @@ def ProgressCanvas__m_addNormalPortion_2__pIS(this, p_value, p_text)
         if (jexc != 0) then
             return 0
         end
-        jm_setValue_1__hU(ProgressCanvas__uget_gauge(this), jr_f32((jm_getValue_0(ProgressCanvas__uget_gauge(this)) + jr_f32(jr_ddiv(jm_getMaxValue_0(this), jr_f32(l_value))))))
+        jm_setValue_1__hP(ProgressCanvas__uget_gauge(this), jr_f32((jm_getValue_0(ProgressCanvas__uget_gauge(this)) + jr_f32(jr_ddiv(jm_getMaxValue_0(this), jr_f32(l_value))))))
         if (jexc != 0) then
             return 0
         end

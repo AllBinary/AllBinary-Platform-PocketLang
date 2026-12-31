@@ -92,7 +92,7 @@ def BasicHud__init_4(this, p_location, p_direction, p_bufferZone, p_basicColor)
         if (jexc != 0) then
             return 0
         end
-        jm_onDisplayChangeEvent_1__hU(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()))
+        jm_onDisplayChangeEvent_1__hU__xDisplayChangeEvent(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()))
         if (jexc != 0) then
             return 0
         end
@@ -132,7 +132,7 @@ def BasicHud__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
             if (jexc != 0) then
                 break
             end
-            jm_setY_1__hU(this, jm_getY_0(jm_getPoint_0(BasicHud__uget_hudGraphicsPosition(this))))
+            jm_setY_1__hU__xint(this, jm_getY_0(jm_getPoint_0(BasicHud__uget_hudGraphicsPosition(this))))
             if (jexc != 0) then
                 break
             end

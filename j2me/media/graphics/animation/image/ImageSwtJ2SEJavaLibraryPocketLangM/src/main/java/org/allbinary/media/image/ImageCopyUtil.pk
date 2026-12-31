@@ -117,7 +117,7 @@ def ImageCopyUtil__m_createImageForRotation_1__pO__xImage(this, p_originalImage)
     l_originalImage = 0
     l_image = 0
     l_originalImage = p_originalImage
-        if (jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this))) != 0) then
+        if (jm_isFeature_1__hU__xOpenGLFeature(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this))) != 0) then
             l_image = l_originalImage
             l_image = SwtOpenGLESImageBridge__s_addImage_2__hOO(ImageCopyUtil__uget_openGLUtil(this), l_image)
             if (jexc != 0) then
@@ -138,7 +138,7 @@ def ImageCopyUtil__m_createImage_1__pO__xImage(this, p_originalImage)
     l_originalMutableImage = 0
     l_originalImmutableImage = 0
     l_originalImage = p_originalImage
-        if (not (jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))) != 0)) then
+        if (not (jm_isFeature_1__hU__xFeature(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))) != 0)) then
             jm_putF_3__hSOS(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)))
             if (jexc != 0) then
                 return 0
@@ -146,7 +146,7 @@ def ImageCopyUtil__m_createImage_1__pO__xImage(this, p_originalImage)
             return l_originalImage
         end
         l_originalImage2 = l_originalImage
-        if (jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this))) != 0) then
+        if (jm_isFeature_1__hU__xOpenGLFeature(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this))) != 0) then
             if (jm_getType_0(l_originalImage) >= OpenGLESImage__sget_TYPE()) then
                 l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_originalImage)
                 if (jexc != 0) then
@@ -197,14 +197,14 @@ def ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean(this, p_orig
     l_height = p_height
     l_mutable = p_mutable
         l_originalImage2 = l_originalImage
-        if (not (jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))) != 0)) then
+        if (not (jm_isFeature_1__hU__xFeature(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))) != 0)) then
             jm_putF_3__hSOS(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)))
             if (jexc != 0) then
                 return 0
             end
             return l_originalImage
         end
-        if (jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this))) != 0) then
+        if (jm_isFeature_1__hU__xOpenGLFeature(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this))) != 0) then
             if (SwtOpenGLESImageBridge__s_isCustomScaling_2__hOO(ImageCopyUtil__uget_openGLESImageExclusionUtil(this), l_originalImage) != 0) then
                 return jm_createImage2_4__hOIIZ__xImage_int_int_boolean(this, l_originalImage, l_width, l_height, l_mutable)
             end
@@ -304,7 +304,7 @@ def ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean(this, p_origi
     l_height = p_height
     l_mutable = p_mutable
         l_originalImage2 = l_originalImage
-        if (not (jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))) != 0)) then
+        if (not (jm_isFeature_1__hU__xFeature(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))) != 0)) then
             jm_putF_3__hSOS(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)))
             if (jexc != 0) then
                 return 0
@@ -312,7 +312,7 @@ def ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean(this, p_origi
             return l_originalImage
         end
         l_image = 0
-        if (jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this))) != 0) then
+        if (jm_isFeature_1__hU__xOpenGLFeature(ImageCopyUtil__uget_features(this), jgetf_OPENGL(ImageCopyUtil__uget_openGLFeatureFactory(this))) != 0) then
             l_displayInfoSingleton = DisplayInfoSingleton__s_getInstance_0()
             if (jexc != 0) then
                 return 0
@@ -472,19 +472,19 @@ def ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(this, p_orig
     l_width = 0
     l_height = 0
     l_i = 0
-    jfirst_N92557 = 0
+    jfirst_N92542 = 0
     l_index = 0
-    jfirst_N92707 = 0
+    jfirst_N92692 = 0
     l_index2 = 0
-    jfirst_N92715 = 0
+    jfirst_N92700 = 0
     l_originalImmutableImage = 0
-    jfirst_N91403 = 0
-    jfirst_N91553 = 0
-    jfirst_N91561 = 0
+    jfirst_N91388 = 0
+    jfirst_N91538 = 0
+    jfirst_N91546 = 0
     l_originalImage = p_originalImage
     l_canvasScale = p_canvasScale
     l_resize = p_resize
-        if (not (jm_isFeature_1__hU(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))) != 0)) then
+        if (not (jm_isFeature_1__hU__xFeature(ImageCopyUtil__uget_features(this), jgetf_POST_IMAGE_LOADING_MODIFICATION(ImageCopyUtil__uget_gameFeatureFactory(this))) != 0)) then
             jm_putF_3__hSOS(ImageCopyUtil__uget_logUtil(this), ImageCopyUtil__uget_NO_COPY(this), this, jgetf_CONSTRUCTOR(ImageCopyUtil__uget_commonStrings(this)))
             if (jexc != 0) then
                 return 0
@@ -542,12 +542,12 @@ def ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(this, p_orig
                 return 0
             end
             l_i = 0
-            jfirst_N92557 = 1
+            jfirst_N92542 = 1
             while true do
-                if (not (jfirst_N92557 != 0)) then
+                if (not (jfirst_N92542 != 0)) then
                     l_i = ji((l_i + 1))
                 end
-                jfirst_N92557 = 0
+                jfirst_N92542 = 0
                 if (not (l_i < l_height)) then
                     break
                 end
@@ -560,22 +560,22 @@ def ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(this, p_orig
                 return 0
             end
             l_index = l_halfWidthDelta
-            jfirst_N92707 = 1
+            jfirst_N92692 = 1
             while true do
-                if (not (jfirst_N92707 != 0)) then
+                if (not (jfirst_N92692 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N92707 = 0
+                jfirst_N92692 = 0
                 if (not (l_index < l_width)) then
                     break
                 end
                 l_index2 = l_halfHeightDelta
-                jfirst_N92715 = 1
+                jfirst_N92700 = 1
                 while true do
-                    if (not (jfirst_N92715 != 0)) then
+                    if (not (jfirst_N92700 != 0)) then
                         l_index2 = ji((l_index2 + 1))
                     end
-                    jfirst_N92715 = 0
+                    jfirst_N92700 = 0
                     if (not (l_index2 < l_height)) then
                         break
                     end
@@ -627,12 +627,12 @@ def ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(this, p_orig
                 return 0
             end
             l_i = 0
-            jfirst_N91403 = 1
+            jfirst_N91388 = 1
             while true do
-                if (not (jfirst_N91403 != 0)) then
+                if (not (jfirst_N91388 != 0)) then
                     l_i = ji((l_i + 1))
                 end
-                jfirst_N91403 = 0
+                jfirst_N91388 = 0
                 if (not (l_i < l_height)) then
                     break
                 end
@@ -645,22 +645,22 @@ def ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean(this, p_orig
                 return 0
             end
             l_index = l_halfWidthDelta
-            jfirst_N91553 = 1
+            jfirst_N91538 = 1
             while true do
-                if (not (jfirst_N91553 != 0)) then
+                if (not (jfirst_N91538 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N91553 = 0
+                jfirst_N91538 = 0
                 if (not (l_index < l_width)) then
                     break
                 end
                 l_index2 = l_halfHeightDelta
-                jfirst_N91561 = 1
+                jfirst_N91546 = 1
                 while true do
-                    if (not (jfirst_N91561 != 0)) then
+                    if (not (jfirst_N91546 != 0)) then
                         l_index2 = ji((l_index2 + 1))
                     end
-                    jfirst_N91561 = 0
+                    jfirst_N91546 = 0
                     if (not (l_index2 < l_height)) then
                         break
                     end

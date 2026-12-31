@@ -221,7 +221,7 @@ def SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA(this, p_str
     l_stringMaker = 0
     l_size = 0
     l_index = 0
-    jfirst_N73602 = 0
+    jfirst_N73599 = 0
     l_stringArray = p_stringArray
         l_stringMaker = StringMaker__new_0()
         if (jexc != 0) then
@@ -229,12 +229,12 @@ def SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA(this, p_str
         end
         l_size = jr_alen(l_stringArray)
         l_index = 0
-        jfirst_N73602 = 1
+        jfirst_N73599 = 1
         while true do
-            if (not (jfirst_N73602 != 0)) then
+            if (not (jfirst_N73599 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N73602 = 0
+            jfirst_N73599 = 0
             if (not (l_index < l_size)) then
                 break
             end

@@ -86,7 +86,7 @@ def MyFormUtil__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
     l_displayInfo = 0
     l_features = 0
     l_isOpenGL = 0
-    jtmp_N77490 = 0
+    jtmp_N77487 = 0
     l_TOTAL_CHAR_WIDTH = 0
     l_width = 0
     l_pointFactory = 0
@@ -103,16 +103,16 @@ def MyFormUtil__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
         if (jexc != 0) then
             return 0
         end
-        l_isOpenGL = jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))
+        l_isOpenGL = jm_isDefault_1__hU__xOpenGLFeature(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))
         if (jexc != 0) then
             return 0
         end
         if ((((jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0()) != 0) and (l_isOpenGL != 0))) or (jm_isFontLoaded_0(MyFontProcessor__s_getInstance_0()) != 0)) then
-            jtmp_N77490 = 2
+            jtmp_N77487 = 2
         else
-            jtmp_N77490 = 3
+            jtmp_N77487 = 3
         end
-        l_TOTAL_CHAR_WIDTH = jtmp_N77490
+        l_TOTAL_CHAR_WIDTH = jtmp_N77487
         if (jexc != 0) then
             return 0
         end

@@ -78,7 +78,7 @@ def ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEve
                     if (jexc != 0) then
                         break
                     end
-                    jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this))
+                    jm_onChangeRepaint_1__hU__xMyCanvas(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this))
                     if (jexc != 0) then
                         break
                     end
@@ -114,7 +114,7 @@ def ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEven
                     if (jexc != 0) then
                         break
                     end
-                    jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this))
+                    jm_onChangeRepaint_1__hU__xMyCanvas(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this))
                     if (jexc != 0) then
                         break
                     end
@@ -150,7 +150,7 @@ def ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent(
                     if (jexc != 0) then
                         break
                     end
-                    jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this))
+                    jm_onChangeRepaint_1__hU__xMyCanvas(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this))
                     if (jexc != 0) then
                         break
                     end
@@ -185,7 +185,7 @@ def ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGes
                 if (jexc != 0) then
                     break
                 end
-                jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this))
+                jm_onChangeRepaint_1__hU__xMyCanvas(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this))
                 if (jexc != 0) then
                     break
                 end

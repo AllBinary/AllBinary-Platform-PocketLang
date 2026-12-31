@@ -170,18 +170,18 @@ end
 def CommandForm__m_removeAllCommands_0(this)
     l_size = 0
     l_index = 0
-    jfirst_N79369 = 0
+    jfirst_N79345 = 0
         l_size = jm_size_0(CommandForm__uget_commandStack(this))
         if (jexc != 0) then
             return 0
         end
         l_index = 0
-        jfirst_N79369 = 1
+        jfirst_N79345 = 1
         while true do
-            if (not (jfirst_N79369 != 0)) then
+            if (not (jfirst_N79345 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N79369 = 0
+            jfirst_N79345 = 0
             if (not (l_index < l_size)) then
                 break
             end

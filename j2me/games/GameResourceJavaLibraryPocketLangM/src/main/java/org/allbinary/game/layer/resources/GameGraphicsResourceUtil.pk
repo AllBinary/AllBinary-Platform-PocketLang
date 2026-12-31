@@ -128,13 +128,13 @@ def GameGraphicsResourceUtil__m_getString_0(this)
         if (jexc != 0) then
             return 0
         end
-        if (jm_isFeature_1__hU(l_features, jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory)) != 0) then
+        if (jm_isFeature_1__hU__xGraphicsFeature(l_features, jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory)) != 0) then
             l_graphicsFeature = jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory)
-        elif (jm_isFeature_1__hU(l_features, jgetf_SPRITE_FULL_GRAPHICS(l_graphicsFeatureFactory)) != 0) then
+        elif (jm_isFeature_1__hU__xGraphicsFeature(l_features, jgetf_SPRITE_FULL_GRAPHICS(l_graphicsFeatureFactory)) != 0) then
             l_graphicsFeature = jgetf_SPRITE_FULL_GRAPHICS(l_graphicsFeatureFactory)
-        elif (jm_isFeature_1__hU(l_features, jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(l_graphicsFeatureFactory)) != 0) then
+        elif (jm_isFeature_1__hU__xGraphicsFeature(l_features, jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(l_graphicsFeatureFactory)) != 0) then
             l_graphicsFeature = jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(l_graphicsFeatureFactory)
-        elif (jm_isFeature_1__hU(l_features, jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory)) != 0) then
+        elif (jm_isFeature_1__hU__xGraphicsFeature(l_features, jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory)) != 0) then
             l_graphicsFeature = jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory)
         end
         return jm_getStringForFeature_1__hO__xGraphicsFeature(this, l_graphicsFeature)
@@ -163,8 +163,8 @@ def GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature(this
         if (jexc != 0) then
             return 0
         end
-        if (jm_isFeature_1__hU(l_features, jgetf_VECTOR_GRAPHICS(l_graphicsFeatureFactory)) != 0) then
-        elif (jm_isFeature_1__hU(l_features, jgetf_IMAGE_GRAPHICS(l_graphicsFeatureFactory)) != 0) then
+        if (jm_isFeature_1__hU__xGraphicsFeature(l_features, jgetf_VECTOR_GRAPHICS(l_graphicsFeatureFactory)) != 0) then
+        elif (jm_isFeature_1__hU__xGraphicsFeature(l_features, jgetf_IMAGE_GRAPHICS(l_graphicsFeatureFactory)) != 0) then
             if ((l_graphicsFeature == jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory)) or (l_graphicsFeature == jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory))) then
             elif (l_graphicsFeature == jgetf_SPRITE_FULL_GRAPHICS(l_graphicsFeatureFactory)) then
                 jm_append_1__hS(l_stringBuffer, GameGraphicsResourceUtil__uget_SPRITE(this))

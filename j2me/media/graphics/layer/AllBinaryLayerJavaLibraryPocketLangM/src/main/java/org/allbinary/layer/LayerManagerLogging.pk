@@ -223,7 +223,7 @@ def LayerManagerLogging__m_log_1__pO__xLayerManager(this, p_layerManager)
     l_commonSeps = 0
     l_allBinaryLayer = 0
     l_index = 0
-    jfirst_N72960 = 0
+    jfirst_N72957 = 0
     l_layerManager = p_layerManager
         jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)))
         if (jexc != 0) then
@@ -247,12 +247,12 @@ def LayerManagerLogging__m_log_1__pO__xLayerManager(this, p_layerManager)
         end
         l_allBinaryLayer = 0
         l_index = 0
-        jfirst_N72960 = 1
+        jfirst_N72957 = 1
         while true do
-            if (not (jfirst_N72960 != 0)) then
+            if (not (jfirst_N72957 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72960 = 0
+            jfirst_N72957 = 0
             if (not (l_index < l_size)) then
                 break
             end

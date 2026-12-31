@@ -77,7 +77,7 @@ def TouchScreenFactory__init_0(this)
             if (jexc != 0) then
                 return 0
             end
-            jm_put_4__hSOSU(TouchScreenFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), TouchScreenFactory__sget_SINGLETON(), jgetf_GET_INSTANCE(l_commonStrings), l_e)
+            jm_put_4__hSOSU__xString_TouchScreenFactory_String_Exception(TouchScreenFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), TouchScreenFactory__sget_SINGLETON(), jgetf_GET_INSTANCE(l_commonStrings), l_e)
             if (jexc != 0) then
                 return 0
             end

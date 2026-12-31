@@ -95,7 +95,7 @@ def InGameFeatures__m_init_0(this)
         if (jexc != 0) then
             return 0
         end
-        if (((jm_isFeature_1__hU(l_features, jgetf_SHOW_SCREEN_BUTTONS(TouchFeatureFactory__s_getInstance_0())) != 0) or (jm_isFeature_1__hU(l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(TouchFeatureFactory__s_getInstance_0())) != 0)) or (jm_isFeature_1__hU(l_features, jgetf_HIDE_SCREEN_BUTTONS(TouchFeatureFactory__s_getInstance_0())) != 0)) then
+        if (((jm_isFeature_1__hU__xTouchFeature(l_features, jgetf_SHOW_SCREEN_BUTTONS(TouchFeatureFactory__s_getInstance_0())) != 0) or (jm_isFeature_1__hU__xTouchFeature(l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(TouchFeatureFactory__s_getInstance_0())) != 0)) or (jm_isFeature_1__hU__xTouchFeature(l_features, jgetf_HIDE_SCREEN_BUTTONS(TouchFeatureFactory__s_getInstance_0())) != 0)) then
             l_exclusiveScreenButtonsVector = BasicArrayListD__new_0()
             if (jexc != 0) then
                 return 0
@@ -104,15 +104,15 @@ def InGameFeatures__m_init_0(this)
             if (jexc != 0) then
                 return 0
             end
-            jm_add_1__hU(l_exclusiveScreenButtonsVector, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(l_touchFeatureFactory))
+            jm_add_1__hU__xTouchFeature(l_exclusiveScreenButtonsVector, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(l_touchFeatureFactory))
             if (jexc != 0) then
                 return 0
             end
-            jm_add_1__hU(l_exclusiveScreenButtonsVector, jgetf_SHOW_SCREEN_BUTTONS(l_touchFeatureFactory))
+            jm_add_1__hU__xTouchFeature(l_exclusiveScreenButtonsVector, jgetf_SHOW_SCREEN_BUTTONS(l_touchFeatureFactory))
             if (jexc != 0) then
                 return 0
             end
-            jm_add_1__hU(l_exclusiveScreenButtonsVector, jgetf_HIDE_SCREEN_BUTTONS(l_touchFeatureFactory))
+            jm_add_1__hU__xTouchFeature(l_exclusiveScreenButtonsVector, jgetf_HIDE_SCREEN_BUTTONS(l_touchFeatureFactory))
             if (jexc != 0) then
                 return 0
             end
@@ -135,11 +135,11 @@ def InGameFeatures__m_addToInGameMenu_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_add_1__hU(l_inGameExclusiveOrientationSensorVector, jgetf_ORIENTATION_SENSORS(SensorFeatureFactory__s_getInstance_0()))
+        jm_add_1__hU__xSensorFeature(l_inGameExclusiveOrientationSensorVector, jgetf_ORIENTATION_SENSORS(SensorFeatureFactory__s_getInstance_0()))
         if (jexc != 0) then
             return 0
         end
-        jm_add_1__hU(l_inGameExclusiveOrientationSensorVector, jgetf_NO_ORIENTATION(SensorFeatureFactory__s_getInstance_0()))
+        jm_add_1__hU__xSensorFeature(l_inGameExclusiveOrientationSensorVector, jgetf_NO_ORIENTATION(SensorFeatureFactory__s_getInstance_0()))
         if (jexc != 0) then
             return 0
         end
@@ -162,7 +162,7 @@ def InGameFeatures__m_isAny_0(this)
         if (jexc != 0) then
             return 0
         end
-        if (((jm_isFeature_1__hU(l_features, jgetf_SHOW_SCREEN_BUTTONS(l_touchFeatureFactory)) != 0) or (jm_isFeature_1__hU(l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(l_touchFeatureFactory)) != 0)) or (jm_isFeature_1__hU(l_features, jgetf_HIDE_SCREEN_BUTTONS(l_touchFeatureFactory)) != 0)) then
+        if (((jm_isFeature_1__hU__xTouchFeature(l_features, jgetf_SHOW_SCREEN_BUTTONS(l_touchFeatureFactory)) != 0) or (jm_isFeature_1__hU__xTouchFeature(l_features, jgetf_AUTO_HIDE_SHOW_SCREEN_BUTTONS(l_touchFeatureFactory)) != 0)) or (jm_isFeature_1__hU__xTouchFeature(l_features, jgetf_HIDE_SCREEN_BUTTONS(l_touchFeatureFactory)) != 0)) then
             return 1
         end
         l_exclusiveOrientationSensorVector = jm_get_1__hO__xAny(jm_get_0(GameFeatureChoiceGroups__s_getExclusiveInstance_0()), jgetf_ORIENTATION_SENSOR_INPUT(OrientationData__s_getInstance_0()))

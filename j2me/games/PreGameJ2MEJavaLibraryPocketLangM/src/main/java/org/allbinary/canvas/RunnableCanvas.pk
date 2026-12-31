@@ -188,7 +188,7 @@ def RunnableCanvas__m_setRunning_1__pZ(this, p_running)
         if (not (RunnableCanvas__uget_running(this) != 0)) then
             RunnableCanvas__uset_thread(this, NullThread__sget_NULL_THREAD())
             
-                jm_notifyObject_1__hU(RunnableCanvas__uget_threadObjectUtil(this), RunnableCanvas__uget_lockObject(this))
+                jm_notifyObject_1__hU__xSynchObject(RunnableCanvas__uget_threadObjectUtil(this), RunnableCanvas__uget_lockObject(this))
                 if (jexc != 0) then
                     return 0
                 end
@@ -300,7 +300,7 @@ end
 def RunnableCanvas__m_stopWaiting_0(this)
         RunnableCanvas__uset_notified(this, 1)
         
-            jm_notifyObject_1__hU(RunnableCanvas__uget_threadObjectUtil(this), RunnableCanvas__uget_lockObject(this))
+            jm_notifyObject_1__hU__xSynchObject(RunnableCanvas__uget_threadObjectUtil(this), RunnableCanvas__uget_lockObject(this))
             if (jexc != 0) then
                 return 0
             end
@@ -317,12 +317,12 @@ def RunnableCanvas__m_waitOnNotify_1__pL(this, p_wait)
         
             if (not (RunnableCanvas__uget_notified(this) != 0)) then
                 if (l_wait > 0) then
-                    jm_waitObjectFor_2__hUL(RunnableCanvas__uget_threadObjectUtil(this), RunnableCanvas__uget_lockObject(this), l_wait)
+                    jm_waitObjectFor_2__hUL__xSynchObject_long(RunnableCanvas__uget_threadObjectUtil(this), RunnableCanvas__uget_lockObject(this), l_wait)
                     if (jexc != 0) then
                         return 0
                     end
                 else
-                    jm_waitObject_1__hU(RunnableCanvas__uget_threadObjectUtil(this), RunnableCanvas__uget_lockObject(this))
+                    jm_waitObject_1__hU__xSynchObject(RunnableCanvas__uget_threadObjectUtil(this), RunnableCanvas__uget_lockObject(this))
                     if (jexc != 0) then
                         return 0
                     end

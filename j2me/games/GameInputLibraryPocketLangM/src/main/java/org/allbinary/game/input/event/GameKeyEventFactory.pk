@@ -126,7 +126,7 @@ def GameKeyEventFactory__m_init_0(this)
                 if (not (l_index2 >= 0)) then
                     break
                 end
-                jr_aset(jr_aget(GameKeyEventFactory__uget_ARRAY(this), l_index), l_index2, GameKeyEvent__s_createEvent_3__hUII(jgetf_NULL_OBJECT(l_nullUtil), l_index, l_index2))
+                jr_aset(jr_aget(GameKeyEventFactory__uget_ARRAY(this), l_index), l_index2, GameKeyEvent__s_createEvent_3__hUII__xAny_int_int(jgetf_NULL_OBJECT(l_nullUtil), l_index, l_index2))
                 if (jexc != 0) then
                     break
                 end

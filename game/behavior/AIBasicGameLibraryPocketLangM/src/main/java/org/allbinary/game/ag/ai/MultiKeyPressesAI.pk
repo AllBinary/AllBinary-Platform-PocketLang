@@ -79,9 +79,9 @@ def MultiKeyPressesAI__m_update_0(this)
     l_keys = 0
     l_size = 0
     l_index = 0
-    jfirst_N71901 = 0
+    jfirst_N71895 = 0
     l_key = 0
-    jfirst_N71680 = 0
+    jfirst_N71674 = 0
         l_gameInput = jm_getGameInput_0(this)
         if (jexc != 0) then
             return 0
@@ -90,12 +90,12 @@ def MultiKeyPressesAI__m_update_0(this)
         l_size = jr_alen(l_keys)
         if (jm_isOn_0(this) != 0) then
             l_index = 0
-            jfirst_N71901 = 1
+            jfirst_N71895 = 1
             while true do
-                if (not (jfirst_N71901 != 0)) then
+                if (not (jfirst_N71895 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N71901 = 0
+                jfirst_N71895 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -104,7 +104,7 @@ def MultiKeyPressesAI__m_update_0(this)
                     break
                 end
                 if (l_key != ((-1))) then
-                    jm_add_1__hU(l_gameInput, jm_getInstanceForKey_2__hOI(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key))
+                    jm_add_1__hU__xGameKeyEvent(l_gameInput, jm_getInstanceForKey_2__hOI(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key))
                     if (jexc != 0) then
                         break
                     end
@@ -115,12 +115,12 @@ def MultiKeyPressesAI__m_update_0(this)
             end
         else
             l_index = 0
-            jfirst_N71680 = 1
+            jfirst_N71674 = 1
             while true do
-                if (not (jfirst_N71680 != 0)) then
+                if (not (jfirst_N71674 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N71680 = 0
+                jfirst_N71674 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -129,7 +129,7 @@ def MultiKeyPressesAI__m_update_0(this)
                     break
                 end
                 if (l_key != ((-1))) then
-                    jm_addForRemoval_1__hU(l_gameInput, jm_getInstanceForKey_2__hOI(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key))
+                    jm_addForRemoval_1__hU__xGameKeyEvent(l_gameInput, jm_getInstanceForKey_2__hOI(MultiKeyPressesAI__uget_gameKeyEventFactory(this), this, l_key))
                     if (jexc != 0) then
                         break
                     end

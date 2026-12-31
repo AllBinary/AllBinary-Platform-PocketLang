@@ -96,7 +96,7 @@ end
 def BufferedGameCanvasPaintHelper__m_process_0(this)
     l_myCanvas = 0
         l_myCanvas = (BufferedGameCanvasPaintHelper__uget_gameCanvas(this))
-        jm_draw_1__hU(l_myCanvas, jm_getGraphics_0(jr_aget(BufferedGameCanvasPaintHelper__uget_offScreenImage(this), jm_getIndex_0(BufferedGameCanvasPaintHelper__uget_circularIndexUtil(this)))))
+        jm_draw_1__hU__xGraphics(l_myCanvas, jm_getGraphics_0(jr_aget(BufferedGameCanvasPaintHelper__uget_offScreenImage(this), jm_getIndex_0(BufferedGameCanvasPaintHelper__uget_circularIndexUtil(this)))))
         if (jexc != 0) then
             return 0
         end

@@ -86,15 +86,15 @@ def LoadGameForm__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
         if (jexc != 0) then
             return 0
         end
-        jm_addCommand_1__hU(this, jgetf_LOAD_FILE(l_gameCommandsFactory))
+        jm_addCommand_1__hU__xCommand(this, jgetf_LOAD_FILE(l_gameCommandsFactory))
         if (jexc != 0) then
             return 0
         end
-        jm_addCommand_1__hU(this, jgetf_DELETE_FILE(l_gameCommandsFactory))
+        jm_addCommand_1__hU__xCommand(this, jgetf_DELETE_FILE(l_gameCommandsFactory))
         if (jexc != 0) then
             return 0
         end
-        jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
+        jm_addCommand_1__hU__xCommand(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
         if (jexc != 0) then
             return 0
         end
@@ -169,7 +169,7 @@ def LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(this, p_l
     l_choiceGroup = 0
     l_size = 0
     l_index = 0
-    jfirst_N81307 = 0
+    jfirst_N81277 = 0
     l_anyType = 0
     l_list = p_list
     l_name = p_name
@@ -185,12 +185,12 @@ def LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(this, p_l
             return 0
         end
         l_index = 0
-        jfirst_N81307 = 1
+        jfirst_N81277 = 1
         while true do
-            if (not (jfirst_N81307 != 0)) then
+            if (not (jfirst_N81277 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N81307 = 0
+            jfirst_N81277 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -202,7 +202,7 @@ def LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(this, p_l
             if (jexc != 0) then
                 break
             end
-            jm_append_2__hSU(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE())
+            jm_append_2__hSU__xString_Image(l_choiceGroup, jm_toString_0(l_anyType), NullImage__sget_NULL_IMAGE())
             if (jexc != 0) then
                 break
             end

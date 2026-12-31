@@ -163,7 +163,7 @@ def ScrollCurrentSelectionForm__m_processHorizontalForm_0(this)
     l_totalWidth = 0
     l_item = 0
     l_index = 0
-    jfirst_N75160 = 0
+    jfirst_N75145 = 0
     l_maxTitleHeight = 0
         l_size = jm_size_0(this)
         if (jexc != 0) then
@@ -172,12 +172,12 @@ def ScrollCurrentSelectionForm__m_processHorizontalForm_0(this)
         l_totalWidth = 0
         l_item = 0
         l_index = 0
-        jfirst_N75160 = 1
+        jfirst_N75145 = 1
         while true do
-            if (not (jfirst_N75160 != 0)) then
+            if (not (jfirst_N75145 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75160 = 0
+            jfirst_N75145 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -215,7 +215,7 @@ def ScrollCurrentSelectionForm__m_processVerticalForm_0(this)
     l_size = 0
     l_item2 = 0
     l_index = 0
-    jfirst_N75717 = 0
+    jfirst_N75702 = 0
     l_maxTitleHeight = 0
         l_totalHeight = 0
         l_size = jm_size_0(this)
@@ -224,12 +224,12 @@ def ScrollCurrentSelectionForm__m_processVerticalForm_0(this)
         end
         l_item2 = 0
         l_index = 0
-        jfirst_N75717 = 1
+        jfirst_N75702 = 1
         while true do
-            if (not (jfirst_N75717 != 0)) then
+            if (not (jfirst_N75702 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75717 = 0
+            jfirst_N75702 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -337,7 +337,7 @@ def ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics(this, p_graphics)
     l_formTypeFactory = 0
     l_item = 0
     l_index = 0
-    jfirst_N77173 = 0
+    jfirst_N77158 = 0
     l_diffX = 0
     l_e = 0
     l_graphics = p_graphics
@@ -365,12 +365,12 @@ def ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics(this, p_graphics)
             end
             l_item = 0
             l_index = 0
-            jfirst_N77173 = 1
+            jfirst_N77158 = 1
             while true do
-                if (not (jfirst_N77173 != 0)) then
+                if (not (jfirst_N77158 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N77173 = 0
+                jfirst_N77158 = 0
                 if (not (l_index < l_size)) then
                     break
                 end

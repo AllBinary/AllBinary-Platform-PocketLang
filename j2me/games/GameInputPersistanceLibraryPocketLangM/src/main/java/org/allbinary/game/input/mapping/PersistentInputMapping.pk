@@ -155,7 +155,7 @@ end
 def PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_abeClientInformation = p_abeClientInformation
-        jm_save_2__hOU(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation, jm_getHashtable_0(jm_getInputMapping_0(this)))
+        jm_save_2__hOU__xAbeClientInformationInterface_ABHashtable(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation, jm_getHashtable_0(jm_getInputMapping_0(this)))
         if (jexc != 0) then
             return 0
         end
@@ -183,7 +183,7 @@ def PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface(this, p
     l_mappedToInput = 0
     l_gameActionInput = 0
     l_index = 0
-    jfirst_N72140 = 0
+    jfirst_N72137 = 0
     l_stringBuffer = 0
     l_abeClientInformation = p_abeClientInformation
         jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(this), jgetf_START(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)))
@@ -234,12 +234,12 @@ def PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface(this, p
         l_mappedToInput = 0
         l_gameActionInput = 0
         l_index = 0
-        jfirst_N72140 = 1
+        jfirst_N72137 = 1
         while true do
-            if (not (jfirst_N72140 != 0)) then
+            if (not (jfirst_N72137 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72140 = 0
+            jfirst_N72137 = 0
             if (not (l_index < l_size)) then
                 break
             end

@@ -111,7 +111,7 @@ def HighScoresCanvasLevelChangeInputProcessor__m_update_0(this)
     l_list = 0
     l_size = 0
     l_index = 0
-    jfirst_N80187 = 0
+    jfirst_N80178 = 0
     l_anyType = 0
     l_key = 0
         
@@ -124,12 +124,12 @@ def HighScoresCanvasLevelChangeInputProcessor__m_update_0(this)
                 return 0
             end
             l_index = 0
-            jfirst_N80187 = 1
+            jfirst_N80178 = 1
             while true do
-                if (not (jfirst_N80187 != 0)) then
+                if (not (jfirst_N80178 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N80187 = 0
+                jfirst_N80178 = 0
                 if (not (l_index < l_size)) then
                     break
                 end

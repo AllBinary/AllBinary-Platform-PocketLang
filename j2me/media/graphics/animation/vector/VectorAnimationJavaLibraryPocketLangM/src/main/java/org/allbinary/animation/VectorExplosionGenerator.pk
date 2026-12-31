@@ -258,7 +258,7 @@ def VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_i
                 break
             end
             while (jr_aget(jr_aget(l_points, l_index), 0) != 1000) do
-                jm_add_1__hU(l_sectionBasicArrayList, jr_aget(jgetf_objectArray(l_tempBasicArrayList), l_index))
+                jm_add_1__hU__xAny(l_sectionBasicArrayList, jr_aget(jgetf_objectArray(l_tempBasicArrayList), l_index))
                 if (jexc != 0) then
                     break
                 end
@@ -294,7 +294,7 @@ def VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_i
                 if (not (l_index2 < l_size)) then
                     break
                 end
-                jm_add_1__hU(l_pointBasicArrayList, jr_aget(jgetf_objectArray(l_sectionBasicArrayList), l_index2))
+                jm_add_1__hU__xAny(l_pointBasicArrayList, jr_aget(jgetf_objectArray(l_sectionBasicArrayList), l_index2))
                 if (jexc != 0) then
                     break
                 end
@@ -305,7 +305,7 @@ def VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_i
             if (l_index >= jr_alen(l_points)) then
                 break
             elif (jr_aget(jr_aget(l_points, l_index), 0) == 1000) then
-                jm_add_1__hU(l_pointBasicArrayList, jr_aget(jgetf_objectArray(l_tempBasicArrayList), l_index))
+                jm_add_1__hU__xAny(l_pointBasicArrayList, jr_aget(jgetf_objectArray(l_tempBasicArrayList), l_index))
                 if (jexc != 0) then
                     break
                 end
@@ -350,7 +350,7 @@ def VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA(this, p
             if (not (l_index < jr_alen(l_points))) then
                 break
             end
-            jm_add_1__hU__xGPoint(l_firstPointBasicArrayList, jm_createXY_2__hUU(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)))
+            jm_add_1__hU__xGPoint(l_firstPointBasicArrayList, jm_createXY_2__hUU__xint_int(l_pointFactory, jr_aget(jr_aget(l_points, l_index), 0), jr_aget(jr_aget(l_points, l_index), 1)))
             if (jexc != 0) then
                 break
             end

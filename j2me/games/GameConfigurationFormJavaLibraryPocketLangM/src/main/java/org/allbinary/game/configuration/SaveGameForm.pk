@@ -128,11 +128,11 @@ def SaveGameForm__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
         if (jexc != 0) then
             return 0
         end
-        jm_addCommand_1__hU(this, jgetf_SAVE(l_gameCommandsFactory))
+        jm_addCommand_1__hU__xCommand(this, jgetf_SAVE(l_gameCommandsFactory))
         if (jexc != 0) then
             return 0
         end
-        jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
+        jm_addCommand_1__hU__xCommand(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
         if (jexc != 0) then
             return 0
         end

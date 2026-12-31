@@ -90,14 +90,14 @@ def WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0()
 end
 def WeaponLayerArrayLayerCircularStaticPool__m_init_0(this)
     l_index = 0
-    jfirst_N72151 = 0
+    jfirst_N72145 = 0
         l_index = 0
-        jfirst_N72151 = 1
+        jfirst_N72145 = 1
         while true do
-            if (not (jfirst_N72151 != 0)) then
+            if (not (jfirst_N72145 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72151 = 0
+            jfirst_N72145 = 0
             if (not (l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this))) then
                 break
             end

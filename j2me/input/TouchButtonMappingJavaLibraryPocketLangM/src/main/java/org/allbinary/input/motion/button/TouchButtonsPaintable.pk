@@ -70,8 +70,8 @@ def TouchButtonsPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
     l_list = 0
     l_touchButton = 0
     l_index = 0
-    jfirst_N69019 = 0
-    jfirst_N69178 = 0
+    jfirst_N69016 = 0
+    jfirst_N69175 = 0
     l_graphics = p_graphics
         l_list = jm_getList_0(TouchButtonsPaintable__uget_touchButtonFactory(this))
         if (jexc != 0) then
@@ -83,9 +83,9 @@ def TouchButtonsPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
         end
         l_touchButton = 0
         l_index = jm_size_0(l_list)
-        jfirst_N69019 = 1
+        jfirst_N69016 = 1
         while true do
-            jfirst_N69019 = 0
+            jfirst_N69016 = 0
             l_index = ji(l_index - 1)
             if (not (l_index >= 0)) then
                 break
@@ -103,9 +103,9 @@ def TouchButtonsPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
             return 0
         end
         l_index = jm_size_0(l_list)
-        jfirst_N69178 = 1
+        jfirst_N69175 = 1
         while true do
-            jfirst_N69178 = 0
+            jfirst_N69175 = 0
             l_index = ji(l_index - 1)
             if (not (l_index >= 0)) then
                 break

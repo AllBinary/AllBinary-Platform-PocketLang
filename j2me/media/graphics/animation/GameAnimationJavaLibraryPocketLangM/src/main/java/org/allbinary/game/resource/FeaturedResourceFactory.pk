@@ -166,7 +166,7 @@ def FeaturedResourceFactory__m_init_1__pI(this, p_level)
         if (jexc != 0) then
             return 0
         end
-        jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_VECTOR_GRAPHICS(l_graphicsFeatureFactory)))
+        jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU__xGraphicsFeature(l_features, jgetf_VECTOR_GRAPHICS(l_graphicsFeatureFactory)))
         if (jexc != 0) then
             return 0
         end
@@ -174,7 +174,7 @@ def FeaturedResourceFactory__m_init_1__pI(this, p_level)
         if (jexc != 0) then
             return 0
         end
-        jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_IMAGE_GRAPHICS(l_graphicsFeatureFactory)))
+        jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU__xGraphicsFeature(l_features, jgetf_IMAGE_GRAPHICS(l_graphicsFeatureFactory)))
         if (jexc != 0) then
             return 0
         end
@@ -182,7 +182,7 @@ def FeaturedResourceFactory__m_init_1__pI(this, p_level)
         if (jexc != 0) then
             return 0
         end
-        if (jm_isFeature_1__hU(l_features, jgetf_IMAGE_GRAPHICS(l_graphicsFeatureFactory)) != 0) then
+        if (jm_isFeature_1__hU__xGraphicsFeature(l_features, jgetf_IMAGE_GRAPHICS(l_graphicsFeatureFactory)) != 0) then
             jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
             if (jexc != 0) then
                 return 0
@@ -191,7 +191,7 @@ def FeaturedResourceFactory__m_init_1__pI(this, p_level)
             if (jexc != 0) then
                 return 0
             end
-            jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory)))
+            jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU__xGraphicsFeature(l_features, jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory)))
             if (jexc != 0) then
                 return 0
             end
@@ -199,7 +199,7 @@ def FeaturedResourceFactory__m_init_1__pI(this, p_level)
             if (jexc != 0) then
                 return 0
             end
-            jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory)))
+            jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU__xGraphicsFeature(l_features, jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory)))
             if (jexc != 0) then
                 return 0
             end
@@ -207,7 +207,7 @@ def FeaturedResourceFactory__m_init_1__pI(this, p_level)
             if (jexc != 0) then
                 return 0
             end
-            jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(l_graphicsFeatureFactory)))
+            jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU__xGraphicsFeature(l_features, jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(l_graphicsFeatureFactory)))
             if (jexc != 0) then
                 return 0
             end
@@ -215,7 +215,7 @@ def FeaturedResourceFactory__m_init_1__pI(this, p_level)
             if (jexc != 0) then
                 return 0
             end
-            jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_SPRITE_FULL_GRAPHICS(l_graphicsFeatureFactory)))
+            jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU__xGraphicsFeature(l_features, jgetf_SPRITE_FULL_GRAPHICS(l_graphicsFeatureFactory)))
             if (jexc != 0) then
                 return 0
             end

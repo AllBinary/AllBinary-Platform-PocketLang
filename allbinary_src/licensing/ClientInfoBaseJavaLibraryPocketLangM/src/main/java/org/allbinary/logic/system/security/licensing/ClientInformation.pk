@@ -217,10 +217,10 @@ def ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList(th
     l_size = 0
     l_currentSize = 0
     l_index = 0
-    jfirst_N90647 = 0
+    jfirst_N90644 = 0
     l_newServerName = 0
     l_index2 = 0
-    jfirst_N90729 = 0
+    jfirst_N90726 = 0
     l_nextOldServerName = 0
     l_list = p_list
         l_size = ji((jm_size_0(l_list) - 1))
@@ -235,12 +235,12 @@ def ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList(th
             return 1
         end
         l_index = l_size
-        jfirst_N90647 = 1
+        jfirst_N90644 = 1
         while true do
-            if (not (jfirst_N90647 != 0)) then
+            if (not (jfirst_N90644 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N90647 = 0
+            jfirst_N90644 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -249,12 +249,12 @@ def ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList(th
                 break
             end
             l_index2 = l_currentSize
-            jfirst_N90729 = 1
+            jfirst_N90726 = 1
             while true do
-                if (not (jfirst_N90729 != 0)) then
+                if (not (jfirst_N90726 != 0)) then
                     l_index2 = ji((l_index2 - 1))
                 end
-                jfirst_N90729 = 0
+                jfirst_N90726 = 0
                 if (not (l_index2 >= 0)) then
                     break
                 end

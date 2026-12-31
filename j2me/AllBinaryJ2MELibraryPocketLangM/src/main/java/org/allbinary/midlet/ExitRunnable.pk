@@ -79,7 +79,7 @@ def ExitRunnable__m_run_0(this)
             if (jexc != 0) then
                 break
             end
-            jm_setDisplay_1__hU(ExitRunnable__uget_midlet(this), NullCanvas__sget_NULL_CANVAS())
+            jm_setDisplay_1__hU__xNullCanvas(ExitRunnable__uget_midlet(this), NullCanvas__sget_NULL_CANVAS())
             if (jexc != 0) then
                 break
             end

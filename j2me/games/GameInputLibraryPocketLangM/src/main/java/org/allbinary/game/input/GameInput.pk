@@ -54,7 +54,7 @@ def GameInput__init_2(this, p_gameKeyEventList, p_removalGameKeyEventList)
     GameInput__initFields(this)
         GameInput__uset_gameKeyEventList(this, l_gameKeyEventList)
         GameInput__uset_removalGameKeyEventList(this, l_removalGameKeyEventList)
-        GameInput__uset_isRemoveDuplicateKeyPresses(this, jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_REMOVE_DUPLICATE_KEY_PRESSES(InputFeatureFactory__s_getInstance_0())))
+        GameInput__uset_isRemoveDuplicateKeyPresses(this, jm_isFeature_1__hU__xInputFeature(Features__s_getInstance_0(), jgetf_REMOVE_DUPLICATE_KEY_PRESSES(InputFeatureFactory__s_getInstance_0())))
         if (jexc != 0) then
             return 0
         end

@@ -77,7 +77,7 @@ def PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface(this, p_abe
             return 0
         end
         if ((jm_getTotalMapped_0(this) == 0) or (jm_isDefaultNew_0(this) != 0)) then
-            jm_addMapping_1__hU(jm_getInputMapping_0(this), jm_getDefault_0(this))
+            jm_addMapping_1__hU__xInputToGameKeyMapping(jm_getInputMapping_0(this), jm_getDefault_0(this))
             if (jexc != 0) then
                 return 0
             end

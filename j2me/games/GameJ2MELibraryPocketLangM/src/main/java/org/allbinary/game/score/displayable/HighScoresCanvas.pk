@@ -152,7 +152,7 @@ def HighScoresCanvas__m_initCommands_1__pO__xCommandListener(this, p_cmdListener
         if (jexc != 0) then
             return 0
         end
-        jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()))
+        jm_addCommand_1__hU__xCommand(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()))
         if (jexc != 0) then
             return 0
         end
@@ -328,11 +328,11 @@ def HighScoresCanvas__m_updateCommand_1__pO__xCommand(this, p_command)
                 if (jexc != 0) then
                     return 0
                 end
-                jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
+                jm_addCommand_1__hU__xCommand(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(l_gameCommandsFactory))
                 if (jexc != 0) then
                     return 0
                 end
-                jm_addCommand_1__hU(this, jr_aget(jgetf_HIGH_SCORE_COMMANDS(HighScoresCanvas__uget_highScoreCommandsFactory(this)), l_nextIndex))
+                jm_addCommand_1__hU__xCommand(this, jr_aget(jgetf_HIGH_SCORE_COMMANDS(HighScoresCanvas__uget_highScoreCommandsFactory(this)), l_nextIndex))
                 if (jexc != 0) then
                     return 0
                 end

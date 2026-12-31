@@ -104,7 +104,7 @@ def PopupMenuInputProcessor__m_processInputList_0(this)
     l_key = 0
     l_gameKeyEvent = 0
     l_index = 0
-    jfirst_N83007 = 0
+    jfirst_N83001 = 0
     l_e = 0
         while true do
             l_motionInputsIndex = jm_processMotionInputs_0(this)
@@ -122,12 +122,12 @@ def PopupMenuInputProcessor__m_processInputList_0(this)
             l_key = 0
             l_gameKeyEvent = 0
             l_index = 0
-            jfirst_N83007 = 1
+            jfirst_N83001 = 1
             while true do
-                if (not (jfirst_N83007 != 0)) then
+                if (not (jfirst_N83001 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N83007 = 0
+                jfirst_N83001 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -153,13 +153,13 @@ def PopupMenuInputProcessor__m_processInputList_0(this)
                 break
             end
             if ((l_size > 0) or (l_motionInputsIndex >= 0)) then
-                jreturn_N83325 = 1
+                jreturn_N83319 = 1
                 if jexc != 0 then break end
-                return jreturn_N83325
+                return jreturn_N83319
             else
-                jreturn_N83305 = ((-1))
+                jreturn_N83299 = ((-1))
                 if jexc != 0 then break end
-                return jreturn_N83305
+                return jreturn_N83299
             end
             break
         end

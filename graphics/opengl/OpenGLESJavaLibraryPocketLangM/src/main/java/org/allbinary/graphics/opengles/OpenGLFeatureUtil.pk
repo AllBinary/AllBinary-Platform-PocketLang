@@ -70,7 +70,7 @@ def OpenGLFeatureUtil__init_0(this)
         if (jexc != 0) then
             return 0
         end
-        OpenGLFeatureUtil__uset_anyThreed(this, (((jm_isOpenGL_0(l_openGLConfiguration) != 0) and (((jm_isFeature_1__hU(l_features, jgetf_OPENGL_2D_AND_3D(l_openGLFeatureFactory)) != 0) or (jm_isFeature_1__hU(l_features, jgetf_OPENGL_3D(l_openGLFeatureFactory)) != 0)))) + 0))
+        OpenGLFeatureUtil__uset_anyThreed(this, (((jm_isOpenGL_0(l_openGLConfiguration) != 0) and (((jm_isFeature_1__hU__xOpenGLFeature(l_features, jgetf_OPENGL_2D_AND_3D(l_openGLFeatureFactory)) != 0) or (jm_isFeature_1__hU__xOpenGLFeature(l_features, jgetf_OPENGL_3D(l_openGLFeatureFactory)) != 0)))) + 0))
         if (jexc != 0) then
             return 0
         end

@@ -406,7 +406,7 @@ def CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker(t
     l_groupInterfaceArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N82135 = 0
+    jfirst_N82132 = 0
     l_pickupBehavior = 0
     l_stringBuffer = p_stringBuffer
         l_commonSeps = CommonSeps__s_getInstance_0()
@@ -431,12 +431,12 @@ def CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker(t
         end
         l_size = jr_alen(l_groupInterfaceArray)
         l_index = 0
-        jfirst_N82135 = 1
+        jfirst_N82132 = 1
         while true do
-            if (not (jfirst_N82135 != 0)) then
+            if (not (jfirst_N82132 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N82135 = 0
+            jfirst_N82132 = 0
             if (not (l_index < l_size)) then
                 break
             end

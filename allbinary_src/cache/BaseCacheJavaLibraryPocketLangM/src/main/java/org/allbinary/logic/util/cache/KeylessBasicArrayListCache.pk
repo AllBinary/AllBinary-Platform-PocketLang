@@ -68,7 +68,7 @@ def KeylessBasicArrayListCache__m_get_0(this)
                     break
                 end
             end
-            l_list = jm_getAt_1__hU(this, ji((KeylessBasicArrayListCache__uset_index(this, ji((KeylessBasicArrayListCache__uget_index(this) + 1))) - 1)))
+            l_list = jm_getAt_1__hP(this, ji((KeylessBasicArrayListCache__uset_index(this, ji((KeylessBasicArrayListCache__uget_index(this) + 1))) - 1)))
             if (jexc != 0) then
                 break
             end

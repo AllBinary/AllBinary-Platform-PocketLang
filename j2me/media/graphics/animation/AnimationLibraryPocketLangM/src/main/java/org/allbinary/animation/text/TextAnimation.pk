@@ -117,7 +117,7 @@ def TextAnimation__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_font = 0
     l_adjustedFontHeight = 0
-    jtmp_N77265 = 0
+    jtmp_N77262 = 0
     l_graphics = p_graphics
         l_font = jm_getFont_0(l_graphics)
         if (jexc != 0) then
@@ -129,11 +129,11 @@ def TextAnimation__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
         end
         l_adjustedFontHeight = jr_d2i((0.0 - ((TextAnimation__uget_fontHeight(this) * 2.0))))
         if ((TextAnimation__sget_fontTextureOffset() != 0) and (jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0()) != 0)) then
-            jtmp_N77265 = l_adjustedFontHeight
+            jtmp_N77262 = l_adjustedFontHeight
         else
-            jtmp_N77265 = 0
+            jtmp_N77262 = 0
         end
-        TextAnimation__uset_offsetY(this, jtmp_N77265)
+        TextAnimation__uset_offsetY(this, jtmp_N77262)
         if (jexc != 0) then
             return 0
         end
@@ -191,12 +191,12 @@ def TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int(this, p_graphics
     l_y = 0
     l_previousColor = 0
     l_color = 0
-    jsave_N77940 = 0
+    jsave_N77937 = 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
         if ((not (TextAnimation__uget_hasTextAlpha(this) != 0)) or (TextAnimation__uget_alphaP(this) >= 255)) then
-            jm_setBasicColorP3_3__hOUI(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
+            jm_setBasicColorP3_3__hOUI__xGraphics_BasicColor_int(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
             if (jexc != 0) then
                 return 0
             end
@@ -214,7 +214,7 @@ def TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int(this, p_graphics
                 if (jexc != 0) then
                     break
                 end
-                jm_setBasicColorP3_3__hOUI(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), l_color)
+                jm_setBasicColorP3_3__hOUI__xGraphics_BasicColor_int(TextAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), l_color)
                 if (jexc != 0) then
                     break
                 end
@@ -224,14 +224,14 @@ def TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int(this, p_graphics
                 end
                 break
             end
-            jsave_N77940 = jexc
+            jsave_N77937 = jexc
             jexc = 0
                 jm_setColor_1__hI(l_graphics, l_previousColor)
                 if (jexc != 0) then
                     return 0
                 end
             if (jexc == 0) then
-                jexc = jsave_N77940
+                jexc = jsave_N77937
             end
             if (jexc != 0) then
                 return 0
@@ -246,18 +246,18 @@ def TextAnimation__m_drawLines_3__pOII__xGraphics_int_int(this, p_graphics, p_x,
     l_y = 0
     l_size = 0
     l_index = 0
-    jfirst_N78417 = 0
+    jfirst_N78414 = 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
         l_size = jr_alen(TextAnimation__uget_textArrayP(this))
         l_index = 0
-        jfirst_N78417 = 1
+        jfirst_N78414 = 1
         while true do
-            if (not (jfirst_N78417 != 0)) then
+            if (not (jfirst_N78414 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N78417 = 0
+            jfirst_N78414 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -293,7 +293,7 @@ def TextAnimation__m_setText_1__pS(this, p_text)
     l_endIndex = 0
     l_textArray = 0
     l_size = 0
-    jfirst_N79511 = 0
+    jfirst_N79508 = 0
     l_text = p_text
         l_list = BasicArrayListD__new_0()
         if (jexc != 0) then
@@ -339,12 +339,12 @@ def TextAnimation__m_setText_1__pS(this, p_text)
                 return 0
             end
             l_index = 0
-            jfirst_N79511 = 1
+            jfirst_N79508 = 1
             while true do
-                if (not (jfirst_N79511 != 0)) then
+                if (not (jfirst_N79508 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N79511 = 0
+                jfirst_N79508 = 0
                 if (not (l_index < l_size)) then
                     break
                 end

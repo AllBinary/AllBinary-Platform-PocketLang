@@ -237,18 +237,18 @@ def ArrayUtil__m_reverse_1__pA__xintA(this, p_intArray)
     l_temp = 0
     l_size = 0
     l_index = 0
-    jfirst_N70164 = 0
+    jfirst_N70161 = 0
     l_intArray = p_intArray
         l_length = ji((jr_alen(l_intArray) - 1))
         l_temp = 0
         l_size = jidiv(l_length, 2)
         l_index = 0
-        jfirst_N70164 = 1
+        jfirst_N70161 = 1
         while true do
-            if (not (jfirst_N70164 != 0)) then
+            if (not (jfirst_N70161 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70164 = 0
+            jfirst_N70161 = 0
             if (not (l_index <= l_size)) then
                 break
             end
@@ -280,9 +280,9 @@ def ArrayUtil__m_flip_3__pAII__xintA_int_int(this, p_intArray, p_width, p_height
     l_index = 0
     l_rowIndex = 0
     l_y = 0
-    jfirst_N70567 = 0
+    jfirst_N70564 = 0
     l_x = 0
-    jfirst_N70575 = 0
+    jfirst_N70572 = 0
     l_intArray = p_intArray
     l_width = p_width
     l_height = p_height
@@ -291,22 +291,22 @@ def ArrayUtil__m_flip_3__pAII__xintA_int_int(this, p_intArray, p_width, p_height
         l_index = 0
         l_rowIndex = 0
         l_y = 0
-        jfirst_N70567 = 1
+        jfirst_N70564 = 1
         while true do
-            if (not (jfirst_N70567 != 0)) then
+            if (not (jfirst_N70564 != 0)) then
                 l_y = ji((l_y + 1))
             end
-            jfirst_N70567 = 0
+            jfirst_N70564 = 0
             if (not (l_y <= jidiv(l_length, 2))) then
                 break
             end
             l_x = 0
-            jfirst_N70575 = 1
+            jfirst_N70572 = 1
             while true do
-                if (not (jfirst_N70575 != 0)) then
+                if (not (jfirst_N70572 != 0)) then
                     l_x = ji((l_x + 1))
                 end
-                jfirst_N70575 = 0
+                jfirst_N70572 = 0
                 if (not (l_x < l_width)) then
                     break
                 end
@@ -342,9 +342,9 @@ def ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA(this, p_twoDimensi
     l_endIndex = 0
     l_endIndex2 = 0
     l_index = 0
-    jfirst_N71287 = 0
+    jfirst_N71284 = 0
     l_index2 = 0
-    jfirst_N71334 = 0
+    jfirst_N71331 = 0
     l_twoDimensionalIntArray = p_twoDimensionalIntArray
         l_stringBuffer = StringMaker__new_0()
         if (jexc != 0) then
@@ -360,12 +360,12 @@ def ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA(this, p_twoDimensi
             return 0
         end
         l_index = 0
-        jfirst_N71287 = 1
+        jfirst_N71284 = 1
         while true do
-            if (not (jfirst_N71287 != 0)) then
+            if (not (jfirst_N71284 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71287 = 0
+            jfirst_N71284 = 0
             if (not (l_index < l_endIndex)) then
                 break
             end
@@ -374,16 +374,16 @@ def ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA(this, p_twoDimensi
                 break
             end
             l_index2 = 0
-            jfirst_N71334 = 1
+            jfirst_N71331 = 1
             while true do
-                if (not (jfirst_N71334 != 0)) then
+                if (not (jfirst_N71331 != 0)) then
                     l_index2 = ji((l_index2 + 1))
                 end
-                jfirst_N71334 = 0
+                jfirst_N71331 = 0
                 if (not (l_index2 < l_endIndex2)) then
                     break
                 end
-                jm_appendint_1__hU(l_stringBuffer, ji(jr_aget(jr_aget(l_twoDimensionalIntArray, l_index), l_index2)))
+                jm_appendint_1__hU__xint(l_stringBuffer, ji(jr_aget(jr_aget(l_twoDimensionalIntArray, l_index), l_index2)))
                 if (jexc != 0) then
                     break
                 end
@@ -416,7 +416,7 @@ def ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA(this, p_objectArray)
     l_stringBuffer = 0
     l_commonSeps = 0
     l_index = 0
-    jfirst_N71836 = 0
+    jfirst_N71833 = 0
     l_objectArray = p_objectArray
         l_stringBuffer = StringMaker__new_0()
         if (jexc != 0) then
@@ -427,12 +427,12 @@ def ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA(this, p_objectArray)
             return 0
         end
         l_index = 0
-        jfirst_N71836 = 1
+        jfirst_N71833 = 1
         while true do
-            if (not (jfirst_N71836 != 0)) then
+            if (not (jfirst_N71833 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71836 = 0
+            jfirst_N71833 = 0
             if (not (l_index < jr_alen(l_objectArray))) then
                 break
             end
@@ -457,7 +457,7 @@ def ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA(this, p_byteArray)
     l_stringBuffer = 0
     l_commonSeps = 0
     l_index = 0
-    jfirst_N72216 = 0
+    jfirst_N72213 = 0
     l_byteArray = p_byteArray
         l_stringBuffer = StringMaker__new_0()
         if (jexc != 0) then
@@ -468,12 +468,12 @@ def ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA(this, p_byteArray)
             return 0
         end
         l_index = 0
-        jfirst_N72216 = 1
+        jfirst_N72213 = 1
         while true do
-            if (not (jfirst_N72216 != 0)) then
+            if (not (jfirst_N72213 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72216 = 0
+            jfirst_N72213 = 0
             if (not (l_index < jr_alen(l_byteArray))) then
                 break
             end

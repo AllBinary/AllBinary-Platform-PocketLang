@@ -129,7 +129,7 @@ def GameOptionsForm__m_addTextFieldsIfSimulated_0(this)
             end
             if (l_listCanBeNull != 0) then
                 l_list = l_listCanBeNull
-                if (jm_contains_1__hU(l_list, jgetf_SIMULATED_ORIENTATION_SENSORS(SensorFeatureFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xSensorFeature(l_list, jgetf_SIMULATED_ORIENTATION_SENSORS(SensorFeatureFactory__s_getInstance_0())) != 0) then
                     jm_addTextFields_0(this)
                     if (jexc != 0) then
                         return 0
@@ -147,7 +147,7 @@ def GameOptionsForm__m_addTextFields_0(this)
     l_gameConfigurationTextInput = 0
     l_textField = 0
     l_index = 0
-    jfirst_N84276 = 0
+    jfirst_N84246 = 0
         l_hashtable = GameConfigurationTextInput__s_getHashtable_0()
         if (jexc != 0) then
             return 0
@@ -163,12 +163,12 @@ def GameOptionsForm__m_addTextFields_0(this)
         l_gameConfigurationTextInput = 0
         l_textField = 0
         l_index = 0
-        jfirst_N84276 = 1
+        jfirst_N84246 = 1
         while true do
-            if (not (jfirst_N84276 != 0)) then
+            if (not (jfirst_N84246 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N84276 = 0
+            jfirst_N84246 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -201,7 +201,7 @@ def GameOptionsForm__m_addConfiguration_0(this)
     l_gameConfiguration = 0
     l_gauge = 0
     l_index = 0
-    jfirst_N84914 = 0
+    jfirst_N84884 = 0
         l_METHOD_NAME = jr_str(jr_lit("jls_8ee8583bf83f6331"))
         l_NAME = jr_str(jr_lit("jls_5e76f9640107b2bb"))
         l_list = jm_getOptionsBasicArrayList_0(GameConfigurationSingleton__s_getInstance_0())
@@ -223,12 +223,12 @@ def GameOptionsForm__m_addConfiguration_0(this)
         l_gameConfiguration = 0
         l_gauge = 0
         l_index = 0
-        jfirst_N84914 = 1
+        jfirst_N84884 = 1
         while true do
-            if (not (jfirst_N84914 != 0)) then
+            if (not (jfirst_N84884 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N84914 = 0
+            jfirst_N84884 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -279,11 +279,11 @@ def GameOptionsForm__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
         if (jexc != 0) then
             return 0
         end
-        jm_addCommand_1__hU(this, jgetf_CLOSE_OPTIONS(l_gameCommandsFactory))
+        jm_addCommand_1__hU__xCommand(this, jgetf_CLOSE_OPTIONS(l_gameCommandsFactory))
         if (jexc != 0) then
             return 0
         end
-        jm_addCommand_1__hU(this, jgetf_DEFAULT_OPTIONS(l_gameCommandsFactory))
+        jm_addCommand_1__hU__xCommand(this, jgetf_DEFAULT_OPTIONS(l_gameCommandsFactory))
         if (jexc != 0) then
             return 0
         end
@@ -299,14 +299,14 @@ def GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface(this, p_abeCli
     l_size = 0
     l_item = 0
     l_index = 0
-    jfirst_N85655 = 0
+    jfirst_N85625 = 0
     l_hashtable = 0
     l_SCALE = 0
     l_keyValuePersistance = 0
     l_list = 0
     l_size2 = 0
     l_integer = 0
-    jfirst_N86432 = 0
+    jfirst_N86402 = 0
     l_abeClientInformation = p_abeClientInformation
         l_size = jm_size_0(this)
         if (jexc != 0) then
@@ -314,12 +314,12 @@ def GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface(this, p_abeCli
         end
         l_item = 0
         l_index = 0
-        jfirst_N85655 = 1
+        jfirst_N85625 = 1
         while true do
-            if (not (jfirst_N85655 != 0)) then
+            if (not (jfirst_N85625 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N85655 = 0
+            jfirst_N85625 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -384,12 +384,12 @@ def GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface(this, p_abeCli
         end
         l_integer = 0
         l_index = 0
-        jfirst_N86432 = 1
+        jfirst_N86402 = 1
         while true do
-            if (not (jfirst_N86432 != 0)) then
+            if (not (jfirst_N86402 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N86432 = 0
+            jfirst_N86402 = 0
             if (not (l_index < l_size2)) then
                 break
             end

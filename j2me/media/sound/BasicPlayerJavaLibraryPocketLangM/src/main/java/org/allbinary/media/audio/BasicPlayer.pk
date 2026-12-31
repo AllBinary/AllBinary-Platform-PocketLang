@@ -185,7 +185,7 @@ def BasicPlayer__m_setMediaTime_1__pL(this, p_now)
 end
 def BasicPlayer__m_start_0(this)
         
-            jm_setState_1__hU(this, Player__sget_STARTED())
+            jm_setState_1__hU__xint(this, Player__sget_STARTED())
             if (jexc != 0) then
                 return 0
             end
