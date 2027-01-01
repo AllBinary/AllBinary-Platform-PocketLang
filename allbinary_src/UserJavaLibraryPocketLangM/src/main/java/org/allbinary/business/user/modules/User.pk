@@ -70,7 +70,7 @@ def User__init_1(this, p_request)
         return 0
     end
     User__initFields(this)
-        jm_getFormData_1__hU(this, jm_toHashMap_0(RequestParams__new_1(l_request)))
+        jm_getFormData_1__hU__xHashMap(this, jm_toHashMap_0(RequestParams__new_1(l_request)))
         if (jexc != 0) then
             return 0
         end
@@ -122,7 +122,7 @@ def User__new_b_1(p_userHashMap)
     return this
     return 0
 end
-def User__m_getFormData_1__pO(this, p_userHashMap)
+def User__m_getFormData_1__pO__xHashMap(this, p_userHashMap)
     l_userHashMap = 0
     l_stringUtil = 0
     l_passwordString = 0
@@ -277,13 +277,15 @@ def User__m_isValid_0(this)
             if ((not (jm_isValidRequired_3__hSII(l_stringValidationUtil, User__uget_mainEmail(this), 1, UserData__sget_MAXLEN()) != 0)) or (jm_indexOf_1__hS(User__uget_mainEmail(this), jr_str(jr_lit("jls_c77028ed7aef3949"))) == ((-1)))) then
                 l_valid = 0
             end
-            return l_valid
+            jreturn_N81200 = l_valid
+            if jexc != 0 then break end
+            return jreturn_N81200
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATIONERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VALIDATIONERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_commonStrings = CommonStrings__s_getInstance_0()
                 if (jexc != 0) then
                     return 0
@@ -340,13 +342,15 @@ def User__m_validationInfo_0(this)
                     break
                 end
             end
-            return jm_toString_0(l_stringBuffer)
+            jreturn_N81988 = jm_toString_0(l_stringBuffer)
+            if jexc != 0 then break end
+            return jreturn_N81988
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(User__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -472,7 +476,7 @@ def User__m_setFax_1__pS(this, p_value)
     return 0
     return 0
 end
-def User__m_setRole_1__pO(this, p_role)
+def User__m_setRole_1__pO__xUserRole(this, p_role)
     l_role = 0
     l_role = p_role
         User__uset_role(this, l_role)
@@ -727,7 +731,7 @@ def User__m_toVector_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_addAllList_1__hU(l_values, jm_toVector_1__hS(User__uget_password(this), User__uget_secret(this)))
+        jm_addAllList_1__hU__xBasicArrayList(l_values, jm_toVector_1__hS(User__uget_password(this), User__uget_secret(this)))
         if (jexc != 0) then
             return 0
         end
@@ -846,7 +850,7 @@ def User__m_toHashMap_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_putAll_1__hU(l_values, jm_toHashMap_1__hS(User__uget_password(this), User__uget_secret(this)))
+        jm_putAll_1__hU__xHashMap(l_values, jm_toHashMap_1__hS(User__uget_password(this), User__uget_secret(this)))
         if (jexc != 0) then
             return 0
         end
@@ -875,7 +879,7 @@ def User__m_toPasswordHashMap_0(this)
     return 0
     return 0
 end
-def User__m_validateSession_1__pO(this, p_weblisketSession)
+def User__m_validateSession_1__pO__xWeblisketSessionInterface(this, p_weblisketSession)
     l_weblisketSession = 0
     l_weblisketSession = p_weblisketSession
         jm_setAuthenticated_0(l_weblisketSession)
@@ -893,7 +897,7 @@ def User__m_validateSession_1__pO(this, p_weblisketSession)
     return 0
     return 0
 end
-def User__m_updateSession_1__pO(this, p_weblisketSession)
+def User__m_updateSession_1__pO__xWeblisketSessionInterface(this, p_weblisketSession)
     l_weblisketSession = 0
     l_weblisketSession = p_weblisketSession
     return 0
@@ -914,7 +918,7 @@ def User__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def User__m_toValidationInfoNode_1__pO(this, p_document)
+def User__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0
@@ -926,7 +930,7 @@ def User__m_getUserConfigurationInterface_0(this)
     return 0
     return 0
 end
-def User__m_setUserConfigurationInterface_1__pO(this, p_userConfigurationInterface)
+def User__m_setUserConfigurationInterface_1__pO__xUserConfigurationInterface(this, p_userConfigurationInterface)
     l_userConfigurationInterface = 0
     l_userConfigurationInterface = p_userConfigurationInterface
         User__uset_userConfigurationInterface(this, l_userConfigurationInterface)

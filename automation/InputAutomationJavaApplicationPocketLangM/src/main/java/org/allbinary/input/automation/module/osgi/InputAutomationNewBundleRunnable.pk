@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.automation.module.osgi
 # jclass InputAutomationNewBundleRunnable extends Object implements RunnableInterface
-# jfield InputAutomationNewBundleRunnable logUtil commonStrings inputAutomationBundleActivator running fileBasicArrayList
+# jfield InputAutomationNewBundleRunnable lockObject logUtil commonStrings inputAutomationBundleActivator running fileBasicArrayList
 InputAutomationNewBundleRunnable__sinit = 0
 InputAutomationNewBundleRunnable__sv_FILE = 0
 def InputAutomationNewBundleRunnable__sget_FILE()
@@ -79,6 +79,10 @@ def InputAutomationNewBundleRunnable__clinit()
     return 0
 end
 def InputAutomationNewBundleRunnable__initFields(this)
+    InputAutomationNewBundleRunnable__uset_lockObject(this, SynchObject__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     InputAutomationNewBundleRunnable__uset_logUtil(this, LogUtil__s_getInstance_0())
     if (jexc != 0) then
         return 0
@@ -117,21 +121,23 @@ def InputAutomationNewBundleRunnable__new_1(p_inputAutomationBundleActivator)
     return this
     return 0
 end
-def InputAutomationNewBundleRunnable__m_setThread_1__pO(this, p_thread)
+def InputAutomationNewBundleRunnable__m_setThread_1__pO__xThread(this, p_thread)
     l_thread = 0
     l_thread = p_thread
     return 0
     return 0
 end
 def InputAutomationNewBundleRunnable__m_isRunning_0(this)
-        return InputAutomationNewBundleRunnable__uget_running(this)
+        
+            return InputAutomationNewBundleRunnable__uget_running(this)
     return 0
     return 0
 end
 def InputAutomationNewBundleRunnable__m_setRunning_1__pZ(this, p_running)
     l_running = 0
     l_running = p_running
-        InputAutomationNewBundleRunnable__uset_running(this, l_running)
+        
+            InputAutomationNewBundleRunnable__uset_running(this, l_running)
     return 0
     return 0
 end
@@ -140,7 +146,7 @@ def InputAutomationNewBundleRunnable__m_updateModules_0(this)
     l_size = 0
     l_bundle = 0
     l_index = 0
-    jfirst_N73647 = 0
+    jfirst_N76034 = 0
         jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_str(jr_lit("jls_661f118b718749ac")))
         if (jexc != 0) then
             return 0
@@ -155,12 +161,12 @@ def InputAutomationNewBundleRunnable__m_updateModules_0(this)
         end
         l_bundle = 0
         l_index = 0
-        jfirst_N73647 = 1
+        jfirst_N76034 = 1
         while true do
-            if (not (jfirst_N73647 != 0)) then
+            if (not (jfirst_N76034 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N73647 = 0
+            jfirst_N76034 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -187,7 +193,7 @@ def InputAutomationNewBundleRunnable__m_getAllJarSymbolicNameHashMap_0(this)
     l_size = 0
     l_file = 0
     l_index = 0
-    jfirst_N74175 = 0
+    jfirst_N76562 = 0
     l_fileInputStream = 0
     l_jarInputStream = 0
     l_manifest = 0
@@ -214,12 +220,12 @@ def InputAutomationNewBundleRunnable__m_getAllJarSymbolicNameHashMap_0(this)
         end
         l_file = 0
         l_index = 0
-        jfirst_N74175 = 1
+        jfirst_N76562 = 1
         while true do
-            if (not (jfirst_N74175 != 0)) then
+            if (not (jfirst_N76562 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N74175 = 0
+            jfirst_N76562 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -298,7 +304,7 @@ def InputAutomationNewBundleRunnable__m_getJarModuleFileBasicArrayList_0(this)
         if (jexc != 0) then
             return 0
         end
-        return jm_search_2__hOU(SubDirectory__s_getInstance_0(), l_jarFileFilter, FileWrapperUtil__s_wrapFile_1__hO__xFile(l_file))
+        return jm_search_2__hOU__xFileFilter_AbFile(SubDirectory__s_getInstance_0(), l_jarFileFilter, FileWrapperUtil__s_wrapFile_1__hO__xFile(l_file))
     return 0
     return 0
 end
@@ -307,7 +313,7 @@ def InputAutomationNewBundleRunnable__m_getInstalledJarSymbolicNameBasicArrayLis
     l_bundleContext = 0
     l_bundleArray = 0
     l_index = 0
-    jfirst_N75623 = 0
+    jfirst_N78010 = 0
     l_bundle = 0
         jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_str(jr_lit("jls_3ac7e0361c6d7b4b")))
         if (jexc != 0) then
@@ -331,12 +337,12 @@ def InputAutomationNewBundleRunnable__m_getInstalledJarSymbolicNameBasicArrayLis
                 return 0
             end
             l_index = 0
-            jfirst_N75623 = 1
+            jfirst_N78010 = 1
             while true do
-                if (not (jfirst_N75623 != 0)) then
+                if (not (jfirst_N78010 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N75623 = 0
+                jfirst_N78010 = 0
                 if (not (l_index < jr_alen(l_bundleArray))) then
                     break
                 end
@@ -363,7 +369,7 @@ def InputAutomationNewBundleRunnable__m_isInstalled_1__pS(this, p_symbolicName)
     l_size = 0
     l_nextSymbolicName = 0
     l_index = 0
-    jfirst_N76035 = 0
+    jfirst_N78422 = 0
     l_symbolicName = p_symbolicName
         jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), l_symbolicName), this, jr_str(jr_lit("jls_6d5e716f3854dedf")))
         if (jexc != 0) then
@@ -379,12 +385,12 @@ def InputAutomationNewBundleRunnable__m_isInstalled_1__pS(this, p_symbolicName)
         end
         l_nextSymbolicName = 0
         l_index = 0
-        jfirst_N76035 = 1
+        jfirst_N78422 = 1
         while true do
-            if (not (jfirst_N76035 != 0)) then
+            if (not (jfirst_N78422 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N76035 = 0
+            jfirst_N78422 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -410,7 +416,7 @@ def InputAutomationNewBundleRunnable__m_findNewModules_0(this)
     l_symbolicNameArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N76608 = 0
+    jfirst_N78995 = 0
     l_symbolicName = 0
         jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_str(jr_lit("jls_0c10f63f64d2ec2f")))
         if (jexc != 0) then
@@ -438,12 +444,12 @@ def InputAutomationNewBundleRunnable__m_findNewModules_0(this)
         end
         l_size = jr_alen(l_symbolicNameArray)
         l_index = 0
-        jfirst_N76608 = 1
+        jfirst_N78995 = 1
         while true do
-            if (not (jfirst_N76608 != 0)) then
+            if (not (jfirst_N78995 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N76608 = 0
+            jfirst_N78995 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -452,7 +458,7 @@ def InputAutomationNewBundleRunnable__m_findNewModules_0(this)
                 break
             end
             if (not (jm_isInstalled_1__hS(this, l_symbolicName) != 0)) then
-                jm_add_1__hU(l_vector, jm_get_1__hS(l_hashMap, l_symbolicName))
+                jm_add_1__hU__xObject(l_vector, jm_get_1__hS(l_hashMap, l_symbolicName))
                 if (jexc != 0) then
                     break
                 end
@@ -465,7 +471,7 @@ def InputAutomationNewBundleRunnable__m_findNewModules_0(this)
     return 0
     return 0
 end
-def InputAutomationNewBundleRunnable__m_install_1__pO(this, p_url)
+def InputAutomationNewBundleRunnable__m_install_1__pO__xURL(this, p_url)
     l_url = 0
     l_bundleContext = 0
     l_url = p_url

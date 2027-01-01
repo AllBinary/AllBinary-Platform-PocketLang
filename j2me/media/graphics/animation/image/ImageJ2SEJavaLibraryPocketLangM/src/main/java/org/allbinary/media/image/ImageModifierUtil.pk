@@ -76,13 +76,13 @@ def ImageModifierUtil__s_getInstanceOrCreate_0()
     return 0
     return 0
 end
-def ImageModifierUtil__m_setBasicColorP_1__pO(this, p_basicColor)
+def ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor)
     l_basicColor = 0
     l_basicColor = p_basicColor
     return 0
     return 0
 end
-def ImageModifierUtil__m_setColor_4__pOOIO(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor)
+def ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor)
     l_unusedOriginalImage = 0
     l_image = 0
     l_imageIndex = 0
@@ -100,9 +100,9 @@ def ImageModifierUtil__m_setColor_4__pOOIO(this, p_unusedOriginalImage, p_image,
     l_gx = 0
     l_bx = 0
     l_index = 0
-    jfirst_N72282 = 0
+    jfirst_N74006 = 0
     l_index2 = 0
-    jfirst_N72290 = 0
+    jfirst_N74014 = 0
     l_unusedOriginalImage = p_unusedOriginalImage
     l_image = p_image
     l_imageIndex = p_imageIndex
@@ -129,22 +129,22 @@ def ImageModifierUtil__m_setColor_4__pOOIO(this, p_unusedOriginalImage, p_image,
         l_gx = 0
         l_bx = 0
         l_index = 0
-        jfirst_N72282 = 1
+        jfirst_N74006 = 1
         while true do
-            if (not (jfirst_N72282 != 0)) then
+            if (not (jfirst_N74006 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72282 = 0
+            jfirst_N74006 = 0
             if (not (l_index < l_width)) then
                 break
             end
             l_index2 = 0
-            jfirst_N72290 = 1
+            jfirst_N74014 = 1
             while true do
-                if (not (jfirst_N72290 != 0)) then
+                if (not (jfirst_N74014 != 0)) then
                     l_index2 = ji((l_index2 + 1))
                 end
-                jfirst_N72290 = 0
+                jfirst_N74014 = 0
                 if (not (l_index2 < l_height)) then
                     break
                 end
@@ -189,7 +189,7 @@ def ImageModifierUtil__m_setColor_4__pOOIO(this, p_unusedOriginalImage, p_image,
     return 0
     return 0
 end
-def ImageModifierUtil__m_changeColor_4__pOOIO(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor)
+def ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor)
     l_unusedOriginalImage = 0
     l_image = 0
     l_imageIndex = 0
@@ -208,9 +208,9 @@ def ImageModifierUtil__m_changeColor_4__pOOIO(this, p_unusedOriginalImage, p_ima
     l_gx = 0
     l_bx = 0
     l_index = 0
-    jfirst_N73576 = 0
+    jfirst_N75300 = 0
     l_index2 = 0
-    jfirst_N73584 = 0
+    jfirst_N75308 = 0
     l_unusedOriginalImage = p_unusedOriginalImage
     l_image = p_image
     l_imageIndex = p_imageIndex
@@ -238,22 +238,22 @@ def ImageModifierUtil__m_changeColor_4__pOOIO(this, p_unusedOriginalImage, p_ima
         l_gx = 0
         l_bx = 0
         l_index = 0
-        jfirst_N73576 = 1
+        jfirst_N75300 = 1
         while true do
-            if (not (jfirst_N73576 != 0)) then
+            if (not (jfirst_N75300 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N73576 = 0
+            jfirst_N75300 = 0
             if (not (l_index < l_width)) then
                 break
             end
             l_index2 = 0
-            jfirst_N73584 = 1
+            jfirst_N75308 = 1
             while true do
-                if (not (jfirst_N73584 != 0)) then
+                if (not (jfirst_N75308 != 0)) then
                     l_index2 = ji((l_index2 + 1))
                 end
-                jfirst_N73584 = 0
+                jfirst_N75308 = 0
                 if (not (l_index2 < l_height)) then
                     break
                 end
@@ -299,7 +299,7 @@ def ImageModifierUtil__m_changeColor_4__pOOIO(this, p_unusedOriginalImage, p_ima
     return 0
     return 0
 end
-def ImageModifierUtil__m_setAlpha_4__pOOII(this, p_unusedOriginalImage, p_image, p_imageIndex, p_alphaInt)
+def ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int(this, p_unusedOriginalImage, p_image, p_imageIndex, p_alphaInt)
     l_unusedOriginalImage = 0
     l_image = 0
     l_imageIndex = 0
@@ -310,9 +310,9 @@ def ImageModifierUtil__m_setAlpha_4__pOOII(this, p_unusedOriginalImage, p_image,
     l_height = 0
     l_raster = 0
     l_index = 0
-    jfirst_N74573 = 0
+    jfirst_N76297 = 0
     l_index2 = 0
-    jfirst_N74581 = 0
+    jfirst_N76305 = 0
     l_unusedOriginalImage = p_unusedOriginalImage
     l_image = p_image
     l_imageIndex = p_imageIndex
@@ -335,22 +335,22 @@ def ImageModifierUtil__m_setAlpha_4__pOOII(this, p_unusedOriginalImage, p_image,
             return 0
         end
         l_index = 0
-        jfirst_N74573 = 1
+        jfirst_N76297 = 1
         while true do
-            if (not (jfirst_N74573 != 0)) then
+            if (not (jfirst_N76297 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N74573 = 0
+            jfirst_N76297 = 0
             if (not (l_index < l_width)) then
                 break
             end
             l_index2 = 0
-            jfirst_N74581 = 1
+            jfirst_N76305 = 1
             while true do
-                if (not (jfirst_N74581 != 0)) then
+                if (not (jfirst_N76305 != 0)) then
                     l_index2 = ji((l_index2 + 1))
                 end
-                jfirst_N74581 = 0
+                jfirst_N76305 = 0
                 if (not (l_index2 < l_height)) then
                     break
                 end
@@ -377,13 +377,13 @@ def ImageModifierUtil__m_setAlpha_4__pOOII(this, p_unusedOriginalImage, p_image,
     return 0
     return 0
 end
-def ImageModifierUtil__m_getImageArray_1__pA(this, p_originalImageArray)
+def ImageModifierUtil__m_getImageArray_1__pA__xImageA(this, p_originalImageArray)
     l_originalImageArray = 0
     l_newImageArray = 0
     l_size = 0
     l_originalImage = 0
     l_index = 0
-    jfirst_N75156 = 0
+    jfirst_N76880 = 0
     l_image = 0
     l_e = 0
     l_commonStrings = 0
@@ -396,12 +396,12 @@ def ImageModifierUtil__m_getImageArray_1__pA(this, p_originalImageArray)
             l_size = jr_alen(l_newImageArray)
             l_originalImage = 0
             l_index = 0
-            jfirst_N75156 = 1
+            jfirst_N76880 = 1
             while true do
-                if (not (jfirst_N75156 != 0)) then
+                if (not (jfirst_N76880 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N75156 = 0
+                jfirst_N76880 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -425,7 +425,9 @@ def ImageModifierUtil__m_getImageArray_1__pA(this, p_originalImageArray)
             if (jexc != 0) then
                 break
             end
-            return l_newImageArray
+            jreturn_N77184 = l_newImageArray
+            if jexc != 0 then break end
+            return jreturn_N77184
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -447,7 +449,7 @@ def ImageModifierUtil__m_getImageArray_1__pA(this, p_originalImageArray)
     return 0
     return 0
 end
-def ImageModifierUtil__m_handleImage_3__pAIO(this, p_imageArray, p_index, p_image)
+def ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image(this, p_imageArray, p_index, p_image)
     l_imageArray = 0
     l_index = 0
     l_image = 0

@@ -135,7 +135,7 @@ def GenericProfileAction__m_toHashMap_0(this)
     return 0
     return 0
 end
-def GenericProfileAction__m_toXmlNode_1__pO(this, p_document)
+def GenericProfileAction__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_document = p_document
@@ -143,7 +143,7 @@ def GenericProfileAction__m_toXmlNode_1__pO(this, p_document)
         if (jexc != 0) then
             return 0
         end
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(GenericProfileAction__u_getGenericProfileActionScript_0(this), l_document))
+        jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(GenericProfileAction__u_getGenericProfileActionScript_0(this), l_document))
         if (jexc != 0) then
             return 0
         end
@@ -156,7 +156,7 @@ def GenericProfileAction__m_getGenericProfileActionScript_0(this)
     return 0
     return 0
 end
-def GenericProfileAction__m_setGenericProfileActionScript_1__pO(this, p_genericProfileActionScript)
+def GenericProfileAction__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript(this, p_genericProfileActionScript)
     l_genericProfileActionScript = 0
     l_genericProfileActionScript = p_genericProfileActionScript
         GenericProfileAction__uset_genericProfileActionScript(this, l_genericProfileActionScript)

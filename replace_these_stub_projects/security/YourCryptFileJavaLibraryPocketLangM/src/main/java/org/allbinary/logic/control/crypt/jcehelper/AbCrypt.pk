@@ -53,21 +53,21 @@ def AbCrypt__new_2(p_algorithm, p_key)
     return this
     return 0
 end
-def AbCrypt__m_encrypt_1__pA(this, p_array)
+def AbCrypt__m_encrypt_1__pA__xbyteA(this, p_array)
     l_array = 0
     l_array = p_array
         return 0
     return 0
     return 0
 end
-def AbCrypt__m_decrypt_1__pA(this, p_array)
+def AbCrypt__m_decrypt_1__pA__xbyteA(this, p_array)
     l_array = 0
     l_array = p_array
         return 0
     return 0
     return 0
 end
-def AbCrypt__m_mutilate_1__pA(this, p_array)
+def AbCrypt__m_mutilate_1__pA__xbyteA(this, p_array)
     l_array = 0
     l_array = p_array
         return 0

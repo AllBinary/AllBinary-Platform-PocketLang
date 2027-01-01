@@ -93,7 +93,7 @@ def AndroidHardware__m_init_1__pS(this, p_filePath)
     l_filePath = 0
     l_lineNumberReader = 0
     l_e = 0
-    jsave_N69939 = 0
+    jsave_N71026 = 0
     l_filePath = p_filePath
         l_lineNumberReader = NullCloseable__sget_NULL_CLOSEABLE()
         while true do
@@ -103,19 +103,22 @@ def AndroidHardware__m_init_1__pS(this, p_filePath)
             end
             break
         end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             jm_put_4__hSOSU(AndroidHardware__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_f7e225b679b94743")), jm_toString_0(this)), this, jgetf_INIT(AndroidHardware__uget_commonStrings(this)), l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
             jthrow(l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N69939 = jexc
+            break
+        end
+        jsave_N71026 = jexc
         jexc = 0
             if (l_lineNumberReader != 0) then
                 jm_close_0(l_lineNumberReader)
@@ -124,7 +127,7 @@ def AndroidHardware__m_init_1__pS(this, p_filePath)
                 end
             end
         if (jexc == 0) then
-            jexc = jsave_N69939
+            jexc = jsave_N71026
         end
         if (jexc != 0) then
             return 0
@@ -163,9 +166,11 @@ def AndroidHardware__m_get_1__pS(this, p_filePath)
             if (jexc != 0) then
                 break
             end
-            jm_add_1__hO__xUnknownHardware(AndroidHardware__uget_componentInterfaceVector(this), UnknownHardware__new_1(l_nextLine))
-            if (jexc != 0) then
-                break
+            if (l_nextLine != 0) then
+                jm_add_1__hO__xUnknownHardware(AndroidHardware__uget_componentInterfaceVector(this), UnknownHardware__new_1(l_nextLine))
+                if (jexc != 0) then
+                    break
+                end
             end
         end
         if (jexc != 0) then
@@ -186,7 +191,7 @@ def AndroidHardware__m_toString_0(this)
     l_stringBuilder = 0
     l_size = 0
     l_index = 0
-    jfirst_N70873 = 0
+    jfirst_N71987 = 0
     l_componentInterface = 0
         l_stringBuilder = StringMaker__new_0()
         if (jexc != 0) then
@@ -197,12 +202,12 @@ def AndroidHardware__m_toString_0(this)
             return 0
         end
         l_index = 0
-        jfirst_N70873 = 1
+        jfirst_N71987 = 1
         while true do
-            if (not (jfirst_N70873 != 0)) then
+            if (not (jfirst_N71987 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70873 = 0
+            jfirst_N71987 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -226,14 +231,14 @@ def AndroidHardware__m_toString_0(this)
     return 0
     return 0
 end
-def AndroidHardware__m_compareTo_1__pO(this, p_hardwareInterface)
+def AndroidHardware__m_compareTo_1__pO__xHardwareInterface(this, p_hardwareInterface)
     l_hardwareInterface = 0
     l_hardwareInterface = p_hardwareInterface
         return 1
     return 0
     return 0
 end
-def AndroidHardware__m_difference_1__pO(this, p_hardwareInterface)
+def AndroidHardware__m_difference_1__pO__xHardwareInterface(this, p_hardwareInterface)
     l_hardwareInterface = 0
     l_hardwareInterface = p_hardwareInterface
         return jgetf_NULL_TABLE(StdUtil__s_getInstance_0())

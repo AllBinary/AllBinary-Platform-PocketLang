@@ -64,7 +64,7 @@ def Replace__init_2(this, p_key, p_value)
         if (jexc != 0) then
             return 0
         end
-        jm_put_2__hAA(Replace__uget_hashMap(this), jr_arrayOfL([l_key]), jr_arrayOfL([l_value]))
+        jm_put_2__hAA__xStringA_StringA(Replace__uget_hashMap(this), jr_arrayOfL([l_key]), jr_arrayOfL([l_value]))
         if (jexc != 0) then
             return 0
         end
@@ -96,7 +96,7 @@ def Replace__init_b_2(this, p_keys, p_values)
         if (jexc != 0) then
             return 0
         end
-        jm_put_2__hAA(Replace__uget_hashMap(this), l_keys, l_values)
+        jm_put_2__hAA__xStringA_StringA(Replace__uget_hashMap(this), l_keys, l_values)
         if (jexc != 0) then
             return 0
         end
@@ -154,7 +154,7 @@ def Replace__m_upTo_2__pSI(this, p_replace, p_total)
     l_keyArray = 0
     l_size = 0
     l_index2 = 0
-    jfirst_N70822 = 0
+    jfirst_N71652 = 0
     l_foundTotal = 0
     l_index = 0
     l_nextKey = 0
@@ -178,12 +178,12 @@ def Replace__m_upTo_2__pSI(this, p_replace, p_total)
         end
         l_size = jr_alen(l_keyArray)
         l_index2 = 0
-        jfirst_N70822 = 1
+        jfirst_N71652 = 1
         while true do
-            if (not (jfirst_N70822 != 0)) then
+            if (not (jfirst_N71652 != 0)) then
                 l_index2 = ji((l_index2 + 1))
             end
-            jfirst_N70822 = 0
+            jfirst_N71652 = 0
             if (not (l_index2 < l_size)) then
                 break
             end
@@ -191,7 +191,7 @@ def Replace__m_upTo_2__pSI(this, p_replace, p_total)
             if (jexc != 0) then
                 break
             end
-            l_values = jm_get_1__hA(Replace__uget_hashMap(this), l_keys)
+            l_values = jm_get_1__hA__xStringA(Replace__uget_hashMap(this), l_keys)
             if (jexc != 0) then
                 break
             end
@@ -302,7 +302,7 @@ def Replace__m_upTo_2__pSI(this, p_replace, p_total)
             return 0
         end
         if (l_totalNumberOfReplaces > 0) then
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_REPLACE(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_REPLACE(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(Replace__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_19e3779fc58e8bdd")), jr_strOfLong(l_totalNumberOfReplaces)), this, Replace__uget_ALL(this))
                 if (jexc != 0) then
                     return 0
@@ -322,7 +322,7 @@ def Replace__m_line_1__pS(this, p_replace)
     l_keyArray = 0
     l_size = 0
     l_index2 = 0
-    jfirst_N72830 = 0
+    jfirst_N73660 = 0
     l_index = 0
     l_begin = 0
     l_end = 0
@@ -340,12 +340,12 @@ def Replace__m_line_1__pS(this, p_replace)
         end
         l_size = jr_alen(l_keyArray)
         l_index2 = 0
-        jfirst_N72830 = 1
+        jfirst_N73660 = 1
         while true do
-            if (not (jfirst_N72830 != 0)) then
+            if (not (jfirst_N73660 != 0)) then
                 l_index2 = ji((l_index2 + 1))
             end
-            jfirst_N72830 = 0
+            jfirst_N73660 = 0
             if (not (l_index2 < l_size)) then
                 break
             end
@@ -406,7 +406,7 @@ def Replace__m_line_1__pS(this, p_replace)
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_REPLACE(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_REPLACE(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(Replace__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_19e3779fc58e8bdd")), jr_strOfLong(l_totalNumberOfReplaces)), this, Replace__uget_ALL(this))
             if (jexc != 0) then
                 return 0

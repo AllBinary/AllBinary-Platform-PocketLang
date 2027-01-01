@@ -72,7 +72,7 @@ def SpriteFactory__s_getInstance_0()
     return 0
     return 0
 end
-def SpriteFactory__m_createSprite_3__pOII(this, p_image, p_frameWidth, p_frameHeight)
+def SpriteFactory__m_createSprite_3__pOII__xImage_int_int(this, p_image, p_frameWidth, p_frameHeight)
     l_image = 0
     l_frameWidth = 0
     l_frameHeight = 0

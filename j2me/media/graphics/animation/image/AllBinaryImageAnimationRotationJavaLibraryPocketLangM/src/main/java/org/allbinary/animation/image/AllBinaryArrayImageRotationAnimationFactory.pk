@@ -114,7 +114,7 @@ def AllBinaryArrayImageRotationAnimationFactory__new_5(p_image, p_width, p_heigh
     return 0
 end
 def AllBinaryArrayImageRotationAnimationFactory__m_init_0(this)
-        jm_setImageArray_1__hU(this, jm_generate_3__hUII(ImageToRotationImageArrayUtil__s_getInstance_0(), jm_getImage_0(this), jm_getAngleIncrement_0(this), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())))
+        jm_setImageArray_1__hU__xImageA(this, jm_generate_3__hUII__xImage_int_int(ImageToRotationImageArrayUtil__s_getInstance_0(), jm_getImage_0(this), jm_getAngleIncrement_0(this), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())))
         if (jexc != 0) then
             return 0
         end
@@ -139,7 +139,7 @@ def AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(this, p_ins
     l_size = 0
     l_image = 0
     l_index = 0
-    jfirst_N74391 = 0
+    jfirst_N74460 = 0
     l_instanceId = p_instanceId
         l_scaledImageArray = jr_newArray(jr_alen(AllBinaryArrayImageRotationAnimationFactory__uget_imageArray(this)))
         if (jexc != 0) then
@@ -151,12 +151,12 @@ def AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(this, p_ins
             return 0
         end
         l_index = 0
-        jfirst_N74391 = 1
+        jfirst_N74460 = 1
         while true do
-            if (not (jfirst_N74391 != 0)) then
+            if (not (jfirst_N74460 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N74391 = 0
+            jfirst_N74460 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -180,7 +180,7 @@ def AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI(this, p_ins
     return 0
     return 0
 end
-def AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA(this, p_imageArray)
+def AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA(this, p_imageArray)
     l_imageArray = 0
     l_imageArray = p_imageArray
         AllBinaryArrayImageRotationAnimationFactory__uset_imageArray(this, l_imageArray)

@@ -49,15 +49,15 @@ def ColorCacheFactory__clinit()
         end
         l_STATIC_BLOCK = jr_str(jr_lit("jls_f42c51e765af93c8"))
         while true do
-            jm_putF_3__hSUS(l_logUtil, jgetf_START(l_commonStrings), jr_str(jr_lit("jls_fab3c2445f7d7ce4")), l_STATIC_BLOCK)
+            jm_putF_3__hSUS__xString_Class_String(l_logUtil, jgetf_START(l_commonStrings), jr_classObject(jcid_ColorCacheFactory), l_STATIC_BLOCK)
             if (jexc != 0) then
                 break
             end
-            ColorCacheFactory__sset_cacheInterface(AutomaticCacheInterfaceFactory__s_getInstance_3__hOUU(ColorCacheableFactory__new_0(), jgetf_CACHE(CacheTypeFactory__s_getInstance_0()), jgetf_THIRTY_MINUTES_TEN_THOUSAND_MAX(CachePolicyFactory__s_getInstance_0())))
+            ColorCacheFactory__sset_cacheInterface(AutomaticCacheInterfaceFactory__s_getInstance_3__hOUU__xColorCacheableFactory_CacheType_CachePolicy(ColorCacheableFactory__new_0(), jgetf_CACHE(CacheTypeFactory__s_getInstance_0()), jgetf_THIRTY_MINUTES_TEN_THOUSAND_MAX(CachePolicyFactory__s_getInstance_0())))
             if (jexc != 0) then
                 break
             end
-            jm_putF_3__hSUS(l_logUtil, jgetf_END(l_commonStrings), jr_str(jr_lit("jls_fab3c2445f7d7ce4")), l_STATIC_BLOCK)
+            jm_putF_3__hSUS__xString_Class_String(l_logUtil, jgetf_END(l_commonStrings), jr_classObject(jcid_ColorCacheFactory), l_STATIC_BLOCK)
             if (jexc != 0) then
                 break
             end
@@ -66,7 +66,7 @@ def ColorCacheFactory__clinit()
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            jm_put_4__hSUSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit("jls_fab3c2445f7d7ce4")), l_STATIC_BLOCK, l_e)
+            jm_put_4__hSUSU__xString_Class_String_Exception(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_classObject(jcid_ColorCacheFactory), l_STATIC_BLOCK, l_e)
             if (jexc != 0) then
                 return 0
             end
@@ -109,5 +109,4 @@ def ColorCacheFactory__s_getInstance_0()
 end
 # The String literals (UTF-16 code units) of this file
 jlsc["jls_f42c51e765af93c8"] = [83, 116, 97, 116, 105, 99, 32, 66, 108, 111, 99, 107]
-jlsc["jls_fab3c2445f7d7ce4"] = [67, 111, 108, 111, 114, 67, 97, 99, 104, 101, 70, 97, 99, 116, 111, 114, 121]
 

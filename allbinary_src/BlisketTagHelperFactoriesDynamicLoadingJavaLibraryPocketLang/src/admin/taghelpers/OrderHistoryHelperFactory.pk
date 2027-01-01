@@ -75,7 +75,7 @@ def OrderHistoryHelperFactory__new_0()
     return this
     return 0
 end
-def OrderHistoryHelperFactory__m_getInstance_2__pOO(this, p_hashMap, p_pageContext)
+def OrderHistoryHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(this, p_hashMap, p_pageContext)
     l_hashMap = 0
     l_pageContext = 0
     l_hashMap = p_hashMap

@@ -49,7 +49,7 @@ def HealthBarAnimationInterfaceFactory__new_0()
     return this
     return 0
 end
-def HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI(this, p_layerInterface, p_location)
+def HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI__xAllBinaryLayer_int(this, p_layerInterface, p_location)
     l_layerInterface = 0
     l_location = 0
     l_layerInterface = p_layerInterface
@@ -65,14 +65,14 @@ def HealthBarAnimationInterfaceFactory__m_getInstance_1__pI(this, p_instanceId)
     return 0
     return 0
 end
-def HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO(this, p_animationInterface)
+def HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation(this, p_animationInterface)
     l_animationInterface = 0
     l_animationInterface = p_animationInterface
         return 0
     return 0
     return 0
 end
-def HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO(this, p_scaleProperties)
+def HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties)
     l_scaleProperties = 0
     l_scaleProperties = p_scaleProperties
     return 0

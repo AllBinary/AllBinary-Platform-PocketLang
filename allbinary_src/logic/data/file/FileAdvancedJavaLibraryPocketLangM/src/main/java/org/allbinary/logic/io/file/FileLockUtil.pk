@@ -73,13 +73,13 @@ def FileLockUtil__new_0()
     return this
     return 0
 end
-def FileLockUtil__m_getAll_2__pOZ(this, p_vector, p_isReturnOnFailure)
+def FileLockUtil__m_getAll_2__pOZ__xBasicArrayList_boolean(this, p_vector, p_isReturnOnFailure)
     l_vector = 0
     l_isReturnOnFailure = 0
     l_fileLockVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N69532 = 0
+    jfirst_N70853 = 0
     l_file = 0
     l_fileLock = 0
     l_vector = p_vector
@@ -93,12 +93,12 @@ def FileLockUtil__m_getAll_2__pOZ(this, p_vector, p_isReturnOnFailure)
             return 0
         end
         l_index = 0
-        jfirst_N69532 = 1
+        jfirst_N70853 = 1
         while true do
-            if (not (jfirst_N69532 != 0)) then
+            if (not (jfirst_N70853 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69532 = 0
+            jfirst_N70853 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -138,14 +138,14 @@ def FileLockUtil__m_getAll_2__pOZ(this, p_vector, p_isReturnOnFailure)
     return 0
     return 0
 end
-def FileLockUtil__m_getAllPossible_1__pO(this, p_vector)
+def FileLockUtil__m_getAllPossible_1__pO__xBasicArrayList(this, p_vector)
     l_vector = 0
     l_vector = p_vector
         return jm_getAll_2__hOZ__xBasicArrayList_boolean(this, l_vector, 0)
     return 0
     return 0
 end
-def FileLockUtil__m_getAllOrNone_1__pO(this, p_vector)
+def FileLockUtil__m_getAllOrNone_1__pO__xBasicArrayList(this, p_vector)
     l_vector = 0
     l_fileLockVector = 0
     l_vector = p_vector
@@ -164,25 +164,40 @@ end
 def FileLockUtil__m_getLock_1__pO__xAbFile(this, p_file)
     l_file = 0
     l_e = 0
-    jsave_N70358 = 0
+    jsave_N71679 = 0
     l_file = p_file
         while true do
-            return jm_getLock_1__hU(this, AbFileOutputStream__s_createFromAbFileAppend_2__hOZ__xAbFile_boolean(l_file, 1))
+            jreturn_N71690 = jm_getLock_1__hU__xAbFileOutputStream(this, AbFileOutputStream__s_createFromAbFileAppend_2__hOZ__xAbFile_boolean(l_file, 1))
+            if jexc != 0 then break end
+            while true do
             break
         end
+        if jexc != 0 then return 0 end
+            return jreturn_N71690
+            break
+        end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             jm_put_4__hSOSU(FileLockUtil__uget_logUtil(this), jr_str(jr_lit("jls_0093cc5a04a5236f")), this, jr_str(jr_lit("jls_e2ca4c063116f309")), l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
-            return 0
+            jreturn_N71796 = 0
+            if jexc != 0 then break end
+            while true do
+            break
         end
-        jsave_N70358 = jexc
+        if jexc != 0 then return 0 end
+            return jreturn_N71796
+        end
+            break
+        end
+        jsave_N71679 = jexc
         jexc = 0
         if (jexc == 0) then
-            jexc = jsave_N70358
+            jexc = jsave_N71679
         end
         if (jexc != 0) then
             return 0
@@ -194,26 +209,57 @@ def FileLockUtil__m_getLock_1__pO__xAbFileOutputStream(this, p_fileOutputStream)
     l_fileOutputStream = 0
     l_fileLock = 0
     l_e = 0
-    jsave_N70565 = 0
+    jsave_N71886 = 0
     l_fileOutputStream = p_fileOutputStream
         while true do
-            l_fileLock = jm_getLock_1__hU(this, jm_getChannel_0(l_fileOutputStream))
+            l_fileLock = jm_getLock_1__hU__xFileChannel(this, jm_getChannel_0(l_fileOutputStream))
             if (jexc != 0) then
                 break
             end
-            return l_fileLock
+            jreturn_N72034 = l_fileLock
+            if jexc != 0 then break end
+            while true do
+            jm_putF_3__hSOS(FileLockUtil__uget_logUtil(this), jr_str(jr_lit("jls_5bd0ea358282ad6f")), this, jr_str(jr_lit("jls_e2ca4c063116f309")))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_close_1__hO__xAbFileOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream)
+            if (jexc != 0) then
+                return 0
+            end
             break
         end
+        if jexc != 0 then return 0 end
+            return jreturn_N72034
+            break
+        end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             jm_put_4__hSOSU(FileLockUtil__uget_logUtil(this), jr_str(jr_lit("jls_0093cc5a04a5236f")), this, jr_str(jr_lit("jls_e2ca4c063116f309")), l_e)
             if (jexc != 0) then
+                break
+            end
+            jreturn_N72103 = 0
+            if jexc != 0 then break end
+            while true do
+            jm_putF_3__hSOS(FileLockUtil__uget_logUtil(this), jr_str(jr_lit("jls_5bd0ea358282ad6f")), this, jr_str(jr_lit("jls_e2ca4c063116f309")))
+            if (jexc != 0) then
                 return 0
             end
-            return 0
+            jm_close_1__hO__xAbFileOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream)
+            if (jexc != 0) then
+                return 0
+            end
+            break
         end
-        jsave_N70565 = jexc
+        if jexc != 0 then return 0 end
+            return jreturn_N72103
+        end
+            break
+        end
+        jsave_N71886 = jexc
         jexc = 0
             jm_putF_3__hSOS(FileLockUtil__uget_logUtil(this), jr_str(jr_lit("jls_5bd0ea358282ad6f")), this, jr_str(jr_lit("jls_e2ca4c063116f309")))
             if (jexc != 0) then
@@ -224,7 +270,7 @@ def FileLockUtil__m_getLock_1__pO__xAbFileOutputStream(this, p_fileOutputStream)
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N70565
+            jexc = jsave_N71886
         end
         if (jexc != 0) then
             return 0
@@ -236,26 +282,57 @@ def FileLockUtil__m_getLock_1__pO__xFileChannel(this, p_fileChannel)
     l_fileChannel = 0
     l_fileLock = 0
     l_e = 0
-    jsave_N70872 = 0
+    jsave_N72193 = 0
     l_fileChannel = p_fileChannel
         while true do
             l_fileLock = jm_tryLock_0(l_fileChannel)
             if (jexc != 0) then
                 break
             end
-            return l_fileLock
+            jreturn_N72308 = l_fileLock
+            if jexc != 0 then break end
+            while true do
+            jm_putF_3__hSOS(FileLockUtil__uget_logUtil(this), jr_str(jr_lit("jls_04986511bcaf0a48")), this, jr_str(jr_lit("jls_e2ca4c063116f309")))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_close_0(l_fileChannel)
+            if (jexc != 0) then
+                return 0
+            end
             break
         end
+        if jexc != 0 then return 0 end
+            return jreturn_N72308
+            break
+        end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             jm_put_4__hSOSU(FileLockUtil__uget_logUtil(this), jr_str(jr_lit("jls_0093cc5a04a5236f")), this, jr_str(jr_lit("jls_e2ca4c063116f309")), l_e)
             if (jexc != 0) then
+                break
+            end
+            jreturn_N72381 = 0
+            if jexc != 0 then break end
+            while true do
+            jm_putF_3__hSOS(FileLockUtil__uget_logUtil(this), jr_str(jr_lit("jls_04986511bcaf0a48")), this, jr_str(jr_lit("jls_e2ca4c063116f309")))
+            if (jexc != 0) then
                 return 0
             end
-            return 0
+            jm_close_0(l_fileChannel)
+            if (jexc != 0) then
+                return 0
+            end
+            break
         end
-        jsave_N70872 = jexc
+        if jexc != 0 then return 0 end
+            return jreturn_N72381
+        end
+            break
+        end
+        jsave_N72193 = jexc
         jexc = 0
             jm_putF_3__hSOS(FileLockUtil__uget_logUtil(this), jr_str(jr_lit("jls_04986511bcaf0a48")), this, jr_str(jr_lit("jls_e2ca4c063116f309")))
             if (jexc != 0) then
@@ -266,7 +343,7 @@ def FileLockUtil__m_getLock_1__pO__xFileChannel(this, p_fileChannel)
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N70872
+            jexc = jsave_N72193
         end
         if (jexc != 0) then
             return 0

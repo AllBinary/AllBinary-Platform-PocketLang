@@ -82,11 +82,11 @@ def BasicTextEmailHelper__m_send_0(this)
         if (jexc != 0) then
             return 0
         end
-        l_adminUserEmailEventHandler = jm_getInstance_2__hOU(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), BasicTextEmailHelper__uget_abeClientInformation(this), UserEmailEventNameData__sget_INSTALLER())
+        l_adminUserEmailEventHandler = jm_getInstance_2__hOU__xAbeClientInformationInterface_UserEmailEventNameData(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), BasicTextEmailHelper__uget_abeClientInformation(this), UserEmailEventNameData__sget_INSTALLER())
         if (jexc != 0) then
             return 0
         end
-        jm_receiveEmailInfo_2__hUO(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_INSTALLER(), l_adminEmailInfo)
+        jm_receiveEmailInfo_2__hUO__xUserEmailEventNameData_EmailInfo(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_INSTALLER(), l_adminEmailInfo)
         if (jexc != 0) then
             return 0
         end

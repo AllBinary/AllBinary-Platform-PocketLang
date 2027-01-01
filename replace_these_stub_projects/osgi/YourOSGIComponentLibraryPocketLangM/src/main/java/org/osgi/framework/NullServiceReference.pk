@@ -60,7 +60,7 @@ def NullServiceReference__m_getPropertyKeys_0(this)
     return 0
     return 0
 end
-def NullServiceReference__m_compareTo_1__pO(this, p_o)
+def NullServiceReference__m_compareTo_1__pO__xAny(this, p_o)
     l_o = 0
     l_o = p_o
         jthrow(RuntimeException__new_0())

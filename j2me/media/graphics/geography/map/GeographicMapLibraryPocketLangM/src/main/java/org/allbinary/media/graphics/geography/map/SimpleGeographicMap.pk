@@ -109,7 +109,7 @@ def SimpleGeographicMap__m_getAllBinaryTiledLayer_0(this)
     return 0
     return 0
 end
-def SimpleGeographicMap__m_getCellTypeAt_1__pO(this, p_cellPosition)
+def SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(this, p_cellPosition)
     l_cellPosition = 0
     l_i_column = 0
     l_i_row = 0
@@ -149,7 +149,7 @@ def SimpleGeographicMap__m_getForegroundBasicColor_0(this)
     return 0
     return 0
 end
-def SimpleGeographicMap__m_setForegroundBasicColor_1__pO(this, p_foregroundBasicColor)
+def SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor(this, p_foregroundBasicColor)
     l_foregroundBasicColor = 0
     l_foregroundBasicColor = p_foregroundBasicColor
         SimpleGeographicMap__uset_foregroundBasicColor(this, l_foregroundBasicColor)
@@ -161,7 +161,7 @@ def SimpleGeographicMap__m_getBackgroundBasicColor_0(this)
     return 0
     return 0
 end
-def SimpleGeographicMap__m_setBackgroundBasicColor_1__pO(this, p_backgroundBasicColor)
+def SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor(this, p_backgroundBasicColor)
     l_backgroundBasicColor = 0
     l_backgroundBasicColor = p_backgroundBasicColor
         SimpleGeographicMap__uset_backgroundBasicColor(this, l_backgroundBasicColor)

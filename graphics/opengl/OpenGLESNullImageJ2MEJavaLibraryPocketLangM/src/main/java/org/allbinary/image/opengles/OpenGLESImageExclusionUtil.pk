@@ -72,7 +72,7 @@ def OpenGLESImageExclusionUtil__s_getInstance_0()
     return 0
     return 0
 end
-def OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(this, p_image)
+def OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage(this, p_image)
     l_image = 0
     l_image = p_image
         return 0

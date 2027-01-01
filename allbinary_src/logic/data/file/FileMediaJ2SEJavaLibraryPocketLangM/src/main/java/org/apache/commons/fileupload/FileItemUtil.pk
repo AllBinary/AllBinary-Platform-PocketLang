@@ -62,27 +62,27 @@ def FileItemUtil__s_getInstance_0()
     return 0
     return 0
 end
-def FileItemUtil__m_getString_1__pA(this, p_byteArray)
+def FileItemUtil__m_getString_1__pA__xbyteA(this, p_byteArray)
     l_byteArray = 0
     l_byteArray = p_byteArray
         return jr_newString1(l_byteArray)
     return 0
     return 0
 end
-def FileItemUtil__m_getString_1__pO(this, p_fileItem)
+def FileItemUtil__m_getString_1__pO__xFileItemStream(this, p_fileItem)
     l_fileItem = 0
     l_fileItem = p_fileItem
         return jr_newString1(jm_getBytes_1__hO__xFileItemStream(this, l_fileItem))
     return 0
     return 0
 end
-def FileItemUtil__m_getBytes_1__pO(this, p_fileItem)
+def FileItemUtil__m_getBytes_1__pO__xFileItemStream(this, p_fileItem)
     l_fileItem = 0
     l_streamUtil = 0
     l_inputStream = 0
     l_outputStream = 0
     l_stringBuffer = 0
-    jsave_N70239 = 0
+    jsave_N70432 = 0
     l_fileItem = p_fileItem
         l_streamUtil = StreamUtil__s_getInstance_0()
         if (jexc != 0) then
@@ -134,10 +134,24 @@ def FileItemUtil__m_getBytes_1__pO(this, p_fileItem)
             if (jexc != 0) then
                 break
             end
-            return jm_toByteArray_0(l_outputStream)
+            jreturn_N70966 = jm_toByteArray_0(l_outputStream)
+            if jexc != 0 then break end
+            while true do
+            jm_close_1__hO__xByteArrayOutputStream(l_streamUtil, l_outputStream)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_close_1__hO__xInputStream(l_streamUtil, l_inputStream)
+            if (jexc != 0) then
+                return 0
+            end
             break
         end
-        jsave_N70239 = jexc
+        if jexc != 0 then return 0 end
+            return jreturn_N70966
+            break
+        end
+        jsave_N70432 = jexc
         jexc = 0
             jm_close_1__hO__xByteArrayOutputStream(l_streamUtil, l_outputStream)
             if (jexc != 0) then
@@ -148,7 +162,7 @@ def FileItemUtil__m_getBytes_1__pO(this, p_fileItem)
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N70239
+            jexc = jsave_N70432
         end
         if (jexc != 0) then
             return 0
@@ -156,12 +170,12 @@ def FileItemUtil__m_getBytes_1__pO(this, p_fileItem)
     return 0
     return 0
 end
-def FileItemUtil__m_write_2__pOO(this, p_fileItem, p_file)
+def FileItemUtil__m_write_2__pOO__xFileItem_AbFile(this, p_fileItem, p_file)
     l_fileItem = 0
     l_file = 0
     l_fileItem = p_fileItem
     l_file = p_file
-        jm_write_1__hU(l_fileItem, AbFileNativeUtil__s_get_1__hO__xAbFile(l_file))
+        jm_write_1__hU__xFile(l_fileItem, AbFileNativeUtil__s_get_1__hO__xAbFile(l_file))
         if (jexc != 0) then
             return 0
         end

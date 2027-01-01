@@ -79,7 +79,7 @@ def BasicProfileActionScriptInput__init_2(this, p_label, p_node)
                 return 0
             end
         end
-        jm_setInputRobotInterface_1__hU(this, jm_get_1__hS(InputRobotFactory__s_getInstance_0(), l_inputTypeString))
+        jm_setInputRobotInterface_1__hU__xInputRobotInterface(this, jm_get_1__hS(InputRobotFactory__s_getInstance_0(), l_inputTypeString))
         if (jexc != 0) then
             return 0
         end
@@ -129,7 +129,7 @@ def BasicProfileActionScriptInput__init_1(this, p_label)
         if (jexc != 0) then
             return 0
         end
-        jm_setInputRobotInterface_1__hU(this, jm_get_1__hO__xString(l_inputRobotFactory, jm_next_0(l_iterator)))
+        jm_setInputRobotInterface_1__hU__xInputRobotInterface(this, jm_get_1__hO__xString(l_inputRobotFactory, jm_next_0(l_iterator)))
         if (jexc != 0) then
             return 0
         end
@@ -185,7 +185,7 @@ def BasicProfileActionScriptInput__m_BasicProfileActionScriptInput_toHashMap_0(t
     return 0
     return 0
 end
-def BasicProfileActionScriptInput__m_toXmlNode_1__pO(this, p_document)
+def BasicProfileActionScriptInput__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_document = p_document
@@ -197,7 +197,7 @@ def BasicProfileActionScriptInput__m_toXmlNode_1__pO(this, p_document)
     return 0
     return 0
 end
-def BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO(this, p_inputRobotInterface)
+def BasicProfileActionScriptInput__m_setInputRobotInterface_1__pO__xInputRobotInterface(this, p_inputRobotInterface)
     l_inputRobotInterface = 0
     l_inputRobotInterface = p_inputRobotInterface
         BasicProfileActionScriptInput__uset_inputRobotInterface(this, l_inputRobotInterface)

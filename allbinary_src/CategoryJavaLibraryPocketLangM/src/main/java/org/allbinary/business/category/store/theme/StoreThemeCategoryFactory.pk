@@ -46,7 +46,7 @@ def StoreThemeCategoryFactory__init_1(this, p_transformInfoInterface)
         return 0
     end
     StoreThemeCategoryFactory__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_START(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_eb3fb5d6b5477731")))
             if (jexc != 0) then
                 return 0
@@ -75,13 +75,15 @@ def StoreThemeCategoryFactory__m_getRootInstance_0(this)
             if (jexc != 0) then
                 break
             end
-            return StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, 0)
+            jreturn_N73032 = StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, 0)
+            if jexc != 0 then break end
+            return jreturn_N73032
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6a5961e63a825dc5")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -95,7 +97,7 @@ def StoreThemeCategoryFactory__m_getRootInstance_0(this)
     return 0
     return 0
 end
-def StoreThemeCategoryFactory__m_getRootInstance_1__pO(this, p_categoryAbPath)
+def StoreThemeCategoryFactory__m_getRootInstance_1__pO__xAbPath(this, p_categoryAbPath)
     l_categoryAbPath = 0
     l_level = 0
     l_categoryPropertiesFactoryInterface = 0
@@ -110,13 +112,15 @@ def StoreThemeCategoryFactory__m_getRootInstance_1__pO(this, p_categoryAbPath)
             if (jexc != 0) then
                 break
             end
-            return StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level)
+            jreturn_N73414 = StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level)
+            if jexc != 0 then break end
+            return jreturn_N73414
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_18db91c9a3015aad")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -130,7 +134,7 @@ def StoreThemeCategoryFactory__m_getRootInstance_1__pO(this, p_categoryAbPath)
     return 0
     return 0
 end
-def StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO(this, p_node)
+def StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode(this, p_node)
     l_node = 0
     l_categoryPropertiesFactoryInterface = 0
     l_categoryPath = 0
@@ -138,7 +142,7 @@ def StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO(this, p_node)
     l_e = 0
     l_node = p_node
         while true do
-            l_categoryPropertiesFactoryInterface = RootStoreThemeCategoryPropertiesFactory__new_2(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_node)
+            l_categoryPropertiesFactoryInterface = RootStoreThemeCategoryPropertiesFactory__new_b_2(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_node)
             if (jexc != 0) then
                 break
             end
@@ -150,13 +154,15 @@ def StoreThemeCategoryFactory__m_getRootInstanceFromNode_1__pO(this, p_node)
             if (jexc != 0) then
                 break
             end
-            return StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_node, l_categoryPropertiesFactoryInterface, l_level)
+            jreturn_N73913 = StoreThemeCategory__new_b_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_node, l_categoryPropertiesFactoryInterface, l_level)
+            if jexc != 0 then break end
+            return jreturn_N73913
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_792bfa640fe11b99")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -182,13 +188,15 @@ def StoreThemeCategoryFactory__m_getInstance_2__pSI(this, p_categoryPath, p_leve
             if (jexc != 0) then
                 break
             end
-            return StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level)
+            jreturn_N74262 = StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level)
+            if jexc != 0 then break end
+            return jreturn_N74262
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_88d3573b647a24f3")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -202,7 +210,7 @@ def StoreThemeCategoryFactory__m_getInstance_2__pSI(this, p_categoryPath, p_leve
     return 0
     return 0
 end
-def StoreThemeCategoryFactory__m_getInstance_3__pOOS(this, p_rootCategoryInterface, p_parentCategoryInterface, p_categoryPath)
+def StoreThemeCategoryFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String(this, p_rootCategoryInterface, p_parentCategoryInterface, p_categoryPath)
     l_rootCategoryInterface = 0
     l_parentCategoryInterface = 0
     l_categoryPath = 0
@@ -216,13 +224,15 @@ def StoreThemeCategoryFactory__m_getInstance_3__pOOS(this, p_rootCategoryInterfa
             if (jexc != 0) then
                 break
             end
-            return StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface)
+            jreturn_N74620 = StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface)
+            if jexc != 0 then break end
+            return jreturn_N74620
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_9afddf4e586a3b1b")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -244,17 +254,19 @@ def StoreThemeCategoryFactory__m_getInstance_2__pOI__xNode_int(this, p_node, p_l
     l_node = p_node
     l_level = p_level
         while true do
-            l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_1(l_node)
+            l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_b_1(l_node)
             if (jexc != 0) then
                 break
             end
-            return StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level)
+            jreturn_N75004 = StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level)
+            if jexc != 0 then break end
+            return jreturn_N75004
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_4de9d0474640deef")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -278,17 +290,19 @@ def StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_Categor
     l_parentCategoryInterface = p_parentCategoryInterface
     l_node = p_node
         while true do
-            l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_1(l_node)
+            l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_b_1(l_node)
             if (jexc != 0) then
                 break
             end
-            return StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface)
+            jreturn_N75358 = StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface)
+            if jexc != 0 then break end
+            return jreturn_N75358
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_d49eb6a03f9c7925")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -310,17 +324,19 @@ def StoreThemeCategoryFactory__m_getInstance_2__pOI__xHashMap_int(this, p_catego
     l_categoryPropertiesHashMap = p_categoryPropertiesHashMap
     l_level = p_level
         while true do
-            l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_1(l_categoryPropertiesHashMap)
+            l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_c_1(l_categoryPropertiesHashMap)
             if (jexc != 0) then
                 break
             end
-            return StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level)
+            jreturn_N75738 = StoreThemeCategory__new_3(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_categoryPropertiesFactoryInterface, l_level)
+            if jexc != 0 then break end
+            return jreturn_N75738
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_b3129053d04de288")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -344,17 +360,19 @@ def StoreThemeCategoryFactory__m_getInstance_3__pOOO__xCategoryInterface_Categor
     l_parentCategoryInterface = p_parentCategoryInterface
     l_categoryPropertiesHashMap = p_categoryPropertiesHashMap
         while true do
-            l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_1(l_categoryPropertiesHashMap)
+            l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_c_1(l_categoryPropertiesHashMap)
             if (jexc != 0) then
                 break
             end
-            return StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface)
+            jreturn_N76096 = StoreThemeCategory__new_4(StoreThemeCategoryFactory__uget_transformInfoInterface(this), l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface)
+            if jexc != 0 then break end
+            return jreturn_N76096
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(StoreThemeCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreThemeCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_33bda21a06dc4263")), l_e)
                 if (jexc != 0) then
                     return 0

@@ -62,7 +62,7 @@ def BasicWeblisketSession__new_1(p_pageContext)
     return this
     return 0
 end
-def BasicWeblisketSession__m_setRole_1__pO(this, p_aRole)
+def BasicWeblisketSession__m_setRole_1__pO__xBasicUserRole(this, p_aRole)
     l_aRole = 0
     l_aRole = p_aRole
         jm_setAttribute_2__hSO__xString_BasicUserRole(BasicWeblisketSession__uget_session(this), jm_toString_0(BasicUserRoleData__sget_NAME()), l_aRole)
@@ -115,7 +115,7 @@ def BasicWeblisketSession__m_setAuthenticated_0(this)
     return 0
     return 0
 end
-def BasicWeblisketSession__m_setAttempts_1__pO(this, p_value)
+def BasicWeblisketSession__m_setAttempts_1__pO__xInteger(this, p_value)
     l_value = 0
     l_value = p_value
         jm_setAttribute_2__hSO__xString_Integer(BasicWeblisketSession__uget_session(this), WeblisketSessionData__sget_ATTEMPTS(), l_value)
@@ -128,7 +128,7 @@ end
 def BasicWeblisketSession__m_setTimeout_1__pS(this, p_value)
     l_value = 0
     l_value = p_value
-        jm_setAttribute_2__hUS(BasicWeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT(), l_value)
+        jm_setAttribute_2__hUS__xString_String(BasicWeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT(), l_value)
         if (jexc != 0) then
             return 0
         end
@@ -176,7 +176,7 @@ def BasicWeblisketSession__m_getAttempts_0(this)
     return 0
 end
 def BasicWeblisketSession__m_getTimeout_0(this)
-        return jm_getAttribute_1__hU(BasicWeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT())
+        return jm_getAttribute_1__hU__xString(BasicWeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT())
     return 0
     return 0
 end
@@ -200,7 +200,7 @@ def BasicWeblisketSession__m_clear_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_removeAttribute_1__hU(BasicWeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT())
+        jm_removeAttribute_1__hU__xString(BasicWeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT())
         if (jexc != 0) then
             return 0
         end

@@ -53,7 +53,7 @@ def AdvertisementCampaigns__new_1(p_vector)
     return this
     return 0
 end
-def AdvertisementCampaigns__m_add_1__pO(this, p_advertisementInterface)
+def AdvertisementCampaigns__m_add_1__pO__xAdvertisementInterface(this, p_advertisementInterface)
     l_advertisementInterface = 0
     l_advertisementInterface = p_advertisementInterface
         jm_add_1__hO__xAdvertisementInterface(AdvertisementCampaigns__uget_advertisementsVector(this), l_advertisementInterface)
@@ -80,7 +80,7 @@ def AdvertisementCampaigns__m_isEnabled_0(this)
     return 0
     return 0
 end
-def AdvertisementCampaigns__m_search_1__pO(this, p_advertisementSearchInterface)
+def AdvertisementCampaigns__m_search_1__pO__xAdvertisementSearchInterface(this, p_advertisementSearchInterface)
     l_advertisementSearchInterface = 0
     l_advertisementSearchInterface = p_advertisementSearchInterface
         return 0

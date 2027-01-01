@@ -58,7 +58,7 @@ def IIOImageCacheable__m_getKey_0(this)
     return 0
     return 0
 end
-def IIOImageCacheable__m_setBufferedImage_1__pO(this, p_bufferedImage)
+def IIOImageCacheable__m_setBufferedImage_1__pO__xBufferedImage(this, p_bufferedImage)
     l_bufferedImage = 0
     l_bufferedImage = p_bufferedImage
         jm_setIioImage_1__hO__xIIOImage(this, IIOImage__new_3(l_bufferedImage, 0, 0))
@@ -73,7 +73,7 @@ def IIOImageCacheable__m_getIioImage_0(this)
     return 0
     return 0
 end
-def IIOImageCacheable__m_setIioImage_1__pO(this, p_iioImage)
+def IIOImageCacheable__m_setIioImage_1__pO__xIIOImage(this, p_iioImage)
     l_iioImage = 0
     l_iioImage = p_iioImage
         IIOImageCacheable__uset_iioImage(this, l_iioImage)
@@ -86,7 +86,7 @@ def IIOImageCacheable__m_toString_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hS(l_stringBuffer, jr_classNameOf(this))
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(this)))
         if (jexc != 0) then
             return 0
         end

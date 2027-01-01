@@ -71,7 +71,7 @@ def ImageModifierUtil__s_getInstanceOrCreate_0()
     return 0
     return 0
 end
-def ImageModifierUtil__m_setColor_4__pOOIO(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor)
+def ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor)
     l_unusedOriginalImage = 0
     l_image = 0
     l_imageIndex = 0
@@ -83,7 +83,7 @@ def ImageModifierUtil__m_setColor_4__pOOIO(this, p_unusedOriginalImage, p_image,
     return 0
     return 0
 end
-def ImageModifierUtil__m_changeColor_4__pOOIO(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor)
+def ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor(this, p_unusedOriginalImage, p_image, p_imageIndex, p_basicColor)
     l_unusedOriginalImage = 0
     l_image = 0
     l_imageIndex = 0
@@ -95,7 +95,7 @@ def ImageModifierUtil__m_changeColor_4__pOOIO(this, p_unusedOriginalImage, p_ima
     return 0
     return 0
 end
-def ImageModifierUtil__m_setAlpha_4__pOOII(this, p_originalImage, p_image, p_imageIndex, p_alpha)
+def ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int(this, p_originalImage, p_image, p_imageIndex, p_alpha)
     l_originalImage = 0
     l_image = 0
     l_imageIndex = 0
@@ -115,7 +115,7 @@ def ImageModifierUtil__m_setAlpha_4__pOOII(this, p_originalImage, p_image, p_ima
     return 0
     return 0
 end
-def ImageModifierUtil__m_setAlphaF_4__pOOID(this, p_originalImage, p_image, p_imageIndex, p_alpha)
+def ImageModifierUtil__m_setAlphaF_4__pOOID__xImage_Image_int_float(this, p_originalImage, p_image, p_imageIndex, p_alpha)
     l_originalImage = 0
     l_image = 0
     l_imageIndex = 0
@@ -137,7 +137,7 @@ def ImageModifierUtil__m_setAlphaF_4__pOOID(this, p_originalImage, p_image, p_im
     return 0
     return 0
 end
-def ImageModifierUtil__m_setAlpha2_4__pOOID(this, p_originalImage, p_image, p_imageIndex, p_alpha)
+def ImageModifierUtil__m_setAlpha2_4__pOOID__xImage_Image_int_float(this, p_originalImage, p_image, p_imageIndex, p_alpha)
     l_originalImage = 0
     l_image = 0
     l_imageIndex = 0
@@ -178,7 +178,7 @@ def ImageModifierUtil__m_setAlpha2_4__pOOID(this, p_originalImage, p_image, p_im
     return 0
     return 0
 end
-def ImageModifierUtil__m_setAlpha3_2__pOD(this, p_image, p_alpha)
+def ImageModifierUtil__m_setAlpha3_2__pOD__xImage_float(this, p_image, p_alpha)
     l_image = 0
     l_alpha = 0
     l_alphaF = 0
@@ -206,12 +206,12 @@ def ImageModifierUtil__m_setAlpha3_2__pOD(this, p_image, p_alpha)
     return 0
     return 0
 end
-def ImageModifierUtil__m_getImageArray_1__pA(this, p_originalImageArray)
+def ImageModifierUtil__m_getImageArray_1__pA__xImageA(this, p_originalImageArray)
     l_originalImageArray = 0
     l_size = 0
     l_imageArray = 0
     l_index = 0
-    jfirst_N79872 = 0
+    jfirst_N74948 = 0
     l_originalImageArray = p_originalImageArray
         l_size = jr_alen(l_originalImageArray)
         ImageModifierUtil__uset_alphaArray(this, jr_newArray(l_size))
@@ -223,12 +223,12 @@ def ImageModifierUtil__m_getImageArray_1__pA(this, p_originalImageArray)
             return 0
         end
         l_index = 0
-        jfirst_N79872 = 1
+        jfirst_N74948 = 1
         while true do
-            if (not (jfirst_N79872 != 0)) then
+            if (not (jfirst_N74948 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N79872 = 0
+            jfirst_N74948 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -248,7 +248,7 @@ def ImageModifierUtil__m_getImageArray_1__pA(this, p_originalImageArray)
     return 0
     return 0
 end
-def ImageModifierUtil__m_handleImage_3__pAIO(this, p_imageArray, p_index, p_image)
+def ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image(this, p_imageArray, p_index, p_image)
     l_imageArray = 0
     l_index = 0
     l_image = 0
@@ -263,7 +263,7 @@ def ImageModifierUtil__m_handleImage_3__pAIO(this, p_imageArray, p_index, p_imag
         end
         if (l_image3 != 0) then
             if (((jm_isReady_0(l_image3) != 0) or (jladd(jm_width_0(l_image3), jm_height_0(l_image3)) <= 0)) or (jm_getName_0(l_image) == jgetf_FROM_DATA(ImageModifierUtil__uget_resourceCallbackStrings(this)))) then
-                jm_copy_4__hAIOO(this, l_imageArray, l_index, l_image, l_image3)
+                jm_copy_4__hAIOO__xImageA_int_Image_CoreImage(this, l_imageArray, l_index, l_image, l_image3)
                 if (jexc != 0) then
                     return 0
                 end
@@ -286,7 +286,7 @@ def ImageModifierUtil__m_handleImage_3__pAIO(this, p_imageArray, p_index, p_imag
     return 0
     return 0
 end
-def ImageModifierUtil__m_copy_4__pAIOO(this, p_imageArray, p_index, p_image, p_image3)
+def ImageModifierUtil__m_copy_4__pAIOO__xImageA_int_Image_CoreImage(this, p_imageArray, p_index, p_image, p_image3)
     l_imageArray = 0
     l_index = 0
     l_image = 0
@@ -334,15 +334,15 @@ end
 def ImageModifierUtil__m_reset_0(this)
     l_size = 0
     l_index = 0
-    jfirst_N82384 = 0
+    jfirst_N77460 = 0
         l_size = jr_alen(ImageModifierUtil__uget_alphaArray(this))
         l_index = 0
-        jfirst_N82384 = 1
+        jfirst_N77460 = 1
         while true do
-            if (not (jfirst_N82384 != 0)) then
+            if (not (jfirst_N77460 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N82384 = 0
+            jfirst_N77460 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -410,7 +410,7 @@ def ImageCopyCallback__new_6(p_jouter, p_imageModifierUtil, p_imageArray, p_inde
     return this
     return 0
 end
-def ImageCopyCallback__m_onSuccess_1__pO(this, p_resource)
+def ImageCopyCallback__m_onSuccess_1__pO__xAny(this, p_resource)
     l_resource = 0
     l_logUtil = 0
     l_resourceCallbackStrings = 0
@@ -431,7 +431,7 @@ def ImageCopyCallback__m_onSuccess_1__pO(this, p_resource)
     return 0
     return 0
 end
-def ImageCopyCallback__m_onFailure_1__pO(this, p_e)
+def ImageCopyCallback__m_onFailure_1__pO__xThrowable(this, p_e)
     l_e = 0
     l_logUtil = 0
     l_resourceCallbackStrings = 0

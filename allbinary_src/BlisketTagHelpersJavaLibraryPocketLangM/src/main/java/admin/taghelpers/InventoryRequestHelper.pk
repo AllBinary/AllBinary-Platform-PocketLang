@@ -96,20 +96,22 @@ def InventoryRequestHelper__m_insert_0(this)
                 break
             end
             l_success = jr_str(jr_lit("jls_a490a0fc74eca759"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(InventoryRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_90f51d2511b08461")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_success
+            jreturn_N72984 = l_success
+            if jexc != 0 then break end
+            return jreturn_N72984
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_355edcc4e5b35bee"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(InventoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_90f51d2511b08461")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -171,20 +173,22 @@ def InventoryRequestHelper__m_delete_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(InventoryRequestHelper__uget_logUtil(this), l_success, this, jgetf_DO_START_TAG(InventoryRequestHelper__uget_tagStrings(this)))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_success
+            jreturn_N73760 = l_success
+            if jexc != 0 then break end
+            return jreturn_N73760
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_3a8d1fbbbe44a610"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(InventoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryRequestHelper__uget_commonStrings(this)), this, jgetf_DO_START_TAG(InventoryRequestHelper__uget_tagStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -212,20 +216,22 @@ def InventoryRequestHelper__m_update_0(this)
                 break
             end
             l_success = jr_str(jr_lit("jls_fc1e786ff654539d"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(InventoryRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_8d46c0eba03b9e90")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_success
+            jreturn_N74193 = l_success
+            if jexc != 0 then break end
+            return jreturn_N74193
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_9638c769d0937730"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(InventoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(InventoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_8d46c0eba03b9e90")), l_e)
                 if (jexc != 0) then
                     return 0

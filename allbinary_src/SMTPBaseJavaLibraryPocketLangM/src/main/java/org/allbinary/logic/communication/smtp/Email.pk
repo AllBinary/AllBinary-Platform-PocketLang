@@ -205,7 +205,7 @@ def Email__m_init_7__pSSSSSSS(this, p_from, p_to, p_subject, p_server, p_textBod
     l_htmlAttachment = 0
     l_contentBase = 0
     l_stringValidationUtil = 0
-    jtmp_N73925 = 0
+    jtmp_N75544 = 0
     l_mimeBodyParts = 0
     l_internetHeaders = 0
     l_e = 0
@@ -223,11 +223,11 @@ def Email__m_init_7__pSSSSSSS(this, p_from, p_to, p_subject, p_server, p_textBod
                 break
             end
             if (not (jm_isEmpty_1__hS(l_stringValidationUtil, l_htmlAttachment) != 0)) then
-                jtmp_N73925 = 2
+                jtmp_N75544 = 2
             else
-                jtmp_N73925 = 1
+                jtmp_N75544 = 1
             end
-            l_mimeBodyParts = jr_newArray(jtmp_N73925)
+            l_mimeBodyParts = jr_newArray(jtmp_N75544)
             if (jexc != 0) then
                 break
             end
@@ -268,7 +268,7 @@ def Email__m_init_7__pSSSSSSS(this, p_from, p_to, p_subject, p_server, p_textBod
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_commonStrings = CommonStrings__s_getInstance_0()
                 if (jexc != 0) then
                     return 0
@@ -289,7 +289,7 @@ def Email__m_init_7__pSSSSSSS(this, p_from, p_to, p_subject, p_server, p_textBod
     return 0
     return 0
 end
-def Email__m_init_8__pSOAAAASA(this, p_server, p_authenticator, p_addresses_from, p_addresses_to, p_addresses_cc, p_addresses_bcc, p_subject, p_mimeBodyParts)
+def Email__m_init_8__pSOAAAASA__xString_Authenticator_InternetAddressA_InternetAddressA_InternetAddressA_InternetAddressA_String_MimeBodyPartA(this, p_server, p_authenticator, p_addresses_from, p_addresses_to, p_addresses_cc, p_addresses_bcc, p_subject, p_mimeBodyParts)
     l_server = 0
     l_authenticator = 0
     l_addresses_from = 0
@@ -304,7 +304,7 @@ def Email__m_init_8__pSOAAAASA(this, p_server, p_authenticator, p_addresses_from
     l_printStream = 0
     l_mimeMultipart = 0
     l_i = 0
-    jfirst_N76035 = 0
+    jfirst_N77654 = 0
     l_server = p_server
     l_authenticator = p_authenticator
     l_addresses_from = p_addresses_from
@@ -327,7 +327,7 @@ def Email__m_init_8__pSOAAAASA(this, p_server, p_authenticator, p_addresses_from
                 break
             end
             if (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_hostName) != 0) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(Email__uget_logUtil(this), jr_str(jr_lit("jls_4dac60a62ebbb3b3")), this, jr_str(jr_lit("jls_a089df1990628c84")))
                     if (jexc != 0) then
                         break
@@ -343,7 +343,7 @@ def Email__m_init_8__pSOAAAASA(this, p_server, p_authenticator, p_addresses_from
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(Email__uget_logUtil(this), jr_str(jr_lit("jls_166f4870cb6626ab")), this, jr_str(jr_lit("jls_a089df1990628c84")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -389,19 +389,19 @@ def Email__m_init_8__pSOAAAASA(this, p_server, p_authenticator, p_addresses_from
         if (jexc != 0) then
             return 0
         end
-        jm_addFrom_1__hA(Email__uget_msg(this), l_addresses_from)
+        jm_addFrom_1__hA__xInternetAddressA(Email__uget_msg(this), l_addresses_from)
         if (jexc != 0) then
             return 0
         end
-        jm_setRecipients_2__hSA(Email__uget_msg(this), jgetf_TO(Message__sget_RecipientType()), l_addresses_to)
+        jm_setRecipients_2__hSA__xString_InternetAddressA(Email__uget_msg(this), jgetf_TO(Message__sget_RecipientType()), l_addresses_to)
         if (jexc != 0) then
             return 0
         end
-        jm_setRecipients_2__hSA(Email__uget_msg(this), jgetf_CC(Message__sget_RecipientType()), l_addresses_cc)
+        jm_setRecipients_2__hSA__xString_InternetAddressA(Email__uget_msg(this), jgetf_CC(Message__sget_RecipientType()), l_addresses_cc)
         if (jexc != 0) then
             return 0
         end
-        jm_setRecipients_2__hSA(Email__uget_msg(this), jgetf_BCC(Message__sget_RecipientType()), l_addresses_bcc)
+        jm_setRecipients_2__hSA__xString_InternetAddressA(Email__uget_msg(this), jgetf_BCC(Message__sget_RecipientType()), l_addresses_bcc)
         if (jexc != 0) then
             return 0
         end
@@ -414,12 +414,12 @@ def Email__m_init_8__pSOAAAASA(this, p_server, p_authenticator, p_addresses_from
             return 0
         end
         l_i = 0
-        jfirst_N76035 = 1
+        jfirst_N77654 = 1
         while true do
-            if (not (jfirst_N76035 != 0)) then
+            if (not (jfirst_N77654 != 0)) then
                 l_i = ji((l_i + 1))
             end
-            jfirst_N76035 = 0
+            jfirst_N77654 = 0
             if (not (l_i < jr_alen(l_mimeBodyParts))) then
                 break
             end
@@ -445,7 +445,7 @@ def Email__m_getMimeMessage_0(this)
 end
 def Email__m_getDebugInfo_0(this)
         if (Email__uget_isDebug(this) != 0) then
-            return jr_concat(jr_str(jr_lit("jls_7844d16e80cd3528")), jr_strOf(jr_newString1(jm_toString_0(Email__uget_bs(this)))))
+            return jr_concat(jr_str(jr_lit("jls_7844d16e80cd3528")), jr_newString1(jm_toString_0(Email__uget_bs(this))))
         else
             return jr_str(jr_lit("jls_c9c6d316ab4f2c1a"))
         end
@@ -461,12 +461,12 @@ def Email__m_toHashMap_0(this)
     l_hashMap = 0
     l_addresses = 0
     l_index = 0
-    jfirst_N76853 = 0
-    jfirst_N77092 = 0
-    jfirst_N77331 = 0
-    jfirst_N77570 = 0
+    jfirst_N78472 = 0
+    jfirst_N78711 = 0
+    jfirst_N78950 = 0
+    jfirst_N79189 = 0
     l_mimeMultipart = 0
-    jfirst_N77859 = 0
+    jfirst_N79478 = 0
     l_content = 0
     l_e = 0
         while true do
@@ -484,12 +484,12 @@ def Email__m_toHashMap_0(this)
             end
             if (l_addresses != 0) then
                 l_index = 0
-                jfirst_N76853 = 1
+                jfirst_N78472 = 1
                 while true do
-                    if (not (jfirst_N76853 != 0)) then
+                    if (not (jfirst_N78472 != 0)) then
                         l_index = ji((l_index + 1))
                     end
-                    jfirst_N76853 = 0
+                    jfirst_N78472 = 0
                     if (not (l_index < jr_alen(l_addresses))) then
                         break
                     end
@@ -508,12 +508,12 @@ def Email__m_toHashMap_0(this)
             end
             if (l_addresses != 0) then
                 l_index = 0
-                jfirst_N77092 = 1
+                jfirst_N78711 = 1
                 while true do
-                    if (not (jfirst_N77092 != 0)) then
+                    if (not (jfirst_N78711 != 0)) then
                         l_index = ji((l_index + 1))
                     end
-                    jfirst_N77092 = 0
+                    jfirst_N78711 = 0
                     if (not (l_index < jr_alen(l_addresses))) then
                         break
                     end
@@ -532,12 +532,12 @@ def Email__m_toHashMap_0(this)
             end
             if (l_addresses != 0) then
                 l_index = 0
-                jfirst_N77331 = 1
+                jfirst_N78950 = 1
                 while true do
-                    if (not (jfirst_N77331 != 0)) then
+                    if (not (jfirst_N78950 != 0)) then
                         l_index = ji((l_index + 1))
                     end
-                    jfirst_N77331 = 0
+                    jfirst_N78950 = 0
                     if (not (l_index < jr_alen(l_addresses))) then
                         break
                     end
@@ -556,12 +556,12 @@ def Email__m_toHashMap_0(this)
             end
             if (l_addresses != 0) then
                 l_index = 0
-                jfirst_N77570 = 1
+                jfirst_N79189 = 1
                 while true do
-                    if (not (jfirst_N77570 != 0)) then
+                    if (not (jfirst_N79189 != 0)) then
                         l_index = ji((l_index + 1))
                     end
-                    jfirst_N77570 = 0
+                    jfirst_N79189 = 0
                     if (not (l_index < jr_alen(l_addresses))) then
                         break
                     end
@@ -584,12 +584,12 @@ def Email__m_toHashMap_0(this)
             end
             if (l_mimeMultipart != 0) then
                 l_index = 0
-                jfirst_N77859 = 1
+                jfirst_N79478 = 1
                 while true do
-                    if (not (jfirst_N77859 != 0)) then
+                    if (not (jfirst_N79478 != 0)) then
                         l_index = ji((l_index + 1))
                     end
-                    jfirst_N77859 = 0
+                    jfirst_N79478 = 0
                     if (not (l_index < jm_getCount_0(l_mimeMultipart))) then
                         break
                     end
@@ -606,13 +606,15 @@ def Email__m_toHashMap_0(this)
                     break
                 end
             end
-            return l_hashMap
+            jreturn_N79684 = l_hashMap
+            if jexc != 0 then break end
+            return jreturn_N79684
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(Email__uget_logUtil(this), jgetf_EXCEPTION(Email__uget_commonStrings(this)), this, jr_str(jr_lit("jls_d33dc81abebc5a3e")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -629,7 +631,7 @@ def Email__m_toHashMap_0(this)
     return 0
     return 0
 end
-def Email__m_toXmlNode_1__pO(this, p_document)
+def Email__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_document = p_document

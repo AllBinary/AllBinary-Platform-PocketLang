@@ -72,7 +72,7 @@ def SWTProcessor__s_getInstance_0()
     return 0
     return 0
 end
-def SWTProcessor__m_process_1__pO(this, p_display)
+def SWTProcessor__m_process_1__pO__xEclipseDisplay(this, p_display)
     l_display = 0
     l_display = p_display
         jm_sleep_0(l_display)

@@ -217,7 +217,7 @@ def NewWorkAreaJDialog__m_initComponents_0(this)
     return 0
     return 0
 end
-def NewWorkAreaJDialog__m_closeDialog_1__pO(this, p_evt)
+def NewWorkAreaJDialog__m_closeDialog_1__pO__xAwtWindowEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
         NewWorkAreaJDialog__u_setVisible_1__hZ(this, 0)
@@ -279,7 +279,7 @@ def NewWorkAreaJDialog_1__new_1(p_jouter)
     return this
     return 0
 end
-def NewWorkAreaJDialog_1__m_actionPerformed_1__pO(this, p_evt)
+def NewWorkAreaJDialog_1__m_actionPerformed_1__pO__xActionEvent(this, p_evt)
     l_evt = 0
     l_e = 0
     l_evt = p_evt
@@ -326,10 +326,10 @@ def NewWorkAreaJDialog_2__new_1(p_jouter)
     return this
     return 0
 end
-def NewWorkAreaJDialog_2__m_windowClosing_1__pO(this, p_evt)
+def NewWorkAreaJDialog_2__m_windowClosing_1__pO__xAwtWindowEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-                NewWorkAreaJDialog_2__u_closeDialog_1__hU(this, l_evt)
+                NewWorkAreaJDialog_2__u_closeDialog_1__hU__xActionEvent(this, l_evt)
                 if (jexc != 0) then
                     return 0
                 end

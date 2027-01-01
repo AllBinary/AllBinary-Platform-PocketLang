@@ -67,7 +67,7 @@ def ColorCacheable__m_getColor_0(this)
     return 0
     return 0
 end
-def ColorCacheable__m_setColor_1__pO(this, p_color)
+def ColorCacheable__m_setColor_1__pO__xColor(this, p_color)
     l_color = 0
     l_color = p_color
         ColorCacheable__uset_color(this, l_color)

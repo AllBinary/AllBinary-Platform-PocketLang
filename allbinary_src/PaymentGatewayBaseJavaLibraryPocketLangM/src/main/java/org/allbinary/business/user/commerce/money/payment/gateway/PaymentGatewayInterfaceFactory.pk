@@ -64,19 +64,21 @@ def PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHttpServletRequest(thi
             return 0
         end
         while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(PaymentGatewayInterfaceFactory__uget_logUtil(this), jr_str(jr_lit("jls_09a1d4c8186d6159")), this, jgetf_GET_INSTANCE(l_commonStrings))
                 if (jexc != 0) then
                     break
                 end
             end
-            return jm_getInstance_1__hU(this, jm_toHashMap_0(RequestParams__new_1(l_httpServletRequest)))
+            jreturn_N71470 = jm_getInstance_1__hU__xHashMap(this, jm_toHashMap_0(RequestParams__new_1(l_httpServletRequest)))
+            if jexc != 0 then break end
+            return jreturn_N71470
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(PaymentGatewayInterfaceFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_9e36785eb229108d")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -130,7 +132,7 @@ def PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHashMap(this, p_hashMa
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(PaymentGatewayInterfaceFactory__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_011967638909d09d")), jm_getName_0(l_paymentType)), jr_str(jr_lit("jls_8d186d2c85914c1e"))), jr_strOf(l_hashMap)), this, jgetf_GET_INSTANCE(l_commonStrings))
                 if (jexc != 0) then
                     break
@@ -140,13 +142,15 @@ def PaymentGatewayInterfaceFactory__m_getInstance_1__pO__xHashMap(this, p_hashMa
             if (jexc != 0) then
                 break
             end
-            return jm_getInstance_1__hO__xHashMap(l_paymentGatewayInterfaceFactoryInterface, l_hashMap)
+            jreturn_N72345 = jm_getInstance_1__hO__xHashMap(l_paymentGatewayInterfaceFactoryInterface, l_hashMap)
+            if jexc != 0 then break end
+            return jreturn_N72345
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(PaymentGatewayInterfaceFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
                 if (jexc != 0) then
                     return 0

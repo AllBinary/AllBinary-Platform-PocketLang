@@ -67,7 +67,7 @@ def RaceTrackPickupLayer__new_0()
     return this
     return 0
 end
-def RaceTrackPickupLayer__m_setTiledLayer_1__pO(this, p_tiledLayer)
+def RaceTrackPickupLayer__m_setTiledLayer_1__pO__xAllBinaryTiledLayer(this, p_tiledLayer)
     l_tiledLayer = 0
     l_viewPosition = 0
     l_tiledLayer = p_tiledLayer

@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.business.user.modules.admin.configuration
 # jclass AdminConfiguration extends Object implements AdminConfigurationInterface
-# jfield AdminConfiguration logUtil commonStrings contextConfigurationInterface
+# jfield AdminConfiguration lockObject logUtil commonStrings contextConfigurationInterface
 AdminConfiguration__sinit = 0
 def AdminConfiguration__clinit()
     if (AdminConfiguration__sinit != 0) then
@@ -27,6 +27,10 @@ def AdminConfiguration__clinit()
     return 0
 end
 def AdminConfiguration__initFields(this)
+    AdminConfiguration__uset_lockObject(this, SynchObject__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     AdminConfiguration__uset_logUtil(this, LogUtil__s_getInstance_0())
     if (jexc != 0) then
         return 0
@@ -78,7 +82,7 @@ def AdminConfiguration__init_1(this, p_request)
         if (jexc != 0) then
             return 0
         end
-        jm_getFormData_1__hU(this, jm_toHashMap_0(RequestParams__new_1(l_request)))
+        jm_getFormData_1__hU__xHashMap(this, jm_toHashMap_0(RequestParams__new_1(l_request)))
         if (jexc != 0) then
             return 0
         end
@@ -126,7 +130,7 @@ def AdminConfiguration__new_b_1(p_storeHashMap)
     return this
     return 0
 end
-def AdminConfiguration__m_getFormData_1__pO(this, p_storeHashMap)
+def AdminConfiguration__m_getFormData_1__pO__xHashMap(this, p_storeHashMap)
     l_storeHashMap = 0
     l_storeHashMap = p_storeHashMap
         jm_putF_3__hSOS(AdminConfiguration__uget_logUtil(this), jgetf_START(AdminConfiguration__uget_commonStrings(this)), this, jr_str(jr_lit("jls_daefb3d9787ba8bf")))
@@ -143,18 +147,19 @@ end
 def AdminConfiguration__m_write_0(this)
     l_contextConfigurationDomDocumentMapping = 0
     l_cryptFileWriter = 0
-        l_contextConfigurationDomDocumentMapping = ContextConfigurationDomDocumentMapping__new_1(jm_getContextConfigurationInterface_0(this))
-        if (jexc != 0) then
-            return 0
-        end
-        l_cryptFileWriter = CryptFileWriter__new_2(jgetf_UNCRYPTED_EXTENSION(ContextConfigurationData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(ContextConfigurationData__s_getInstance_0()))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_write_2__hUU(l_cryptFileWriter, ContextConfigurationPathUtil__s_getAbPath_1__hS(AdminConfigurationData__sget_CONTEXTNAME()), jm_toXmlDoc_0(l_contextConfigurationDomDocumentMapping))
-        if (jexc != 0) then
-            return 0
-        end
+        
+            l_contextConfigurationDomDocumentMapping = ContextConfigurationDomDocumentMapping__new_1(jm_getContextConfigurationInterface_0(this))
+            if (jexc != 0) then
+                return 0
+            end
+            l_cryptFileWriter = CryptFileWriter__new_2(jgetf_UNCRYPTED_EXTENSION(ContextConfigurationData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(ContextConfigurationData__s_getInstance_0()))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_write_2__hUU__xAbPath_Document(l_cryptFileWriter, ContextConfigurationPathUtil__s_getAbPath_1__hS(AdminConfigurationData__sget_CONTEXTNAME()), jm_toXmlDoc_0(l_contextConfigurationDomDocumentMapping))
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
@@ -163,7 +168,7 @@ def AdminConfiguration__m_getContextConfigurationInterface_0(this)
     return 0
     return 0
 end
-def AdminConfiguration__m_setContextConfigurationInterface_1__pO(this, p_contextConfigurationInterface)
+def AdminConfiguration__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface(this, p_contextConfigurationInterface)
     l_contextConfigurationInterface = 0
     l_contextConfigurationInterface = p_contextConfigurationInterface
         AdminConfiguration__uset_contextConfigurationInterface(this, l_contextConfigurationInterface)

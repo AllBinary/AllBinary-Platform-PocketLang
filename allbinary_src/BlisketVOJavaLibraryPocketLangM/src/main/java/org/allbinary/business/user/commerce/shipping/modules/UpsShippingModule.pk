@@ -58,7 +58,7 @@ def UpsShippingModule__new_0()
     return this
     return 0
 end
-def UpsShippingModule__m_getCost_1__pO(this, p_order)
+def UpsShippingModule__m_getCost_1__pO__xOrderInterface(this, p_order)
     l_order = 0
     l_order = p_order
         return Money__new_0()

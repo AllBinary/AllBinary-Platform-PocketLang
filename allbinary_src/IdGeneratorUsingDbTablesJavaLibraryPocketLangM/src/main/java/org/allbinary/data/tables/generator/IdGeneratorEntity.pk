@@ -106,7 +106,7 @@ def IdGeneratorEntity__m_get_1__pS(this, p_name)
     return 0
     return 0
 end
-def IdGeneratorEntity__m_insert_1__pO(this, p_values)
+def IdGeneratorEntity__m_insert_1__pO__xBasicArrayList(this, p_values)
     l_values = 0
     l_e = 0
     l_values = p_values
@@ -164,7 +164,7 @@ def IdGeneratorEntity__m_delete_1__pS(this, p_value)
     return 0
     return 0
 end
-def IdGeneratorEntity__m_update_2__pSO(this, p_name, p_value)
+def IdGeneratorEntity__m_update_2__pSO__xString_Long(this, p_name, p_value)
     l_name = 0
     l_value = 0
     l_map = 0
@@ -189,7 +189,7 @@ def IdGeneratorEntity__m_update_2__pSO(this, p_name, p_value)
     return 0
     return 0
 end
-def IdGeneratorEntity__m_update_1__pO(this, p_hashMap)
+def IdGeneratorEntity__m_update_1__pO__xHashMap(this, p_hashMap)
     l_hashMap = 0
     l_hashMap = p_hashMap
         AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, IdGeneratorEntity__uget_NAME(this), jm_get_1__hS(l_hashMap, IdGeneratorEntity__uget_NAME(this)), l_hashMap)

@@ -131,7 +131,7 @@ def CanvasJPanel__init_4(this, p_workAreaJTreeJPanel, p_dimension, p_x, p_y)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (LOGGING__s_contains_1__hU(LOGGING__sget_GRAPHICSCREATION()) != 0) then
+            if (LOGGING__s_contains_1__hU__xLOGGING(LOGGING__sget_GRAPHICSCREATION()) != 0) then
                 jm_put_4__hSOSU(CanvasJPanel__uget_guiLog(this), jr_str(jr_lit("jls_4ff7b0af4b8a2ff5")), this, jr_str(jr_lit("jls_59d9cc926885d453")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -162,7 +162,7 @@ def CanvasJPanel__init_3(this, p_workAreaJTreeJPanel, p_dimension, p_canvasDom)
     l_graphicItemArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N80077 = 0
+    jfirst_N86098 = 0
     l_graphicItemTreeNode = 0
     l_e = 0
     l_workAreaJTreeJPanel = p_workAreaJTreeJPanel
@@ -191,7 +191,7 @@ def CanvasJPanel__init_3(this, p_workAreaJTreeJPanel, p_dimension, p_canvasDom)
             if (jexc != 0) then
                 break
             end
-            jm_setCanvasSize_2__hII(this, jm_getWidth_0(jm_getDimension_0(l_canvasDom)), jm_getHeight_0(jm_getDimension_0(l_canvasDom)))
+            jm_setCanvasSize_2__hUU__xint_int(this, jm_getWidth_0(jm_getDimension_0(l_canvasDom)), jm_getHeight_0(jm_getDimension_0(l_canvasDom)))
             if (jexc != 0) then
                 break
             end
@@ -205,12 +205,12 @@ def CanvasJPanel__init_3(this, p_workAreaJTreeJPanel, p_dimension, p_canvasDom)
             end
             l_size = jr_alen(l_graphicItemArray)
             l_index = 0
-            jfirst_N80077 = 1
+            jfirst_N86098 = 1
             while true do
-                if (not (jfirst_N80077 != 0)) then
+                if (not (jfirst_N86098 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N80077 = 0
+                jfirst_N86098 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -230,7 +230,7 @@ def CanvasJPanel__init_3(this, p_workAreaJTreeJPanel, p_dimension, p_canvasDom)
             if (jexc != 0) then
                 break
             end
-            jm_setAngle_1__hU(this, jm_getAngle_0(l_canvasDom))
+            jm_setAngle_1__hD(this, jm_getAngle_0(l_canvasDom))
             if (jexc != 0) then
                 break
             end
@@ -251,7 +251,7 @@ def CanvasJPanel__init_3(this, p_workAreaJTreeJPanel, p_dimension, p_canvasDom)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (LOGGING__s_contains_1__hU(LOGGING__sget_GRAPHICSCREATION()) != 0) then
+            if (LOGGING__s_contains_1__hU__xLOGGING(LOGGING__sget_GRAPHICSCREATION()) != 0) then
                 jm_put_4__hSOSU(CanvasJPanel__uget_guiLog(this), jr_str(jr_lit("jls_4ff7b0af4b8a2ff5")), this, jr_str(jr_lit("jls_59d9cc926885d453")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -368,7 +368,7 @@ def CanvasJPanel__m_setCanvasSize_2__pII(this, p_x, p_y)
     return 0
     return 0
 end
-def CanvasJPanel__m_setGrid_1__pO(this, p_point)
+def CanvasJPanel__m_setGrid_1__pO__xGPoint(this, p_point)
     l_point = 0
     l_point = p_point
         jm_setGrid_2__hII(this, jm_getX_0(l_point), jm_getY_0(l_point))
@@ -460,14 +460,14 @@ def CanvasJPanel__m_explodeAll_0(this)
     l_graphicItemArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N82834 = 0
+    jfirst_N88855 = 0
     l_graphicItemNode = 0
     l_graphicItem = 0
     l_newGraphicItem = 0
     l_pointOne = 0
     l_pointTwo = 0
     l_size2 = 0
-    jfirst_N83527 = 0
+    jfirst_N89548 = 0
         l_newPoints = BasicArrayListD__new_0()
         if (jexc != 0) then
             return 0
@@ -478,12 +478,12 @@ def CanvasJPanel__m_explodeAll_0(this)
         end
         l_size = jr_alen(l_graphicItemArray)
         l_index = 0
-        jfirst_N82834 = 1
+        jfirst_N88855 = 1
         while true do
-            if (not (jfirst_N82834 != 0)) then
+            if (not (jfirst_N88855 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N82834 = 0
+            jfirst_N88855 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -501,11 +501,11 @@ def CanvasJPanel__m_explodeAll_0(this)
                     if (jexc != 0) then
                         break
                     end
-                    l_pointOne = GPoint__s_getInstance_1__hU(jm_removePoint_0(l_graphicItem))
+                    l_pointOne = GPoint__s_getInstance_1__hU__xGPoint(jm_removePoint_0(l_graphicItem))
                     if (jexc != 0) then
                         break
                     end
-                    l_pointTwo = GPoint__s_getInstance_1__hU(jm_removePoint_0(l_graphicItem))
+                    l_pointTwo = GPoint__s_getInstance_1__hU__xGPoint(jm_removePoint_0(l_graphicItem))
                     if (jexc != 0) then
                         break
                     end
@@ -537,12 +537,12 @@ def CanvasJPanel__m_explodeAll_0(this)
             return 0
         end
         l_index = 0
-        jfirst_N83527 = 1
+        jfirst_N89548 = 1
         while true do
-            if (not (jfirst_N83527 != 0)) then
+            if (not (jfirst_N89548 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N83527 = 0
+            jfirst_N89548 = 0
             if (not (l_index < l_size2)) then
                 break
             end
@@ -550,11 +550,11 @@ def CanvasJPanel__m_explodeAll_0(this)
             if (jexc != 0) then
                 break
             end
-            jm_add_1__hU(CanvasJPanel__uget_canvasTreeNode(this), jm_getTreeNode_0(l_newGraphicItem))
+            jm_add_1__hU__xMutableTreeNode(CanvasJPanel__uget_canvasTreeNode(this), jm_getTreeNode_0(l_newGraphicItem))
             if (jexc != 0) then
                 break
             end
-            jm_put_2__hUO(jm_getGraphicItemHashMap_0(this), jm_getTreeNode_0(l_newGraphicItem), l_newGraphicItem)
+            jm_put_2__hUO__xMutableTreeNode_GraphicItemInterface(jm_getGraphicItemHashMap_0(this), jm_getTreeNode_0(l_newGraphicItem), l_newGraphicItem)
             if (jexc != 0) then
                 break
             end
@@ -583,7 +583,7 @@ def CanvasJPanel__m_explode_2__pII(this, p_howMuch, p_explosionType)
     l_graphicItemArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N83973 = 0
+    jfirst_N89994 = 0
     l_item = 0
     l_basicArrayList = 0
     l_newPoints = 0
@@ -596,12 +596,12 @@ def CanvasJPanel__m_explode_2__pII(this, p_howMuch, p_explosionType)
         end
         l_size = jr_alen(l_graphicItemArray)
         l_index = 0
-        jfirst_N83973 = 1
+        jfirst_N89994 = 1
         while true do
-            if (not (jfirst_N83973 != 0)) then
+            if (not (jfirst_N89994 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N83973 = 0
+            jfirst_N89994 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -609,7 +609,7 @@ def CanvasJPanel__m_explode_2__pII(this, p_howMuch, p_explosionType)
             if (jexc != 0) then
                 break
             end
-            l_basicArrayList = jm_createList_3__hUIU(VectorExplosionGenerator__s_getInstance_0(), jm_getPoints_0(jm_getPointsInterface_0(l_item)), l_howMuch, jgetf_RANDOM(VectorExplosionGenerator__s_getInstance_0()))
+            l_basicArrayList = jm_createList_3__hUIU__xBasicArrayList_int_VectorExplosionType(VectorExplosionGenerator__s_getInstance_0(), jm_getPoints_0(jm_getPointsInterface_0(l_item)), l_howMuch, jgetf_RANDOM(VectorExplosionGenerator__s_getInstance_0()))
             if (jexc != 0) then
                 break
             end
@@ -649,7 +649,7 @@ def CanvasJPanel__m_mirror_0(this)
     l_graphicItemArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N84670 = 0
+    jfirst_N90691 = 0
     l_item = 0
     l_basicArrayList = 0
     l_newPoints = 0
@@ -663,12 +663,12 @@ def CanvasJPanel__m_mirror_0(this)
         end
         l_size = jr_alen(l_graphicItemArray)
         l_index = 0
-        jfirst_N84670 = 1
+        jfirst_N90691 = 1
         while true do
-            if (not (jfirst_N84670 != 0)) then
+            if (not (jfirst_N90691 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N84670 = 0
+            jfirst_N90691 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -676,7 +676,7 @@ def CanvasJPanel__m_mirror_0(this)
             if (jexc != 0) then
                 break
             end
-            l_basicArrayList = jm_getInstance_2__hUI(VectorMirrorGenerator__s_getInstance_0(), jm_getPoints_0(jm_getPointsInterface_0(l_item)), l_width)
+            l_basicArrayList = jm_getInstance_2__hUI__xBasicArrayList_int(VectorMirrorGenerator__s_getInstance_0(), jm_getPoints_0(jm_getPointsInterface_0(l_item)), l_width)
             if (jexc != 0) then
                 break
             end
@@ -757,7 +757,7 @@ def CanvasJPanel__m_setNewTool_0(this)
     return 0
     return 0
 end
-def CanvasJPanel__m_duplicateGraphicItem_1__pO(this, p_graphicItem)
+def CanvasJPanel__m_duplicateGraphicItem_1__pO__xGraphicItemInterface(this, p_graphicItem)
     l_graphicItem = 0
     l_graphicItemClone = 0
     l_graphicItem = p_graphicItem
@@ -765,23 +765,23 @@ def CanvasJPanel__m_duplicateGraphicItem_1__pO(this, p_graphicItem)
         if (jexc != 0) then
             return 0
         end
-        jm_put_2__hUO(jm_getGraphicItemHashMap_0(this), jm_getTreeNode_0(l_graphicItemClone), l_graphicItemClone)
+        jm_put_2__hUO__xMutableTreeNode_GraphicItemInterface(jm_getGraphicItemHashMap_0(this), jm_getTreeNode_0(l_graphicItemClone), l_graphicItemClone)
         if (jexc != 0) then
             return 0
         end
-        jm_add_1__hU(CanvasJPanel__uget_canvasTreeNode(this), jm_getTreeNode_0(l_graphicItemClone))
+        jm_add_1__hU__xMutableTreeNode(CanvasJPanel__uget_canvasTreeNode(this), jm_getTreeNode_0(l_graphicItemClone))
         if (jexc != 0) then
             return 0
         end
     return 0
     return 0
 end
-def CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO(this, p_hashMap)
+def CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO__xHashMap(this, p_hashMap)
     l_hashMap = 0
     l_mutableTreeNodeArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N85809 = 0
+    jfirst_N91830 = 0
     l_treeNode = 0
     l_graphicItem = 0
     l_hashMap = p_hashMap
@@ -791,12 +791,12 @@ def CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO(this, p_hashMap)
         end
         l_size = jr_alen(l_mutableTreeNodeArray)
         l_index = 0
-        jfirst_N85809 = 1
+        jfirst_N91830 = 1
         while true do
-            if (not (jfirst_N85809 != 0)) then
+            if (not (jfirst_N91830 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N85809 = 0
+            jfirst_N91830 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -857,13 +857,13 @@ def CanvasJPanel__m_getSelectedTool_0(this)
     return 0
     return 0
 end
-def CanvasJPanel__m_drawItems_1__pO(this, p_graphics)
+def CanvasJPanel__m_drawItems_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_angleDouble = 0
     l_graphicItemArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N86743 = 0
+    jfirst_N92764 = 0
     l_item = 0
     l_graphics = p_graphics
         l_angleDouble = Double__new_1(CanvasJPanel__uget_angle(this))
@@ -876,12 +876,12 @@ def CanvasJPanel__m_drawItems_1__pO(this, p_graphics)
         end
         l_size = jr_alen(l_graphicItemArray)
         l_index = 0
-        jfirst_N86743 = 1
+        jfirst_N92764 = 1
         while true do
-            if (not (jfirst_N86743 != 0)) then
+            if (not (jfirst_N92764 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N86743 = 0
+            jfirst_N92764 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -900,7 +900,7 @@ def CanvasJPanel__m_drawItems_1__pO(this, p_graphics)
     return 0
     return 0
 end
-def CanvasJPanel__m_drawGrid_1__pO(this, p_graphics)
+def CanvasJPanel__m_drawGrid_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_xAdjust = 0
     l_yAdjust = 0
@@ -909,8 +909,8 @@ def CanvasJPanel__m_drawGrid_1__pO(this, p_graphics)
     l_xRight = 0
     l_yLower = 0
     l_value = 0
-    jfirst_N87336 = 0
-    jfirst_N87496 = 0
+    jfirst_N93357 = 0
+    jfirst_N93517 = 0
     l_graphics = p_graphics
         l_xAdjust = jidiv((jirem(jm_getWidth_0(this), jm_getXPixelsPerWorkAreaPixel_0(this))), 2)
         if (jexc != 0) then
@@ -935,12 +935,12 @@ def CanvasJPanel__m_drawGrid_1__pO(this, p_graphics)
             return 0
         end
         l_value = l_yAdjust
-        jfirst_N87336 = 1
+        jfirst_N93357 = 1
         while true do
-            if (not (jfirst_N87336 != 0)) then
+            if (not (jfirst_N93357 != 0)) then
                 l_value = ji((l_value + jm_getYPixelsPerWorkAreaPixel_0(this)))
             end
-            jfirst_N87336 = 0
+            jfirst_N93357 = 0
             if (not (l_value <= ji((jm_getHeight_0(this) - l_yAdjust)))) then
                 break
             end
@@ -953,12 +953,12 @@ def CanvasJPanel__m_drawGrid_1__pO(this, p_graphics)
             return 0
         end
         l_value = l_xAdjust
-        jfirst_N87496 = 1
+        jfirst_N93517 = 1
         while true do
-            if (not (jfirst_N87496 != 0)) then
+            if (not (jfirst_N93517 != 0)) then
                 l_value = ji((l_value + jm_getYPixelsPerWorkAreaPixel_0(this)))
             end
-            jfirst_N87496 = 0
+            jfirst_N93517 = 0
             if (not (l_value <= ji((jm_getWidth_0(this) - l_xAdjust)))) then
                 break
             end
@@ -973,7 +973,7 @@ def CanvasJPanel__m_drawGrid_1__pO(this, p_graphics)
     return 0
     return 0
 end
-def CanvasJPanel__m_paint_1__pO(this, p_graphics)
+def CanvasJPanel__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_e = 0
     l_graphics = p_graphics
@@ -983,7 +983,7 @@ def CanvasJPanel__m_paint_1__pO(this, p_graphics)
                 if (jexc != 0) then
                     break
                 end
-                jm_fillRect_4__hIIUU(l_graphics, 0, 0, CanvasJPanel__u_getWidth_0(this), CanvasJPanel__u_getHeight_0(this))
+                jm_fillRect_4__hIIII(l_graphics, 0, 0, CanvasJPanel__u_getWidth_0(this), CanvasJPanel__u_getHeight_0(this))
                 if (jexc != 0) then
                     break
                 end
@@ -1001,7 +1001,7 @@ def CanvasJPanel__m_paint_1__pO(this, p_graphics)
                 if (jexc != 0) then
                     break
                 end
-                jm_drawString_3__hSUU(l_graphics, jm_toString_0(Double__new_1(jm_getAngle_0(this))), ji((jm_getWidth_0(this) - 75)), ji((jm_getHeight_0(this) - 15)))
+                jm_drawString_3__hSII(l_graphics, jm_toString_0(Double__new_1(jm_getAngle_0(this))), ji((jm_getWidth_0(this) - 75)), ji((jm_getHeight_0(this) - 15)))
                 if (jexc != 0) then
                     break
                 end
@@ -1040,7 +1040,7 @@ def CanvasJPanel__m_changed_0(this)
     return 0
     return 0
 end
-def CanvasJPanel__m_mouseClicked_1__pO(this, p_mouseEvent)
+def CanvasJPanel__m_mouseClicked_1__pO__xMouseEvent(this, p_mouseEvent)
     l_mouseEvent = 0
     l_graphicItem = 0
     l_mouseEvent = p_mouseEvent
@@ -1093,7 +1093,7 @@ def CanvasJPanel__m_mouseClicked_1__pO(this, p_mouseEvent)
     return 0
     return 0
 end
-def CanvasJPanel__m_mouseEntered_1__pO(this, p_mouseEvent)
+def CanvasJPanel__m_mouseEntered_1__pO__xMouseEvent(this, p_mouseEvent)
     l_mouseEvent = 0
     l_mouseEvent = p_mouseEvent
         jm_setStatusNoLog_1__hO(StatusFactory__s_getInstance_0(), jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent))
@@ -1103,7 +1103,7 @@ def CanvasJPanel__m_mouseEntered_1__pO(this, p_mouseEvent)
     return 0
     return 0
 end
-def CanvasJPanel__m_mouseExited_1__pO(this, p_mouseEvent)
+def CanvasJPanel__m_mouseExited_1__pO__xMouseEvent(this, p_mouseEvent)
     l_mouseEvent = 0
     l_mouseEvent = p_mouseEvent
         jm_setStatusNoLog_1__hO(StatusFactory__s_getInstance_0(), jm_logMouseEvent_1__hO__xMouseEvent(this, l_mouseEvent))
@@ -1113,7 +1113,7 @@ def CanvasJPanel__m_mouseExited_1__pO(this, p_mouseEvent)
     return 0
     return 0
 end
-def CanvasJPanel__m_mousePressed_1__pO(this, p_mouseEvent)
+def CanvasJPanel__m_mousePressed_1__pO__xMouseEvent(this, p_mouseEvent)
     l_mouseEvent = 0
     l_graphicItem = 0
     l_mouseEvent = p_mouseEvent
@@ -1143,7 +1143,7 @@ def CanvasJPanel__m_mousePressed_1__pO(this, p_mouseEvent)
     return 0
     return 0
 end
-def CanvasJPanel__m_mouseReleased_1__pO(this, p_mouseEvent)
+def CanvasJPanel__m_mouseReleased_1__pO__xMouseEvent(this, p_mouseEvent)
     l_mouseEvent = 0
     l_graphicItem = 0
     l_mouseEvent = p_mouseEvent
@@ -1173,7 +1173,7 @@ def CanvasJPanel__m_mouseReleased_1__pO(this, p_mouseEvent)
     return 0
     return 0
 end
-def CanvasJPanel__m_mouseDragged_1__pO(this, p_mouseEvent)
+def CanvasJPanel__m_mouseDragged_1__pO__xMouseEvent(this, p_mouseEvent)
     l_mouseEvent = 0
     l_graphicItem = 0
     l_mouseEvent = p_mouseEvent
@@ -1203,7 +1203,7 @@ def CanvasJPanel__m_mouseDragged_1__pO(this, p_mouseEvent)
     return 0
     return 0
 end
-def CanvasJPanel__m_mouseMoved_1__pO(this, p_mouseEvent)
+def CanvasJPanel__m_mouseMoved_1__pO__xMouseEvent(this, p_mouseEvent)
     l_mouseEvent = 0
     l_graphicItem = 0
     l_mouseEvent = p_mouseEvent
@@ -1233,7 +1233,7 @@ def CanvasJPanel__m_mouseMoved_1__pO(this, p_mouseEvent)
     return 0
     return 0
 end
-def CanvasJPanel__m_logMouseEvent_1__pO(this, p_mouseEvent)
+def CanvasJPanel__m_logMouseEvent_1__pO__xMouseEvent(this, p_mouseEvent)
     l_mouseEvent = 0
     l_stringBuffer = 0
     l_mouseEvent = p_mouseEvent
@@ -1265,12 +1265,12 @@ def CanvasJPanel__m_logMouseEvent_1__pO(this, p_mouseEvent)
     return 0
     return 0
 end
-def CanvasJPanel__m_keyPressed_1__pO(this, p_keyEvent)
+def CanvasJPanel__m_keyPressed_1__pO__xAwtKeyEvent(this, p_keyEvent)
     l_keyEvent = 0
     l_graphicItemArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N90952 = 0
+    jfirst_N96973 = 0
     l_graphicItemInterface = 0
     l_keyCode = 0
     l_e = 0
@@ -1288,12 +1288,12 @@ def CanvasJPanel__m_keyPressed_1__pO(this, p_keyEvent)
             end
             l_size = jr_alen(l_graphicItemArray)
             l_index = 0
-            jfirst_N90952 = 1
+            jfirst_N96973 = 1
             while true do
-                if (not (jfirst_N90952 != 0)) then
+                if (not (jfirst_N96973 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N90952 = 0
+                jfirst_N96973 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -1376,22 +1376,22 @@ def CanvasJPanel__m_keyPressed_1__pO(this, p_keyEvent)
     return 0
     return 0
 end
-def CanvasJPanel__m_keyReleased_1__pO(this, p_keyEvent)
+def CanvasJPanel__m_keyReleased_1__pO__xAwtKeyEvent(this, p_keyEvent)
     l_keyEvent = 0
     l_keyEvent = p_keyEvent
     return 0
     return 0
 end
-def CanvasJPanel__m_keyTyped_1__pO(this, p_keyEvent)
+def CanvasJPanel__m_keyTyped_1__pO__xAwtKeyEvent(this, p_keyEvent)
     l_keyEvent = 0
     l_keyEvent = p_keyEvent
     return 0
     return 0
 end
-def CanvasJPanel__m_delete_1__pO(this, p_evt)
+def CanvasJPanel__m_delete_1__pO__xMyGraphicItemEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-        jm_remove_1__hU(jm_getGraphicItemHashMap_0(this), jm_getTreeNode_0(l_evt))
+        jm_remove_1__hU__xMutableTreeNode(jm_getGraphicItemHashMap_0(this), jm_getTreeNode_0(l_evt))
         if (jexc != 0) then
             return 0
         end
@@ -1410,16 +1410,16 @@ def CanvasJPanel__m_delete_1__pO(this, p_evt)
     return 0
     return 0
 end
-def CanvasJPanel__m_deselect_1__pO(this, p_evt)
+def CanvasJPanel__m_deselect_1__pO__xMyGraphicItemEvent(this, p_evt)
     l_evt = 0
     l_graphicItemInterface = 0
     l_evt = p_evt
-        l_graphicItemInterface = jm_get_1__hU(jm_getGraphicItemHashMap_0(this), jm_getTreeNode_0(l_evt))
+        l_graphicItemInterface = jm_get_1__hU__xMutableTreeNode(jm_getGraphicItemHashMap_0(this), jm_getTreeNode_0(l_evt))
         if (jexc != 0) then
             return 0
         end
         if (l_graphicItemInterface != 0) then
-            jm_setColor_1__hU(l_graphicItemInterface, Color__sget_WHITE())
+            jm_setColor_1__hU__xColor(l_graphicItemInterface, Color__sget_WHITE())
             if (jexc != 0) then
                 return 0
             end
@@ -1435,16 +1435,16 @@ def CanvasJPanel__m_deselect_1__pO(this, p_evt)
     return 0
     return 0
 end
-def CanvasJPanel__m_highlight_1__pO(this, p_evt)
+def CanvasJPanel__m_highlight_1__pO__xMyGraphicItemEvent(this, p_evt)
     l_evt = 0
     l_graphicItemInterface = 0
     l_evt = p_evt
-        l_graphicItemInterface = jm_get_1__hU(jm_getGraphicItemHashMap_0(this), jm_getTreeNode_0(l_evt))
+        l_graphicItemInterface = jm_get_1__hU__xMutableTreeNode(jm_getGraphicItemHashMap_0(this), jm_getTreeNode_0(l_evt))
         if (jexc != 0) then
             return 0
         end
         if (l_graphicItemInterface != 0) then
-            jm_setColor_1__hU(l_graphicItemInterface, Color__sget_YELLOW())
+            jm_setColor_1__hU__xColor(l_graphicItemInterface, Color__sget_YELLOW())
             if (jexc != 0) then
                 return 0
             end
@@ -1466,7 +1466,7 @@ def CanvasJPanel__m_duplicate_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_setGrid_1__hU(l_newCanvasJPanel, jm_getGrid_0(jm_getGrid_0(this)))
+        jm_setGrid_1__hU__xGPoint(l_newCanvasJPanel, jm_getGrid_0(jm_getGrid_0(this)))
         if (jexc != 0) then
             return 0
         end
@@ -1494,7 +1494,7 @@ def CanvasJPanel__m_duplicate_0(this)
     return 0
     return 0
 end
-def CanvasJPanel__m_duplicate_1__pO(this, p_event)
+def CanvasJPanel__m_duplicate_1__pO__xMyGraphicItemEvent(this, p_event)
     l_event = 0
     l_treeNode = 0
     l_graphicItem = 0
@@ -1528,7 +1528,7 @@ def CanvasJPanel__m_duplicate_1__pO(this, p_event)
     return 0
     return 0
 end
-def CanvasJPanel__m_rotate_1__pO(this, p_event)
+def CanvasJPanel__m_rotate_1__pO__xMyGraphicItemEvent(this, p_event)
     l_event = 0
     l_treeNode = 0
     l_graphicItem = 0
@@ -1542,7 +1542,7 @@ def CanvasJPanel__m_rotate_1__pO(this, p_event)
             return 0
         end
         if (l_graphicItem != 0) then
-            jm_addAngle_1__hU(l_graphicItem, jm_getAngle_0(l_event))
+            jm_addAngle_1__hD(l_graphicItem, jm_getAngle_0(l_event))
             if (jexc != 0) then
                 return 0
             end
@@ -1555,7 +1555,7 @@ def CanvasJPanel__m_getCanvasDimension_0(this)
     return 0
     return 0
 end
-def CanvasJPanel__m_setCanvasDimension_1__pO(this, p_canvasDimension)
+def CanvasJPanel__m_setCanvasDimension_1__pO__xIntegerDimension(this, p_canvasDimension)
     l_canvasDimension = 0
     l_canvasDimension = p_canvasDimension
         CanvasJPanel__uset_canvasDimension(this, l_canvasDimension)

@@ -70,7 +70,7 @@ def ShippingAddressView__m_getRequest_0(this)
     return 0
     return 0
 end
-def ShippingAddressView__m_toXmlNode_1__pO(this, p_document)
+def ShippingAddressView__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_formNode = 0
     l_e = 0
@@ -80,17 +80,19 @@ def ShippingAddressView__m_toXmlNode_1__pO(this, p_document)
             if (jexc != 0) then
                 break
             end
-            jm_appendChild_1__hU(l_formNode, jm_toXmlNode_1__hO__xDocument(ShippingAddressView__uget_streetAddress(this), l_document))
+            jm_appendChild_1__hU__xNode(l_formNode, jm_toXmlNode_1__hO__xDocument(ShippingAddressView__uget_streetAddress(this), l_document))
             if (jexc != 0) then
                 break
             end
-            return l_formNode
+            jreturn_N71995 = l_formNode
+            if jexc != 0 then break end
+            return jreturn_N71995
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(ShippingAddressView__uget_logUtil(this), jgetf_FAILURE(ShippingAddressView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_54c2c814e0bd60a8")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -126,13 +128,15 @@ def ShippingAddressView__m_view_0(this)
             if (jexc != 0) then
                 break
             end
-            return HttpStoreComponentView__m_view_0(this)
+            jreturn_N72359 = HttpStoreComponentView__m_view_0(this)
+            if jexc != 0 then break end
+            return jreturn_N72359
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(ShippingAddressView__uget_logUtil(this), jgetf_EXCEPTION(ShippingAddressView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
                 if (jexc != 0) then
                     return 0

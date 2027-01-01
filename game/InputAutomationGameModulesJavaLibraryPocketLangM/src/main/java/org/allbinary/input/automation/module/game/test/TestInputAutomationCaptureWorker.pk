@@ -94,7 +94,7 @@ def TestInputAutomationCaptureWorker__m_processDataWorkerResults_0(this)
     l_actionNameArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N71987 = 0
+    jfirst_N77175 = 0
     l_actionNameString = 0
     l_genericProfileAction = 0
     l_genericProfileActionScript = 0
@@ -126,12 +126,12 @@ def TestInputAutomationCaptureWorker__m_processDataWorkerResults_0(this)
             end
             l_size = jr_alen(l_actionNameArray)
             l_index = 0
-            jfirst_N71987 = 1
+            jfirst_N77175 = 1
             while true do
-                if (not (jfirst_N71987 != 0)) then
+                if (not (jfirst_N77175 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N71987 = 0
+                jfirst_N77175 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -189,7 +189,7 @@ def TestInputAutomationCaptureWorker__m_getGenericProfileActions_0(this)
     return 0
     return 0
 end
-def TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO(this, p_genericProfileActions)
+def TestInputAutomationCaptureWorker__m_setGenericProfileActions_1__pO__xGenericProfileActions(this, p_genericProfileActions)
     l_genericProfileActions = 0
     l_genericProfileActions = p_genericProfileActions
         TestInputAutomationCaptureWorker__uset_genericProfileActions(this, l_genericProfileActions)

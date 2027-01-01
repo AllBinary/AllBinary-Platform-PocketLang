@@ -48,7 +48,7 @@ def TiledLayerFactory__new_0()
     return this
     return 0
 end
-def TiledLayerFactory__m_getInstance_1__pO(this, p_raceTrackData)
+def TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData(this, p_raceTrackData)
     l_raceTrackData = 0
     l_mapArray = 0
     l_raceTrackData = p_raceTrackData
@@ -60,7 +60,7 @@ def TiledLayerFactory__m_getInstance_1__pO(this, p_raceTrackData)
     return 0
     return 0
 end
-def TiledLayerFactory__m_getMiniInstance_1__pO(this, p_raceTrackData)
+def TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData(this, p_raceTrackData)
     l_raceTrackData = 0
     l_mapArray = 0
     l_raceTrackData = p_raceTrackData

@@ -54,7 +54,7 @@ def DownloadItemTag__m_doStartTag_0(this)
         while true do
             if (jm_getCommand_0(this) != 0) then
                 if (jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0) then
-                    jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_2a429857243b2311")), jr_strOf(jm_getCommand_0(this)))))
+                    jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_2a429857243b2311")), jm_getCommand_0(this))))
                     if (jexc != 0) then
                         break
                     end
@@ -104,12 +104,14 @@ def DownloadItemTag__m_doStartTag_0(this)
                         break
                     end
                 else
-                    jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_2a429857243b2311")), jr_strOf(jm_getCommand_0(this)))))
+                    jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_2a429857243b2311")), jm_getCommand_0(this))))
                     if (jexc != 0) then
                         break
                     end
                 end
-                return StoreValidationTransformTag__m_doStartTag_0(this)
+                jreturn_N68137 = StoreValidationTransformTag__m_doStartTag_0(this)
+                if jexc != 0 then break end
+                return jreturn_N68137
             end
             jthrow(Exception__new_1(jr_str(jr_lit("jls_f4a326b5ac1faccd"))))
             if (jexc != 0) then

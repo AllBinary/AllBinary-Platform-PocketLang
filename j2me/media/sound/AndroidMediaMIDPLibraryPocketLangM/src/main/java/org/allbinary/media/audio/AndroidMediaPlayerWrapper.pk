@@ -55,7 +55,9 @@ def AndroidMediaPlayerWrapper__s_createPlayerWrapper_0()
     l_e = 0
     AndroidMediaPlayerWrapper__clinit()
         while true do
-            return AndroidMediaPlayerWrapper__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+            jreturn_N73344 = AndroidMediaPlayerWrapper__new_1(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+            if jexc != 0 then break end
+            return jreturn_N73344
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -90,7 +92,7 @@ def AndroidMediaPlayerWrapper__init_1(this, p_resource)
                 if (jexc != 0) then
                     break
                 end
-                l_mediaPlayer = MediaPlayer__s_create_2__hUI(jm_getContext_0(l_resourceUtil), jm_intValue_0(jm_getResourceId_1__hS(l_resourceUtil, l_resource)))
+                l_mediaPlayer = MediaPlayer__s_create_2__hUI__xContext_int(jm_getContext_0(l_resourceUtil), jm_intValue_0(jm_getResourceId_1__hS(l_resourceUtil, l_resource)))
                 if (jexc != 0) then
                     break
                 end
@@ -159,17 +161,18 @@ def AndroidMediaPlayerWrapper__m_setLoopCount_1__pI(this, p_count)
     return 0
     return 0
 end
-def AndroidMediaPlayerWrapper__m_addPlayerListener_1__pO(this, p_playerListener)
+def AndroidMediaPlayerWrapper__m_addPlayerListener_1__pO__xPlayerListener(this, p_playerListener)
     l_playerListener = 0
     l_playerListener = p_playerListener
-        BasicPlayer__m_addPlayerListener_1__hO__xPlayerListener(this, l_playerListener)
-        if (jexc != 0) then
-            return 0
-        end
+        
+            BasicPlayer__m_addPlayerListener_1__hO__xPlayerListener(this, l_playerListener)
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
-def AndroidMediaPlayerWrapper__m_removePlayerListener_1__pO(this, p_playerListener)
+def AndroidMediaPlayerWrapper__m_removePlayerListener_1__pO__xPlayerListener(this, p_playerListener)
     l_playerListener = 0
     l_playerListener = p_playerListener
         BasicPlayer__m_removePlayerListener_1__hO__xPlayerListener(this, l_playerListener)
@@ -214,69 +217,71 @@ def AndroidMediaPlayerWrapper__m_close_0(this)
 end
 def AndroidMediaPlayerWrapper__m_start_0(this)
     l_e = 0
-        while true do
-            if (jm_isPlaying_0(AndroidMediaPlayerWrapper__uget_mediaPlayer(this)) != 0) then
-                jm_pause_0(AndroidMediaPlayerWrapper__uget_mediaPlayer(this))
+        
+            while true do
+                if (jm_isPlaying_0(AndroidMediaPlayerWrapper__uget_mediaPlayer(this)) != 0) then
+                    jm_pause_0(AndroidMediaPlayerWrapper__uget_mediaPlayer(this))
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_seekTo_1__hI(AndroidMediaPlayerWrapper__uget_mediaPlayer(this), 0)
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+                jm_start_0(AndroidMediaPlayerWrapper__uget_mediaPlayer(this))
                 if (jexc != 0) then
                     break
                 end
-                jm_seekTo_1__hI(AndroidMediaPlayerWrapper__uget_mediaPlayer(this), 0)
+                BasicPlayer__m_start_0(this)
                 if (jexc != 0) then
                     break
                 end
-            end
-            jm_start_0(AndroidMediaPlayerWrapper__uget_mediaPlayer(this))
-            if (jexc != 0) then
                 break
             end
-            BasicPlayer__m_start_0(this)
-            if (jexc != 0) then
-                break
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                jm_put_4__hSOSU(AndroidMediaPlayerWrapper__uget_logUtil(this), jgetf_EXCEPTION(AndroidMediaPlayerWrapper__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(AndroidMediaPlayerWrapper__uget_commonStrings(this)), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
             end
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            jm_put_4__hSOSU(AndroidMediaPlayerWrapper__uget_logUtil(this), jgetf_EXCEPTION(AndroidMediaPlayerWrapper__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(AndroidMediaPlayerWrapper__uget_commonStrings(this)), l_e)
             if (jexc != 0) then
                 return 0
             end
-        end
-        if (jexc != 0) then
-            return 0
-        end
     return 0
     return 0
 end
 def AndroidMediaPlayerWrapper__m_stop_0(this)
     l_e = 0
-        while true do
-            jm_stop_0(AndroidMediaPlayerWrapper__uget_mediaPlayer(this))
-            if (jexc != 0) then
+        
+            while true do
+                jm_stop_0(AndroidMediaPlayerWrapper__uget_mediaPlayer(this))
+                if (jexc != 0) then
+                    break
+                end
+                jm_prepare_0(AndroidMediaPlayerWrapper__uget_mediaPlayer(this))
+                if (jexc != 0) then
+                    break
+                end
+                BasicPlayer__m_stop_0(this)
+                if (jexc != 0) then
+                    break
+                end
                 break
             end
-            jm_prepare_0(AndroidMediaPlayerWrapper__uget_mediaPlayer(this))
-            if (jexc != 0) then
-                break
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                jm_put_4__hSOSU(AndroidMediaPlayerWrapper__uget_logUtil(this), jgetf_EXCEPTION(AndroidMediaPlayerWrapper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_b907083bd5ad1fd2")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
             end
-            BasicPlayer__m_stop_0(this)
-            if (jexc != 0) then
-                break
-            end
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            jm_put_4__hSOSU(AndroidMediaPlayerWrapper__uget_logUtil(this), jgetf_EXCEPTION(AndroidMediaPlayerWrapper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_b907083bd5ad1fd2")), l_e)
             if (jexc != 0) then
                 return 0
             end
-        end
-        if (jexc != 0) then
-            return 0
-        end
     return 0
     return 0
 end
@@ -284,7 +289,7 @@ def AndroidMediaPlayerWrapper__m_update_1__pS(this, p_event)
     l_event = 0
     l_size = 0
     l_index = 0
-    jfirst_N75437 = 0
+    jfirst_N75626 = 0
     l_listener = 0
     l_event = p_event
         jm_putF_3__hSOS(AndroidMediaPlayerWrapper__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_7b964d054b3a6b95")), l_event), this, jgetf_UPDATE(AndroidMediaPlayerWrapper__uget_commonStrings(this)))
@@ -296,12 +301,12 @@ def AndroidMediaPlayerWrapper__m_update_1__pS(this, p_event)
             return 0
         end
         l_index = 0
-        jfirst_N75437 = 1
+        jfirst_N75626 = 1
         while true do
-            if (not (jfirst_N75437 != 0)) then
+            if (not (jfirst_N75626 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75437 = 0
+            jfirst_N75626 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -337,7 +342,7 @@ def AndroidMediaPlayerWrapper__m_getDuration_0(this)
     return 0
     return 0
 end
-def AndroidMediaPlayerWrapper__m_setMediaPlayer_1__pO(this, p_mediaPlayer)
+def AndroidMediaPlayerWrapper__m_setMediaPlayer_1__pO__xMediaPlayer(this, p_mediaPlayer)
     l_mediaPlayer = 0
     l_mediaPlayer = p_mediaPlayer
         AndroidMediaPlayerWrapper__uset_mediaPlayer(this, l_mediaPlayer)

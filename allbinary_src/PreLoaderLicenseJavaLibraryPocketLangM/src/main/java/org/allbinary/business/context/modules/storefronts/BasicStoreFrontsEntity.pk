@@ -85,7 +85,7 @@ def BasicStoreFrontsEntity__m_getStoreFrontInterface_1__pS(this, p_name)
             return 0
         end
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(BasicStoreFrontsEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_1b3658b38f0f84e5")), jm_toString_0(l_storeHashMap)), this, jr_str(jr_lit("jls_b28002be884e0271")))
             if (jexc != 0) then
                 return 0

@@ -73,7 +73,7 @@ def ExceptionUtil__new_0()
     return this
     return 0
 end
-def ExceptionUtil__m_getStackTrace_1__pO(this, p_e)
+def ExceptionUtil__m_getStackTrace_1__pO__xThrowable(this, p_e)
     l_e = 0
     l_e = p_e
         jthrow(RuntimeException__new_0())

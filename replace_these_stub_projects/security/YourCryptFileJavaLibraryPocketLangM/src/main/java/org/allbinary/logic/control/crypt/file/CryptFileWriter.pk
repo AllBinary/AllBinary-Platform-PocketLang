@@ -39,7 +39,7 @@ def CryptFileWriter__new_2(p_decryptedExtension, p_encryptedExtension)
     return this
     return 0
 end
-def CryptFileWriter__m_write_2__pOO(this, p_fileAbPath, p_document)
+def CryptFileWriter__m_write_2__pOO__xAbPath_Document(this, p_fileAbPath, p_document)
     l_fileAbPath = 0
     l_document = 0
     l_fileAbPath = p_fileAbPath

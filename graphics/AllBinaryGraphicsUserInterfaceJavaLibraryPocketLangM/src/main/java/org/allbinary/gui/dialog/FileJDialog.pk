@@ -94,7 +94,7 @@ def FileJDialog__new_2(p_parent, p_modal)
     return this
     return 0
 end
-def FileJDialog__m_addFinishedListener_1__pO(this, p_finishedListenerInterface)
+def FileJDialog__m_addFinishedListener_1__pO__xFileJDialogListenerInterface(this, p_finishedListenerInterface)
     l_finishedListenerInterface = 0
     l_finishedListenerInterface = p_finishedListenerInterface
         FileJDialog__uset_finishedListenerInterface(this, l_finishedListenerInterface)
@@ -107,7 +107,7 @@ def FileJDialog__m_initComponents_0(this)
         if (jexc != 0) then
             return 0
         end
-        FileJDialog__u_setDefaultCloseOperation_1__hU(this, WindowConstants__sget_DISPOSE_ON_CLOSE())
+        FileJDialog__u_setDefaultCloseOperation_1__hI(this, WindowConstants__sget_DISPOSE_ON_CLOSE())
         if (jexc != 0) then
             return 0
         end
@@ -123,11 +123,11 @@ def FileJDialog__m_initComponents_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_setHorizontalGroup_1__hU(l_layout, jm_add_2__hUU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_addContainerGap_0(jm_add_4__hOUUU(jm_addContainerGap_2__hUI(jm_createSequentialGroup_0(l_layout), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE()), FileJDialog__uget_jFileChooser1(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))))
+        jm_setHorizontalGroup_1__hU(l_layout, jm_add_2__hUU(jm_createParallelGroup_1__hU(l_layout, GroupLayout__sget_LEADING()), GroupLayout__sget_TRAILING(), jm_addContainerGap_0(jm_add_4__hOUUU(jm_addContainerGap_2__hUI(jm_createSequentialGroup_0(l_layout), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), FileJDialog__uget_jFileChooser1(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()))))
         if (jexc != 0) then
             return 0
         end
-        jm_setVerticalGroup_1__hU(l_layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hUI(jm_add_4__hOUIU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), FileJDialog__uget_jFileChooser1(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 357, jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE())))
+        jm_setVerticalGroup_1__hU(l_layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_layout, GroupLayout__sget_LEADING()), jm_addContainerGap_2__hUI(jm_add_4__hOUIU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), FileJDialog__uget_jFileChooser1(this), GroupLayout__sget_PREFERRED_SIZE(), 357, GroupLayout__sget_PREFERRED_SIZE()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())))
         if (jexc != 0) then
             return 0
         end
@@ -138,11 +138,11 @@ def FileJDialog__m_initComponents_0(this)
     return 0
     return 0
 end
-def FileJDialog__m_jFileChooser1ActionPerformed_1__pO(this, p_evt)
+def FileJDialog__m_jFileChooser1ActionPerformed_1__pO__xActionEvent(this, p_evt)
     l_evt = 0
     l_files = 0
     l_evt = p_evt
-        jm_putF_3__hSOS(FileJDialog__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_1821bf416b391296")), jr_strOf(jm_getActionCommand_0(l_evt))), this, jr_str(jr_lit("jls_d2dd9bc75466e186")))
+        jm_putF_3__hSOS(FileJDialog__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_1821bf416b391296")), jm_getActionCommand_0(l_evt)), this, jr_str(jr_lit("jls_d2dd9bc75466e186")))
         if (jexc != 0) then
             return 0
         end
@@ -158,7 +158,7 @@ def FileJDialog__m_jFileChooser1ActionPerformed_1__pO(this, p_evt)
         end
         if (jm_getActionCommand_0(l_evt) == jgetf_APPROVE_SELECTION(jm_getJFileChooser1_0(this))) then
             if ((l_files != 0) and (jr_alen(l_files) > 0)) then
-                jm_onFiles_1__hA(FileJDialog__uget_finishedListenerInterface(this), l_files)
+                jm_onFiles_1__hA__xFileA(FileJDialog__uget_finishedListenerInterface(this), l_files)
                 if (jexc != 0) then
                     return 0
                 end
@@ -183,7 +183,7 @@ def FileJDialog__m_getJFileChooser1_0(this)
     return 0
     return 0
 end
-def FileJDialog__m_setJFileChooser1_1__pO(this, p_jFileChooser1)
+def FileJDialog__m_setJFileChooser1_1__pO__xJFileChooser(this, p_jFileChooser1)
     l_jFileChooser1 = 0
     l_jFileChooser1 = p_jFileChooser1
         FileJDialog__uset_jFileChooser1(this, l_jFileChooser1)
@@ -216,10 +216,10 @@ def FileJDialog_1__new_1(p_jouter)
     return this
     return 0
 end
-def FileJDialog_1__m_actionPerformed_1__pO(this, p_evt)
+def FileJDialog_1__m_actionPerformed_1__pO__xActionEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-                FileJDialog_1__u_jFileChooser1ActionPerformed_1__hU(this, l_evt)
+                FileJDialog_1__u_jFileChooser1ActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if (jexc != 0) then
                     return 0
                 end

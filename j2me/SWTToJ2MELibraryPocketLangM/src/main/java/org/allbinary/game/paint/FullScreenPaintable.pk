@@ -72,7 +72,7 @@ def FullScreenPaintable__new_0()
     return this
     return 0
 end
-def FullScreenPaintable__m_updateMeasurement_1__pO(this, p_graphics)
+def FullScreenPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
@@ -95,7 +95,7 @@ def FullScreenPaintable__m_updateMeasurement_1__pO(this, p_graphics)
     return 0
     return 0
 end
-def FullScreenPaintable__m_paint_1__pO(this, p_graphics)
+def FullScreenPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_halfWidth = 0
     l_height = 0

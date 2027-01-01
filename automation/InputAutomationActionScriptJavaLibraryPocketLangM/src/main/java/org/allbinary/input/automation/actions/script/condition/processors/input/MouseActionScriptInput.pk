@@ -52,7 +52,7 @@ def MouseActionScriptInput__init_1(this, p_node)
     l_actionNode = 0
     l_nodeList = 0
     l_index = 0
-    jfirst_N70923 = 0
+    jfirst_N76813 = 0
     l_childNode = 0
     l_buttons = 0
     l_mouseXNode = 0
@@ -86,12 +86,12 @@ def MouseActionScriptInput__init_1(this, p_node)
                 return 0
             end
             l_index = 0
-            jfirst_N70923 = 1
+            jfirst_N76813 = 1
             while true do
-                if (not (jfirst_N70923 != 0)) then
+                if (not (jfirst_N76813 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N70923 = 0
+                jfirst_N76813 = 0
                 if (not (l_index < jm_getLength_0(l_nodeList))) then
                     break
                 end
@@ -211,7 +211,7 @@ def MouseActionScriptInput__new_0()
     return this
     return 0
 end
-def MouseActionScriptInput__m_setPoint_1__pO(this, p_point)
+def MouseActionScriptInput__m_setPoint_1__pO__xPoint(this, p_point)
     l_point = 0
     l_point = p_point
         MouseActionScriptInput__uset_point(this, l_point)
@@ -261,7 +261,7 @@ def MouseActionScriptInput__m_toHashMap_0(this)
     return 0
     return 0
 end
-def MouseActionScriptInput__m_toXmlNode_1__pO(this, p_document)
+def MouseActionScriptInput__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_mouseNode = 0
@@ -291,7 +291,7 @@ def MouseActionScriptInput__m_toXmlNode_1__pO(this, p_document)
         if (jexc != 0) then
             return 0
         end
-        jm_appendChild_1__hU(l_mouseNode, ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, MouseActionScriptInputData__sget_MOVE(), l_hashMap))
+        jm_appendChild_1__hU__xNode(l_mouseNode, ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap(l_document, MouseActionScriptInputData__sget_MOVE(), l_hashMap))
         if (jexc != 0) then
             return 0
         end
@@ -299,7 +299,7 @@ def MouseActionScriptInput__m_toXmlNode_1__pO(this, p_document)
     return 0
     return 0
 end
-def MouseActionScriptInput__m_process_1__pO(this, p_frame)
+def MouseActionScriptInput__m_process_1__pO__xLong(this, p_frame)
     l_frame = 0
     l_frame = p_frame
         MouseInputAutomationProcessor__s_process_1__hO(this)

@@ -54,7 +54,7 @@ def CustomUriTransformView__init_1(this, p_transformInfoInterface)
         return 0
     end
     CustomUriTransformView__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(CustomUriTransformView__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_e4f46b16719eda3a")), jm_getName_0(l_transformInfoInterface)), this, jgetf_CONSTRUCTOR(CustomUriTransformView__uget_commonStrings(this)))
             if (jexc != 0) then
                 return 0
@@ -64,7 +64,7 @@ def CustomUriTransformView__init_1(this, p_transformInfoInterface)
         if (jexc != 0) then
             return 0
         end
-        jm_setTransformDocumentInterface_1__hU(this, TransformDocumentFactory__s_getInstance_0())
+        jm_setTransformDocumentInterface_1__hU__xTransformDocumentInterface(this, TransformDocumentFactory__s_getInstance_0())
         if (jexc != 0) then
             return 0
         end
@@ -92,7 +92,7 @@ def CustomUriTransformView__m_getTransformInfoInterface_0(this)
     return 0
     return 0
 end
-def CustomUriTransformView__m_setTransformInfoInterface_1__pO(this, p_transformInfoInterface)
+def CustomUriTransformView__m_setTransformInfoInterface_1__pO__xTransformInfoInterface(this, p_transformInfoInterface)
     l_transformInfoInterface = 0
     l_transformInfoInterface = p_transformInfoInterface
         CustomUriTransformView__uset_transformInfoInterface(this, l_transformInfoInterface)
@@ -104,7 +104,7 @@ def CustomUriTransformView__m_getTransformDocumentInterface_0(this)
     return 0
     return 0
 end
-def CustomUriTransformView__m_setTransformDocumentInterface_1__pO(this, p_transformDocumentInterface)
+def CustomUriTransformView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(this, p_transformDocumentInterface)
     l_transformDocumentInterface = 0
     l_transformDocumentInterface = p_transformDocumentInterface
         CustomUriTransformView__uset_transformDocumentInterface(this, l_transformDocumentInterface)
@@ -150,13 +150,15 @@ def CustomUriTransformView__m_view_0(this)
             if (jexc != 0) then
                 break
             end
-            return l_result
+            jreturn_N73335 = l_result
+            if jexc != 0 then break end
+            return jreturn_N73335
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CustomUriTransformView__uget_logUtil(this), jgetf_EXCEPTION(CustomUriTransformView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
                 if (jexc != 0) then
                     return 0

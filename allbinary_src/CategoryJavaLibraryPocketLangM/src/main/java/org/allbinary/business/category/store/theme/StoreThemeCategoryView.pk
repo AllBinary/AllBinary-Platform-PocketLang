@@ -51,14 +51,14 @@ def StoreThemeCategoryView__new_1(p_categoryInterface)
     return this
     return 0
 end
-def StoreThemeCategoryView__m_toXmlNode_1__pO(this, p_document)
+def StoreThemeCategoryView__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_storeThemeCategoryInterface = 0
     l_themeValidationArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N68743 = 0
+    jfirst_N71522 = 0
     l_themeValidation = 0
     l_document = p_document
         l_node = CategoryView__m_toXmlNode_1__hO__xDocument(this, l_document)
@@ -73,18 +73,18 @@ def StoreThemeCategoryView__m_toXmlNode_1__pO(this, p_document)
         if (jexc != 0) then
             return 0
         end
-        Arrays__s_sort_2__hAO(l_themeValidationArray, ThemeComparator__new_0())
+        Arrays__s_sort_2__hAO__xThemeValidationA_ThemeComparator(l_themeValidationArray, ThemeComparator__new_0())
         if (jexc != 0) then
             return 0
         end
         l_size = jr_alen(l_themeValidationArray)
         l_index = 0
-        jfirst_N68743 = 1
+        jfirst_N71522 = 1
         while true do
-            if (not (jfirst_N68743 != 0)) then
+            if (not (jfirst_N71522 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N68743 = 0
+            jfirst_N71522 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -92,7 +92,7 @@ def StoreThemeCategoryView__m_toXmlNode_1__pO(this, p_document)
             if (jexc != 0) then
                 break
             end
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_themeValidation, l_document))
+            jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_themeValidation, l_document))
             if (jexc != 0) then
                 break
             end

@@ -69,7 +69,7 @@ def MotionRectanglesResultsFrameCacheable__m_getMotionRectangles_0(this)
     return 0
     return 0
 end
-def MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO(this, p_motionRectangles)
+def MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO__xMotionRectangles(this, p_motionRectangles)
     l_motionRectangles = 0
     l_motionRectangles = p_motionRectangles
         MotionRectanglesResultsFrameCacheable__uset_motionRectangles(this, l_motionRectangles)
@@ -82,7 +82,7 @@ def MotionRectanglesResultsFrameCacheable__m_toString_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hS(l_stringBuffer, jr_classNameOf(this))
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(this)))
         if (jexc != 0) then
             return 0
         end

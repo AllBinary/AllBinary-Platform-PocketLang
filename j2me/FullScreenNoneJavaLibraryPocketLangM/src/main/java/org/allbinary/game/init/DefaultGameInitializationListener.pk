@@ -75,7 +75,7 @@ def DefaultGameInitializationListener__new_0()
     return this
     return 0
 end
-def DefaultGameInitializationListener__m_onEvent_1__pO(this, p_eventObject)
+def DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -85,7 +85,7 @@ def DefaultGameInitializationListener__m_onEvent_1__pO(this, p_eventObject)
     return 0
     return 0
 end
-def DefaultGameInitializationListener__m_onGameInitialized_1__pO(this, p_gameInitializedEvent)
+def DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent(this, p_gameInitializedEvent)
     l_gameInitializedEvent = 0
     l_ON_GAME_INITIALIZED = 0
     l_commonStrings = 0

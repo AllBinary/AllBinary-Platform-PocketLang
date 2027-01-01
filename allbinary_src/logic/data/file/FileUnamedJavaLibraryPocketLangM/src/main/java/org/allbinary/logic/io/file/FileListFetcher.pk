@@ -78,11 +78,13 @@ def FileListFetcher__m_getFiles_1__pS(this, p_path)
     l_e = 0
     l_path = p_path
         while true do
-            l_files = jm_search_1__hU(FileListFetcher__uget_subDirectory(this), AbFile__s_createAbFile_1__hS(l_path))
+            l_files = jm_search_1__hU__xAbFile(FileListFetcher__uget_subDirectory(this), AbFile__s_createAbFile_1__hS(l_path))
             if (jexc != 0) then
                 break
             end
-            return l_files
+            jreturn_N69188 = l_files
+            if jexc != 0 then break end
+            return jreturn_N69188
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -104,13 +106,13 @@ def FileListFetcher__m_getFiles_1__pS(this, p_path)
     return 0
     return 0
 end
-def FileListFetcher__m_getFiles_2__pSA(this, p_path, p_includeExtensions)
+def FileListFetcher__m_getFiles_2__pSA__xString_StringA(this, p_path, p_includeExtensions)
     l_path = 0
     l_includeExtensions = 0
     l_includeExtensionBasicArrayList = 0
     l_size = 0
     l_index = 0
-    jfirst_N69323 = 0
+    jfirst_N69489 = 0
     l_visitorFileFilter = 0
     l_files = 0
     l_e = 0
@@ -123,12 +125,12 @@ def FileListFetcher__m_getFiles_2__pSA(this, p_path, p_includeExtensions)
             end
             l_size = jr_alen(l_includeExtensions)
             l_index = 0
-            jfirst_N69323 = 1
+            jfirst_N69489 = 1
             while true do
-                if (not (jfirst_N69323 != 0)) then
+                if (not (jfirst_N69489 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N69323 = 0
+                jfirst_N69489 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -144,11 +146,13 @@ def FileListFetcher__m_getFiles_2__pSA(this, p_path, p_includeExtensions)
             if (jexc != 0) then
                 break
             end
-            l_files = jm_search_2__hOU(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path))
+            l_files = jm_search_2__hOU__xVisitorFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path))
             if (jexc != 0) then
                 break
             end
-            return l_files
+            jreturn_N69769 = l_files
+            if jexc != 0 then break end
+            return jreturn_N69769
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -192,11 +196,13 @@ def FileListFetcher__m_getFiles_2__pSS(this, p_path, p_includeExtension)
             if (jexc != 0) then
                 break
             end
-            l_files = jm_search_2__hOU(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path))
+            l_files = jm_search_2__hOU__xVisitorFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path))
             if (jexc != 0) then
                 break
             end
-            return l_files
+            jreturn_N70254 = l_files
+            if jexc != 0 then break end
+            return jreturn_N70254
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -242,11 +248,13 @@ def FileListFetcher__m_getFiles_3__pSSS(this, p_path, p_pathIncludes, p_includeE
             if (jexc != 0) then
                 break
             end
-            l_files = jm_search_2__hOU(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path))
+            l_files = jm_search_2__hOU__xVisitorFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path))
             if (jexc != 0) then
                 break
             end
-            return l_files
+            jreturn_N70742 = l_files
+            if jexc != 0 then break end
+            return jreturn_N70742
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -268,13 +276,13 @@ def FileListFetcher__m_getFiles_3__pSSS(this, p_path, p_pathIncludes, p_includeE
     return 0
     return 0
 end
-def FileListFetcher__m_getTrackedFiles_2__pSA(this, p_path, p_includeExtensions)
+def FileListFetcher__m_getTrackedFiles_2__pSA__xString_StringA(this, p_path, p_includeExtensions)
     l_path = 0
     l_includeExtensions = 0
     l_includeExtensionBasicArrayList = 0
     l_size = 0
     l_index = 0
-    jfirst_N70932 = 0
+    jfirst_N71098 = 0
     l_visitorFileFilter = 0
     l_files = 0
     l_e = 0
@@ -287,12 +295,12 @@ def FileListFetcher__m_getTrackedFiles_2__pSA(this, p_path, p_includeExtensions)
             end
             l_size = jr_alen(l_includeExtensions)
             l_index = 0
-            jfirst_N70932 = 1
+            jfirst_N71098 = 1
             while true do
-                if (not (jfirst_N70932 != 0)) then
+                if (not (jfirst_N71098 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N70932 = 0
+                jfirst_N71098 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -308,11 +316,13 @@ def FileListFetcher__m_getTrackedFiles_2__pSA(this, p_path, p_includeExtensions)
             if (jexc != 0) then
                 break
             end
-            l_files = jm_search_2__hOU(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path))
+            l_files = jm_search_2__hOU__xVisitorFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path))
             if (jexc != 0) then
                 break
             end
-            return l_files
+            jreturn_N71378 = l_files
+            if jexc != 0 then break end
+            return jreturn_N71378
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -356,11 +366,13 @@ def FileListFetcher__m_getTrackedFiles_2__pSS(this, p_path, p_includeExtension)
             if (jexc != 0) then
                 break
             end
-            l_files = jm_search_2__hOU(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path))
+            l_files = jm_search_2__hOU__xVisitorFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path))
             if (jexc != 0) then
                 break
             end
-            return l_files
+            jreturn_N71863 = l_files
+            if jexc != 0 then break end
+            return jreturn_N71863
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -393,11 +405,13 @@ def FileListFetcher__m_getDirectories_1__pS(this, p_path)
             if (jexc != 0) then
                 break
             end
-            l_files = jm_search_2__hOU(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path))
+            l_files = jm_search_2__hOU__xVisitorFileFilter_AbFile(FileListFetcher__uget_subDirectory(this), l_visitorFileFilter, AbFile__s_createAbFile_1__hS(l_path))
             if (jexc != 0) then
                 break
             end
-            return l_files
+            jreturn_N72255 = l_files
+            if jexc != 0 then break end
+            return jreturn_N72255
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

@@ -89,7 +89,7 @@ def RaceTrackRandomDropCellPositionGenerator__new_0()
     return this
     return 0
 end
-def RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryGameLayerManager, p_geographicMapInterface)
+def RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(this, p_allBinaryGameLayerManager, p_geographicMapInterface)
     l_allBinaryGameLayerManager = 0
     l_geographicMapInterface = 0
     l_tiledLayer = 0
@@ -114,7 +114,7 @@ def RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryG
     return 0
     return 0
 end
-def RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI(this, p_allBinaryLayerManager, p_index)
+def RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int(this, p_allBinaryLayerManager, p_index)
     l_allBinaryLayerManager = 0
     l_index = 0
     l_geographicMapCellPosition = 0
@@ -173,7 +173,7 @@ def RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI(this, p_allBinaryLay
         if (jexc != 0) then
             return 0
         end
-        jm_append_1(l_allBinaryLayerManager, jr_strOf(l_pickupLayer))
+        jm_append_1__hO__xRaceTrackPickupLayer(l_allBinaryLayerManager, l_pickupLayer)
         if (jexc != 0) then
             return 0
         end

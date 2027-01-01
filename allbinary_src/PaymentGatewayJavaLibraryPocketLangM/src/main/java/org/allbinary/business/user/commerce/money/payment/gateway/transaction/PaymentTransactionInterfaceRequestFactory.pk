@@ -77,7 +77,7 @@ def PaymentTransactionInterfaceRequestFactory__new_0()
     return this
     return 0
 end
-def PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO(this, p_transformInfoInterface)
+def PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO__xTransformInfoInterface(this, p_transformInfoInterface)
     l_transformInfoInterface = 0
     l_httpTransformInfoInterface = 0
     l_pageContext = 0
@@ -109,7 +109,9 @@ def PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO(this, p_trans
                 break
             end
             if ((l_command != 0) and (jm_compareTo_1__hS(l_command, GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR()) == 0)) then
-                return jm_generateFromTestData_1__hO__xTransformInfoInterface(this, l_transformInfoInterface)
+                jreturn_N77767 = jm_generateFromTestData_1__hO__xTransformInfoInterface(this, l_transformInfoInterface)
+                if jexc != 0 then break end
+                return jreturn_N77767
             else
                 l_propertiesHashMap = jm_getPropertiesHashMap_0(l_httpTransformInfoInterface)
                 if (jexc != 0) then
@@ -155,7 +157,7 @@ def PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO(this, p_trans
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(PaymentTransactionInterfaceRequestFactory__uget_logUtil(this), jm_getId_0(l_orderReview), this, jr_str(jr_lit("jls_5d86e59822e0e371")))
                     if (jexc != 0) then
                         break
@@ -165,14 +167,16 @@ def PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO(this, p_trans
                 if (jexc != 0) then
                     break
                 end
-                return l_paymentTransactionInterface
+                jreturn_N77748 = l_paymentTransactionInterface
+                if jexc != 0 then break end
+                return jreturn_N77748
             end
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(PaymentTransactionInterfaceRequestFactory__uget_logUtil(this), jgetf_EXCEPTION(PaymentTransactionInterfaceRequestFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_5d86e59822e0e371")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -189,7 +193,7 @@ def PaymentTransactionInterfaceRequestFactory__m_getInstance_1__pO(this, p_trans
     return 0
     return 0
 end
-def PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO(this, p_transformInfoInterface)
+def PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO__xTransformInfoInterface(this, p_transformInfoInterface)
     l_transformInfoInterface = 0
     l_httpTransformInfoInterface = 0
     l_propertiesHashMap = 0
@@ -414,7 +418,7 @@ def PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO(this
                 if (jexc != 0) then
                     break
                 end
-                jm_setTotal_1__hO__xMoney(l_orderReview, Money__new_1(l_amount))
+                jm_setTotal_1__hO__xMoney(l_orderReview, Money__new_b_1(l_amount))
                 if (jexc != 0) then
                     break
                 end
@@ -436,13 +440,15 @@ def PaymentTransactionInterfaceRequestFactory__m_generateFromTestData_1__pO(this
             if (jexc != 0) then
                 break
             end
-            return l_paymentTransactionInterface
+            jreturn_N80442 = l_paymentTransactionInterface
+            if jexc != 0 then break end
+            return jreturn_N80442
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(PaymentTransactionInterfaceRequestFactory__uget_logUtil(this), jgetf_EXCEPTION(PaymentTransactionInterfaceRequestFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_b48bd2d45feaed72")), l_e)
                 if (jexc != 0) then
                     return 0

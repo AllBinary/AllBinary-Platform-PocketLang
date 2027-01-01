@@ -53,7 +53,7 @@ def SecuredNativeLibraryHelperWrapper__new_1(p_securedNativeLibraryInterface)
     return this
     return 0
 end
-def SecuredNativeLibraryHelperWrapper__m_unlock_1__pO(this, p_abeClientInformation)
+def SecuredNativeLibraryHelperWrapper__m_unlock_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_abeClientInformation = p_abeClientInformation
         return jm_unlock_1__hS(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this), jm_getKey_2__hOS__xAbeClientInformationInterface_String(AbKeys__s_getInstance_0(), l_abeClientInformation, jm_getName_0(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this))))

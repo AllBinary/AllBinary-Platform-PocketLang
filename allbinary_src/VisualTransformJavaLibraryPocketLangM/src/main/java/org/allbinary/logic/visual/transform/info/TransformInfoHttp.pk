@@ -50,7 +50,7 @@ def TransformInfoHttp__init_3(this, p_propertiesHashMap, p_pageContext, p_crud)
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_5bf511272ab0f252")), jm_toString_0(l_propertiesHashMap)), this, jr_str(jr_lit("jls_edfb5bada97e32fd")))
             if (jexc != 0) then
                 return 0
@@ -90,13 +90,13 @@ def TransformInfoHttp__init_b_3(this, p_request, p_propertiesHashMap, p_pageCont
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_5bf511272ab0f252")), jm_toString_0(l_propertiesHashMap)), this, jr_str(jr_lit("jls_1473c2bac3311014")))
             if (jexc != 0) then
                 return 0
             end
         end
-        jm_set_1__hU(this, jm_toHashMap_0(RequestParams__new_1(l_request)))
+        jm_set_1__hU__xHashMap(this, jm_toHashMap_0(RequestParams__new_1(l_request)))
         if (jexc != 0) then
             return 0
         end
@@ -134,7 +134,7 @@ def TransformInfoHttp__init_c_3(this, p_databaseHashMap, p_propertiesHashMap, p_
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_5bf511272ab0f252")), jm_toString_0(l_propertiesHashMap)), this, jr_str(jr_lit("jls_c55f726bb2bdcc79")))
             if (jexc != 0) then
                 return 0
@@ -172,7 +172,7 @@ def TransformInfoHttp__init_2(this, p_propertiesHashMap, p_pageContext)
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_5bf511272ab0f252")), jm_toString_0(l_propertiesHashMap)), this, jr_str(jr_lit("jls_30f23d99940e478d")))
             if (jexc != 0) then
                 return 0
@@ -222,13 +222,13 @@ def TransformInfoHttp__new_1(p_parentViewOfThisTransformInfoInterface)
     return this
     return 0
 end
-def TransformInfoHttp__m_set_1__pO(this, p_hashMap)
+def TransformInfoHttp__m_set_1__pO__xHashMap(this, p_hashMap)
     l_hashMap = 0
     l_transformInfoData = 0
     l_stringValidationUtil = 0
     l_objectConfigString = 0
     l_hashMap = p_hashMap
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_5bf511272ab0f252")), jm_toString_0(l_hashMap)), this, jr_str(jr_lit("jls_dd973e016f0a8067")))
             if (jexc != 0) then
                 return 0
@@ -295,7 +295,7 @@ def TransformInfoHttp__m_set_1__pO(this, p_hashMap)
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hUOS(TransformInfoHttp__uget_logUtil(this), jm_log_0(this), this, jr_str(jr_lit("jls_dd973e016f0a8067")))
             if (jexc != 0) then
                 return 0

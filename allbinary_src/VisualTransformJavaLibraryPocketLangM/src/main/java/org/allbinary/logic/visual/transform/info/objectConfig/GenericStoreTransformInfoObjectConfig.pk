@@ -72,7 +72,7 @@ def GenericStoreTransformInfoObjectConfig__init_3(this, p_abeClientInformation, 
         end
         GenericStoreTransformInfoObjectConfig__initFields(this)
         GenericStoreTransformInfoObjectConfig__uset_abeClientInformation(this, l_abeClientInformation)
-        jm_setDocument_1__hO(this, jm_generate_1__hU(this, jm_toXmlDoc_0(this)))
+        jm_setDocument_1__hO(this, jm_generate_1__hU__xDocument(this, jm_toXmlDoc_0(this)))
         if (jexc != 0) then
             return 0
         end
@@ -105,7 +105,7 @@ def GenericStoreTransformInfoObjectConfig__init_4(this, p_abeClientInformation, 
         end
         GenericStoreTransformInfoObjectConfig__initFields(this)
         GenericStoreTransformInfoObjectConfig__uset_abeClientInformation(this, l_abeClientInformation)
-        jm_setDocument_1__hO(this, jm_generate_1__hU(this, jm_toXmlDoc_0(this)))
+        jm_setDocument_1__hO(this, jm_generate_1__hU__xDocument(this, jm_toXmlDoc_0(this)))
         if (jexc != 0) then
             return 0
         end
@@ -123,14 +123,14 @@ def GenericStoreTransformInfoObjectConfig__new_4(p_abeClientInformation, p_trans
     return this
     return 0
 end
-def GenericStoreTransformInfoObjectConfig__m_generate_1__pO(this, p_objectConfigDocument)
+def GenericStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument(this, p_objectConfigDocument)
     l_objectConfigDocument = 0
     l_stringBuffer = 0
     l_transformInfoHttpStoreInterface = 0
     l_objectConfigDocumentString = 0
     l_replaceHashMap = 0
     l_objectConfigDocument = p_objectConfigDocument
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_stringBuffer = StringMaker__new_0()
             if (jexc != 0) then
                 return 0
@@ -171,7 +171,7 @@ def GenericStoreTransformInfoObjectConfig__m_generate_1__pO(this, p_objectConfig
     return 0
     return 0
 end
-def GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS(this, p_transformInfoHttpStoreInterface, p_objectConfigDocumentString)
+def GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS__xTransformInfoHttp_String(this, p_transformInfoHttpStoreInterface, p_objectConfigDocumentString)
     l_transformInfoHttpStoreInterface = 0
     l_objectConfigDocumentString = 0
     l_storeName = 0
@@ -208,7 +208,7 @@ def GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS(this, p
     return 0
     return 0
 end
-def GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS(this, p_transformInfoHttpStoreInterface, p_objectConfigDocumentString)
+def GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS__xTransformInfoHttp_String(this, p_transformInfoHttpStoreInterface, p_objectConfigDocumentString)
     l_transformInfoHttpStoreInterface = 0
     l_objectConfigDocumentString = 0
     l_hashMap = 0
@@ -237,7 +237,7 @@ def GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS(this, p_transf
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(GenericStoreTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_a0108f803cec5440")), l_templateNameOverride), this, jr_str(jr_lit("jls_9589b49b5825ffb9")))
             if (jexc != 0) then
                 return 0
@@ -268,7 +268,7 @@ def GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS(this, p_transf
             return 0
         end
         if (jm_indexOf_1__hS(l_objectConfigDocumentString, l_templateNameKey) != ((-1))) then
-            l_templateInterface = jm_getInstance_4__hOSUU(TransformTemplateFactory__s_getInstance_0(), GenericStoreTransformInfoObjectConfig__uget_abeClientInformation(this), jm_toString_0(l_templateNameStringBuffer), jm_getPropertiesHashMap_0(l_transformInfoHttpStoreInterface), jm_getPageContext_0(l_transformInfoHttpStoreInterface))
+            l_templateInterface = jm_getInstance_4__hOSUU__xAbeClientInformationInterface_String_HashMap_PageContext(TransformTemplateFactory__s_getInstance_0(), GenericStoreTransformInfoObjectConfig__uget_abeClientInformation(this), jm_toString_0(l_templateNameStringBuffer), jm_getPropertiesHashMap_0(l_transformInfoHttpStoreInterface), jm_getPageContext_0(l_transformInfoHttpStoreInterface))
             if (jexc != 0) then
                 return 0
             end
@@ -285,7 +285,7 @@ def GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS(this, p_transf
     return 0
     return 0
 end
-def GenericStoreTransformInfoObjectConfig__m_generate_2__pSO(this, p_objectConfigDocumentString, p_hashMap)
+def GenericStoreTransformInfoObjectConfig__m_generate_2__pSO__xString_HashMap(this, p_objectConfigDocumentString, p_hashMap)
     l_objectConfigDocumentString = 0
     l_hashMap = 0
     l_replace = 0
@@ -300,7 +300,7 @@ def GenericStoreTransformInfoObjectConfig__m_generate_2__pSO(this, p_objectConfi
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(GenericStoreTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_4f4b33a74005914e")), XmlDocumentHelper__s_toString_1__hO__xDocument(l_newObjectConfigDocument)), this, jr_str(jr_lit("jls_9589b49b5825ffb9")))
             if (jexc != 0) then
                 return 0

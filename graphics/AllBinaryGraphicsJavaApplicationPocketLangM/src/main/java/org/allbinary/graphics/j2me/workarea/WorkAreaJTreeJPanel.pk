@@ -80,7 +80,7 @@ def WorkAreaJTreeJPanel__new_1(p_workAreaName)
     return this
     return 0
 end
-def WorkAreaJTreeJPanel__m_add_1__pO(this, p_treeNode)
+def WorkAreaJTreeJPanel__m_add_1__pO__xMutableTreeNode(this, p_treeNode)
     l_treeNode = 0
     l_treeNode = p_treeNode
         jm_add_1__hO__xMutableTreeNode(WorkAreaJTreeJPanel__uget_rootTreeNode(this), l_treeNode)
@@ -110,11 +110,11 @@ def WorkAreaJTreeJPanel__m_updateTree_0(this)
     return 0
     return 0
 end
-def WorkAreaJTreeJPanel__m_getNode_1__pA(this, p_treePathArray)
+def WorkAreaJTreeJPanel__m_getNode_1__pA__xTreePathA(this, p_treePathArray)
     l_treePathArray = 0
     l_basicArrayList = 0
     l_index = 0
-    jfirst_N73773 = 0
+    jfirst_N81869 = 0
     l_treePathArray = p_treePathArray
         l_basicArrayList = BasicArrayListD__new_0()
         if (jexc != 0) then
@@ -122,12 +122,12 @@ def WorkAreaJTreeJPanel__m_getNode_1__pA(this, p_treePathArray)
         end
         if (l_treePathArray != 0) then
             l_index = 0
-            jfirst_N73773 = 1
+            jfirst_N81869 = 1
             while true do
-                if (not (jfirst_N73773 != 0)) then
+                if (not (jfirst_N81869 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N73773 = 0
+                jfirst_N81869 = 0
                 if (not (l_index < jr_alen(l_treePathArray))) then
                     break
                 end
@@ -144,7 +144,7 @@ def WorkAreaJTreeJPanel__m_getNode_1__pA(this, p_treePathArray)
     return 0
     return 0
 end
-def WorkAreaJTreeJPanel__m_getNode_1__pO(this, p_treePath)
+def WorkAreaJTreeJPanel__m_getNode_1__pO__xTreePath(this, p_treePath)
     l_treePath = 0
     l_obj = 0
     l_node = 0
@@ -169,7 +169,7 @@ end
 def WorkAreaJTreeJPanel__m_deselectAll_0(this)
     l_size = 0
     l_index = 0
-    jfirst_N74321 = 0
+    jfirst_N82417 = 0
     l_node = 0
         l_size = jm_size_0(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this))
         if (jexc != 0) then
@@ -180,12 +180,12 @@ def WorkAreaJTreeJPanel__m_deselectAll_0(this)
             return 0
         end
         l_index = 0
-        jfirst_N74321 = 1
+        jfirst_N82417 = 1
         while true do
-            if (not (jfirst_N74321 != 0)) then
+            if (not (jfirst_N82417 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N74321 = 0
+            jfirst_N82417 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -208,7 +208,7 @@ def WorkAreaJTreeJPanel__m_deselectAll_0(this)
     return 0
     return 0
 end
-def WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO(this, p_node)
+def WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO__xDefaultMutableTreeNode(this, p_node)
     l_node = 0
     l_node = p_node
         jm_add_1__hO__xDefaultMutableTreeNode(WorkAreaJTreeJPanel__uget_highlightedBasicArrayList(this), l_node)
@@ -222,7 +222,7 @@ def WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO(this, p_node)
     return 0
     return 0
 end
-def WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO(this, p_node)
+def WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO__xDefaultMutableTreeNode(this, p_node)
     l_node = 0
     l_node = p_node
         MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent(MyGraphicItemEvent__new_1(MyGraphicItemEventSource__new_2(MyGraphicItemEventService__sget_DELETE(), l_node)))
@@ -232,7 +232,7 @@ def WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO(this, p_node)
     return 0
     return 0
 end
-def WorkAreaJTreeJPanel__m_removeCanvas_1__pO(this, p_node)
+def WorkAreaJTreeJPanel__m_removeCanvas_1__pO__xDefaultMutableTreeNode(this, p_node)
     l_node = 0
     l_node = p_node
         MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent(MyCanvasEvent__new_1(MyCanvasEventSource__new_2(MyCanvasEventService__sget_DELETE(), l_node)))
@@ -242,7 +242,7 @@ def WorkAreaJTreeJPanel__m_removeCanvas_1__pO(this, p_node)
     return 0
     return 0
 end
-def WorkAreaJTreeJPanel__m_remove_1__pO(this, p_treePath)
+def WorkAreaJTreeJPanel__m_remove_1__pO__xTreePath(this, p_treePath)
     l_treePath = 0
     l_node = 0
     l_parent = 0
@@ -300,7 +300,7 @@ def WorkAreaJTreeJPanel__m_copy_0(this)
     return 0
     return 0
 end
-def WorkAreaJTreeJPanel__m_copy_1__pO(this, p_treePath)
+def WorkAreaJTreeJPanel__m_copy_1__pO__xTreePath(this, p_treePath)
     l_treePath = 0
     l_node = 0
     l_treePath = p_treePath
@@ -324,7 +324,7 @@ def WorkAreaJTreeJPanel__m_copy_1__pO(this, p_treePath)
     return 0
     return 0
 end
-def WorkAreaJTreeJPanel__m_rotate_2__pOD(this, p_treePath, p_angle)
+def WorkAreaJTreeJPanel__m_rotate_2__pOD__xTreePath_double(this, p_treePath, p_angle)
     l_treePath = 0
     l_angle = 0
     l_node = 0
@@ -367,7 +367,7 @@ def WorkAreaJTreeJPanel__m_expand_0(this)
     return 0
     return 0
 end
-def WorkAreaJTreeJPanel__m_expand_1__pO(this, p_treePath)
+def WorkAreaJTreeJPanel__m_expand_1__pO__xTreePath(this, p_treePath)
     l_treePath = 0
     l_treePath = p_treePath
         jm_expandPath_1__hO__xTreePath(WorkAreaJTreeJPanel__uget_workAreaJTree(this), l_treePath)
@@ -465,7 +465,7 @@ def WorkAreaJTreeJPanel__m_initComponents_0(this)
     return 0
     return 0
 end
-def WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO(this, p_evt)
+def WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO__xMouseEvent(this, p_evt)
     l_evt = 0
     l_treePath = 0
     l_e = 0
@@ -507,14 +507,14 @@ def WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO(this, p_evt)
     return 0
     return 0
 end
-def WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO(this, p_evt)
+def WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent(this, p_evt)
     l_evt = 0
     l_selectedTreePathArray = 0
     l_list = 0
     l_index = 0
-    jfirst_N78221 = 0
+    jfirst_N86317 = 0
     l_defaultMutableTreeNode = 0
-    jfirst_N78625 = 0
+    jfirst_N86721 = 0
     l_e = 0
     l_evt = p_evt
         while true do
@@ -522,19 +522,19 @@ def WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO(this, p_evt)
             if (jexc != 0) then
                 break
             end
-            l_list = jm_getNode_1__hA(this, l_selectedTreePathArray)
+            l_list = jm_getNode_1__hA__xTreePathA(this, l_selectedTreePathArray)
             if (jexc != 0) then
                 break
             end
             if (jm_size_0(l_list) > 0) then
                 if (((jr_and(jm_getModifiers_0(l_evt), jgetf_BUTTON3_MASK(l_evt)))) == jgetf_BUTTON3_MASK(l_evt)) then
                     l_index = 0
-                    jfirst_N78221 = 1
+                    jfirst_N86317 = 1
                     while true do
-                        if (not (jfirst_N78221 != 0)) then
+                        if (not (jfirst_N86317 != 0)) then
                             l_index = ji((l_index + 1))
                         end
-                        jfirst_N78221 = 0
+                        jfirst_N86317 = 0
                         if (not (l_index < jr_alen(l_selectedTreePathArray))) then
                             break
                         end
@@ -543,12 +543,12 @@ def WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO(this, p_evt)
                             break
                         end
                         if (jisa(jclass(jm_getUserObject_0(l_defaultMutableTreeNode)), jcid_CanvasTreeLabel) != 0) then
-                            jm_show_3__hOUU(WorkAreaJTreeJPanel__uget_itemJPopupMenu(this), this, jm_getX_0(l_evt), jm_getY_0(l_evt))
+                            jm_show_3__hOII(WorkAreaJTreeJPanel__uget_itemJPopupMenu(this), this, jm_getX_0(l_evt), jm_getY_0(l_evt))
                             if (jexc != 0) then
                                 break
                             end
                         else
-                            jm_show_3__hOUU(WorkAreaJTreeJPanel__uget_itemJPopupMenu(this), this, jm_getX_0(l_evt), jm_getY_0(l_evt))
+                            jm_show_3__hOII(WorkAreaJTreeJPanel__uget_itemJPopupMenu(this), this, jm_getX_0(l_evt), jm_getY_0(l_evt))
                             if (jexc != 0) then
                                 break
                             end
@@ -564,12 +564,12 @@ def WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO(this, p_evt)
                         break
                     end
                     l_index = 0
-                    jfirst_N78625 = 1
+                    jfirst_N86721 = 1
                     while true do
-                        if (not (jfirst_N78625 != 0)) then
+                        if (not (jfirst_N86721 != 0)) then
                             l_index = ji((l_index + 1))
                         end
-                        jfirst_N78625 = 0
+                        jfirst_N86721 = 0
                         if (not (l_index < jr_alen(l_selectedTreePathArray))) then
                             break
                         end
@@ -610,19 +610,19 @@ def WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO(this, p_evt)
     return 0
     return 0
 end
-def WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO(this, p_evt)
+def WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
     return 0
     return 0
 end
-def WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO(this, p_evt)
+def WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO__xPopupMenuEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
     return 0
     return 0
 end
-def WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO(this, p_evt)
+def WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO__xMouseEvent(this, p_evt)
     l_evt = 0
     l_e = 0
     l_evt = p_evt
@@ -647,11 +647,11 @@ def WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO(this, p_evt)
     return 0
     return 0
 end
-def WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO(this, p_evt)
+def WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO__xMouseEvent(this, p_evt)
     l_evt = 0
     l_selectedTreePathArray = 0
     l_index = 0
-    jfirst_N79462 = 0
+    jfirst_N87558 = 0
     l_treePath = 0
     l_e = 0
     l_evt = p_evt
@@ -661,12 +661,12 @@ def WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO(this, p_evt)
                 break
             end
             l_index = 0
-            jfirst_N79462 = 1
+            jfirst_N87558 = 1
             while true do
-                if (not (jfirst_N79462 != 0)) then
+                if (not (jfirst_N87558 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N79462 = 0
+                jfirst_N87558 = 0
                 if (not (l_index < jr_alen(l_selectedTreePathArray))) then
                     break
                 end
@@ -710,7 +710,7 @@ def WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO(this, p_evt)
     return 0
     return 0
 end
-def WorkAreaJTreeJPanel__m_workAreaPropertiesJPanelMousePressed_1__pO(this, p_evt)
+def WorkAreaJTreeJPanel__m_workAreaPropertiesJPanelMousePressed_1__pO__xMouseEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
     return 0
@@ -742,10 +742,10 @@ def WorkAreaJTreeJPanel_1__new_1(p_jouter)
     return this
     return 0
 end
-def WorkAreaJTreeJPanel_1__m_mousePressed_1__pO(this, p_evt)
+def WorkAreaJTreeJPanel_1__m_mousePressed_1__pO__xMouseEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-                WorkAreaJTreeJPanel_1__u_workAreaJTreeMousePressed_1__hU(this, l_evt)
+                WorkAreaJTreeJPanel_1__u_workAreaJTreeMousePressed_1__hU__xMouseEvent(this, l_evt)
                 if (jexc != 0) then
                     return 0
                 end
@@ -778,26 +778,26 @@ def WorkAreaJTreeJPanel_2__new_1(p_jouter)
     return this
     return 0
 end
-def WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO(this, p_evt)
+def WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO__xPopupMenuEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
     return 0
     return 0
 end
-def WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO(this, p_evt)
+def WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-                WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeInvisible_1__hU(this, l_evt)
+                WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeInvisible_1__hU__xMouseEvent(this, l_evt)
                 if (jexc != 0) then
                     return 0
                 end
     return 0
     return 0
 end
-def WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeVisible_1__pO(this, p_evt)
+def WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeVisible_1__pO__xPopupMenuEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-                WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeVisible_1__hU(this, l_evt)
+                WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeVisible_1__hU__xMouseEvent(this, l_evt)
                 if (jexc != 0) then
                     return 0
                 end
@@ -830,10 +830,10 @@ def WorkAreaJTreeJPanel_3__new_1(p_jouter)
     return this
     return 0
 end
-def WorkAreaJTreeJPanel_3__m_mousePressed_1__pO(this, p_evt)
+def WorkAreaJTreeJPanel_3__m_mousePressed_1__pO__xMouseEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-                WorkAreaJTreeJPanel_3__u_deleteJMenuItemMousePressed_1__hU(this, l_evt)
+                WorkAreaJTreeJPanel_3__u_deleteJMenuItemMousePressed_1__hU__xMouseEvent(this, l_evt)
                 if (jexc != 0) then
                     return 0
                 end
@@ -866,10 +866,10 @@ def WorkAreaJTreeJPanel_4__new_1(p_jouter)
     return this
     return 0
 end
-def WorkAreaJTreeJPanel_4__m_mousePressed_1__pO(this, p_evt)
+def WorkAreaJTreeJPanel_4__m_mousePressed_1__pO__xMouseEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-                WorkAreaJTreeJPanel_4__u_copyJMenuItemMousePressed_1__hU(this, l_evt)
+                WorkAreaJTreeJPanel_4__u_copyJMenuItemMousePressed_1__hU__xMouseEvent(this, l_evt)
                 if (jexc != 0) then
                     return 0
                 end
@@ -902,10 +902,10 @@ def WorkAreaJTreeJPanel_5__new_1(p_jouter)
     return this
     return 0
 end
-def WorkAreaJTreeJPanel_5__m_mousePressed_1__pO(this, p_evt)
+def WorkAreaJTreeJPanel_5__m_mousePressed_1__pO__xMouseEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-                WorkAreaJTreeJPanel_5__u_rotateJMenuItemMousePressed_1__hU(this, l_evt)
+                WorkAreaJTreeJPanel_5__u_rotateJMenuItemMousePressed_1__hU__xMouseEvent(this, l_evt)
                 if (jexc != 0) then
                     return 0
                 end
@@ -938,10 +938,10 @@ def WorkAreaJTreeJPanel_6__new_1(p_jouter)
     return this
     return 0
 end
-def WorkAreaJTreeJPanel_6__m_mousePressed_1__pO(this, p_evt)
+def WorkAreaJTreeJPanel_6__m_mousePressed_1__pO__xMouseEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-                WorkAreaJTreeJPanel_6__u_workAreaPropertiesJPanelMousePressed_1__hU(this, l_evt)
+                WorkAreaJTreeJPanel_6__u_workAreaPropertiesJPanelMousePressed_1__hU__xMouseEvent(this, l_evt)
                 if (jexc != 0) then
                     return 0
                 end

@@ -66,7 +66,7 @@ end
 def GameInputMotionEventProcessorAPI5__init_0(this)
     l_size = 0
     l_index = 0
-    jfirst_N69629 = 0
+    jfirst_N69639 = 0
     BaseGameInputMotionEventProcessor__init_0(this)
     if (jexc != 0) then
         return 0
@@ -82,12 +82,12 @@ def GameInputMotionEventProcessorAPI5__init_0(this)
         end
         GameInputMotionEventProcessorAPI5__uset_TOTAL_MINUS_ONE(this, l_size)
         l_index = 0
-        jfirst_N69629 = 1
+        jfirst_N69639 = 1
         while true do
-            if (not (jfirst_N69629 != 0)) then
+            if (not (jfirst_N69639 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69629 = 0
+            jfirst_N69639 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -130,20 +130,20 @@ def GameInputMotionEventProcessorAPI5__m_isValid_1__pI(this, p_pointerId)
     return 0
     return 0
 end
-def GameInputMotionEventProcessorAPI5__m_process_1__pO(this, p_motionEvent)
+def GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent(this, p_motionEvent)
     l_motionEvent = 0
     l_action = 0
     l_total = 0
     l_message = 0
     l_totalMinusOne = 0
     l_pointerIndex = 0
-    jfirst_N71572 = 0
+    jfirst_N71582 = 0
     l_pointerId = 0
     l_scalableListener = 0
     l_x = 0
     l_y = 0
-    jfirst_N70985 = 0
-    jfirst_N70406 = 0
+    jfirst_N70995 = 0
+    jfirst_N70416 = 0
     l_e = 0
     l_motionEvent = p_motionEvent
         while true do
@@ -167,12 +167,12 @@ def GameInputMotionEventProcessorAPI5__m_process_1__pO(this, p_motionEvent)
             l_totalMinusOne = ji((l_total - 1))
             if (l_action == MotionEvent__sget_ACTION_DOWN()) then
                 l_pointerIndex = l_totalMinusOne
-                jfirst_N71572 = 1
+                jfirst_N71582 = 1
                 while true do
-                    if (not (jfirst_N71572 != 0)) then
+                    if (not (jfirst_N71582 != 0)) then
                         l_pointerIndex = ji((l_pointerIndex - 1))
                     end
-                    jfirst_N71572 = 0
+                    jfirst_N71582 = 0
                     if (not (l_pointerIndex >= 0)) then
                         break
                     end
@@ -204,12 +204,12 @@ def GameInputMotionEventProcessorAPI5__m_process_1__pO(this, p_motionEvent)
                 end
             elif ((l_action == MotionEvent__sget_ACTION_UP()) or (l_action == MotionEvent__sget_ACTION_CANCEL())) then
                 l_pointerIndex = l_totalMinusOne
-                jfirst_N70985 = 1
+                jfirst_N70995 = 1
                 while true do
-                    if (not (jfirst_N70985 != 0)) then
+                    if (not (jfirst_N70995 != 0)) then
                         l_pointerIndex = ji((l_pointerIndex - 1))
                     end
-                    jfirst_N70985 = 0
+                    jfirst_N70995 = 0
                     if (not (l_pointerIndex >= 0)) then
                         break
                     end
@@ -241,12 +241,12 @@ def GameInputMotionEventProcessorAPI5__m_process_1__pO(this, p_motionEvent)
                 end
             elif (l_action == MotionEvent__sget_ACTION_MOVE()) then
                 l_pointerIndex = l_totalMinusOne
-                jfirst_N70406 = 1
+                jfirst_N70416 = 1
                 while true do
-                    if (not (jfirst_N70406 != 0)) then
+                    if (not (jfirst_N70416 != 0)) then
                         l_pointerIndex = ji((l_pointerIndex - 1))
                     end
-                    jfirst_N70406 = 0
+                    jfirst_N70416 = 0
                     if (not (l_pointerIndex >= 0)) then
                         break
                     end

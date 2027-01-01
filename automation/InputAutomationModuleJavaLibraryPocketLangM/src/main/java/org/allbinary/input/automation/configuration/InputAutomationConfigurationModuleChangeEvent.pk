@@ -61,7 +61,7 @@ def InputAutomationConfigurationModuleChangeEvent__m_getInputAutomationModuleCon
     return 0
     return 0
 end
-def InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO(this, p_inputAutomationModuleConfiguration)
+def InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO__xInputAutomationModuleConfiguration(this, p_inputAutomationModuleConfiguration)
     l_inputAutomationModuleConfiguration = 0
     l_inputAutomationModuleConfiguration = p_inputAutomationModuleConfiguration
         InputAutomationConfigurationModuleChangeEvent__uset_inputAutomationModuleConfiguration(this, l_inputAutomationModuleConfiguration)

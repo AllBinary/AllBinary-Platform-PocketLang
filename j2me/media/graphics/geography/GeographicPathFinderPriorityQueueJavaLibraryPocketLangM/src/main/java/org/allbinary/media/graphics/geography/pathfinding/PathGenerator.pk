@@ -68,7 +68,7 @@ def PathGenerator__new_0()
     return this
     return 0
 end
-def PathGenerator__m_init_2__pOI(this, p_geographicMapInterface, p_totalPaths)
+def PathGenerator__m_init_2__pOI__xAny_int(this, p_geographicMapInterface, p_totalPaths)
     l_geographicMapInterface = 0
     l_totalPaths = 0
     l_geographicMapInterface = p_geographicMapInterface
@@ -76,7 +76,7 @@ def PathGenerator__m_init_2__pOI(this, p_geographicMapInterface, p_totalPaths)
     return 0
     return 0
 end
-def PathGenerator__m_getInstanceNoCache_3__pOOI(this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths)
+def PathGenerator__m_getInstanceNoCache_3__pOOI__xBasicGeographicMap_PathFindingInfo_int(this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths)
     l_geographicMapInterface = 0
     l_pathFindingInfo = 0
     l_totalPaths = 0
@@ -92,7 +92,7 @@ def PathGenerator__m_getInstanceNoCache_3__pOOI(this, p_geographicMapInterface, 
     return 0
     return 0
 end
-def PathGenerator__m_createList_4__pOOOI(this, p_geographicMapInterface, p_geographicMapCellHistory, p_pathFindingInfo, p_totalPaths)
+def PathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int(this, p_geographicMapInterface, p_geographicMapCellHistory, p_pathFindingInfo, p_totalPaths)
     l_geographicMapInterface = 0
     l_geographicMapCellHistory = 0
     l_pathFindingInfo = 0
@@ -108,7 +108,7 @@ def PathGenerator__m_createList_4__pOOOI(this, p_geographicMapInterface, p_geogr
     return 0
     return 0
 end
-def PathGenerator__m_create_3__pOOI(this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths)
+def PathGenerator__m_create_3__pOOI__xBasicGeographicMap_PathFindingInfo_int(this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths)
     l_geographicMapInterface = 0
     l_pathFindingInfo = 0
     l_totalPaths = 0
@@ -139,7 +139,7 @@ def PathGenerator__m_create_3__pOOI(this, p_geographicMapInterface, p_pathFindin
     return 0
     return 0
 end
-def PathGenerator__m_createN_4__pOOIO(this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths, p_multipassState)
+def PathGenerator__m_createN_4__pOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState(this, p_geographicMapInterface, p_pathFindingInfo, p_totalPaths, p_multipassState)
     l_geographicMapInterface = 0
     l_pathFindingInfo = 0
     l_totalPaths = 0
@@ -172,7 +172,7 @@ def PathGenerator__m_createN_4__pOOIO(this, p_geographicMapInterface, p_pathFind
     return 0
     return 0
 end
-def PathGenerator__m_isValid_2__pOO(this, p_pathList, p_geographicMapCellHistory)
+def PathGenerator__m_isValid_2__pOO__xBasicArrayList_GeographicMapCellHistory(this, p_pathList, p_geographicMapCellHistory)
     l_pathList = 0
     l_geographicMapCellHistory = 0
     l_pathList = p_pathList

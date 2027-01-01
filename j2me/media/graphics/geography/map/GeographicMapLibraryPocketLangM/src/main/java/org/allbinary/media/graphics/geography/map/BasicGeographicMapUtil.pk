@@ -72,25 +72,25 @@ def BasicGeographicMapUtil__s_getInstance_0()
     return 0
     return 0
 end
-def BasicGeographicMapUtil__m_getBorderingRow_2__pIO(this, p_direction, p_oldGeographicMapCellPosition)
+def BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition(this, p_direction, p_oldGeographicMapCellPosition)
     l_direction = 0
     l_oldGeographicMapCellPosition = 0
     l_LOCATION_CHANGE = 0
-    jcont_N69721 = 0
-    jswitch_N69721 = 0
+    jcont_N69733 = 0
+    jswitch_N69733 = 0
     l_direction = p_direction
     l_oldGeographicMapCellPosition = p_oldGeographicMapCellPosition
         l_LOCATION_CHANGE = 1
-        jcont_N69721 = 0
+        jcont_N69733 = 0
         while true do
-            jswitch_N69721 = l_direction
-            if (jswitch_N69721 == 0) then
+            jswitch_N69733 = l_direction
+            if (jswitch_N69733 == 0) then
                 return jm_getRow_0(l_oldGeographicMapCellPosition)
-            elif (jswitch_N69721 == 1) then
+            elif (jswitch_N69733 == 1) then
                 return jm_getRow_0(l_oldGeographicMapCellPosition)
-            elif (jswitch_N69721 == 2) then
+            elif (jswitch_N69733 == 2) then
                 return ji((jm_getRow_0(l_oldGeographicMapCellPosition) + l_LOCATION_CHANGE))
-            elif (jswitch_N69721 == 3) then
+            elif (jswitch_N69733 == 3) then
                 return ji((jm_getRow_0(l_oldGeographicMapCellPosition) - l_LOCATION_CHANGE))
             else
                 jthrow(Exception__new_1(jr_str(jr_lit("jls_c08d11e4adc70592"))))
@@ -106,25 +106,25 @@ def BasicGeographicMapUtil__m_getBorderingRow_2__pIO(this, p_direction, p_oldGeo
     return 0
     return 0
 end
-def BasicGeographicMapUtil__m_getBorderingColumn_2__pIO(this, p_direction, p_oldGeographicMapCellPosition)
+def BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition(this, p_direction, p_oldGeographicMapCellPosition)
     l_direction = 0
     l_oldGeographicMapCellPosition = 0
     l_LOCATION_CHANGE = 0
-    jcont_N70056 = 0
-    jswitch_N70056 = 0
+    jcont_N70068 = 0
+    jswitch_N70068 = 0
     l_direction = p_direction
     l_oldGeographicMapCellPosition = p_oldGeographicMapCellPosition
         l_LOCATION_CHANGE = 1
-        jcont_N70056 = 0
+        jcont_N70068 = 0
         while true do
-            jswitch_N70056 = l_direction
-            if (jswitch_N70056 == 0) then
+            jswitch_N70068 = l_direction
+            if (jswitch_N70068 == 0) then
                 return ji((jm_getColumn_0(l_oldGeographicMapCellPosition) - l_LOCATION_CHANGE))
-            elif (jswitch_N70056 == 1) then
+            elif (jswitch_N70068 == 1) then
                 return ji((jm_getColumn_0(l_oldGeographicMapCellPosition) + l_LOCATION_CHANGE))
-            elif (jswitch_N70056 == 2) then
+            elif (jswitch_N70068 == 2) then
                 return jm_getColumn_0(l_oldGeographicMapCellPosition)
-            elif (jswitch_N70056 == 3) then
+            elif (jswitch_N70068 == 3) then
                 return jm_getColumn_0(l_oldGeographicMapCellPosition)
             else
                 jthrow(Exception__new_1(jr_str(jr_lit("jls_c08d11e4adc70592"))))
@@ -140,7 +140,7 @@ def BasicGeographicMapUtil__m_getBorderingColumn_2__pIO(this, p_direction, p_old
     return 0
     return 0
 end
-def BasicGeographicMapUtil__m_isSameCellPosition_2__pOO(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition)
+def BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition)
     l_fromGeographicMapCellPosition = 0
     l_toGeographicMapCellPosition = 0
     l_fromColumn = 0
@@ -173,7 +173,7 @@ def BasicGeographicMapUtil__m_isSameCellPosition_2__pOO(this, p_fromGeographicMa
     return 0
     return 0
 end
-def BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA(this, p_geographicMapInterfaceArray)
+def BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA(this, p_geographicMapInterfaceArray)
     l_geographicMapInterfaceArray = 0
     l_tiledLayerArray = 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
@@ -181,11 +181,11 @@ def BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA(this, p_geogr
         if (jexc != 0) then
             return 0
         end
-        return jm_getAllBinaryTiledLayerArray_3__hAAI(this, l_geographicMapInterfaceArray, l_tiledLayerArray, 0)
+        return jm_getAllBinaryTiledLayerArray_3__hAAI__xBasicGeographicMapA_LayerA_int(this, l_geographicMapInterfaceArray, l_tiledLayerArray, 0)
     return 0
     return 0
 end
-def BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI(this, p_geographicMapInterfaceArray, p_tiledLayerArray, p_startIndex)
+def BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int(this, p_geographicMapInterfaceArray, p_tiledLayerArray, p_startIndex)
     l_geographicMapInterfaceArray = 0
     l_tiledLayerArray = 0
     l_startIndex = 0
@@ -193,8 +193,8 @@ def BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI(this, p_geogra
     l_size = 0
     l_count = 0
     l_index = 0
-    jfirst_N70989 = 0
-    jtmp_N71044 = 0
+    jfirst_N71001 = 0
+    jtmp_N71056 = 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_tiledLayerArray = p_tiledLayerArray
     l_startIndex = p_startIndex
@@ -202,9 +202,9 @@ def BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI(this, p_geogra
         l_size = jr_alen(l_geographicMapInterfaceArray)
         l_count = 0
         l_index = ji((l_size + l_startIndex))
-        jfirst_N70989 = 1
+        jfirst_N71001 = 1
         while true do
-            jfirst_N70989 = 0
+            jfirst_N71001 = 0
             l_index = ji(l_index - 1)
             if (not (l_index >= l_startIndex)) then
                 break
@@ -213,9 +213,9 @@ def BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI(this, p_geogra
             if (jexc != 0) then
                 break
             end
-            jtmp_N71044 = l_count
+            jtmp_N71056 = l_count
             l_count = ji(l_count + 1)
-            jr_aset(l_tiledLayerArray, jtmp_N71044, jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))
+            jr_aset(l_tiledLayerArray, jtmp_N71056, jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))
             if (jexc != 0) then
                 break
             end
@@ -227,23 +227,23 @@ def BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI(this, p_geogra
     return 0
     return 0
 end
-def BasicGeographicMapUtil__m_move_3__pAII(this, p_geographicMapInterfaceArray, p_dx, p_dy)
+def BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int(this, p_geographicMapInterfaceArray, p_dx, p_dy)
     l_geographicMapInterfaceArray = 0
     l_dx = 0
     l_dy = 0
     l_geographicMapInterface = 0
     l_size = 0
     l_index = 0
-    jfirst_N71357 = 0
+    jfirst_N71369 = 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_dx = p_dx
     l_dy = p_dy
         l_geographicMapInterface = 0
         l_size = jr_alen(l_geographicMapInterfaceArray)
         l_index = l_size
-        jfirst_N71357 = 1
+        jfirst_N71369 = 1
         while true do
-            jfirst_N71357 = 0
+            jfirst_N71369 = 0
             l_index = ji(l_index - 1)
             if (not (l_index >= 0)) then
                 break
@@ -263,23 +263,23 @@ def BasicGeographicMapUtil__m_move_3__pAII(this, p_geographicMapInterfaceArray, 
     return 0
     return 0
 end
-def BasicGeographicMapUtil__m_setPosition_3__pAII(this, p_geographicMapInterfaceArray, p_x, p_y)
+def BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int(this, p_geographicMapInterfaceArray, p_x, p_y)
     l_geographicMapInterfaceArray = 0
     l_x = 0
     l_y = 0
     l_geographicMapInterface = 0
     l_size = 0
     l_index = 0
-    jfirst_N71678 = 0
+    jfirst_N71690 = 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_x = p_x
     l_y = p_y
         l_geographicMapInterface = 0
         l_size = jr_alen(l_geographicMapInterfaceArray)
         l_index = l_size
-        jfirst_N71678 = 1
+        jfirst_N71690 = 1
         while true do
-            jfirst_N71678 = 0
+            jfirst_N71690 = 0
             l_index = ji(l_index - 1)
             if (not (l_index >= 0)) then
                 break

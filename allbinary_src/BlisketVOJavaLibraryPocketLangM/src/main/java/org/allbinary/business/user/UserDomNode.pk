@@ -53,7 +53,7 @@ def UserDomNode__new_1(p_dataMappingInterface)
     return this
     return 0
 end
-def UserDomNode__m_toXmlNode_1__pO(this, p_document)
+def UserDomNode__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_EMPTY_STRING = 0
     l_hashMap = 0

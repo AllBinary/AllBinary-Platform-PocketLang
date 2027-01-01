@@ -53,7 +53,7 @@ def Monitor__new_1(p_data)
     return this
     return 0
 end
-def Monitor__m_compareTo_1__pO(this, p_componentInterface)
+def Monitor__m_compareTo_1__pO__xHardwareComponentInterface(this, p_componentInterface)
     l_componentInterface = 0
     l_componentInterface = p_componentInterface
         return 1

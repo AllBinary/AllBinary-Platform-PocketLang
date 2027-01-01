@@ -64,18 +64,20 @@ def TopBarView__m_addDomNodeInterfaces_0(this)
     return 0
     return 0
 end
-def TopBarView__m_toXmlNode_1__pO(this, p_document)
+def TopBarView__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_e = 0
     l_document = p_document
         while true do
-            return jm_toXmlNode_1__hO__xDocument(TopBarView__uget_heading(this), l_document)
+            jreturn_N71678 = jm_toXmlNode_1__hO__xDocument(TopBarView__uget_heading(this), l_document)
+            if jexc != 0 then break end
+            return jreturn_N71678
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(TopBarView__uget_logUtil(this), jgetf_FAILURE(TopBarView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_54c2c814e0bd60a8")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -99,13 +101,15 @@ def TopBarView__m_view_0(this)
             if (jexc != 0) then
                 break
             end
-            return HttpStoreComponentView__m_view_0(this)
+            jreturn_N71964 = HttpStoreComponentView__m_view_0(this)
+            if jexc != 0 then break end
+            return jreturn_N71964
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(TopBarView__uget_logUtil(this), jgetf_EXCEPTION(TopBarView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
                 if (jexc != 0) then
                     return 0

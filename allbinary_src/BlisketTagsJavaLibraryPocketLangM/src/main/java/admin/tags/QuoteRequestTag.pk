@@ -81,7 +81,7 @@ def QuoteRequestTag__m_email_0(this)
             if (jexc != 0) then
                 break
             end
-            l_helperClass = jr_classNameOf(l_anyType)
+            l_helperClass = Object__m_getClass_0(l_anyType)
             if (jexc != 0) then
                 break
             end
@@ -93,7 +93,9 @@ def QuoteRequestTag__m_email_0(this)
             if (jexc != 0) then
                 break
             end
-            return l_result
+            jreturn_N70903 = l_result
+            if jexc != 0 then break end
+            return jreturn_N70903
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
@@ -107,7 +109,7 @@ def QuoteRequestTag__m_email_0(this)
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_b66d37f6d9d8f5db"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(QuoteRequestTag__uget_logUtil(this), jgetf_EXCEPTION(QuoteRequestTag__uget_commonStrings(this)), this, jr_str(jr_lit("jls_0d5d5fa687d9cc96")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -134,12 +136,18 @@ def QuoteRequestTag__m_doStartTag_0(this)
                     if (jexc != 0) then
                         break
                     end
-                    return QuoteRequestTag__uget_EVAL_BODY_INCLUDE(this)
+                    jreturn_N71371 = QuoteRequestTag__uget_EVAL_BODY_INCLUDE(this)
+                    if jexc != 0 then break end
+                    return jreturn_N71371
                 else
-                    return TableTag__m_doStartTag_0(this)
+                    jreturn_N71334 = TableTag__m_doStartTag_0(this)
+                    if jexc != 0 then break end
+                    return jreturn_N71334
                 end
             end
-            return QuoteRequestTag__uget_SKIP_BODY(this)
+            jreturn_N71392 = QuoteRequestTag__uget_SKIP_BODY(this)
+            if jexc != 0 then break end
+            return jreturn_N71392
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then

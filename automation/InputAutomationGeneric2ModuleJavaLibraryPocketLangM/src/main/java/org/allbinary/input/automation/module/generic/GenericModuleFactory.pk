@@ -15,6 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.automation.module.generic
 # jclass GenericModuleFactory extends AbstractInputAutomationFactory
+# jfield GenericModuleFactory lockObject
 GenericModuleFactory__sinit = 0
 GenericModuleFactory__sv_NAME = 0
 def GenericModuleFactory__sget_NAME()
@@ -39,6 +40,10 @@ def GenericModuleFactory__clinit()
     return 0
 end
 def GenericModuleFactory__initFields(this)
+    GenericModuleFactory__uset_lockObject(this, SynchObject__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     return 0
     return 0
 end
@@ -65,15 +70,16 @@ end
 def GenericModuleFactory__m_getInstance_0(this)
     l_genericProfile = 0
     l_inputAutomationActionInterface = 0
-        l_genericProfile = jm_getSelectedGenericProfile_0((jm_getConfigurationJPanel_0(this)))
-        if (jexc != 0) then
-            return 0
-        end
-        l_inputAutomationActionInterface = GenericInputAutomationAction__new_0()
-        if (jexc != 0) then
-            return 0
-        end
-        return GenericInputAutomationWorker__new_4(l_inputAutomationActionInterface, l_genericProfile, NoMotionRectangleConstraints__new_0(), NoImageComparatorConstraints__new_0())
+        
+            l_genericProfile = jm_getSelectedGenericProfile_0((jm_getConfigurationJPanel_0(this)))
+            if (jexc != 0) then
+                return 0
+            end
+            l_inputAutomationActionInterface = GenericInputAutomationAction__new_0()
+            if (jexc != 0) then
+                return 0
+            end
+            return GenericInputAutomationWorker__new_4(l_inputAutomationActionInterface, l_genericProfile, NoMotionRectangleConstraints__new_0(), NoImageComparatorConstraints__new_0())
     return 0
     return 0
 end

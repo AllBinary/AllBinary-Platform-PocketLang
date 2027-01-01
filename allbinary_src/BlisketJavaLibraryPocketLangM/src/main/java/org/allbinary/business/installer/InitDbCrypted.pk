@@ -41,7 +41,7 @@ end
 def InitDbCrypted__init_1(this, p_databaseConnectionInfoInterface)
     l_databaseConnectionInfoInterface = 0
     l_databaseConnectionInfoInterface = p_databaseConnectionInfoInterface
-        AbDatabaseManagement__init_1(this, l_databaseConnectionInfoInterface)
+        AbDatabaseManagement__init_b_1(this, l_databaseConnectionInfoInterface)
         if (jexc != 0) then
             return 0
         end
@@ -115,11 +115,13 @@ def InitDbCrypted__m_addUsers_0(this)
                 break
             end
             if (not (jm_addDbUser_3__hSSS(this, l_CUSTOMERDB, l_CUSTOMERDBUSER, l_CUSTOMERDBPASSWORD) != 0)) then
-                jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_USER(this)), l_CUSTOMERDBUSER), this, InitDbCrypted__uget_METHOD_ADD_USERS(this))
+                jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(InitDbCrypted__uget_UNABLE_TO_CREATE_USER(this), l_CUSTOMERDBUSER), this, InitDbCrypted__uget_METHOD_ADD_USERS(this))
                 if (jexc != 0) then
                     break
                 end
-                return 0
+                jreturn_N76837 = 0
+                if jexc != 0 then break end
+                return jreturn_N76837
             end
             l_INVENTORYDB = jm_getName_0(InitDbCrypted__uget_inventoryDbInitInfo(this))
             if (jexc != 0) then
@@ -134,11 +136,13 @@ def InitDbCrypted__m_addUsers_0(this)
                 break
             end
             if (not (jm_addDbUser_3__hSSS(this, l_INVENTORYDB, l_INVENTORYDBUSER, l_INVENTORYDBPASSWORD) != 0)) then
-                jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_USER(this)), l_INVENTORYDBUSER), this, InitDbCrypted__uget_METHOD_ADD_USERS(this))
+                jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(InitDbCrypted__uget_UNABLE_TO_CREATE_USER(this), l_INVENTORYDBUSER), this, InitDbCrypted__uget_METHOD_ADD_USERS(this))
                 if (jexc != 0) then
                     break
                 end
-                return 0
+                jreturn_N77113 = 0
+                if jexc != 0 then break end
+                return jreturn_N77113
             end
             l_HISTORYDB = jm_getName_0(InitDbCrypted__uget_historyDbInitInfo(this))
             if (jexc != 0) then
@@ -153,11 +157,13 @@ def InitDbCrypted__m_addUsers_0(this)
                 break
             end
             if (not (jm_addDbUser_3__hSSS(this, l_HISTORYDB, l_HISTORYDBUSER, l_HISTORYDBPASSWORD) != 0)) then
-                jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_USER(this)), l_HISTORYDBUSER), this, InitDbCrypted__uget_METHOD_ADD_USERS(this))
+                jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(InitDbCrypted__uget_UNABLE_TO_CREATE_USER(this), l_HISTORYDBUSER), this, InitDbCrypted__uget_METHOD_ADD_USERS(this))
                 if (jexc != 0) then
                     break
                 end
-                return 0
+                jreturn_N77389 = 0
+                if jexc != 0 then break end
+                return jreturn_N77389
             end
             l_STATICPAGESDB = jm_getName_0(InitDbCrypted__uget_staticpagesDbInitInfo(this))
             if (jexc != 0) then
@@ -172,11 +178,13 @@ def InitDbCrypted__m_addUsers_0(this)
                 break
             end
             if (not (jm_addDbUser_3__hSSS(this, l_STATICPAGESDB, l_STATICPAGESDBUSER, l_STATICPAGESDBPASSWORD) != 0)) then
-                jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_USER(this)), l_STATICPAGESDBUSER), this, InitDbCrypted__uget_METHOD_ADD_USERS(this))
+                jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(InitDbCrypted__uget_UNABLE_TO_CREATE_USER(this), l_STATICPAGESDBUSER), this, InitDbCrypted__uget_METHOD_ADD_USERS(this))
                 if (jexc != 0) then
                     break
                 end
-                return 0
+                jreturn_N77665 = 0
+                if jexc != 0 then break end
+                return jreturn_N77665
             end
             l_LOGDB = jm_getName_0(InitDbCrypted__uget_logDbInitInfo(this))
             if (jexc != 0) then
@@ -191,17 +199,21 @@ def InitDbCrypted__m_addUsers_0(this)
                 break
             end
             if (not (jm_addDbUser_3__hSSS(this, l_LOGDB, l_LOGDBUSER, l_LOGDBPASSWORD) != 0)) then
-                jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_USER(this)), l_LOGDBUSER), this, InitDbCrypted__uget_METHOD_ADD_USERS(this))
+                jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(InitDbCrypted__uget_UNABLE_TO_CREATE_USER(this), l_LOGDBUSER), this, InitDbCrypted__uget_METHOD_ADD_USERS(this))
                 if (jexc != 0) then
                     break
                 end
-                return 0
+                jreturn_N77941 = 0
+                if jexc != 0 then break end
+                return jreturn_N77941
             end
             jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jgetf_END(InitDbCrypted__uget_commonStrings(this)), this, InitDbCrypted__uget_METHOD_ADD_USERS(this))
             if (jexc != 0) then
                 break
             end
-            return 1
+            jreturn_N78023 = 1
+            if jexc != 0 then break end
+            return jreturn_N78023
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -258,55 +270,65 @@ def InitDbCrypted__m_addDatabases_0(this)
                 break
             end
             if (not (jm_addDb_1__hS(this, l_CUSTOMERDB) != 0)) then
-                jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE(this)), l_CUSTOMERDB), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this))
+                jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE(this), l_CUSTOMERDB), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this))
                 if (jexc != 0) then
                     break
                 end
-                return 0
+                jreturn_N78570 = 0
+                if jexc != 0 then break end
+                return jreturn_N78570
             end
             l_INVENTORYDB = jm_getName_0(InitDbCrypted__uget_inventoryDbInitInfo(this))
             if (jexc != 0) then
                 break
             end
             if (not (jm_addDb_1__hS(this, l_INVENTORYDB) != 0)) then
-                jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE(this)), l_INVENTORYDB), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this))
+                jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE(this), l_INVENTORYDB), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this))
                 if (jexc != 0) then
                     break
                 end
-                return 0
+                jreturn_N78738 = 0
+                if jexc != 0 then break end
+                return jreturn_N78738
             end
             l_HISTORYDB = jm_getName_0(InitDbCrypted__uget_historyDbInitInfo(this))
             if (jexc != 0) then
                 break
             end
             if (not (jm_addDb_1__hS(this, l_HISTORYDB) != 0)) then
-                jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE(this)), l_HISTORYDB), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this))
+                jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE(this), l_HISTORYDB), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this))
                 if (jexc != 0) then
                     break
                 end
-                return 0
+                jreturn_N78906 = 0
+                if jexc != 0 then break end
+                return jreturn_N78906
             end
             l_STATICPAGESDB = jm_getName_0(InitDbCrypted__uget_staticpagesDbInitInfo(this))
             if (jexc != 0) then
                 break
             end
             if (not (jm_addDb_1__hS(this, l_STATICPAGESDB) != 0)) then
-                jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE(this)), l_STATICPAGESDB), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this))
+                jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE(this), l_STATICPAGESDB), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this))
                 if (jexc != 0) then
                     break
                 end
-                return 0
+                jreturn_N79074 = 0
+                if jexc != 0 then break end
+                return jreturn_N79074
             end
             l_LOGDB = jm_getName_0(InitDbCrypted__uget_logDbInitInfo(this))
             if (jexc != 0) then
                 break
             end
             if (not (jm_addDb_1__hS(this, l_LOGDB) != 0)) then
-                jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE(this)), l_LOGDB), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this))
+                jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE(this), l_LOGDB), this, InitDbCrypted__uget_METHOD_ADD_DATABASES(this))
                 if (jexc != 0) then
                     break
                 end
-                return 0
+                jreturn_N79242 = 0
+                if jexc != 0 then break end
+                return jreturn_N79242
             end
             l_file = jm_getInstance_1__hS(FileFactory__s_getInstance_0(), InitDbCrypted__uget_SQL_FILE(this))
             if (jexc != 0) then
@@ -324,7 +346,9 @@ def InitDbCrypted__m_addDatabases_0(this)
             if (jexc != 0) then
                 break
             end
-            return 1
+            jreturn_N79454 = 1
+            if jexc != 0 then break end
+            return jreturn_N79454
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -418,11 +442,13 @@ def InitDbCrypted__m_addTables_0(this)
             if (jexc != 0) then
                 break
             end
-            jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(jr_strOf(InitDbCrypted__uget_ADD_TABLES_RESULTS_LABEL(this)), jm_toString_0(l_stringBuffer)), this, InitDbCrypted__uget_METHOD_ADD_TABLES(this))
+            jm_putF_3__hSOU(InitDbCrypted__uget_logUtil(this), jr_concat(InitDbCrypted__uget_ADD_TABLES_RESULTS_LABEL(this), jm_toString_0(l_stringBuffer)), this, InitDbCrypted__uget_METHOD_ADD_TABLES(this))
             if (jexc != 0) then
                 break
             end
-            return 1
+            jreturn_N80688 = 1
+            if jexc != 0 then break end
+            return jreturn_N80688
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

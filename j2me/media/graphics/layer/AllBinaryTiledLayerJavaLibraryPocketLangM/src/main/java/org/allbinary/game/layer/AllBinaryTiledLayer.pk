@@ -85,15 +85,15 @@ def AllBinaryTiledLayer__new_5(p_dataId, p_width, p_height, p_cellWidth, p_cellH
     return this
     return 0
 end
-def AllBinaryTiledLayer__m_setCells_1__pA(this, p_mapTwoDArray)
+def AllBinaryTiledLayer__m_setCells_1__pA__xintAA(this, p_mapTwoDArray)
     l_mapTwoDArray = 0
     l_stringBuffer = 0
     l_rows = 0
     l_columns = 0
     l_col = 0
-    jfirst_N70274 = 0
+    jfirst_N70352 = 0
     l_row = 0
-    jfirst_N70282 = 0
+    jfirst_N70360 = 0
     l_mapTwoDArray = p_mapTwoDArray
         l_stringBuffer = StringMaker__new_0()
         if (jexc != 0) then
@@ -144,26 +144,26 @@ def AllBinaryTiledLayer__m_setCells_1__pA(this, p_mapTwoDArray)
             return 0
         end
         l_col = 0
-        jfirst_N70274 = 1
+        jfirst_N70352 = 1
         while true do
-            if (not (jfirst_N70274 != 0)) then
+            if (not (jfirst_N70352 != 0)) then
                 l_col = ji((l_col + 1))
             end
-            jfirst_N70274 = 0
+            jfirst_N70352 = 0
             if (not (l_col < l_columns)) then
                 break
             end
             l_row = 0
-            jfirst_N70282 = 1
+            jfirst_N70360 = 1
             while true do
-                if (not (jfirst_N70282 != 0)) then
+                if (not (jfirst_N70360 != 0)) then
                     l_row = ji((l_row + 1))
                 end
-                jfirst_N70282 = 0
+                jfirst_N70360 = 0
                 if (not (l_row < l_rows)) then
                     break
                 end
-                jm_setCell_3__hIIU(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col))
+                jm_setCell_3__hIIU__xint_int_int(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col))
                 if (jexc != 0) then
                     break
                 end
@@ -178,16 +178,16 @@ def AllBinaryTiledLayer__m_setCells_1__pA(this, p_mapTwoDArray)
     return 0
     return 0
 end
-def AllBinaryTiledLayer__m_updateCells_3__pAII(this, p_mapTwoDArray, p_fromTileId, p_toTileId)
+def AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int(this, p_mapTwoDArray, p_fromTileId, p_toTileId)
     l_mapTwoDArray = 0
     l_fromTileId = 0
     l_toTileId = 0
     l_rows = 0
     l_columns = 0
     l_col = 0
-    jfirst_N70632 = 0
+    jfirst_N70710 = 0
     l_row = 0
-    jfirst_N70640 = 0
+    jfirst_N70718 = 0
     l_mapTwoDArray = p_mapTwoDArray
     l_fromTileId = p_fromTileId
     l_toTileId = p_toTileId
@@ -200,22 +200,22 @@ def AllBinaryTiledLayer__m_updateCells_3__pAII(this, p_mapTwoDArray, p_fromTileI
             return 0
         end
         l_col = 0
-        jfirst_N70632 = 1
+        jfirst_N70710 = 1
         while true do
-            if (not (jfirst_N70632 != 0)) then
+            if (not (jfirst_N70710 != 0)) then
                 l_col = ji((l_col + 1))
             end
-            jfirst_N70632 = 0
+            jfirst_N70710 = 0
             if (not (l_col < l_columns)) then
                 break
             end
             l_row = 0
-            jfirst_N70640 = 1
+            jfirst_N70718 = 1
             while true do
-                if (not (jfirst_N70640 != 0)) then
+                if (not (jfirst_N70718 != 0)) then
                     l_row = ji((l_row + 1))
                 end
-                jfirst_N70640 = 0
+                jfirst_N70718 = 0
                 if (not (l_row < l_rows)) then
                     break
                 end
@@ -224,7 +224,7 @@ def AllBinaryTiledLayer__m_updateCells_3__pAII(this, p_mapTwoDArray, p_fromTileI
                     if (jexc != 0) then
                         break
                     end
-                    jm_setCell_3__hIIU(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col))
+                    jm_setCell_3__hIIU__xint_int_int(this, l_col, l_row, jr_aget(jr_aget(l_mapTwoDArray, l_row), l_col))
                     if (jexc != 0) then
                         break
                     end
@@ -241,17 +241,17 @@ def AllBinaryTiledLayer__m_updateCells_3__pAII(this, p_mapTwoDArray, p_fromTileI
     return 0
 end
 def AllBinaryTiledLayer__m_getName_0(this)
-        return jr_classNameOf(this)
+        return jm_getName_0(Object__m_getClass_0(this))
     return 0
     return 0
 end
-def AllBinaryTiledLayer__m_paint_1__pO(this, p_graphics)
+def AllBinaryTiledLayer__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
     return 0
     return 0
 end
-def AllBinaryTiledLayer__m_paintThreed_1__pO(this, p_graphics)
+def AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
     return 0

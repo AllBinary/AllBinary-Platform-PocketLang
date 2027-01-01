@@ -52,7 +52,7 @@ end
 def ProductStoreAdminUser__init_1(this, p_userHashMap)
     l_userHashMap = 0
     l_userHashMap = p_userHashMap
-        User__init_1(this, l_userHashMap)
+        User__init_b_1(this, l_userHashMap)
         if (jexc != 0) then
             return 0
         end
@@ -71,7 +71,7 @@ def ProductStoreAdminUser__new_1(p_userHashMap)
     return this
     return 0
 end
-def ProductStoreAdminUser__m_validateSession_1__pO(this, p_weblisketSession)
+def ProductStoreAdminUser__m_validateSession_1__pO__xWeblisketSessionInterface(this, p_weblisketSession)
     l_weblisketSession = 0
     l_weblisketSession = p_weblisketSession
         User__m_validateSession_1__hO__xWeblisketSessionInterface(this, l_weblisketSession)
@@ -85,10 +85,10 @@ def ProductStoreAdminUser__m_validateSession_1__pO(this, p_weblisketSession)
     return 0
     return 0
 end
-def ProductStoreAdminUser__m_updateSession_1__pO(this, p_weblisketSession)
+def ProductStoreAdminUser__m_updateSession_1__pO__xWeblisketSessionInterface(this, p_weblisketSession)
     l_weblisketSession = 0
     l_weblisketSession = p_weblisketSession
-        jm_setStoreName_1__hU(l_weblisketSession, jm_getPermissions_0(this))
+        jm_setStoreName_1__hU__xString(l_weblisketSession, jm_getPermissions_0(this))
         if (jexc != 0) then
             return 0
         end

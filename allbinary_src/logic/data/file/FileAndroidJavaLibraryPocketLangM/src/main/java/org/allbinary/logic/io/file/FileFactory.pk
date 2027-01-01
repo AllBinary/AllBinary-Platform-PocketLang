@@ -81,7 +81,9 @@ def FileFactory__m_isFile_1__pS(this, p_path)
             if (jexc != 0) then
                 break
             end
-            return 1
+            jreturn_N69714 = 1
+            if jexc != 0 then break end
+            return jreturn_N69714
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_FileNotFoundException)) != 0)) then
@@ -107,7 +109,7 @@ def FileFactory__m_getFile_1__pS(this, p_filePath)
     return 0
     return 0
 end
-def FileFactory__m_getInstance_2__pOS(this, p_file, p_childFilePath)
+def FileFactory__m_getInstance_2__pOS__xAbFile_String(this, p_file, p_childFilePath)
     l_file = 0
     l_childFilePath = 0
     l_file = p_file

@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.data.tree.dom.document
 # jclass XmlDocumentHelper extends Object
-# jfield XmlDocumentHelper logUtil INDENT_NUMBER indent ignoreDeclaration
+# jfield XmlDocumentHelper lockObject logUtil INDENT_NUMBER indent ignoreDeclaration
 XmlDocumentHelper__sinit = 0
 XmlDocumentHelper__sv_instance = 0
 def XmlDocumentHelper__sget_instance()
@@ -40,6 +40,10 @@ def XmlDocumentHelper__clinit()
     return 0
 end
 def XmlDocumentHelper__initFields(this)
+    XmlDocumentHelper__uset_lockObject(this, Object__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     XmlDocumentHelper__uset_logUtil(this, LogUtil__s_getInstance_0())
     if (jexc != 0) then
         return 0
@@ -86,8 +90,9 @@ def XmlDocumentHelper__m_init_2__pIZ(this, p_indent, p_ignoreDeclaration)
     l_ignoreDeclaration = 0
     l_indent = p_indent
     l_ignoreDeclaration = p_ignoreDeclaration
-        XmlDocumentHelper__uset_indent(this, l_indent)
-        XmlDocumentHelper__uset_ignoreDeclaration(this, l_ignoreDeclaration)
+        
+            XmlDocumentHelper__uset_indent(this, l_indent)
+            XmlDocumentHelper__uset_ignoreDeclaration(this, l_ignoreDeclaration)
     return 0
     return 0
 end
@@ -96,19 +101,30 @@ def XmlDocumentHelper__m_createTransformer_2__pIZ(this, p_indent, p_ignoreDeclar
     l_ignoreDeclaration = 0
     l_booleanFactory = 0
     l_transformerFactory = 0
+    l_e = 0
     l_transformer = 0
-    jtmp_N69191 = 0
+    jtmp_N72297 = 0
     l_indent = p_indent
     l_ignoreDeclaration = p_ignoreDeclaration
         l_booleanFactory = BooleanFactory__s_getInstance_0()
         if (jexc != 0) then
             return 0
         end
-        l_transformerFactory = TransformerFactory__s_newInstance_0()
+        l_transformerFactory = jm_newTransformerFactory_0(XslHelper__s_getInstance_0())
         if (jexc != 0) then
             return 0
         end
-        jm_setAttribute_2__hSI(l_transformerFactory, XmlDocumentHelper__uget_INDENT_NUMBER(this), l_indent)
+        while true do
+            jm_setAttribute_2__hSI(l_transformerFactory, XmlDocumentHelper__uget_INDENT_NUMBER(this), l_indent)
+            if (jexc != 0) then
+                break
+            end
+            break
+        end
+        if ((jexc != 0) and ((jr_catch(jcid_IllegalArgumentException)) != 0)) then
+            l_e = jexc
+            jexc = 0
+        end
         if (jexc != 0) then
             return 0
         end
@@ -116,16 +132,16 @@ def XmlDocumentHelper__m_createTransformer_2__pIZ(this, p_indent, p_ignoreDeclar
         if (jexc != 0) then
             return 0
         end
-        jm_setOutputProperty_2__hUS(l_transformer, OutputKeys__sget_ENCODING(), jgetf_UTF_8(CharacterSetData__s_getInstance_0()))
+        jm_setOutputProperty_2__hSS(l_transformer, OutputKeys__sget_ENCODING(), jgetf_UTF_8(CharacterSetData__s_getInstance_0()))
         if (jexc != 0) then
             return 0
         end
         if (l_ignoreDeclaration != 0) then
-            jtmp_N69191 = jgetf_YES(l_booleanFactory)
+            jtmp_N72297 = jgetf_YES(l_booleanFactory)
         else
-            jtmp_N69191 = jgetf_NO(l_booleanFactory)
+            jtmp_N72297 = jgetf_NO(l_booleanFactory)
         end
-        jm_setOutputProperty_2__hUU(l_transformer, OutputKeys__sget_OMIT_XML_DECLARATION(), jtmp_N69191)
+        jm_setOutputProperty_2__hSU__xString_String(l_transformer, OutputKeys__sget_OMIT_XML_DECLARATION(), jtmp_N72297)
         if (jexc != 0) then
             return 0
         end
@@ -156,7 +172,7 @@ def XmlDocumentHelper__m_format_1__pS(this, p_xmlString)
     return 0
     return 0
 end
-def XmlDocumentHelper__m_formatWithTransformer_2__pSO(this, p_xmlString, p_transformer)
+def XmlDocumentHelper__m_formatWithTransformer_2__pSO__xString_Transformer(this, p_xmlString, p_transformer)
     l_xmlString = 0
     l_transformer = 0
     l_src = 0
@@ -207,7 +223,7 @@ def XmlDocumentHelper__s_toString_1__pO(p_document)
             if (jexc != 0) then
                 break
             end
-            l_copyTransformerFactory = TransformerFactory__s_newInstance_0()
+            l_copyTransformerFactory = jm_newTransformerFactory_0(XslHelper__s_getInstance_0())
             if (jexc != 0) then
                 break
             end
@@ -219,7 +235,9 @@ def XmlDocumentHelper__s_toString_1__pO(p_document)
             if (jexc != 0) then
                 break
             end
-            return jm_toString_0(l_byteArrayOutputStream)
+            jreturn_N73504 = jm_toString_0(l_byteArrayOutputStream)
+            if jexc != 0 then break end
+            return jreturn_N73504
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

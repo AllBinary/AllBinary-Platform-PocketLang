@@ -50,7 +50,7 @@ def AllBinaryJ2METiledLayer__init_4(this, p_dataId, p_tiledLayer, p_mapTwoDArray
         AllBinaryJ2METiledLayer__initFields(this)
         AllBinaryJ2METiledLayer__uset_tiledLayerP(this, l_tiledLayer)
         AllBinaryJ2METiledLayer__uset_debugColor(this, l_debugColor)
-        jm_setCells_1__hA(this, l_mapTwoDArray)
+        jm_setCells_1__hA__xintAA(this, l_mapTwoDArray)
         if (jexc != 0) then
             return 0
         end
@@ -68,7 +68,7 @@ def AllBinaryJ2METiledLayer__new_4(p_dataId, p_tiledLayer, p_mapTwoDArray, p_deb
     return this
     return 0
 end
-def AllBinaryJ2METiledLayer__m_paint_1__pO(this, p_graphics)
+def AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
         jm_paint_1__hO__xGraphics(AllBinaryJ2METiledLayer__uget_tiledLayerP(this), l_graphics)
@@ -78,7 +78,7 @@ def AllBinaryJ2METiledLayer__m_paint_1__pO(this, p_graphics)
     return 0
     return 0
 end
-def AllBinaryJ2METiledLayer__m_paintDebug_1__pO(this, p_graphics)
+def AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_font = 0
     l_x = 0
@@ -94,9 +94,9 @@ def AllBinaryJ2METiledLayer__m_paintDebug_1__pO(this, p_graphics)
     l_commonSeps = 0
     l_stringMaker = 0
     l_rowIndex = 0
-    jfirst_N70553 = 0
+    jfirst_N70689 = 0
     l_columnIndex = 0
-    jfirst_N70586 = 0
+    jfirst_N70722 = 0
     l_graphics = p_graphics
         l_font = jm_getFont_0(l_graphics)
         if (jexc != 0) then
@@ -147,25 +147,25 @@ def AllBinaryJ2METiledLayer__m_paintDebug_1__pO(this, p_graphics)
             return 0
         end
         l_rowIndex = l_firstRow
-        jfirst_N70553 = 1
+        jfirst_N70689 = 1
         while true do
-            if (not (jfirst_N70553 != 0)) then
+            if (not (jfirst_N70689 != 0)) then
                 l_rowIndex = ji((l_rowIndex + 1))
                 l_y = ji((l_y + l_tileHeight))
             end
-            jfirst_N70553 = 0
+            jfirst_N70689 = 0
             if (not (l_rowIndex < l_totalRows)) then
                 break
             end
             l_x = l_x0
             l_columnIndex = l_firstColumn
-            jfirst_N70586 = 1
+            jfirst_N70722 = 1
             while true do
-                if (not (jfirst_N70586 != 0)) then
+                if (not (jfirst_N70722 != 0)) then
                     l_columnIndex = ji((l_columnIndex + 1))
                     l_x = ji((l_x + l_tileWidth))
                 end
-                jfirst_N70586 = 0
+                jfirst_N70722 = 0
                 if (not (l_columnIndex < l_totalColumns)) then
                     break
                 end

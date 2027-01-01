@@ -122,7 +122,7 @@ def AllBinaryJ2SEImageRotationAnimation__new_5(p_originalImage, p_image, p_angle
     return this
     return 0
 end
-def AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO(this, p_basicColor)
+def AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor)
     l_basicColor = 0
     l_changed = 0
     l_basicColor = p_basicColor
@@ -147,7 +147,7 @@ def AllBinaryJ2SEImageRotationAnimation__m_setBasicColorP_1__pO(this, p_basicCol
     return 0
     return 0
 end
-def AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO(this, p_basicColor)
+def AllBinaryJ2SEImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor(this, p_basicColor)
     l_basicColor = 0
     l_changed = 0
     l_basicColor = p_basicColor
@@ -266,15 +266,15 @@ def AllBinaryJ2SEImageRotationAnimation__m_updateImage_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_updateAlpha_5__hOUOIU(AllBinaryJ2SEImageRotationAnimation__uget_alphaProcessor(this), AllBinaryJ2SEImageRotationAnimation__uget_imageModifierUtil(this), NullImage__sget_NULL_IMAGE(), jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), AllBinaryJ2SEImageRotationAnimation__uget_bufferedImageIndex(this)), 0, AllBinaryJ2SEImageRotationAnimation__uget_alphaP(this))
+        jm_updateAlpha_5__hOUOIU__xImageModifierUtil_Image_Image_int_int(AllBinaryJ2SEImageRotationAnimation__uget_alphaProcessor(this), AllBinaryJ2SEImageRotationAnimation__uget_imageModifierUtil(this), NullImage__sget_NULL_IMAGE(), jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), AllBinaryJ2SEImageRotationAnimation__uget_bufferedImageIndex(this)), 0, AllBinaryJ2SEImageRotationAnimation__uget_alphaP(this))
         if (jexc != 0) then
             return 0
         end
-        jm_updateColor_5__hOUOIU(AllBinaryJ2SEImageRotationAnimation__uget_setColorProcessor(this), AllBinaryJ2SEImageRotationAnimation__uget_imageModifierUtil(this), NullImage__sget_NULL_IMAGE(), jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), AllBinaryJ2SEImageRotationAnimation__uget_bufferedImageIndex(this)), 0, AllBinaryJ2SEImageRotationAnimation__uget_basicColor(this))
+        jm_updateColor_5__hOUOIU__xImageModifierUtil_Image_Image_int_BasicColor(AllBinaryJ2SEImageRotationAnimation__uget_setColorProcessor(this), AllBinaryJ2SEImageRotationAnimation__uget_imageModifierUtil(this), NullImage__sget_NULL_IMAGE(), jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), AllBinaryJ2SEImageRotationAnimation__uget_bufferedImageIndex(this)), 0, AllBinaryJ2SEImageRotationAnimation__uget_basicColor(this))
         if (jexc != 0) then
             return 0
         end
-        jm_updateColor_5__hOUOIU(AllBinaryJ2SEImageRotationAnimation__uget_changeColorProcessor(this), AllBinaryJ2SEImageRotationAnimation__uget_imageModifierUtil(this), NullImage__sget_NULL_IMAGE(), jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), AllBinaryJ2SEImageRotationAnimation__uget_bufferedImageIndex(this)), 0, AllBinaryJ2SEImageRotationAnimation__uget_changeBasicColorP(this))
+        jm_updateColor_5__hOUOIU__xImageModifierUtil_Image_Image_int_BasicColor(AllBinaryJ2SEImageRotationAnimation__uget_changeColorProcessor(this), AllBinaryJ2SEImageRotationAnimation__uget_imageModifierUtil(this), NullImage__sget_NULL_IMAGE(), jr_aget(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this), AllBinaryJ2SEImageRotationAnimation__uget_bufferedImageIndex(this)), 0, AllBinaryJ2SEImageRotationAnimation__uget_changeBasicColorP(this))
         if (jexc != 0) then
             return 0
         end
@@ -312,14 +312,14 @@ def AllBinaryJ2SEImageRotationAnimation__m_swap_0(this)
     return 0
     return 0
 end
-def AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+def AllBinaryJ2SEImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
     l_graphics = 0
     l_x = 0
     l_y = 0
     l_graphics = p_graphics
     l_x = p_x
     l_y = p_y
-        jm_drawImage_4__hOIIU(l_graphics, AllBinaryJ2SEImageRotationAnimation__uget_imageToShow(this), l_x, l_y, AllBinaryJ2SEImageRotationAnimation__uget_anchor(this))
+        jm_drawImage_4__hOIIU__xImage_int_int_int(l_graphics, AllBinaryJ2SEImageRotationAnimation__uget_imageToShow(this), l_x, l_y, AllBinaryJ2SEImageRotationAnimation__uget_anchor(this))
         if (jexc != 0) then
             return 0
         end
@@ -330,9 +330,9 @@ def AllBinaryJ2SEImageRotationAnimation__m_close_0(this)
     l_disposalUtil = 0
     l_size2 = 0
     l_index = 0
-    jfirst_N77868 = 0
+    jfirst_N77948 = 0
     l_size = 0
-    jfirst_N78037 = 0
+    jfirst_N78117 = 0
         ImageBaseRotationAnimation__m_close_0(this)
         if (jexc != 0) then
             return 0
@@ -343,12 +343,12 @@ def AllBinaryJ2SEImageRotationAnimation__m_close_0(this)
         end
         l_size2 = jr_alen(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this))
         l_index = 0
-        jfirst_N77868 = 1
+        jfirst_N77948 = 1
         while true do
-            if (not (jfirst_N77868 != 0)) then
+            if (not (jfirst_N77948 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N77868 = 0
+            jfirst_N77948 = 0
             if (not (l_index < l_size2)) then
                 break
             end
@@ -362,12 +362,12 @@ def AllBinaryJ2SEImageRotationAnimation__m_close_0(this)
         end
         l_size = jr_alen(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this))
         l_index = 0
-        jfirst_N78037 = 1
+        jfirst_N78117 = 1
         while true do
-            if (not (jfirst_N78037 != 0)) then
+            if (not (jfirst_N78117 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N78037 = 0
+            jfirst_N78117 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -394,9 +394,9 @@ def AllBinaryJ2SEImageRotationAnimation__m_finalize_0(this)
     l_disposalUtil = 0
     l_size2 = 0
     l_index = 0
-    jfirst_N78386 = 0
+    jfirst_N78466 = 0
     l_size = 0
-    jfirst_N78555 = 0
+    jfirst_N78635 = 0
         ImageBaseRotationAnimation__m_finalize_0(this)
         if (jexc != 0) then
             return 0
@@ -407,12 +407,12 @@ def AllBinaryJ2SEImageRotationAnimation__m_finalize_0(this)
         end
         l_size2 = jr_alen(AllBinaryJ2SEImageRotationAnimation__uget_twoImages(this))
         l_index = 0
-        jfirst_N78386 = 1
+        jfirst_N78466 = 1
         while true do
-            if (not (jfirst_N78386 != 0)) then
+            if (not (jfirst_N78466 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N78386 = 0
+            jfirst_N78466 = 0
             if (not (l_index < l_size2)) then
                 break
             end
@@ -426,12 +426,12 @@ def AllBinaryJ2SEImageRotationAnimation__m_finalize_0(this)
         end
         l_size = jr_alen(AllBinaryJ2SEImageRotationAnimation__uget_originalImageArray(this))
         l_index = 0
-        jfirst_N78555 = 1
+        jfirst_N78635 = 1
         while true do
-            if (not (jfirst_N78555 != 0)) then
+            if (not (jfirst_N78635 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N78555 = 0
+            jfirst_N78635 = 0
             if (not (l_index < l_size)) then
                 break
             end

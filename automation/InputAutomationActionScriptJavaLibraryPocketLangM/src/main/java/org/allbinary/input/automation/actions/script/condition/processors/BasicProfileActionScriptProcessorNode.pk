@@ -76,7 +76,7 @@ def BasicProfileActionScriptProcessorNode__new_0()
     return this
     return 0
 end
-def BasicProfileActionScriptProcessorNode__m_toXmlNode_1__pO(this, p_document)
+def BasicProfileActionScriptProcessorNode__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_document = p_document

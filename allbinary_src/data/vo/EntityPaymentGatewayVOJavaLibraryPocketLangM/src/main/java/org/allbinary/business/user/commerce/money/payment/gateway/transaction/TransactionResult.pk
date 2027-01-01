@@ -244,7 +244,7 @@ def TransactionResult__m_getValues_0(this)
     l_valueVector = 0
     l_size = 0
     l_i = 0
-    jfirst_N71551 = 0
+    jfirst_N73447 = 0
     l_key = 0
     l_stringUtil = 0
         l_keyVector = jm_getAllPossibleKeys_0(this)
@@ -260,12 +260,12 @@ def TransactionResult__m_getValues_0(this)
             return 0
         end
         l_i = 0
-        jfirst_N71551 = 1
+        jfirst_N73447 = 1
         while true do
-            if (not (jfirst_N71551 != 0)) then
+            if (not (jfirst_N73447 != 0)) then
                 l_i = ji((l_i + 1))
             end
-            jfirst_N71551 = 0
+            jfirst_N73447 = 0
             if (not (l_i < l_size)) then
                 break
             end
@@ -274,7 +274,7 @@ def TransactionResult__m_getValues_0(this)
                 break
             end
             if (jm_containsKey_1__hS(TransactionResult__uget_keyValuePairs(this), l_key) != 0) then
-                jm_add_1__hU(l_valueVector, jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), l_key))
+                jm_add_1__hU__xObject(l_valueVector, jm_get_1__hS(TransactionResult__uget_keyValuePairs(this), l_key))
                 if (jexc != 0) then
                     break
                 end

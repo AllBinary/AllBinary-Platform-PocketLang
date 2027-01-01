@@ -68,7 +68,7 @@ def NullRTSGameLayerPositionFinder__new_0()
     return this
     return 0
 end
-def NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO(this, p_geographicMapCellPosition)
+def NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition)
     l_geographicMapCellPosition = 0
     l_layerInterface = 0
     l_geographicMapCellPosition = p_geographicMapCellPosition

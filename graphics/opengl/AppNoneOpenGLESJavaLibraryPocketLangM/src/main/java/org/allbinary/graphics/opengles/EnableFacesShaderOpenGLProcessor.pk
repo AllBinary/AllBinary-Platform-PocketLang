@@ -54,7 +54,7 @@ def EnableFacesShaderOpenGLProcessor__new_0()
     return this
     return 0
 end
-def EnableFacesShaderOpenGLProcessor__m_process_2__pOO(this, p_gl, p_anyType)
+def EnableFacesShaderOpenGLProcessor__m_process_2__pOO__xGL10_Any(this, p_gl, p_anyType)
     l_gl = 0
     l_anyType = 0
     l_gl = p_gl

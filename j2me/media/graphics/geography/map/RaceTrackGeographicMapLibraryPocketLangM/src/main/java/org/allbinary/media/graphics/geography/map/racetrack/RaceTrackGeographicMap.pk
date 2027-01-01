@@ -73,7 +73,7 @@ def RaceTrackGeographicMap__m_getCustomMapGenerator_0(this)
     return 0
     return 0
 end
-def RaceTrackGeographicMap__m_isValid_1__pO(this, p_geographicMapCellPosition)
+def RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition)
     l_geographicMapCellPosition = 0
     l_customMapArray = 0
     l_stringBuffer = 0

@@ -56,7 +56,7 @@ def InputPersistance__new_1(p_name)
     return this
     return 0
 end
-def InputPersistance__m_loadAll_1__pO(this, p_abeClientInformation)
+def InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_recordStore = 0
     l_recordEnum = 0
@@ -65,11 +65,11 @@ def InputPersistance__m_loadAll_1__pO(this, p_abeClientInformation)
     l_smallIntegerSingletonFactory = 0
     l_id = 0
     l_abeClientInformation = p_abeClientInformation
-        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hUZ__xString_boolean(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
         if (jexc != 0) then
             return 0
         end
-        l_recordEnum = jm_enumerateRecords_3__hUUZ(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1)
+        l_recordEnum = jm_enumerateRecords_3__hUUZ__xNullRecordFilter_NullRecordComparator_boolean(l_recordStore, NullRecordFilter__sget_NULL_RECORD_FILTER(), NullRecordComparator__sget_NULL_RECORD_COMPARATOR(), 1)
         if (jexc != 0) then
             return 0
         end
@@ -104,7 +104,7 @@ def InputPersistance__m_loadAll_1__pO(this, p_abeClientInformation)
             if (jexc != 0) then
                 break
             end
-            jm_add_1__hU(InputPersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id))
+            jm_add_1__hU__xInteger(InputPersistance__uget_idList(this), jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id))
             if (jexc != 0) then
                 break
             end
@@ -119,7 +119,7 @@ def InputPersistance__m_loadAll_1__pO(this, p_abeClientInformation)
     return 0
     return 0
 end
-def InputPersistance__m_save_2__pOO(this, p_abeClientInformation, p_hashtable)
+def InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable(this, p_abeClientInformation, p_hashtable)
     l_abeClientInformation = 0
     l_hashtable = 0
     l_recordStore = 0
@@ -129,16 +129,16 @@ def InputPersistance__m_save_2__pOO(this, p_abeClientInformation, p_hashtable)
     l_inputObjectArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N71295 = 0
+    jfirst_N72033 = 0
     l_index2 = 0
-    jfirst_N71420 = 0
+    jfirst_N72158 = 0
     l_abeClientInformation = p_abeClientInformation
     l_hashtable = p_hashtable
         PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_NOT_SAVING(InputPersistance__uget_persistanceStrings(this))), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_SAVE(InputPersistance__uget_commonStrings(this)))
         if (jexc != 0) then
             return 0
         end
-        l_recordStore = RecordStore__s_openRecordStore_2__hUZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
+        l_recordStore = RecordStore__s_openRecordStore_2__hUZ__xString_boolean(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1)
         if (jexc != 0) then
             return 0
         end
@@ -151,12 +151,12 @@ def InputPersistance__m_save_2__pOO(this, p_abeClientInformation, p_hashtable)
         end
         l_size = jr_alen(l_inputObjectArray)
         l_index = 0
-        jfirst_N71295 = 1
+        jfirst_N72033 = 1
         while true do
-            if (not (jfirst_N71295 != 0)) then
+            if (not (jfirst_N72033 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71295 = 0
+            jfirst_N72033 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -169,12 +169,12 @@ def InputPersistance__m_save_2__pOO(this, p_abeClientInformation, p_hashtable)
                 break
             end
             l_index2 = 0
-            jfirst_N71420 = 1
+            jfirst_N72158 = 1
             while true do
-                if (not (jfirst_N71420 != 0)) then
+                if (not (jfirst_N72158 != 0)) then
                     l_index2 = ji((l_index2 + 1))
                 end
-                jfirst_N71420 = 0
+                jfirst_N72158 = 0
                 if (not (l_index2 < jm_size_0(l_list))) then
                     break
                 end

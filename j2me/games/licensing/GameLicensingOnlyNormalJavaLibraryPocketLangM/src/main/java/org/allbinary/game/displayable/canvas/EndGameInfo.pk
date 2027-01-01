@@ -66,7 +66,7 @@ def EndGameInfo__new_0()
     return this
     return 0
 end
-def EndGameInfo__m_update_2__pOO(this, p_gameInfo, p_myCanvas)
+def EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas(this, p_gameInfo, p_myCanvas)
     l_gameInfo = 0
     l_myCanvas = 0
     l_gameInfo = p_gameInfo

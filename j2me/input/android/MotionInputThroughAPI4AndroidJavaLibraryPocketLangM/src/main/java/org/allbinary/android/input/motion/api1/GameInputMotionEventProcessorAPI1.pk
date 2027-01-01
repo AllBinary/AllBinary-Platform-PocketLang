@@ -83,7 +83,7 @@ def GameInputMotionEventProcessorAPI1__new_0()
     return this
     return 0
 end
-def GameInputMotionEventProcessorAPI1__m_process_1__pO(this, p_motionEvent)
+def GameInputMotionEventProcessorAPI1__m_process_1__pO__xMotionEvent(this, p_motionEvent)
     l_motionEvent = 0
     l_x = 0
     l_y = 0

@@ -97,7 +97,7 @@ def InitializeCloud__m_initialize_5__pSZZII(this, p_cloud, p_overwriteNewer, p_o
     l_end = 0
     l_nextFile = 0
     l_index = 0
-    jfirst_N71550 = 0
+    jfirst_N71563 = 0
     l_e = 0
     l_cloud = p_cloud
     l_overwriteNewer = p_overwriteNewer
@@ -198,12 +198,12 @@ def InitializeCloud__m_initialize_5__pSZZII(this, p_cloud, p_overwriteNewer, p_o
                 end
                 l_nextFile = 0
                 l_index = l_start
-                jfirst_N71550 = 1
+                jfirst_N71563 = 1
                 while true do
-                    if (not (jfirst_N71550 != 0)) then
+                    if (not (jfirst_N71563 != 0)) then
                         l_index = ji((l_index + 1))
                     end
-                    jfirst_N71550 = 0
+                    jfirst_N71563 = 0
                     if (not (l_index < l_end)) then
                         break
                     end
@@ -227,7 +227,9 @@ def InitializeCloud__m_initialize_5__pSZZII(this, p_cloud, p_overwriteNewer, p_o
                     break
                 end
             end
-            return 1
+            jreturn_N71846 = 1
+            if jexc != 0 then break end
+            return jreturn_N71846
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

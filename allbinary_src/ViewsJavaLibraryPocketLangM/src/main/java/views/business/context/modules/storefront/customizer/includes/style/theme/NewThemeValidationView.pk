@@ -72,13 +72,15 @@ def NewThemeValidationView__m_isValid_0(this)
             if (jexc != 0) then
                 break
             end
-            return 1
+            jreturn_N71871 = 1
+            if jexc != 0 then break end
+            return jreturn_N71871
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(NewThemeValidationView__uget_logUtil(this), jr_str(jr_lit("jls_3d7dc30b9b4abc2a")), this, jgetf_IS_VALID(NewThemeValidationView__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -100,17 +102,19 @@ def NewThemeValidationView__m_validationInfo_0(this)
             if (jexc != 0) then
                 break
             end
-            jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(NewThemeValidationView__uget_styleValidationInterface(this)))
+            jm_append_1__hU__xString(l_stringBuffer, jm_validationInfo_0(NewThemeValidationView__uget_styleValidationInterface(this)))
             if (jexc != 0) then
                 break
             end
-            return jm_toString_0(l_stringBuffer)
+            jreturn_N72190 = jm_toString_0(l_stringBuffer)
+            if jexc != 0 then break end
+            return jreturn_N72190
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(NewThemeValidationView__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -129,7 +133,7 @@ def NewThemeValidationView__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def NewThemeValidationView__m_toValidationInfoNode_1__pO(this, p_document)
+def NewThemeValidationView__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0

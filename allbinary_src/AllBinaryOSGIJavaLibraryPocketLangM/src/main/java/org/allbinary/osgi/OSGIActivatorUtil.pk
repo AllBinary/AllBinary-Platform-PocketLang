@@ -57,7 +57,7 @@ def OSGIActivatorUtil__s_registerAsService_3__pOOS(p_bundleContext, p_anyType, p
     l_bundleContext = p_bundleContext
     l_anyType = p_anyType
     l_serviceName = p_serviceName
-        OSGIActivatorUtil__s_registerAsService_4__hOOSU(l_bundleContext, l_anyType, l_serviceName, jm_createHashtable_0(StdUtil__s_getInstance_0()))
+        OSGIActivatorUtil__s_registerAsService_4__hOOSU__xBundleContext_Any_String_ABHashtable(l_bundleContext, l_anyType, l_serviceName, jm_createHashtable_0(StdUtil__s_getInstance_0()))
         if (jexc != 0) then
             return 0
         end

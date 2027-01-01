@@ -95,7 +95,7 @@ def BasicWorkFlow__init_2(this, p_hashMap, p_pageContext)
         if (jexc != 0) then
             return 0
         end
-        l_requestHashMap = jm_toHashMap_0(RequestParams__new_1(l_pageContext))
+        l_requestHashMap = jm_toHashMap_0(RequestParams__new_b_1(l_pageContext))
         if (jexc != 0) then
             return 0
         end
@@ -246,7 +246,7 @@ def BasicWorkFlow__m_toHashMap_0(this)
     return 0
     return 0
 end
-def BasicWorkFlow__m_toXmlNode_1__pO(this, p_document)
+def BasicWorkFlow__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_hashMap = 0
     l_keySet = 0
@@ -254,7 +254,7 @@ def BasicWorkFlow__m_toXmlNode_1__pO(this, p_document)
     l_nameArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N74795 = 0
+    jfirst_N77499 = 0
     l_name = 0
     l_value = 0
     l_e = 0
@@ -278,12 +278,12 @@ def BasicWorkFlow__m_toXmlNode_1__pO(this, p_document)
             end
             l_size = jr_alen(l_nameArray)
             l_index = 0
-            jfirst_N74795 = 1
+            jfirst_N77499 = 1
             while true do
-                if (not (jfirst_N74795 != 0)) then
+                if (not (jfirst_N77499 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N74795 = 0
+                jfirst_N77499 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -295,7 +295,7 @@ def BasicWorkFlow__m_toXmlNode_1__pO(this, p_document)
                 if (jexc != 0) then
                     break
                 end
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
+                jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
                 if (jexc != 0) then
                     break
                 end
@@ -303,13 +303,15 @@ def BasicWorkFlow__m_toXmlNode_1__pO(this, p_document)
             if (jexc != 0) then
                 break
             end
-            return l_node
+            jreturn_N77764 = l_node
+            if jexc != 0 then break end
+            return jreturn_N77764
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(BasicWorkFlow__uget_logUtil(this), jgetf_EXCEPTION(BasicWorkFlow__uget_commonStrings(this)), this, jr_str(jr_lit("jls_dd783253a05324a0")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -326,13 +328,15 @@ end
 def BasicWorkFlow__m_toXmlDoc_0(this)
     l_e = 0
         while true do
-            return BasicWorkFlow__uget_workFlowDoc(this)
+            jreturn_N78014 = BasicWorkFlow__uget_workFlowDoc(this)
+            if jexc != 0 then break end
+            return jreturn_N78014
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(BasicWorkFlow__uget_logUtil(this), jgetf_EXCEPTION(BasicWorkFlow__uget_commonStrings(this)), this, jr_str(jr_lit("jls_2518b2036f90294a")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -354,13 +358,15 @@ def BasicWorkFlow__m_isValid_0(this)
             if (BasicWorkFlow__uget_workFlowName(this) == 0) then
                 l_returnBoolean = 0
             end
-            return l_returnBoolean
+            jreturn_N78336 = l_returnBoolean
+            if jexc != 0 then break end
+            return jreturn_N78336
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(BasicWorkFlow__uget_logUtil(this), jr_str(jr_lit("jls_3d7dc30b9b4abc2a")), this, jgetf_IS_VALID(BasicWorkFlow__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -388,13 +394,15 @@ def BasicWorkFlow__m_validationInfo_0(this)
                 break
             end
             end
-            return jm_toString_0(l_stringBuffer)
+            jreturn_N78655 = jm_toString_0(l_stringBuffer)
+            if jexc != 0 then break end
+            return jreturn_N78655
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(BasicWorkFlow__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -413,7 +421,7 @@ def BasicWorkFlow__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def BasicWorkFlow__m_toValidationInfoNode_1__pO(this, p_document)
+def BasicWorkFlow__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0

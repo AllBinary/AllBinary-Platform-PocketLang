@@ -70,7 +70,7 @@ def MultiSelectPaintable__new_0()
     return this
     return 0
 end
-def MultiSelectPaintable__m_updateMeasurement_1__pO(this, p_graphics)
+def MultiSelectPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
@@ -93,15 +93,15 @@ def MultiSelectPaintable__m_updateMeasurement_1__pO(this, p_graphics)
     return 0
     return 0
 end
-def MultiSelectPaintable__m_update_1__pO(this, p_list)
+def MultiSelectPaintable__m_update_1__pO__xBasicArrayList(this, p_list)
     l_list = 0
     l_size = 0
     l_index = 0
-    jfirst_N77804 = 0
+    jfirst_N77915 = 0
     l_rtsLayer = 0
     l_COMMA_SEP = 0
     l_stringBuffer = 0
-    jfirst_N78161 = 0
+    jfirst_N78272 = 0
     l_rootName = 0
     l_list = p_list
         jm_clear_0(this)
@@ -117,12 +117,12 @@ def MultiSelectPaintable__m_update_1__pO(this, p_list)
             return 0
         end
         l_index = ji((jm_size_0(l_list) - 1))
-        jfirst_N77804 = 1
+        jfirst_N77915 = 1
         while true do
-            if (not (jfirst_N77804 != 0)) then
+            if (not (jfirst_N77915 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N77804 = 0
+            jfirst_N77915 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -149,12 +149,12 @@ def MultiSelectPaintable__m_update_1__pO(this, p_list)
             return 0
         end
         l_index = ji((jm_size_0(MultiSelectPaintable__uget_rootNameList(this)) - 1))
-        jfirst_N78161 = 1
+        jfirst_N78272 = 1
         while true do
-            if (not (jfirst_N78161 != 0)) then
+            if (not (jfirst_N78272 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N78161 = 0
+            jfirst_N78272 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -191,14 +191,14 @@ def MultiSelectPaintable__m_clear_0(this)
     return 0
     return 0
 end
-def MultiSelectPaintable__m_paint_1__pO(this, p_graphics)
+def MultiSelectPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
         jm_setColor_1__hI(l_graphics, MultiSelectPaintable__uget_backgroundColor(this))
         if (jexc != 0) then
             return 0
         end
-        jm_drawRect_4__hIUII(l_graphics, jm_getX_0(this), MultiSelectPaintable__uget_y(this), jm_getWidth_0(this), jm_getHeight_0(this))
+        jm_drawRect_4__hIUII__xint_int_int_int(l_graphics, jm_getX_0(this), MultiSelectPaintable__uget_y(this), jm_getWidth_0(this), jm_getHeight_0(this))
         if (jexc != 0) then
             return 0
         end
@@ -206,15 +206,15 @@ def MultiSelectPaintable__m_paint_1__pO(this, p_graphics)
         if (jexc != 0) then
             return 0
         end
-        jm_drawString_4__hSUUI(l_graphics, MultiSelectPaintable__uget_TOTAL(this), MultiSelectPaintable__uget_textX(this), MultiSelectPaintable__uget_y(this), 0)
+        jm_drawString_4__hSUUI__xString_int_int_int(l_graphics, MultiSelectPaintable__uget_TOTAL(this), MultiSelectPaintable__uget_textX(this), MultiSelectPaintable__uget_y(this), 0)
         if (jexc != 0) then
             return 0
         end
-        jm_drawChars_6__hAIIUUI(l_graphics, MultiSelectPaintable__uget_totalCharArray(this), 0, jm_getCurrentTotalDigits_0(jm_getPrimitiveLongUtil_0(this)), ji((MultiSelectPaintable__uget_textX(this) + MultiSelectPaintable__uget_totalWidth(this))), MultiSelectPaintable__uget_y(this), 0)
+        jm_drawChars_6__hAIIPUI__xcharA_int_int_int_int_int(l_graphics, MultiSelectPaintable__uget_totalCharArray(this), 0, jm_getCurrentTotalDigits_0(jm_getPrimitiveLongUtil_0(this)), ji((MultiSelectPaintable__uget_textX(this) + MultiSelectPaintable__uget_totalWidth(this))), MultiSelectPaintable__uget_y(this), 0)
         if (jexc != 0) then
             return 0
         end
-        jm_drawString_4__hSUII(l_graphics, MultiSelectPaintable__uget_rootNamesString(this), MultiSelectPaintable__uget_textX(this), MultiSelectPaintable__uget_textLine2Y(this), 0)
+        jm_drawString_4__hSUII__xString_int_int_int(l_graphics, MultiSelectPaintable__uget_rootNamesString(this), MultiSelectPaintable__uget_textX(this), MultiSelectPaintable__uget_textLine2Y(this), 0)
         if (jexc != 0) then
             return 0
         end

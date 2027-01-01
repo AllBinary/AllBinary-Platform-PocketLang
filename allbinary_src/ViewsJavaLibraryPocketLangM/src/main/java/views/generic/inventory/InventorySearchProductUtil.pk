@@ -80,7 +80,7 @@ def InventorySearchProductUtil__s_getInstance_0()
     return 0
     return 0
 end
-def InventorySearchProductUtil__m_getProduct_3__pOOS(this, p_abeClientInformation, p_searchRequest, p_product)
+def InventorySearchProductUtil__m_getProduct_3__pOOS__xAbeClientInformationInterface_SearchRequest_String(this, p_abeClientInformation, p_searchRequest, p_product)
     l_abeClientInformation = 0
     l_searchRequest = 0
     l_product = 0
@@ -107,11 +107,11 @@ def InventorySearchProductUtil__m_getProduct_3__pOOS(this, p_abeClientInformatio
                 if (jexc != 0) then
                     break
                 end
-                jm_appendChild_1__hU(jm_getBaseNode_0(l_viewDocumentInterface), jm_toXmlNode_1__hU(BasicItemView__new_2(l_itemInterface, BasicArrayListD__new_0()), jm_getDoc_0(l_viewDocumentInterface)))
+                jm_appendChild_1__hU__xNode(jm_getBaseNode_0(l_viewDocumentInterface), jm_toXmlNode_1__hU__xDocument(BasicItemView__new_2(l_itemInterface, BasicArrayListD__new_0()), jm_getDoc_0(l_viewDocumentInterface)))
                 if (jexc != 0) then
                     break
                 end
-                l_success = XmlDocumentHelper__s_toString_1__hU(jm_getDoc_0(l_viewDocumentInterface))
+                l_success = XmlDocumentHelper__s_toString_1__hU__xDocument(jm_getDoc_0(l_viewDocumentInterface))
                 if (jexc != 0) then
                     break
                 end
@@ -119,16 +119,20 @@ def InventorySearchProductUtil__m_getProduct_3__pOOS(this, p_abeClientInformatio
                 if (jexc != 0) then
                     break
                 end
-                return l_outputStr
+                jreturn_N76332 = l_outputStr
+                if jexc != 0 then break end
+                return jreturn_N76332
             else
-                return InventorySearchProductUtil__uget_ITEM_NOT_FOUND(this)
+                jreturn_N75997 = InventorySearchProductUtil__uget_ITEM_NOT_FOUND(this)
+                if jexc != 0 then break end
+                return jreturn_N75997
             end
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(InventorySearchProductUtil__uget_logUtil(this), jgetf_FAILURE(InventorySearchProductUtil__uget_commonStrings(this)), this, jr_str(jr_lit("jls_9e6ed33f3a67eb81")), l_e)
                 if (jexc != 0) then
                     return 0

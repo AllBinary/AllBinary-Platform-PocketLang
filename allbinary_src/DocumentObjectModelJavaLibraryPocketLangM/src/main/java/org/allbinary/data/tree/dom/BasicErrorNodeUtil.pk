@@ -62,11 +62,13 @@ def BasicErrorNodeUtil__s_get_2__pOS(p_document, p_errorText)
             if (jexc != 0) then
                 break
             end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_TEXT(ErrorData__s_getInstance_0()), l_errorText))
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_TEXT(ErrorData__s_getInstance_0()), l_errorText))
             if (jexc != 0) then
                 break
             end
-            return l_node
+            jreturn_N68190 = l_node
+            if jexc != 0 then break end
+            return jreturn_N68190
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

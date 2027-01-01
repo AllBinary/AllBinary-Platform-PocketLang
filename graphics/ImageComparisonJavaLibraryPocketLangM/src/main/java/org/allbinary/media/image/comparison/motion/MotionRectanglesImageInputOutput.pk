@@ -58,7 +58,7 @@ def MotionRectanglesImageInputOutput__new_0()
     return this
     return 0
 end
-def MotionRectanglesImageInputOutput__m_save_1__pO(this, p_frame)
+def MotionRectanglesImageInputOutput__m_save_1__pO__xLong(this, p_frame)
     l_frame = 0
     l_commonStrings = 0
     l_motionRectanglesResultsFrameCacheable = 0
@@ -114,7 +114,7 @@ def MotionRectanglesImageInputOutput__m_save_1__pO(this, p_frame)
     return 0
     return 0
 end
-def MotionRectanglesImageInputOutput__m_save_2__pOO(this, p_motionRectangles, p_frame)
+def MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long(this, p_motionRectangles, p_frame)
     l_motionRectangles = 0
     l_frame = 0
     l_commonStrings = 0
@@ -128,16 +128,16 @@ def MotionRectanglesImageInputOutput__m_save_2__pOO(this, p_motionRectangles, p_
     l_bufferedImageInfo = 0
     l_poolInterface = 0
     l_index = 0
-    jfirst_N72815 = 0
+    jfirst_N74027 = 0
     l_bufferedImageGraphicsArray = 0
-    jfirst_N73216 = 0
+    jfirst_N74428 = 0
     l_rectangelList = 0
     l_size = 0
     l_index2 = 0
-    jfirst_N73454 = 0
+    jfirst_N74666 = 0
     l_motionRectangle = 0
     l_rectangle = 0
-    jfirst_N73571 = 0
+    jfirst_N74783 = 0
     l_imagePersistanceUtil = 0
     l_motionRectangles = p_motionRectangles
     l_frame = p_frame
@@ -233,7 +233,7 @@ def MotionRectanglesImageInputOutput__m_save_2__pOO(this, p_motionRectangles, p_
         if (jexc != 0) then
             return 0
         end
-        l_bufferedImageInfo = BufferedImageInfoFactory__s_getInstance_3__hIIU(jgetf_imageWidth(l_imageComparisonInfo), jgetf_imageHeight(l_imageComparisonInfo), jm_getType_0(l_originalBufferedImage))
+        l_bufferedImageInfo = BufferedImageInfoFactory__s_getInstance_3__hIII(jgetf_imageWidth(l_imageComparisonInfo), jgetf_imageHeight(l_imageComparisonInfo), jm_getType_0(l_originalBufferedImage))
         if (jexc != 0) then
             return 0
         end
@@ -242,12 +242,12 @@ def MotionRectanglesImageInputOutput__m_save_2__pOO(this, p_motionRectangles, p_
             return 0
         end
         l_index = 0
-        jfirst_N72815 = 1
+        jfirst_N74027 = 1
         while true do
-            if (not (jfirst_N72815 != 0)) then
+            if (not (jfirst_N74027 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72815 = 0
+            jfirst_N74027 = 0
             if (not (l_index < MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this))) then
                 break
             end
@@ -259,12 +259,12 @@ def MotionRectanglesImageInputOutput__m_save_2__pOO(this, p_motionRectangles, p_
         if (jexc != 0) then
             return 0
         end
-        jm_setData_1__hU(jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 0)), jm_getData_0(jr_aget(jm_getBufferedImages_0(l_imageComparisonInfo), 1)))
+        jm_setData_1__hU__xRaster(jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 0)), jm_getData_0(jr_aget(jm_getBufferedImages_0(l_imageComparisonInfo), 1)))
         if (jexc != 0) then
             return 0
         end
         if (MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this) > 1) then
-            jm_setData_1__hU(jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 1)), jm_getData_0(jr_aget(jm_getBufferedImages_0(l_imageComparisonInfo), 1)))
+            jm_setData_1__hU__xRaster(jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 1)), jm_getData_0(jr_aget(jm_getBufferedImages_0(l_imageComparisonInfo), 1)))
             if (jexc != 0) then
                 return 0
             end
@@ -275,12 +275,12 @@ def MotionRectanglesImageInputOutput__m_save_2__pOO(this, p_motionRectangles, p_
             return 0
         end
         l_index = 0
-        jfirst_N73216 = 1
+        jfirst_N74428 = 1
         while true do
-            if (not (jfirst_N73216 != 0)) then
+            if (not (jfirst_N74428 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N73216 = 0
+            jfirst_N74428 = 0
             if (not (l_index < MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this))) then
                 break
             end
@@ -301,12 +301,12 @@ def MotionRectanglesImageInputOutput__m_save_2__pOO(this, p_motionRectangles, p_
             return 0
         end
         l_index2 = 0
-        jfirst_N73454 = 1
+        jfirst_N74666 = 1
         while true do
-            if (not (jfirst_N73454 != 0)) then
+            if (not (jfirst_N74666 != 0)) then
                 l_index2 = ji((l_index2 + 1))
             end
-            jfirst_N73454 = 0
+            jfirst_N74666 = 0
             if (not (l_index2 < l_size)) then
                 break
             end
@@ -319,16 +319,16 @@ def MotionRectanglesImageInputOutput__m_save_2__pOO(this, p_motionRectangles, p_
                 break
             end
             l_index = 0
-            jfirst_N73571 = 1
+            jfirst_N74783 = 1
             while true do
-                if (not (jfirst_N73571 != 0)) then
+                if (not (jfirst_N74783 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N73571 = 0
+                jfirst_N74783 = 0
                 if (not (l_index < MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this))) then
                     break
                 end
-                jm_setColor_1__hU(jr_aget(l_bufferedImageGraphicsArray, l_index), Color__sget_ORANGE())
+                jm_setColor_1__hU__xColor(jr_aget(l_bufferedImageGraphicsArray, l_index), Color__sget_ORANGE())
                 if (jexc != 0) then
                     break
                 end
@@ -349,17 +349,17 @@ def MotionRectanglesImageInputOutput__m_save_2__pOO(this, p_motionRectangles, p_
             return 0
         end
         if (MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this) > 1) then
-            jm_saveWithImageIO_2__hSU(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer1), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 1)))
+            jm_saveWithImageIO_2__hSU__xString_BufferedImage(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer1), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 1)))
             if (jexc != 0) then
                 return 0
             end
         end
-        jm_saveWithImageIO_2__hSU(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer2), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 0)))
+        jm_saveWithImageIO_2__hSU__xString_BufferedImage(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer2), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 0)))
         if (jexc != 0) then
             return 0
         end
         if (MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES(this) > 2) then
-            jm_saveWithImageIO_2__hSU(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer3), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 2)))
+            jm_saveWithImageIO_2__hSU__xString_BufferedImage(l_imagePersistanceUtil, jm_toString_0(l_filePathStringBuffer3), jm_getBufferedImage_0(jr_aget(l_bufferedImageCacheables, 2)))
             if (jexc != 0) then
                 return 0
             end

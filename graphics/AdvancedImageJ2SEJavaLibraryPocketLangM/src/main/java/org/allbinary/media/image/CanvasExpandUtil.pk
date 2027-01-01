@@ -76,7 +76,7 @@ def CanvasExpandUtil__s_getInstance_0()
     return 0
     return 0
 end
-def CanvasExpandUtil__m_process_4__pOIIO(this, p_imageProcessorInput, p_increaseX, p_increaseY, p_visitor)
+def CanvasExpandUtil__m_process_4__pOIIO__xImageProcessorInput_int_int_ImageProcessedVisitor(this, p_imageProcessorInput, p_increaseX, p_increaseY, p_visitor)
     l_imageProcessorInput = 0
     l_increaseX = 0
     l_increaseY = 0
@@ -87,7 +87,7 @@ def CanvasExpandUtil__m_process_4__pOIIO(this, p_imageProcessorInput, p_increase
     l_size = 0
     l_bufferedImage = 0
     l_index = 0
-    jfirst_N69664 = 0
+    jfirst_N70438 = 0
     l_imageProcessorInput = p_imageProcessorInput
     l_increaseX = p_increaseX
     l_increaseY = p_increaseY
@@ -107,12 +107,12 @@ def CanvasExpandUtil__m_process_4__pOIIO(this, p_imageProcessorInput, p_increase
         l_size = jr_alen(l_bufferedImageArray)
         l_bufferedImage = 0
         l_index = 0
-        jfirst_N69664 = 1
+        jfirst_N70438 = 1
         while true do
-            if (not (jfirst_N69664 != 0)) then
+            if (not (jfirst_N70438 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69664 = 0
+            jfirst_N70438 = 0
             if (not (l_index < l_size)) then
                 break
             end

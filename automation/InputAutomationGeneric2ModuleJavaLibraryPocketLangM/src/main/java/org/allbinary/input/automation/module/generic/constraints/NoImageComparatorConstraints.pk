@@ -53,7 +53,7 @@ def NoImageComparatorConstraints__new_0()
     return this
     return 0
 end
-def NoImageComparatorConstraints__m_isColorAllowed_3__pIOO(this, p_frame, p_point, p_color)
+def NoImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color(this, p_frame, p_point, p_color)
     l_frame = 0
     l_point = 0
     l_color = 0
@@ -64,7 +64,7 @@ def NoImageComparatorConstraints__m_isColorAllowed_3__pIOO(this, p_frame, p_poin
     return 0
     return 0
 end
-def NoImageComparatorConstraints__m_isImageValid_1__pO(this, p_bufferedImage)
+def NoImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage(this, p_bufferedImage)
     l_bufferedImage = 0
     l_bufferedImage = p_bufferedImage
         return 1

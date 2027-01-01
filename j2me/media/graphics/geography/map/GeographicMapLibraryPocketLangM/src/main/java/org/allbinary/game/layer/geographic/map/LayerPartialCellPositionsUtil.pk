@@ -61,7 +61,7 @@ def LayerPartialCellPositionsUtil__new_0()
     return this
     return 0
 end
-def LayerPartialCellPositionsUtil__m_getAll_3__pOOO(this, p_geographicMapInterface, p_layerInterface, p_reusableList)
+def LayerPartialCellPositionsUtil__m_getAll_3__pOOO__xBasicGeographicMap_AllBinaryLayer_BasicArrayList(this, p_geographicMapInterface, p_layerInterface, p_reusableList)
     l_geographicMapInterface = 0
     l_layerInterface = 0
     l_reusableList = 0
@@ -120,7 +120,7 @@ def LayerPartialCellPositionsUtil__m_getAll_3__pOOO(this, p_geographicMapInterfa
     return 0
     return 0
 end
-def LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO(this, p_geographicMapInterface, p_layerInterface, p_dx, p_dy, p_reusableList)
+def LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList(this, p_geographicMapInterface, p_layerInterface, p_dx, p_dy, p_reusableList)
     l_geographicMapInterface = 0
     l_layerInterface = 0
     l_dx = 0

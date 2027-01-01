@@ -56,7 +56,7 @@ def RealTimeStoreFrontStatisticsView__new_2(p_storeFrontStatisticsInterface, p_u
     return this
     return 0
 end
-def RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO(this, p_document)
+def RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_storeFrontAdvertisementsStatisticsInterface = 0
@@ -80,7 +80,7 @@ def RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO(this, p_document)
         if (jexc != 0) then
             return 0
         end
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_storeFrontAdvertisementsStatisticsDomNodeInterface, l_document))
+        jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_storeFrontAdvertisementsStatisticsDomNodeInterface, l_document))
         if (jexc != 0) then
             return 0
         end
@@ -92,7 +92,7 @@ def RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO(this, p_document)
         if (jexc != 0) then
             return 0
         end
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_storeFrontInventoryStatisticsDomNodeInterface, l_document))
+        jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_storeFrontInventoryStatisticsDomNodeInterface, l_document))
         if (jexc != 0) then
             return 0
         end
@@ -104,7 +104,7 @@ def RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO(this, p_document)
         if (jexc != 0) then
             return 0
         end
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_storeFrontOrdersHistoryStatisticsDomNodeInterface, l_document))
+        jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_storeFrontOrdersHistoryStatisticsDomNodeInterface, l_document))
         if (jexc != 0) then
             return 0
         end
@@ -117,7 +117,7 @@ def RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO(this, p_document)
             if (jexc != 0) then
                 return 0
             end
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_storeFrontUsersStatisticsDomNodeInterface, l_document))
+            jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_storeFrontUsersStatisticsDomNodeInterface, l_document))
             if (jexc != 0) then
                 return 0
             end

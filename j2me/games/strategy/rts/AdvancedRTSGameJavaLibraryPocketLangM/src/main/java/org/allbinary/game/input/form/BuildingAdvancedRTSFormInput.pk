@@ -66,7 +66,7 @@ def BuildingAdvancedRTSFormInput__new_2(p_groupInterface, p_isUnitProducer)
     return this
     return 0
 end
-def BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGameLayerManager)
+def BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this, p_allBinaryGameLayerManager)
     l_allBinaryGameLayerManager = 0
     l_geographicMapCompositeInterface = 0
     l_geographicMapInterface = 0
@@ -80,7 +80,7 @@ def BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this, p_a
         if (jexc != 0) then
             return 0
         end
-        jm_setBasicColorP_1__hU(BuildingAdvancedRTSFormInput__uget_atLeastOneHouseGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface))
+        jm_setBasicColorP_1__hU__xBasicColor(BuildingAdvancedRTSFormInput__uget_atLeastOneHouseGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface))
         if (jexc != 0) then
             return 0
         end
@@ -88,7 +88,7 @@ def BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this, p_a
     return 0
 end
 def BuildingAdvancedRTSFormInput__m_isPositionBlocked_0(this)
-        if ((jm_isCellPositionWithDrop_1__hU(DropCellPositionHistory__s_getInstance_0(), jm_getSelectedGeographicCellPosition_0(this)) != 0) or (jm_isCellPositionWithDrop_1__hU(WaypointCellPositionHistory__s_getInstance_0(), jm_getSelectedGeographicCellPosition_0(this)) != 0)) then
+        if ((jm_isCellPositionWithDrop_1__hU__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), jm_getSelectedGeographicCellPosition_0(this)) != 0) or (jm_isCellPositionWithDrop_1__hU__xGeographicMapCellPosition(WaypointCellPositionHistory__s_getInstance_0(), jm_getSelectedGeographicCellPosition_0(this)) != 0)) then
             return 1
         else
             return 0
@@ -96,7 +96,7 @@ def BuildingAdvancedRTSFormInput__m_isPositionBlocked_0(this)
     return 0
     return 0
 end
-def BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO(this, p_rtsPlayerLayerInterface, p_layerInterface)
+def BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer(this, p_rtsPlayerLayerInterface, p_layerInterface)
     l_rtsPlayerLayerInterface = 0
     l_layerInterface = 0
     l_advancedRTSPlayerLayerInterface = 0
@@ -114,7 +114,7 @@ def BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO(this, p_rtsPlayer
             return 0
         end
         if ((l_totalHouses < 1) and (jm_indexOf_1__hS(jm_getName_0(l_layerInterface), jr_str(jr_lit("jls_a98903ce33b8975e"))) < 0)) then
-            jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+            jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
             if (jexc != 0) then
                 return 0
             end
@@ -130,7 +130,7 @@ def BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO(this, p_rtsPlayer
     return 0
     return 0
 end
-def BuildingAdvancedRTSFormInput__m_add_3__pOOO(this, p_rtsPlayerLayerInterface, p_layerManager, p_layerInterface)
+def BuildingAdvancedRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(this, p_rtsPlayerLayerInterface, p_layerManager, p_layerInterface)
     l_rtsPlayerLayerInterface = 0
     l_layerManager = 0
     l_layerInterface = 0

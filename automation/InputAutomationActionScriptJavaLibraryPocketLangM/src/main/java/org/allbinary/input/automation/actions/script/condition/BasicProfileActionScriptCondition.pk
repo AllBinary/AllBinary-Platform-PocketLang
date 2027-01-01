@@ -39,7 +39,7 @@ def BasicProfileActionScriptCondition__init_2(this, p_label, p_node)
     l_node = 0
     l_nodeList = 0
     l_index = 0
-    jfirst_N72305 = 0
+    jfirst_N79446 = 0
     l_actionItemNode = 0
     l_label = p_label
     l_node = p_node
@@ -57,12 +57,12 @@ def BasicProfileActionScriptCondition__init_2(this, p_label, p_node)
             return 0
         end
         l_index = 0
-        jfirst_N72305 = 1
+        jfirst_N79446 = 1
         while true do
-            if (not (jfirst_N72305 != 0)) then
+            if (not (jfirst_N79446 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72305 = 0
+            jfirst_N79446 = 0
             if (not (l_index < jm_getLength_0(l_nodeList))) then
                 break
             end
@@ -72,17 +72,17 @@ def BasicProfileActionScriptCondition__init_2(this, p_label, p_node)
             end
             if (jm_getNodeType_0(l_actionItemNode) == Node__sget_ELEMENT_NODE()) then
                 if (jm_compareTo_1__hS(jm_getNodeName_0(l_actionItemNode), GenericProfileActionScriptConditionData__sget_NAME()) == 0) then
-                    jm_addCondition_1__hU(this, ProfileActionScriptConditionFactory__s_getInstance_1__hO__xNode(l_actionItemNode))
+                    jm_addCondition_1__hU__xProfileActionScriptConditionInterface(this, ProfileActionScriptConditionFactory__s_getInstance_1__hO__xNode(l_actionItemNode))
                     if (jexc != 0) then
                         break
                     end
                 elif (jm_compareTo_1__hS(jm_getNodeName_0(l_actionItemNode), GenericProfileActionScriptInputData__sget_NAME()) == 0) then
-                    jm_addProcessor_1__hU(this, ProfileActionScriptInputFactory__s_getInstance_1__hO__xNode(l_actionItemNode))
+                    jm_addProcessor_1__hU__xProfileActionScriptInputInterface(this, ProfileActionScriptInputFactory__s_getInstance_1__hO__xNode(l_actionItemNode))
                     if (jexc != 0) then
                         break
                     end
                 elif (jm_compareTo_1__hS(jm_getNodeName_0(l_actionItemNode), GenericProfileActionScriptOutputData__sget_NAME()) == 0) then
-                    jm_addProcessor_1__hU(this, ProfileActionScriptOutputFactory__s_getInstance_1__hO__xNode(l_actionItemNode))
+                    jm_addProcessor_1__hU__xProfileActionScriptOutputInterface(this, ProfileActionScriptOutputFactory__s_getInstance_1__hO__xNode(l_actionItemNode))
                     if (jexc != 0) then
                         break
                     end
@@ -106,11 +106,11 @@ def BasicProfileActionScriptCondition__new_2(p_label, p_node)
     return this
     return 0
 end
-def BasicProfileActionScriptCondition__m_addProcessorNodes_1__pO(this, p_node)
+def BasicProfileActionScriptCondition__m_addProcessorNodes_1__pO__xNode(this, p_node)
     l_node = 0
     l_nodeList = 0
     l_index = 0
-    jfirst_N72930 = 0
+    jfirst_N80071 = 0
     l_processorActionItemNode = 0
     l_node = p_node
         l_nodeList = jm_getChildNodes_0(l_node)
@@ -118,12 +118,12 @@ def BasicProfileActionScriptCondition__m_addProcessorNodes_1__pO(this, p_node)
             return 0
         end
         l_index = 0
-        jfirst_N72930 = 1
+        jfirst_N80071 = 1
         while true do
-            if (not (jfirst_N72930 != 0)) then
+            if (not (jfirst_N80071 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72930 = 0
+            jfirst_N80071 = 0
             if (not (l_index < jm_getLength_0(l_nodeList))) then
                 break
             end
@@ -132,12 +132,12 @@ def BasicProfileActionScriptCondition__m_addProcessorNodes_1__pO(this, p_node)
                 break
             end
             if (jm_compareTo_1__hS(jm_getNodeName_0(l_processorActionItemNode), GenericProfileActionScriptInputData__sget_NAME()) == 0) then
-                jm_addProcessor_1__hU(this, ProfileActionScriptInputFactory__s_getInstance_1__hO__xNode(l_processorActionItemNode))
+                jm_addProcessor_1__hU__xProfileActionScriptInputInterface(this, ProfileActionScriptInputFactory__s_getInstance_1__hO__xNode(l_processorActionItemNode))
                 if (jexc != 0) then
                     break
                 end
             elif (jm_compareTo_1__hS(jm_getNodeName_0(l_processorActionItemNode), GenericProfileActionScriptOutputData__sget_NAME()) == 0) then
-                jm_addProcessor_1__hU(this, ProfileActionScriptOutputFactory__s_getInstance_1__hO__xNode(l_processorActionItemNode))
+                jm_addProcessor_1__hU__xProfileActionScriptOutputInterface(this, ProfileActionScriptOutputFactory__s_getInstance_1__hO__xNode(l_processorActionItemNode))
                 if (jexc != 0) then
                     break
                 end
@@ -320,7 +320,7 @@ def BasicProfileActionScriptCondition__m_getOutputJPopupMenu_0(this)
     return 0
     return 0
 end
-def BasicProfileActionScriptCondition__m_addProcessor_1__pO(this, p_profileActionProcessorInterface)
+def BasicProfileActionScriptCondition__m_addProcessor_1__pO__xProfileActionScriptProcessorInterface(this, p_profileActionProcessorInterface)
     l_profileActionProcessorInterface = 0
     l_profileActionProcessorInterface = p_profileActionProcessorInterface
         jm_putF_3__hSOS(BasicProfileActionScriptCondition__uget_logUtil(this), jgetf_START(BasicProfileActionScriptCondition__uget_commonStrings(this)), this, jr_str(jr_lit("jls_2ab6a6c94534a495")))
@@ -338,7 +338,7 @@ def BasicProfileActionScriptCondition__m_addProcessor_1__pO(this, p_profileActio
     return 0
     return 0
 end
-def BasicProfileActionScriptCondition__m_removeProcessor_1__pO(this, p_profileActionProcessorInterface)
+def BasicProfileActionScriptCondition__m_removeProcessor_1__pO__xProfileActionScriptProcessorInterface(this, p_profileActionProcessorInterface)
     l_profileActionProcessorInterface = 0
     l_profileActionProcessorInterface = p_profileActionProcessorInterface
         jm_putF_3__hSOS(BasicProfileActionScriptCondition__uget_logUtil(this), jgetf_START(BasicProfileActionScriptCondition__uget_commonStrings(this)), this, jr_str(jr_lit("jls_e51cb09be90f3d74")))
@@ -356,7 +356,7 @@ def BasicProfileActionScriptCondition__m_removeProcessor_1__pO(this, p_profileAc
     return 0
     return 0
 end
-def BasicProfileActionScriptCondition__m_removeCondition_1__pO(this, p_profileActionScriptNodeInterface)
+def BasicProfileActionScriptCondition__m_removeCondition_1__pO__xProfileActionScriptNodeInterface(this, p_profileActionScriptNodeInterface)
     l_profileActionScriptNodeInterface = 0
     l_profileActionScriptNodeInterface = p_profileActionScriptNodeInterface
         jm_putF_3__hSOS(BasicProfileActionScriptCondition__uget_logUtil(this), jgetf_START(BasicProfileActionScriptCondition__uget_commonStrings(this)), this, jr_str(jr_lit("jls_730b7588bd9b1d87")))
@@ -374,7 +374,7 @@ def BasicProfileActionScriptCondition__m_removeCondition_1__pO(this, p_profileAc
     return 0
     return 0
 end
-def BasicProfileActionScriptCondition__m_addCondition_1__pO(this, p_profileActionScriptNodeInterface)
+def BasicProfileActionScriptCondition__m_addCondition_1__pO__xProfileActionScriptNodeInterface(this, p_profileActionScriptNodeInterface)
     l_profileActionScriptNodeInterface = 0
     l_profileActionScriptNodeInterface = p_profileActionScriptNodeInterface
         jm_putF_3__hSOS(BasicProfileActionScriptCondition__uget_logUtil(this), jgetf_START(BasicProfileActionScriptCondition__uget_commonStrings(this)), this, jr_str(jr_lit("jls_9c4a19403304522e")))
@@ -392,17 +392,17 @@ def BasicProfileActionScriptCondition__m_addCondition_1__pO(this, p_profileActio
     return 0
     return 0
 end
-def BasicProfileActionScriptCondition__m_toXmlNode_1__pO(this, p_document)
+def BasicProfileActionScriptCondition__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_profileActionConditionInterfaceVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N75417 = 0
+    jfirst_N82558 = 0
     l_profileActionConditionInterface = 0
     l_profileActionProcessorInterfaceVector = 0
     l_size2 = 0
-    jfirst_N75698 = 0
+    jfirst_N82839 = 0
     l_profileActionProcessorInterface = 0
     l_document = p_document
         l_node = jm_createElement_1__hS(l_document, GenericProfileActionScriptConditionData__sget_NAME())
@@ -418,12 +418,12 @@ def BasicProfileActionScriptCondition__m_toXmlNode_1__pO(this, p_document)
             return 0
         end
         l_index = 0
-        jfirst_N75417 = 1
+        jfirst_N82558 = 1
         while true do
-            if (not (jfirst_N75417 != 0)) then
+            if (not (jfirst_N82558 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75417 = 0
+            jfirst_N82558 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -448,12 +448,12 @@ def BasicProfileActionScriptCondition__m_toXmlNode_1__pO(this, p_document)
             return 0
         end
         l_index = 0
-        jfirst_N75698 = 1
+        jfirst_N82839 = 1
         while true do
-            if (not (jfirst_N75698 != 0)) then
+            if (not (jfirst_N82839 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75698 = 0
+            jfirst_N82839 = 0
             if (not (l_index < l_size2)) then
                 break
             end
@@ -478,14 +478,14 @@ def BasicProfileActionScriptCondition__m_getProfileActionConditionInterfaceVecto
     return 0
     return 0
 end
-def BasicProfileActionScriptCondition__m_setProfileActionConditionInterfaceVector_1__pO(this, p_profileActionConditionInterfaceVector)
+def BasicProfileActionScriptCondition__m_setProfileActionConditionInterfaceVector_1__pO__xBasicArrayList(this, p_profileActionConditionInterfaceVector)
     l_profileActionConditionInterfaceVector = 0
     l_profileActionConditionInterfaceVector = p_profileActionConditionInterfaceVector
         BasicProfileActionScriptCondition__uset_profileActionConditionInterfaceVector(this, l_profileActionConditionInterfaceVector)
     return 0
     return 0
 end
-def BasicProfileActionScriptCondition__m_actionPerformed_1__pO(this, p_actionEvent)
+def BasicProfileActionScriptCondition__m_actionPerformed_1__pO__xActionEvent(this, p_actionEvent)
     l_actionEvent = 0
     l_profileActionScriptNodeInterface = 0
     l_e = 0
@@ -495,7 +495,7 @@ def BasicProfileActionScriptCondition__m_actionPerformed_1__pO(this, p_actionEve
             if (jexc != 0) then
                 break
             end
-            if (jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_DELETE(this)) == 0) then
+            if (jm_compareTo_1__hU__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_DELETE(this)) == 0) then
                 if (jisa(jclass(jm_getParent_0(this)), jcid_ProfileActionScriptNodeInterface) != 0) then
                     l_profileActionScriptNodeInterface = jm_getParent_0(this)
                     if (jexc != 0) then
@@ -510,7 +510,7 @@ def BasicProfileActionScriptCondition__m_actionPerformed_1__pO(this, p_actionEve
                         break
                     end
                 end
-            elif (jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_COLOR_AT(this)) == 0) then
+            elif (jm_compareTo_1__hU__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_COLOR_AT(this)) == 0) then
                 jm_addCondition_1__hO__xColorAtActionScriptCondition(this, ColorAtActionScriptCondition__new_0())
                 if (jexc != 0) then
                     break
@@ -519,7 +519,7 @@ def BasicProfileActionScriptCondition__m_actionPerformed_1__pO(this, p_actionEve
                 if (jexc != 0) then
                     break
                 end
-            elif (jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_ALWAYS(this)) == 0) then
+            elif (jm_compareTo_1__hU__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_ALWAYS(this)) == 0) then
                 jm_addCondition_1__hO__xAlwaysActionScriptCondition(this, AlwaysActionScriptCondition__new_0())
                 if (jexc != 0) then
                     break
@@ -528,7 +528,7 @@ def BasicProfileActionScriptCondition__m_actionPerformed_1__pO(this, p_actionEve
                 if (jexc != 0) then
                     break
                 end
-            elif (jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_TIME_INTERVAL(this)) == 0) then
+            elif (jm_compareTo_1__hU__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_TIME_INTERVAL(this)) == 0) then
                 jm_addCondition_1__hO__xTimeIntervalActionScriptCondition(this, TimeIntervalActionScriptCondition__new_0())
                 if (jexc != 0) then
                     break
@@ -537,7 +537,7 @@ def BasicProfileActionScriptCondition__m_actionPerformed_1__pO(this, p_actionEve
                 if (jexc != 0) then
                     break
                 end
-            elif (jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_KEY_INPUT(this)) == 0) then
+            elif (jm_compareTo_1__hU__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_KEY_INPUT(this)) == 0) then
                 jm_addProcessor_1__hO__xKeyboardActionScriptInput(this, KeyboardActionScriptInput__new_0())
                 if (jexc != 0) then
                     break
@@ -546,7 +546,7 @@ def BasicProfileActionScriptCondition__m_actionPerformed_1__pO(this, p_actionEve
                 if (jexc != 0) then
                     break
                 end
-            elif (jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_MOUSE_INPUT(this)) == 0) then
+            elif (jm_compareTo_1__hU__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_MOUSE_INPUT(this)) == 0) then
                 jm_addProcessor_1__hO__xMouseActionScriptInput(this, MouseActionScriptInput__new_0())
                 if (jexc != 0) then
                     break
@@ -555,7 +555,7 @@ def BasicProfileActionScriptCondition__m_actionPerformed_1__pO(this, p_actionEve
                 if (jexc != 0) then
                     break
                 end
-            elif (jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_IMAGE_OUTPUT(this)) == 0) then
+            elif (jm_compareTo_1__hU__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptCondition__uget_NEW_IMAGE_OUTPUT(this)) == 0) then
                 jm_addProcessor_1__hO__xImageActionScriptOutput(this, ImageActionScriptOutput__new_0())
                 if (jexc != 0) then
                     break
@@ -586,7 +586,7 @@ def BasicProfileActionScriptCondition__m_getProfileActionProcessorInterfaceVecto
     return 0
     return 0
 end
-def BasicProfileActionScriptCondition__m_setProfileActionProcessorInterfaceVector_1__pO(this, p_profileActionProcessorInterfaceVector)
+def BasicProfileActionScriptCondition__m_setProfileActionProcessorInterfaceVector_1__pO__xBasicArrayList(this, p_profileActionProcessorInterfaceVector)
     l_profileActionProcessorInterfaceVector = 0
     l_profileActionProcessorInterfaceVector = p_profileActionProcessorInterfaceVector
         BasicProfileActionScriptCondition__uset_profileActionProcessorInterfaceVector(this, l_profileActionProcessorInterfaceVector)
@@ -610,12 +610,12 @@ def BasicProfileActionScriptCondition__m_updateTree_0(this)
     return 0
     return 0
 end
-def BasicProfileActionScriptCondition__m_shouldProcess_1__pO(this, p_frame)
+def BasicProfileActionScriptCondition__m_shouldProcess_1__pO__xLong(this, p_frame)
     l_frame = 0
     l_profileActionConditionInterfaceVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N77408 = 0
+    jfirst_N84549 = 0
     l_profileActionScriptConditionInterface = 0
     l_frame = p_frame
         l_profileActionConditionInterfaceVector = jm_getProfileActionConditionInterfaceVector_0(this)
@@ -627,12 +627,12 @@ def BasicProfileActionScriptCondition__m_shouldProcess_1__pO(this, p_frame)
             return 0
         end
         l_index = 0
-        jfirst_N77408 = 1
+        jfirst_N84549 = 1
         while true do
-            if (not (jfirst_N77408 != 0)) then
+            if (not (jfirst_N84549 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N77408 = 0
+            jfirst_N84549 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -651,12 +651,12 @@ def BasicProfileActionScriptCondition__m_shouldProcess_1__pO(this, p_frame)
     return 0
     return 0
 end
-def BasicProfileActionScriptCondition__m_process_1__pO(this, p_frame)
+def BasicProfileActionScriptCondition__m_process_1__pO__xLong(this, p_frame)
     l_frame = 0
     l_profileActionProcessorInterfaceVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N77883 = 0
+    jfirst_N85024 = 0
     l_profileActionScriptProcessorInterface = 0
     l_frame = p_frame
         jm_putF_3__hSOS(BasicProfileActionScriptCondition__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_887691fbda640a80"))), jm_size_0(jm_getProfileActionProcessorInterfaceVector_0(this))), jr_str(jr_lit("jls_da2ba2ad2a97c1d8")))), this, jgetf_PROCESS(BasicProfileActionScriptCondition__uget_commonStrings(this)))
@@ -672,12 +672,12 @@ def BasicProfileActionScriptCondition__m_process_1__pO(this, p_frame)
             return 0
         end
         l_index = 0
-        jfirst_N77883 = 1
+        jfirst_N85024 = 1
         while true do
-            if (not (jfirst_N77883 != 0)) then
+            if (not (jfirst_N85024 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N77883 = 0
+            jfirst_N85024 = 0
             if (not (l_index < l_size)) then
                 break
             end

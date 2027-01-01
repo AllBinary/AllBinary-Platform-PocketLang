@@ -58,7 +58,7 @@ def FontDebugBase__s_getInstance_0()
     return 0
     return 0
 end
-def FontDebugBase__m_debugMetrics_4__pODOO(this, p_currentFont, p_convertedTextSize, p_displayMetrics, p_stringBuffer)
+def FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker(this, p_currentFont, p_convertedTextSize, p_displayMetrics, p_stringBuffer)
     l_currentFont = 0
     l_convertedTextSize = 0
     l_displayMetrics = 0
@@ -70,7 +70,7 @@ def FontDebugBase__m_debugMetrics_4__pODOO(this, p_currentFont, p_convertedTextS
     return 0
     return 0
 end
-def FontDebugBase__m_debugDpi_2__pIO(this, p_densityDpi, p_stringBuffer)
+def FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker(this, p_densityDpi, p_stringBuffer)
     l_densityDpi = 0
     l_stringBuffer = 0
     l_densityDpi = p_densityDpi
@@ -78,7 +78,7 @@ def FontDebugBase__m_debugDpi_2__pIO(this, p_densityDpi, p_stringBuffer)
     return 0
     return 0
 end
-def FontDebugBase__m_debugDimension_4__pODIO(this, p_currentFont, p_convertedTextSize, p_longestDimensionTotalPixels, p_stringBuffer)
+def FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker(this, p_currentFont, p_convertedTextSize, p_longestDimensionTotalPixels, p_stringBuffer)
     l_currentFont = 0
     l_convertedTextSize = 0
     l_longestDimensionTotalPixels = 0

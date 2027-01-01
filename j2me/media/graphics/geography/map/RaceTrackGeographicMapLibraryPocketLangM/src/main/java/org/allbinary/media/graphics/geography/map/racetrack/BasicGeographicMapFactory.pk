@@ -48,7 +48,7 @@ def BasicGeographicMapFactory__new_0()
     return this
     return 0
 end
-def BasicGeographicMapFactory__m_getInstance_5__pOOOOO(this, p_raceTrackInfo, p_raceTrackData, p_tiledLayerFactoryInterface, p_geographicMapCellPositionFactoryInterface, p_geographicMapCellTypeFactory)
+def BasicGeographicMapFactory__m_getInstance_5__pOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory(this, p_raceTrackInfo, p_raceTrackData, p_tiledLayerFactoryInterface, p_geographicMapCellPositionFactoryInterface, p_geographicMapCellTypeFactory)
     l_raceTrackInfo = 0
     l_raceTrackData = 0
     l_tiledLayerFactoryInterface = 0

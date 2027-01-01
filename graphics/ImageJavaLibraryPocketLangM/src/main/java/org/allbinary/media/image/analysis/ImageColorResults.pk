@@ -87,7 +87,7 @@ def ImageColorResults__m_getColorRange_0(this)
     return 0
     return 0
 end
-def ImageColorResults__m_setColorRange_1__pO(this, p_colorRange)
+def ImageColorResults__m_setColorRange_1__pO__xColorRange(this, p_colorRange)
     l_colorRange = 0
     l_colorRange = p_colorRange
         ImageColorResults__uset_colorRange(this, l_colorRange)
@@ -99,7 +99,7 @@ def ImageColorResults__m_getColorAverage_0(this)
     return 0
     return 0
 end
-def ImageColorResults__m_setColorAverage_1__pO(this, p_colorAverage)
+def ImageColorResults__m_setColorAverage_1__pO__xColorAverage(this, p_colorAverage)
     l_colorAverage = 0
     l_colorAverage = p_colorAverage
         ImageColorResults__uset_colorAverage(this, l_colorAverage)

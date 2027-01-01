@@ -128,7 +128,7 @@ def Advertisement__m_getListPrice_0(this)
     return 0
     return 0
 end
-def Advertisement__m_setListPrice_1__pO(this, p_listPrice)
+def Advertisement__m_setListPrice_1__pO__xMoney(this, p_listPrice)
     l_listPrice = 0
     l_listPrice = p_listPrice
         Advertisement__uset_listPrice(this, l_listPrice)
@@ -140,7 +140,7 @@ def Advertisement__m_getOurPrice_0(this)
     return 0
     return 0
 end
-def Advertisement__m_setOurPrice_1__pO(this, p_ourPrice)
+def Advertisement__m_setOurPrice_1__pO__xMoney(this, p_ourPrice)
     l_ourPrice = 0
     l_ourPrice = p_ourPrice
         Advertisement__uset_ourPrice(this, l_ourPrice)
@@ -164,7 +164,7 @@ def Advertisement__m_getImage_0(this)
     return 0
     return 0
 end
-def Advertisement__m_setImage_1__pO(this, p_image)
+def Advertisement__m_setImage_1__pO__xAdvertisementImageInterface(this, p_image)
     l_image = 0
     l_image = p_image
         Advertisement__uset_image(this, l_image)
@@ -176,7 +176,7 @@ def Advertisement__m_getProduct_0(this)
     return 0
     return 0
 end
-def Advertisement__m_setProduct_1__pO(this, p_product)
+def Advertisement__m_setProduct_1__pO__xAdvertisementProductInterface(this, p_product)
     l_product = 0
     l_product = p_product
         Advertisement__uset_product(this, l_product)
@@ -188,7 +188,7 @@ def Advertisement__m_getThumbnail_0(this)
     return 0
     return 0
 end
-def Advertisement__m_setThumbnail_1__pO(this, p_thumbnail)
+def Advertisement__m_setThumbnail_1__pO__xAdvertisementThumbnailInterface(this, p_thumbnail)
     l_thumbnail = 0
     l_thumbnail = p_thumbnail
         Advertisement__uset_thumbnail(this, l_thumbnail)

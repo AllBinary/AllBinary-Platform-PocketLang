@@ -81,7 +81,7 @@ def TrackballGameInputMotionEventProcessor__new_0()
     return this
     return 0
 end
-def TrackballGameInputMotionEventProcessor__m_process_1__pO(this, p_motionEvent)
+def TrackballGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent(this, p_motionEvent)
     l_motionEvent = 0
     l_x = 0
     l_y = 0
@@ -97,23 +97,23 @@ def TrackballGameInputMotionEventProcessor__m_process_1__pO(this, p_motionEvent)
                 break
             end
             if (l_x < 0.0) then
-                jm_onCompleteMotionGestureInputEvent_1__hU(TrackballGameInputMotionEventProcessor__uget_listener(this), LeftTrackballInputToGameKeyEventAction__s_getInstance_0())
+                jm_onCompleteMotionGestureInputEvent_1__hU__xGameKeyCompleteMotionGestureInputEvent(TrackballGameInputMotionEventProcessor__uget_listener(this), LeftTrackballInputToGameKeyEventAction__s_getInstance_0())
                 if (jexc != 0) then
                     break
                 end
             elif (l_x > 0.0) then
-                jm_onCompleteMotionGestureInputEvent_1__hU(TrackballGameInputMotionEventProcessor__uget_listener(this), RightTrackballInputToGameKeyEventAction__s_getInstance_0())
+                jm_onCompleteMotionGestureInputEvent_1__hU__xGameKeyCompleteMotionGestureInputEvent(TrackballGameInputMotionEventProcessor__uget_listener(this), RightTrackballInputToGameKeyEventAction__s_getInstance_0())
                 if (jexc != 0) then
                     break
                 end
             end
             if (l_y < 0.0) then
-                jm_onCompleteMotionGestureInputEvent_1__hU(TrackballGameInputMotionEventProcessor__uget_listener(this), UpTrackballInputToGameKeyEventAction__s_getInstance_0())
+                jm_onCompleteMotionGestureInputEvent_1__hU__xGameKeyCompleteMotionGestureInputEvent(TrackballGameInputMotionEventProcessor__uget_listener(this), UpTrackballInputToGameKeyEventAction__s_getInstance_0())
                 if (jexc != 0) then
                     break
                 end
             elif (l_y > 0.0) then
-                jm_onCompleteMotionGestureInputEvent_1__hU(TrackballGameInputMotionEventProcessor__uget_listener(this), DownTrackballInputToGameKeyEventAction__s_getInstance_0())
+                jm_onCompleteMotionGestureInputEvent_1__hU__xGameKeyCompleteMotionGestureInputEvent(TrackballGameInputMotionEventProcessor__uget_listener(this), DownTrackballInputToGameKeyEventAction__s_getInstance_0())
                 if (jexc != 0) then
                     break
                 end

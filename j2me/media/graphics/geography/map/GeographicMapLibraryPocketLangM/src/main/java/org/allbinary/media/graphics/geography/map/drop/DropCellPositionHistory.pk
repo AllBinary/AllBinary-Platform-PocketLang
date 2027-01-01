@@ -80,7 +80,7 @@ def DropCellPositionHistory__s_getInstance_0()
     return 0
     return 0
 end
-def DropCellPositionHistory__m_add_2__pOO(this, p_cellPosition, p_layerInterface)
+def DropCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer(this, p_cellPosition, p_layerInterface)
     l_cellPosition = 0
     l_layerInterface = 0
     l_cellPosition = p_cellPosition
@@ -96,20 +96,20 @@ def DropCellPositionHistory__m_add_2__pOO(this, p_cellPosition, p_layerInterface
     return 0
     return 0
 end
-def DropCellPositionHistory__m_addAll_2__pOO(this, p_list, p_layerInterface)
+def DropCellPositionHistory__m_addAll_2__pOO__xBasicArrayList_AllBinaryLayer(this, p_list, p_layerInterface)
     l_list = 0
     l_layerInterface = 0
     l_index = 0
-    jfirst_N69148 = 0
+    jfirst_N69174 = 0
     l_list = p_list
     l_layerInterface = p_layerInterface
         l_index = ji((jm_size_0(l_list) - 1))
-        jfirst_N69148 = 1
+        jfirst_N69174 = 1
         while true do
-            if (not (jfirst_N69148 != 0)) then
+            if (not (jfirst_N69174 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N69148 = 0
+            jfirst_N69174 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -124,7 +124,7 @@ def DropCellPositionHistory__m_addAll_2__pOO(this, p_list, p_layerInterface)
     return 0
     return 0
 end
-def DropCellPositionHistory__m_remove_1__pO(this, p_cellPosition)
+def DropCellPositionHistory__m_remove_1__pO__xCellPosition(this, p_cellPosition)
     l_cellPosition = 0
     l_index = 0
     l_cellPosition = p_cellPosition
@@ -145,7 +145,7 @@ def DropCellPositionHistory__m_remove_1__pO(this, p_cellPosition)
     return 0
     return 0
 end
-def DropCellPositionHistory__m_removeAll_1__pO(this, p_layerInterface)
+def DropCellPositionHistory__m_removeAll_1__pO__xAllBinaryLayer(this, p_layerInterface)
     l_layerInterface = 0
     l_index = 0
     l_layerInterface = p_layerInterface
@@ -184,25 +184,25 @@ def DropCellPositionHistory__m_clear_0(this)
     return 0
     return 0
 end
-def DropCellPositionHistory__m_isCellPositionWithDrop_1__pO(this, p_cellPosition)
+def DropCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition(this, p_cellPosition)
     l_cellPosition = 0
     l_cellPosition = p_cellPosition
         return jm_contains_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition)
     return 0
     return 0
 end
-def DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this, p_list)
+def DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList(this, p_list)
     l_list = 0
     l_index = 0
-    jfirst_N69994 = 0
+    jfirst_N70020 = 0
     l_list = p_list
         l_index = ji((jm_size_0(l_list) - 1))
-        jfirst_N69994 = 1
+        jfirst_N70020 = 1
         while true do
-            if (not (jfirst_N69994 != 0)) then
+            if (not (jfirst_N70020 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N69994 = 0
+            jfirst_N70020 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -217,20 +217,20 @@ def DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this, p_list)
     return 0
     return 0
 end
-def DropCellPositionHistory__m_getCellPositionWithDrop_1__pO(this, p_list)
+def DropCellPositionHistory__m_getCellPositionWithDrop_1__pO__xBasicArrayList(this, p_list)
     l_list = 0
     l_cellPosition = 0
     l_index = 0
-    jfirst_N70245 = 0
+    jfirst_N70271 = 0
     l_list = p_list
         l_cellPosition = 0
         l_index = ji((jm_size_0(l_list) - 1))
-        jfirst_N70245 = 1
+        jfirst_N70271 = 1
         while true do
-            if (not (jfirst_N70245 != 0)) then
+            if (not (jfirst_N70271 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N70245 = 0
+            jfirst_N70271 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -249,7 +249,7 @@ def DropCellPositionHistory__m_getCellPositionWithDrop_1__pO(this, p_list)
     return 0
     return 0
 end
-def DropCellPositionHistory__m_getLayerInterface_1__pO(this, p_cellPosition)
+def DropCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition(this, p_cellPosition)
     l_cellPosition = 0
     l_index = 0
     l_cellPosition = p_cellPosition

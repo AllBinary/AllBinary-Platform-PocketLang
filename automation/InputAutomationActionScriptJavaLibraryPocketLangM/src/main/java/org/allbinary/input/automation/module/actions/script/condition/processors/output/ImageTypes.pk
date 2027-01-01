@@ -58,7 +58,7 @@ def ImageTypes__init_1(this, p_node)
     l_node = 0
     l_nodeList = 0
     l_index = 0
-    jfirst_N68504 = 0
+    jfirst_N70490 = 0
     l_childNode = 0
     l_nextImageTypeString = 0
     l_node = p_node
@@ -72,12 +72,12 @@ def ImageTypes__init_1(this, p_node)
             return 0
         end
         l_index = 0
-        jfirst_N68504 = 1
+        jfirst_N70490 = 1
         while true do
-            if (not (jfirst_N68504 != 0)) then
+            if (not (jfirst_N70490 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N68504 = 0
+            jfirst_N70490 = 0
             if (not (l_index < jm_getLength_0(l_nodeList))) then
                 break
             end
@@ -90,7 +90,7 @@ def ImageTypes__init_1(this, p_node)
                 if (jexc != 0) then
                     break
                 end
-                jm_add_1__hU(jm_getVector_0(this), InputImageType__s_getInstance_1__hS(l_nextImageTypeString))
+                jm_add_1__hU__xInputImageType(jm_getVector_0(this), InputImageType__s_getInstance_1__hS(l_nextImageTypeString))
                 if (jexc != 0) then
                     break
                 end
@@ -122,7 +122,7 @@ def ImageTypes__s_valueOf_1__pA(p_anyType)
     l_anyType = 0
     l_imageTypes = 0
     l_index = 0
-    jfirst_N68932 = 0
+    jfirst_N70918 = 0
     l_imageType = 0
     ImageTypes__clinit()
     l_anyType = p_anyType
@@ -131,12 +131,12 @@ def ImageTypes__s_valueOf_1__pA(p_anyType)
             return 0
         end
         l_index = 0
-        jfirst_N68932 = 1
+        jfirst_N70918 = 1
         while true do
-            if (not (jfirst_N68932 != 0)) then
+            if (not (jfirst_N70918 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N68932 = 0
+            jfirst_N70918 = 0
             if (not (l_index < jr_alen(l_anyType))) then
                 break
             end
@@ -161,12 +161,12 @@ def ImageTypes__m_getVector_0(this)
     return 0
     return 0
 end
-def ImageTypes__m_toXmlNode_1__pO(this, p_document)
+def ImageTypes__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_newNode = 0
     l_size = 0
     l_index = 0
-    jfirst_N69369 = 0
+    jfirst_N71355 = 0
     l_imageType = 0
     l_document = p_document
         l_newNode = jm_createElement_1__hS(l_document, ImageActionScriptOutputData__sget_TYPES())
@@ -178,12 +178,12 @@ def ImageTypes__m_toXmlNode_1__pO(this, p_document)
             return 0
         end
         l_index = 0
-        jfirst_N69369 = 1
+        jfirst_N71355 = 1
         while true do
-            if (not (jfirst_N69369 != 0)) then
+            if (not (jfirst_N71355 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69369 = 0
+            jfirst_N71355 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -191,7 +191,7 @@ def ImageTypes__m_toXmlNode_1__pO(this, p_document)
             if (jexc != 0) then
                 break
             end
-            jm_appendChild_1__hU(l_newNode, ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, ImageActionScriptOutputData__sget_TYPE(), jm_getName_0(l_imageType)))
+            jm_appendChild_1__hU__xNode(l_newNode, ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, ImageActionScriptOutputData__sget_TYPE(), jm_getName_0(l_imageType)))
             if (jexc != 0) then
                 break
             end
@@ -207,7 +207,7 @@ def ImageTypes__m_toString_0(this)
     l_stringBuffer = 0
     l_size = 0
     l_index = 0
-    jfirst_N69789 = 0
+    jfirst_N71775 = 0
     l_imageType = 0
         l_stringBuffer = StringMaker__new_0()
         if (jexc != 0) then
@@ -222,12 +222,12 @@ def ImageTypes__m_toString_0(this)
             return 0
         end
         l_index = 0
-        jfirst_N69789 = 1
+        jfirst_N71775 = 1
         while true do
-            if (not (jfirst_N69789 != 0)) then
+            if (not (jfirst_N71775 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69789 = 0
+            jfirst_N71775 = 0
             if (not (l_index < l_size)) then
                 break
             end

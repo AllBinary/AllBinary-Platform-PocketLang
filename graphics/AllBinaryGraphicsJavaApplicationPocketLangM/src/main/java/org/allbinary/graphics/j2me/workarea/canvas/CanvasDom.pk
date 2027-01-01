@@ -465,7 +465,7 @@ def CanvasDom__m_setGrid_2__pII(this, p_gridX, p_gridY)
     return 0
     return 0
 end
-def CanvasDom__m_getPointNode_2__pOS(this, p_point, p_pointName)
+def CanvasDom__m_getPointNode_2__pOS__xGPoint_String(this, p_point, p_pointName)
     l_point = 0
     l_pointName = 0
     l_document = 0
@@ -544,7 +544,7 @@ def CanvasDom__m_toDom_0(this)
     l_graphicItemArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N78430 = 0
+    jfirst_N84016 = 0
     l_item = 0
         l_document = WorkAreaJPanel__s_getDocument_0()
         if (jexc != 0) then
@@ -566,7 +566,7 @@ def CanvasDom__m_toDom_0(this)
         if (jexc != 0) then
             return 0
         end
-        l_sizeNode = jm_getPointNode_2__hUS(this, jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getWidth_0(jm_getDimension_0(this)), jm_getHeight_0(jm_getDimension_0(this))), CanvasDom__uget_SIZE(this))
+        l_sizeNode = jm_getPointNode_2__hUS__xGPoint_String(this, jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getWidth_0(jm_getDimension_0(this)), jm_getHeight_0(jm_getDimension_0(this))), CanvasDom__uget_SIZE(this))
         if (jexc != 0) then
             return 0
         end
@@ -586,7 +586,7 @@ def CanvasDom__m_toDom_0(this)
         if (jexc != 0) then
             return 0
         end
-        l_gridSizeNode = jm_getPointNode_2__hUS(this, jgetf_grid(jm_getGrid_0(this)), CanvasDom__uget_SIZE(this))
+        l_gridSizeNode = jm_getPointNode_2__hUS__xGPoint_String(this, jgetf_grid(jm_getGrid_0(this)), CanvasDom__uget_SIZE(this))
         if (jexc != 0) then
             return 0
         end
@@ -638,7 +638,7 @@ def CanvasDom__m_toDom_0(this)
         if (jexc != 0) then
             return 0
         end
-        l_widthNode = jm_createElement_1__hS(l_document, jgetf_WIDTH(CanvasDom__uget_graphicsStrings(this)))
+        l_widthNode = jm_createElement_1__hU__xString(l_document, jgetf_WIDTH(CanvasDom__uget_graphicsStrings(this)))
         if (jexc != 0) then
             return 0
         end
@@ -654,7 +654,7 @@ def CanvasDom__m_toDom_0(this)
         if (jexc != 0) then
             return 0
         end
-        l_heightNode = jm_createElement_1__hS(l_document, jgetf_HEIGHT(CanvasDom__uget_graphicsStrings(this)))
+        l_heightNode = jm_createElement_1__hU__xString(l_document, jgetf_HEIGHT(CanvasDom__uget_graphicsStrings(this)))
         if (jexc != 0) then
             return 0
         end
@@ -700,12 +700,12 @@ def CanvasDom__m_toDom_0(this)
         end
         l_size = jr_alen(l_graphicItemArray)
         l_index = 0
-        jfirst_N78430 = 1
+        jfirst_N84016 = 1
         while true do
-            if (not (jfirst_N78430 != 0)) then
+            if (not (jfirst_N84016 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N78430 = 0
+            jfirst_N84016 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -715,7 +715,7 @@ def CanvasDom__m_toDom_0(this)
             end
             if (jm_getName_0(l_item) == LinesGraphicItem__s_getStaticName_0()) then
                 if (jm_isValid_0(l_item) != 0) then
-                    jm_appendChild_1__hU(l_graphicItemNode, jm_toDom_1__hO(l_item, this))
+                    jm_appendChild_1__hU__xNode(l_graphicItemNode, jm_toDom_1__hO(l_item, this))
                     if (jexc != 0) then
                         break
                     end
@@ -738,7 +738,7 @@ def CanvasDom__m_getDimension_0(this)
     return 0
     return 0
 end
-def CanvasDom__m_setDimension_1__pO(this, p_dimension)
+def CanvasDom__m_setDimension_1__pO__xIntegerDimension(this, p_dimension)
     l_dimension = 0
     l_dimension = p_dimension
         CanvasDom__uset_dimension(this, l_dimension)

@@ -100,7 +100,7 @@ def VirtualKeyboardAPI3__new_1(p_activity)
     return this
     return 0
 end
-def VirtualKeyboardAPI3__m_onEvent_1__pO(this, p_eventObject)
+def VirtualKeyboardAPI3__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -110,7 +110,7 @@ def VirtualKeyboardAPI3__m_onEvent_1__pO(this, p_eventObject)
     return 0
     return 0
 end
-def VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO(this, p_virtualKeyboardEvent)
+def VirtualKeyboardAPI3__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent(this, p_virtualKeyboardEvent)
     l_virtualKeyboardEvent = 0
     l_isShow = 0
     l_virtualKeyboardEvent = p_virtualKeyboardEvent

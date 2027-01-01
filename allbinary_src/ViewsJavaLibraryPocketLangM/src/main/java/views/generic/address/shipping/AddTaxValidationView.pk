@@ -63,11 +63,11 @@ def AddTaxValidationView__m_isValid_0(this)
     l_streetAddressList = 0
     l_size = 0
     l_index = 0
-    jfirst_N75681 = 0
+    jfirst_N76847 = 0
     l_aStreetAddress = 0
     l_e = 0
         while true do
-            AddTaxValidationView__uset_streetAddress(this, StreetAddress__new_1(jm_getRequest_0(this)))
+            AddTaxValidationView__uset_streetAddress(this, StreetAddress__new_c_1(jm_getRequest_0(this)))
             if (jexc != 0) then
                 break
             end
@@ -75,15 +75,19 @@ def AddTaxValidationView__m_isValid_0(this)
             if (jexc != 0) then
                 break
             end
-            l_taxInterface = jm_getInstance_2__hUO(TaxFactory__s_getInstance_0(), AddTaxValidationView__uget_abeClientInformation(this), l_storeFrontInterface)
+            l_taxInterface = jm_getInstance_2__hUO__xAbeClientInformationInterface_StoreFrontInterface(TaxFactory__s_getInstance_0(), AddTaxValidationView__uget_abeClientInformation(this), l_storeFrontInterface)
             if (jexc != 0) then
                 break
             end
             if (l_taxInterface == 0) then
-                return 0
+                jreturn_N76533 = 0
+                if jexc != 0 then break end
+                return jreturn_N76533
             end
-            if (jm_isValid_2__hUO(l_taxInterface, AddTaxValidationView__uget_streetAddress(this), l_storeFrontInterface) == 0) then
-                return 0
+            if (jm_isValid_2__hUO__xStreetAddress_StoreFrontInterface(l_taxInterface, AddTaxValidationView__uget_streetAddress(this), l_storeFrontInterface) == 0) then
+                jreturn_N76623 = 0
+                if jexc != 0 then break end
+                return jreturn_N76623
             end
             l_billingAddressesEntity = ShippingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this)))
             if (jexc != 0) then
@@ -94,19 +98,21 @@ def AddTaxValidationView__m_isValid_0(this)
                 break
             end
             if (l_streetAddressList == 0) then
-                return 0
+                jreturn_N76778 = 0
+                if jexc != 0 then break end
+                return jreturn_N76778
             end
             l_size = jm_size_0(l_streetAddressList)
             if (jexc != 0) then
                 break
             end
             l_index = 0
-            jfirst_N75681 = 1
+            jfirst_N76847 = 1
             while true do
-                if (not (jfirst_N75681 != 0)) then
+                if (not (jfirst_N76847 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N75681 = 0
+                jfirst_N76847 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -114,20 +120,24 @@ def AddTaxValidationView__m_isValid_0(this)
                 if (jexc != 0) then
                     break
                 end
-                if (jm_compareTo_1__hU(jm_getName_0(l_aStreetAddress), ShippingAddressData__sget_TAX()) == 0) then
-                    return 0
+                if (jm_compareTo_1__hU__xString(jm_getName_0(l_aStreetAddress), ShippingAddressData__sget_TAX()) == 0) then
+                    jreturn_N76981 = 0
+                    if jexc != 0 then break end
+                    return jreturn_N76981
                 end
             end
             if (jexc != 0) then
                 break
             end
-            return 1
+            jreturn_N77070 = 1
+            if jexc != 0 then break end
+            return jreturn_N77070
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(AddTaxValidationView__uget_logUtil(this), jr_str(jr_lit("jls_3d7dc30b9b4abc2a")), this, jgetf_IS_VALID(AddTaxValidationView__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -149,7 +159,7 @@ def AddTaxValidationView__m_validationInfo_0(this)
     l_streetAddressList = 0
     l_size = 0
     l_index = 0
-    jfirst_N76638 = 0
+    jfirst_N77804 = 0
     l_aStreetAddress = 0
     l_e = 0
         while true do
@@ -161,7 +171,7 @@ def AddTaxValidationView__m_validationInfo_0(this)
             if (jexc != 0) then
                 break
             end
-            l_taxInterface = jm_getInstance_2__hUO(TaxFactory__s_getInstance_0(), AddTaxValidationView__uget_abeClientInformation(this), l_storeFrontInterface)
+            l_taxInterface = jm_getInstance_2__hUO__xAbeClientInformationInterface_StoreFrontInterface(TaxFactory__s_getInstance_0(), AddTaxValidationView__uget_abeClientInformation(this), l_storeFrontInterface)
             if (jexc != 0) then
                 break
             end
@@ -171,7 +181,7 @@ def AddTaxValidationView__m_validationInfo_0(this)
                     break
                 end
             else
-                if (jm_isValid_2__hUO(l_taxInterface, AddTaxValidationView__uget_streetAddress(this), l_storeFrontInterface) == 0) then
+                if (jm_isValid_2__hUO__xStreetAddress_StoreFrontInterface(l_taxInterface, AddTaxValidationView__uget_streetAddress(this), l_storeFrontInterface) == 0) then
                     jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1989517dde818423")))
                     if (jexc != 0) then
                         break
@@ -191,12 +201,12 @@ def AddTaxValidationView__m_validationInfo_0(this)
                 break
             end
             l_index = 0
-            jfirst_N76638 = 1
+            jfirst_N77804 = 1
             while true do
-                if (not (jfirst_N76638 != 0)) then
+                if (not (jfirst_N77804 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N76638 = 0
+                jfirst_N77804 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -204,7 +214,7 @@ def AddTaxValidationView__m_validationInfo_0(this)
                 if (jexc != 0) then
                     break
                 end
-                if (jm_compareTo_1__hU(jm_getName_0(l_aStreetAddress), ShippingAddressData__sget_TAX()) == 0) then
+                if (jm_compareTo_1__hU__xString(jm_getName_0(l_aStreetAddress), ShippingAddressData__sget_TAX()) == 0) then
                     jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_73f1d4b53d5cd4d4")))
                     if (jexc != 0) then
                         break
@@ -214,13 +224,15 @@ def AddTaxValidationView__m_validationInfo_0(this)
             if (jexc != 0) then
                 break
             end
-            return jm_toString_0(l_stringBuffer)
+            jreturn_N78034 = jm_toString_0(l_stringBuffer)
+            if jexc != 0 then break end
+            return jreturn_N78034
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(AddTaxValidationView__uget_logUtil(this), jr_str(jr_lit("jls_071abdcccc953723")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -239,7 +251,7 @@ def AddTaxValidationView__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def AddTaxValidationView__m_toValidationInfoNode_1__pO(this, p_document)
+def AddTaxValidationView__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0

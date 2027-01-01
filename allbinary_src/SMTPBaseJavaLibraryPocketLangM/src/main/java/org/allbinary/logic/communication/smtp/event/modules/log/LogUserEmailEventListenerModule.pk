@@ -54,11 +54,11 @@ def LogUserEmailEventListenerModule__new_0()
     return this
     return 0
 end
-def LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO(this, p_userEmailInfoEvent)
+def LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent(this, p_userEmailInfoEvent)
     l_userEmailInfoEvent = 0
     l_message = 0
     l_userEmailInfoEvent = p_userEmailInfoEvent
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_message = jr_concat(jr_str(jr_lit("jls_b03d614fbc870d8f")), jm_toString_0(l_userEmailInfoEvent))
             if (jexc != 0) then
                 return 0

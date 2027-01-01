@@ -36,7 +36,7 @@ def AcceptableResponseUtil__clinit()
     AcceptableResponseUtil__sinit = 1
     Object__clinit()
     AcceptableResponseUtil__sv_instance = AcceptableResponseUtil__new_0()
-        jm_hashCode_1__hU(TsUtil__s_getInstance_0(), jgetf_HTML(AcceptableResponseFactory__s_getInstance_0()))
+        jm_hashCode_1__hU__xAcceptableResponse(TsUtil__s_getInstance_0(), jgetf_HTML(AcceptableResponseFactory__s_getInstance_0()))
         if (jexc != 0) then
             return 0
         end

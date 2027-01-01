@@ -58,7 +58,7 @@ def ToastUtil__s_getInstance_0()
     return 0
     return 0
 end
-def ToastUtil__m_makeToast_4__pOOSI(this, p_view, p_context, p_message, p_time)
+def ToastUtil__m_makeToast_4__pOOSI__xView_Context_String_int(this, p_view, p_context, p_message, p_time)
     l_view = 0
     l_context = 0
     l_message = 0

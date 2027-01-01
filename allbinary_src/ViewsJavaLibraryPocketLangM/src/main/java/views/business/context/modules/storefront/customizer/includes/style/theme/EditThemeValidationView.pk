@@ -97,7 +97,7 @@ def EditThemeValidationView__m_isValid_0(this)
             if (jexc != 0) then
                 break
             end
-            jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface, l_document))
+            jm_appendChild_1__hU__xNode(l_document, jm_toXmlNode_1__hO__xDocument(l_domNodeInterface, l_document))
             if (jexc != 0) then
                 break
             end
@@ -105,7 +105,7 @@ def EditThemeValidationView__m_isValid_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(EditThemeValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_1d4ca62da7af9d1e")), l_documentString), this, jgetf_CONSTRUCTOR(EditThemeValidationView__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
@@ -115,13 +115,15 @@ def EditThemeValidationView__m_isValid_0(this)
             if (jexc != 0) then
                 break
             end
-            return l_isValid
+            jreturn_N73006 = l_isValid
+            if jexc != 0 then break end
+            return jreturn_N73006
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(EditThemeValidationView__uget_logUtil(this), jr_str(jr_lit("jls_3d7dc30b9b4abc2a")), this, jgetf_IS_VALID(EditThemeValidationView__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -143,17 +145,19 @@ def EditThemeValidationView__m_validationInfo_0(this)
             if (jexc != 0) then
                 break
             end
-            jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(EditThemeValidationView__uget_validationInterface(this)))
+            jm_append_1__hU__xString(l_stringBuffer, jm_validationInfo_0(EditThemeValidationView__uget_validationInterface(this)))
             if (jexc != 0) then
                 break
             end
-            return jm_toString_0(l_stringBuffer)
+            jreturn_N73313 = jm_toString_0(l_stringBuffer)
+            if jexc != 0 then break end
+            return jreturn_N73313
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(EditThemeValidationView__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -172,7 +176,7 @@ def EditThemeValidationView__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def EditThemeValidationView__m_toValidationInfoNode_1__pO(this, p_document)
+def EditThemeValidationView__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0

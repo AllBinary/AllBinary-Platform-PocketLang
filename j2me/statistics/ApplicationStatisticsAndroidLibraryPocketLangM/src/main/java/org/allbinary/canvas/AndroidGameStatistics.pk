@@ -91,7 +91,7 @@ def AndroidGameStatistics__new_0()
     return this
     return 0
 end
-def AndroidGameStatistics__m_initView_1__pO(this, p_view)
+def AndroidGameStatistics__m_initView_1__pO__xView(this, p_view)
     l_view = 0
     l_view = p_view
         BaseGameStatistics__m_init_0(this)

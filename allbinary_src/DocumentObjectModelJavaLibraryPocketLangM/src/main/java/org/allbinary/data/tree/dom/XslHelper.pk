@@ -15,6 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.data.tree.dom
 # jclass XslHelper extends Object
+# jfield XslHelper processor
 XslHelper__sinit = 0
 XslHelper__sv_instance = 0
 def XslHelper__sget_instance()
@@ -39,6 +40,30 @@ def XslHelper__clinit()
     return 0
 end
 def XslHelper__initFields(this)
+    XslHelper__uset_processor(this, XslHelper_Processor__sget_JAXP())
+    if (jexc != 0) then
+        return 0
+    end
+    return 0
+    return 0
+end
+def XslHelper__m_getProcessor_0(this)
+        return XslHelper__uget_processor(this)
+    return 0
+    return 0
+end
+def XslHelper__m_setProcessor_1__pO__xXslHelper_Processor(this, p_processor)
+    l_processor = 0
+    l_processor = p_processor
+        XslHelper__uset_processor(this, Objects__s_requireNonNull_1__hO__xXslHelper_Processor(l_processor))
+        if (jexc != 0) then
+            return 0
+        end
+    return 0
+    return 0
+end
+def XslHelper__m_newTransformerFactory_0(this)
+        return jm_newTransformerFactory_0(XslHelper__uget_processor(this))
     return 0
     return 0
 end
@@ -79,7 +104,7 @@ def XslHelper__m_translate_3__pOOO__xStreamSource_StreamSource_StreamResult(this
     l_xmlStreamSource = p_xmlStreamSource
     l_streamResult = p_streamResult
         while true do
-            l_transformerFactory = TransformerFactory__s_newInstance_0()
+            l_transformerFactory = jm_newTransformerFactory_0(this)
             if (jexc != 0) then
                 break
             end
@@ -91,7 +116,9 @@ def XslHelper__m_translate_3__pOOO__xStreamSource_StreamSource_StreamResult(this
             if (jexc != 0) then
                 break
             end
-            return jm_getOutputStream_0(l_streamResult)
+            jreturn_N73847 = jm_getOutputStream_0(l_streamResult)
+            if jexc != 0 then break end
+            return jreturn_N73847
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -108,7 +135,7 @@ def XslHelper__m_translate_3__pOOO__xStreamSource_StreamSource_StreamResult(this
     return 0
     return 0
 end
-def XslHelper__m_translate_4__pOOOO(this, p_resolver, p_xsltStreamSource, p_xmlStreamSource, p_streamResult)
+def XslHelper__m_translate_4__pOOOO__xURIResolver_StreamSource_StreamSource_StreamResult(this, p_resolver, p_xsltStreamSource, p_xmlStreamSource, p_streamResult)
     l_resolver = 0
     l_xsltStreamSource = 0
     l_xmlStreamSource = 0
@@ -121,7 +148,7 @@ def XslHelper__m_translate_4__pOOOO(this, p_resolver, p_xsltStreamSource, p_xmlS
     l_xmlStreamSource = p_xmlStreamSource
     l_streamResult = p_streamResult
         while true do
-            l_tFactory = TransformerFactory__s_newInstance_0()
+            l_tFactory = jm_newTransformerFactory_0(this)
             if (jexc != 0) then
                 break
             end
@@ -137,7 +164,9 @@ def XslHelper__m_translate_4__pOOOO(this, p_resolver, p_xsltStreamSource, p_xmlS
             if (jexc != 0) then
                 break
             end
-            return jm_getOutputStream_0(l_streamResult)
+            jreturn_N74221 = jm_getOutputStream_0(l_streamResult)
+            if jexc != 0 then break end
+            return jreturn_N74221
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -154,7 +183,7 @@ def XslHelper__m_translate_4__pOOOO(this, p_resolver, p_xsltStreamSource, p_xmlS
     return 0
     return 0
 end
-def XslHelper__m_translateTemplate_2__pOO(this, p_templates, p_xmlStreamSource)
+def XslHelper__m_translateTemplate_2__pOO__xTemplates_StreamSource(this, p_templates, p_xmlStreamSource)
     l_templates = 0
     l_xmlStreamSource = 0
     l_outputStream = 0
@@ -175,7 +204,9 @@ def XslHelper__m_translateTemplate_2__pOO(this, p_templates, p_xmlStreamSource)
             if (jexc != 0) then
                 break
             end
-            return jm_toString_0(jm_getOutputStream_0(l_streamResult))
+            jreturn_N74585 = jm_toString_0(jm_getOutputStream_0(l_streamResult))
+            if jexc != 0 then break end
+            return jreturn_N74585
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -204,7 +235,9 @@ def XslHelper__m_translate_2__pOO__xStreamSource_Document(this, p_xsltStreamSour
             if (jexc != 0) then
                 break
             end
-            return jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(this, l_xsltStreamSource, StreamSource__new_1(StringBufferInputStream__new_1(XmlDocumentHelper__s_toString_1__hO__xDocument(l_xmlDocument))), StreamResult__new_1(l_outputStream)))
+            jreturn_N74805 = jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(this, l_xsltStreamSource, StreamSource__new_1(StringBufferInputStream__new_1(XmlDocumentHelper__s_toString_1__hO__xDocument(l_xmlDocument))), StreamResult__new_1(l_outputStream)))
+            if jexc != 0 then break end
+            return jreturn_N74805
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -233,7 +266,9 @@ def XslHelper__m_translate_2__pOO__xStreamSource_StreamSource(this, p_xsltStream
             if (jexc != 0) then
                 break
             end
-            return jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(this, l_xsltStreamSource, l_xmlStreamSource, StreamResult__new_1(l_outputStream)))
+            jreturn_N75111 = jm_toString_0(jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult(this, l_xsltStreamSource, l_xmlStreamSource, StreamResult__new_1(l_outputStream)))
+            if jexc != 0 then break end
+            return jreturn_N75111
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -264,7 +299,9 @@ def XslHelper__m_translate_3__pOOO__xURIResolver_StreamSource_StreamSource(this,
             if (jexc != 0) then
                 break
             end
-            return jm_toString_0(jm_translate_4__hOOOO__xURIResolver_StreamSource_StreamSource_StreamResult(this, l_resolver, l_xsltStreamSource, l_xmlStreamSource, StreamResult__new_1(l_outputStream)))
+            jreturn_N75368 = jm_toString_0(jm_translate_4__hOOOO__xURIResolver_StreamSource_StreamSource_StreamResult(this, l_resolver, l_xsltStreamSource, l_xmlStreamSource, StreamResult__new_1(l_outputStream)))
+            if jexc != 0 then break end
+            return jreturn_N75368
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -281,7 +318,7 @@ def XslHelper__m_translate_3__pOOO__xURIResolver_StreamSource_StreamSource(this,
     return 0
     return 0
 end
-def XslHelper__m_export_3__pOSO(this, p_outputFile, p_xsltFilePath, p_xmlDocument)
+def XslHelper__m_export_3__pOSO__xFile_String_Document(this, p_outputFile, p_xsltFilePath, p_xmlDocument)
     l_outputFile = 0
     l_xsltFilePath = 0
     l_xmlDocument = 0
@@ -314,4 +351,271 @@ def XslHelper__m_export_3__pOSO(this, p_outputFile, p_xsltFilePath, p_xmlDocumen
     return 0
     return 0
 end
+# jclass XslHelper_Processor extends Object
+# jfield XslHelper_Processor name factory
+# jouter XslHelper_Processor XslHelper
+XslHelper_Processor__sinit = 0
+XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY = 0
+def XslHelper_Processor__sget_QUIXSLT_FACTORY_PROPERTY()
+    XslHelper_Processor__clinit()
+    return XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY
+    return 0
+end
+def XslHelper_Processor__sset_QUIXSLT_FACTORY_PROPERTY(v)
+    XslHelper_Processor__clinit()
+    XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY = v
+    return v
+    return 0
+end
+XslHelper_Processor__sv_GAE = 0
+def XslHelper_Processor__sget_GAE()
+    XslHelper_Processor__clinit()
+    return XslHelper_Processor__sv_GAE
+    return 0
+end
+def XslHelper_Processor__sset_GAE(v)
+    XslHelper_Processor__clinit()
+    XslHelper_Processor__sv_GAE = v
+    return v
+    return 0
+end
+XslHelper_Processor__sv_JAXP = 0
+def XslHelper_Processor__sget_JAXP()
+    XslHelper_Processor__clinit()
+    return XslHelper_Processor__sv_JAXP
+    return 0
+end
+def XslHelper_Processor__sset_JAXP(v)
+    XslHelper_Processor__clinit()
+    XslHelper_Processor__sv_JAXP = v
+    return v
+    return 0
+end
+XslHelper_Processor__sv_JDK_XSLTC = 0
+def XslHelper_Processor__sget_JDK_XSLTC()
+    XslHelper_Processor__clinit()
+    return XslHelper_Processor__sv_JDK_XSLTC
+    return 0
+end
+def XslHelper_Processor__sset_JDK_XSLTC(v)
+    XslHelper_Processor__clinit()
+    XslHelper_Processor__sv_JDK_XSLTC = v
+    return v
+    return 0
+end
+XslHelper_Processor__sv_SAXON = 0
+def XslHelper_Processor__sget_SAXON()
+    XslHelper_Processor__clinit()
+    return XslHelper_Processor__sv_SAXON
+    return 0
+end
+def XslHelper_Processor__sset_SAXON(v)
+    XslHelper_Processor__clinit()
+    XslHelper_Processor__sv_SAXON = v
+    return v
+    return 0
+end
+XslHelper_Processor__sv_XALAN = 0
+def XslHelper_Processor__sget_XALAN()
+    XslHelper_Processor__clinit()
+    return XslHelper_Processor__sv_XALAN
+    return 0
+end
+def XslHelper_Processor__sset_XALAN(v)
+    XslHelper_Processor__clinit()
+    XslHelper_Processor__sv_XALAN = v
+    return v
+    return 0
+end
+XslHelper_Processor__sv_QUIXSLT = 0
+def XslHelper_Processor__sget_QUIXSLT()
+    XslHelper_Processor__clinit()
+    return XslHelper_Processor__sv_QUIXSLT
+    return 0
+end
+def XslHelper_Processor__sset_QUIXSLT(v)
+    XslHelper_Processor__clinit()
+    XslHelper_Processor__sv_QUIXSLT = v
+    return v
+    return 0
+end
+def XslHelper_Processor__clinit()
+    if (XslHelper_Processor__sinit != 0) then
+        return 0
+    end
+    XslHelper_Processor__sinit = 1
+    Object__clinit()
+    XslHelper_Processor__sv_QUIXSLT_FACTORY_PROPERTY = jr_str(jr_lit("jls_176c4c69c40289aa"))
+    XslHelper_Processor__sv_GAE = XslHelper_Processor__s_named_2__hSS(jr_str(jr_lit("jls_b274066182a3e418")), jr_str(jr_lit("jls_0220020c94875557")))
+    XslHelper_Processor__sv_JAXP = XslHelper_Processor__new_2(jr_str(jr_lit("jls_1aebdd1dfcccfc07")), jr_unsupported_otherwise())
+    XslHelper_Processor__sv_JDK_XSLTC = XslHelper_Processor__s_named_2__hSS(jr_str(jr_lit("jls_908d1e7109e6a80f")), jr_str(jr_lit("jls_dec199e8979de457")))
+    XslHelper_Processor__sv_SAXON = XslHelper_Processor__s_named_2__hSS(jr_str(jr_lit("jls_de4ec1f36bbac833")), jr_str(jr_lit("jls_9b23ec96c32063aa")))
+    XslHelper_Processor__sv_XALAN = XslHelper_Processor__s_named_2__hSS(jr_str(jr_lit("jls_36223348070d4c13")), jr_str(jr_lit("jls_8f7e6c9094ce30ac")))
+    XslHelper_Processor__sv_QUIXSLT = XslHelper_Processor__new_2(jr_str(jr_lit("jls_0fc16a544f94881d")), jr_unsupported_otherwise())
+    return 0
+    return 0
+end
+def XslHelper_Processor__initFields(this)
+    return 0
+    return 0
+end
+def XslHelper_Processor__init_2(this, p_name, p_factory)
+    l_name = 0
+    l_factory = 0
+    l_name = p_name
+    l_factory = p_factory
+    Object__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end
+    XslHelper_Processor__initFields(this)
+            XslHelper_Processor__uset_name(this, l_name)
+            XslHelper_Processor__uset_factory(this, l_factory)
+    return 0
+    return 0
+end
+def XslHelper_Processor__new_2(p_name, p_factory)
+    this = 0
+    XslHelper_Processor__clinit()
+    this = jnew(jcid_XslHelper_Processor, jsize_XslHelper_Processor)
+    XslHelper_Processor__init_2(this, p_name, p_factory)
+    if (jexc != 0) then
+        return 0
+    end
+    return this
+    return 0
+end
+def XslHelper_Processor__s_named_2__pSS(p_name, p_factoryClass)
+    l_name = 0
+    l_factoryClass = 0
+    XslHelper_Processor__clinit()
+    l_name = p_name
+    l_factoryClass = p_factoryClass
+            return XslHelper_Processor__new_2(l_name, jr_unsupported_otherwise())
+    return 0
+    return 0
+end
+def XslHelper_Processor__s_loadFactory_1__pS(p_factoryClass)
+    l_factoryClass = 0
+    XslHelper_Processor__clinit()
+    l_factoryClass = p_factoryClass
+            return TransformerFactory__s_newInstance_2__hSU(l_factoryClass, jm_getContextClassLoader_0(Thread__s_currentThread_0()))
+    return 0
+    return 0
+end
+def XslHelper_Processor__s_newQuiXsltFactory_0()
+    l_factoryClass = 0
+    XslHelper_Processor__clinit()
+            l_factoryClass = jm_trim_0(System__s_getProperty_2__hSS(XslHelper_Processor__uget_QUIXSLT_FACTORY_PROPERTY(0), jr_str(jr_lit("jls_d41d8cd98f00b204"))))
+            if (jexc != 0) then
+                return 0
+            end
+            if (jm_isEmpty_0(l_factoryClass) != 0) then
+                jthrow(TransformerFactoryConfigurationError__new_1(jr_concat(jr_concat(jr_str(jr_lit("jls_844320c0312e7031")), XslHelper_Processor__uget_QUIXSLT_FACTORY_PROPERTY(0)), jr_str(jr_lit("jls_62acc7c1fe1fd5b7")))))
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            return XslHelper_Processor__s_loadFactory_1__hS(l_factoryClass)
+    return 0
+    return 0
+end
+def XslHelper_Processor__m_newTransformerFactory_0(this)
+            return jm_get_0(XslHelper_Processor__uget_factory(this))
+    return 0
+    return 0
+end
+def XslHelper_Processor__m_toString_0(this)
+            return XslHelper_Processor__uget_name(this)
+    return 0
+    return 0
+end
+# jclass TemplatesCache extends Object
+# jfield TemplatesCache lockObject resolver processor templates
+# jouter TemplatesCache XslHelper
+TemplatesCache__sinit = 0
+def TemplatesCache__clinit()
+    if (TemplatesCache__sinit != 0) then
+        return 0
+    end
+    TemplatesCache__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+end
+def TemplatesCache__initFields(this)
+    TemplatesCache__uset_lockObject(this, Object__new_0())
+    if (jexc != 0) then
+        return 0
+    end
+    return 0
+    return 0
+end
+def TemplatesCache__init_1(this, p_resolver)
+    l_resolver = 0
+    l_resolver = p_resolver
+    Object__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end
+    TemplatesCache__initFields(this)
+            TemplatesCache__uset_resolver(this, l_resolver)
+    return 0
+    return 0
+end
+def TemplatesCache__new_1(p_resolver)
+    this = 0
+    TemplatesCache__clinit()
+    this = jnew(jcid_TemplatesCache, jsize_TemplatesCache)
+    TemplatesCache__init_1(this, p_resolver)
+    if (jexc != 0) then
+        return 0
+    end
+    return this
+    return 0
+end
+def TemplatesCache__m_get_1__pO__xCallable(this, p_stylesheet)
+    l_stylesheet = 0
+    l_selected = 0
+    l_factory = 0
+    l_stylesheet = p_stylesheet
+            
+                l_selected = jm_getProcessor_0(XslHelper__s_getInstance_0())
+                if (jexc != 0) then
+                    return 0
+                end
+                if ((TemplatesCache__uget_templates(this) == 0) or (TemplatesCache__uget_processor(this) != l_selected)) then
+                    l_factory = jm_newTransformerFactory_0(l_selected)
+                    if (jexc != 0) then
+                        return 0
+                    end
+                    jm_setURIResolver_1__hO(l_factory, TemplatesCache__uget_resolver(this))
+                    if (jexc != 0) then
+                        return 0
+                    end
+                    TemplatesCache__uset_templates(this, jm_newTemplates_1__hU__xObject(l_factory, jm_call_0(l_stylesheet)))
+                    if (jexc != 0) then
+                        return 0
+                    end
+                    TemplatesCache__uset_processor(this, l_selected)
+                end
+                return TemplatesCache__uget_templates(this)
+    return 0
+    return 0
+end
+# The String literals (UTF-16 code units) of this file
+jlsc["jls_176c4c69c40289aa"] = [97, 108, 108, 98, 105, 110, 97, 114, 121, 46, 120, 115, 108, 116, 46, 113, 117, 105, 120, 115, 108, 116, 46, 102, 97, 99, 116, 111, 114, 121]
+jlsc["jls_b274066182a3e418"] = [71, 65, 69]
+jlsc["jls_0220020c94875557"] = [111, 114, 103, 46, 97, 112, 97, 99, 104, 101, 46, 120, 97, 108, 97, 110, 46, 112, 114, 111, 99, 101, 115, 115, 111, 114, 46, 84, 114, 97, 110, 115, 102, 111, 114, 109, 101, 114, 70, 97, 99, 116, 111, 114, 121, 73, 109, 112, 108]
+jlsc["jls_1aebdd1dfcccfc07"] = [74, 65, 88, 80]
+jlsc["jls_908d1e7109e6a80f"] = [74, 68, 75, 95, 88, 83, 76, 84, 67]
+jlsc["jls_dec199e8979de457"] = [99, 111, 109, 46, 115, 117, 110, 46, 111, 114, 103, 46, 97, 112, 97, 99, 104, 101, 46, 120, 97, 108, 97, 110, 46, 105, 110, 116, 101, 114, 110, 97, 108, 46, 120, 115, 108, 116, 99, 46, 116, 114, 97, 120, 46, 84, 114, 97, 110, 115, 102, 111, 114, 109, 101, 114, 70, 97, 99, 116, 111, 114, 121, 73, 109, 112, 108]
+jlsc["jls_de4ec1f36bbac833"] = [83, 65, 88, 79, 78]
+jlsc["jls_9b23ec96c32063aa"] = [110, 101, 116, 46, 115, 102, 46, 115, 97, 120, 111, 110, 46, 84, 114, 97, 110, 115, 102, 111, 114, 109, 101, 114, 70, 97, 99, 116, 111, 114, 121, 73, 109, 112, 108]
+jlsc["jls_36223348070d4c13"] = [88, 65, 76, 65, 78]
+jlsc["jls_8f7e6c9094ce30ac"] = [111, 114, 103, 46, 97, 112, 97, 99, 104, 101, 46, 120, 97, 108, 97, 110, 46, 120, 115, 108, 116, 99, 46, 116, 114, 97, 120, 46, 84, 114, 97, 110, 115, 102, 111, 114, 109, 101, 114, 70, 97, 99, 116, 111, 114, 121, 73, 109, 112, 108]
+jlsc["jls_0fc16a544f94881d"] = [81, 85, 73, 88, 83, 76, 84]
+jlsc["jls_d41d8cd98f00b204"] = []
+jlsc["jls_844320c0312e7031"] = [81, 117, 105, 88, 83, 76, 84, 32, 114, 101, 113, 117, 105, 114, 101, 115, 32, 97, 32, 74, 65, 88, 80, 32, 97, 100, 97, 112, 116, 101, 114, 32, 111, 110, 32, 116, 104, 101, 32, 99, 108, 97, 115, 115, 112, 97, 116, 104, 46, 32, 83, 101, 116, 32]
+jlsc["jls_62acc7c1fe1fd5b7"] = [32, 116, 111, 32, 105, 116, 115, 32, 84, 114, 97, 110, 115, 102, 111, 114, 109, 101, 114, 70, 97, 99, 116, 111, 114, 121, 32, 99, 108, 97, 115, 115, 32, 110, 97, 109, 101, 46]
 

@@ -64,14 +64,14 @@ def CssPropertyValues__init_1(this, p_node)
     l_cssPropertyNodeVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N70629 = 0
+    jfirst_N72598 = 0
     l_cssPropertyValueNode = 0
     l_valueNode = 0
     l_propertyValue = 0
     l_indexNode = 0
     l_indexValue = 0
     l_size2 = 0
-    jfirst_N71238 = 0
+    jfirst_N73207 = 0
     l_indexInt = 0
     l_node = p_node
     Object__init_0(this)
@@ -91,7 +91,7 @@ def CssPropertyValues__init_1(this, p_node)
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_STYLE(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_STYLE(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(CssPropertyValues__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_c9d464f396d0d9ba")), jr_strOfLong(jm_size_0(l_cssPropertyNodeVector))), this, jr_str(jr_lit("jls_98111ed262c2c10c")))
             if (jexc != 0) then
                 return 0
@@ -102,12 +102,12 @@ def CssPropertyValues__init_1(this, p_node)
             return 0
         end
         l_index = 0
-        jfirst_N70629 = 1
+        jfirst_N72598 = 1
         while true do
-            if (not (jfirst_N70629 != 0)) then
+            if (not (jfirst_N72598 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70629 = 0
+            jfirst_N72598 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -123,7 +123,7 @@ def CssPropertyValues__init_1(this, p_node)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_STYLE(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_STYLE(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(CssPropertyValues__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_186def5ccaeddf1b")), l_propertyValue), this, jr_str(jr_lit("jls_98111ed262c2c10c")))
                 if (jexc != 0) then
                     break
@@ -150,12 +150,12 @@ def CssPropertyValues__init_1(this, p_node)
             return 0
         end
         l_index = 0
-        jfirst_N71238 = 1
+        jfirst_N73207 = 1
         while true do
-            if (not (jfirst_N71238 != 0)) then
+            if (not (jfirst_N73207 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71238 = 0
+            jfirst_N73207 = 0
             if (not (l_index < l_size2)) then
                 break
             end
@@ -196,7 +196,7 @@ def CssPropertyValues__m_toHashMap_0(this)
     l_stringBuffer = 0
     l_size = 0
     l_index = 0
-    jfirst_N71776 = 0
+    jfirst_N73745 = 0
     l_value = 0
         l_commonSeps = CommonSeps__s_getInstance_0()
         if (jexc != 0) then
@@ -219,12 +219,12 @@ def CssPropertyValues__m_toHashMap_0(this)
             return 0
         end
         l_index = 0
-        jfirst_N71776 = 1
+        jfirst_N73745 = 1
         while true do
-            if (not (jfirst_N71776 != 0)) then
+            if (not (jfirst_N73745 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71776 = 0
+            jfirst_N73745 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -265,11 +265,11 @@ def CssPropertyValues__m_toHashMap_0(this)
     return 0
     return 0
 end
-def CssPropertyValues__m_toXmlNode_1__pO(this, p_document)
+def CssPropertyValues__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_hashMap = 0
     l_document = p_document
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_hashMap = jm_toHashMap_0(this)
             if (jexc != 0) then
                 return 0

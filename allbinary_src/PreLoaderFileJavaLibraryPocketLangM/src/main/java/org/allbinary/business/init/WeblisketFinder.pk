@@ -103,7 +103,9 @@ def WeblisketFinder__m_findAll_1__pS(this, p_path)
             if (jexc != 0) then
                 break
             end
-            return jm_search_2__hSU(WeblisketFinder__uget_subDirectory(this), WeblisketFinder__sget_KEY(), AbFile__s_createAbFile_1__hS(l_path))
+            jreturn_N70621 = jm_search_2__hSU__xString_AbFile(WeblisketFinder__uget_subDirectory(this), WeblisketFinder__sget_KEY(), AbFile__s_createAbFile_1__hS(l_path))
+            if jexc != 0 then break end
+            return jreturn_N70621
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -113,7 +115,7 @@ def WeblisketFinder__m_findAll_1__pS(this, p_path)
             if (jexc != 0) then
                 return 0
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(WeblisketFinder__uget_logUtil(this), jgetf_EXCEPTION(WeblisketFinder__uget_commonStrings(this)), this, jr_str(jr_lit("jls_0fd8f4f7a373727e")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -127,7 +129,7 @@ def WeblisketFinder__m_findAll_1__pS(this, p_path)
     return 0
     return 0
 end
-def WeblisketFinder__m_getInstallationPath_1__pO(this, p_file)
+def WeblisketFinder__m_getInstallationPath_1__pO__xAbFile(this, p_file)
     l_file = 0
     l_filePath = 0
     l_end = 0
@@ -143,15 +145,19 @@ def WeblisketFinder__m_getInstallationPath_1__pO(this, p_file)
                 break
             end
             if (l_end < 0) then
-                return 0
+                jreturn_N71097 = 0
+                if jexc != 0 then break end
+                return jreturn_N71097
             end
-            return jm_substring_2__hII(l_filePath, 0, l_end)
+            jreturn_N71107 = jm_substring_2__hII(l_filePath, 0, l_end)
+            if jexc != 0 then break end
+            return jreturn_N71107
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(WeblisketFinder__uget_logUtil(this), jgetf_EXCEPTION(WeblisketFinder__uget_commonStrings(this)), this, jr_str(jr_lit("jls_c25fae0b0514e5d5")), l_e)
                 if (jexc != 0) then
                     return 0

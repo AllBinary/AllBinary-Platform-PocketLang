@@ -49,7 +49,7 @@ def ThemeComparator__new_0()
     return this
     return 0
 end
-def ThemeComparator__m_compare_2__pOO(this, p_anyType, p_object2)
+def ThemeComparator__m_compare_2__pOO__xAny_Any(this, p_anyType, p_object2)
     l_anyType = 0
     l_object2 = 0
     l_string = 0

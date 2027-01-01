@@ -89,7 +89,7 @@ def CustomLoaderTag__m_setCustomLoaderWebappPath_0(this)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CustomLoaderTag__uget_logUtil(this), jgetf_EXCEPTION(CustomLoaderTag__uget_commonStrings(this)), this, jr_str(jr_lit("jls_d153296739557ae0")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -105,7 +105,7 @@ end
 def CustomLoaderTag__m_doStartTag_0(this)
     l_e = 0
         while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(CustomLoaderTag__uget_logUtil(this), jgetf_START(CustomLoaderTag__uget_commonStrings(this)), this, jgetf_DO_START_TAG(CustomLoaderTag__uget_tagStrings(this)))
                 if (jexc != 0) then
                     break
@@ -119,7 +119,9 @@ def CustomLoaderTag__m_doStartTag_0(this)
                     end
                 end
             end
-            return CustomLoaderTag__uget_SKIP_BODY(this)
+            jreturn_N69742 = CustomLoaderTag__uget_SKIP_BODY(this)
+            if jexc != 0 then break end
+            return jreturn_N69742
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then

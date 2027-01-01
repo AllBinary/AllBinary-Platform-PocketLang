@@ -109,7 +109,7 @@ def GitProcessHelper__m_trackedFiles_3__pSSS(this, p_rootAsString, p_pathspec, p
     l_start = 0
     l_relativePath = 0
     l_index = 0
-    jfirst_N78428 = 0
+    jfirst_N79755 = 0
     l_rootAsString = p_rootAsString
     l_pathspec = p_pathspec
     l_suffix = p_suffix
@@ -138,12 +138,12 @@ def GitProcessHelper__m_trackedFiles_3__pSSS(this, p_rootAsString, p_pathspec, p
         l_start = 0
         l_relativePath = 0
         l_index = 0
-        jfirst_N78428 = 1
+        jfirst_N79755 = 1
         while true do
-            if (not (jfirst_N78428 != 0)) then
+            if (not (jfirst_N79755 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N78428 = 0
+            jfirst_N79755 = 0
             if (not (l_index < jr_alen(l_output))) then
                 break
             end
@@ -168,7 +168,7 @@ def GitProcessHelper__m_trackedFiles_3__pSSS(this, p_rootAsString, p_pathspec, p
     return 0
     return 0
 end
-def GitProcessHelper__m_isTracked_1__pO(this, p_file)
+def GitProcessHelper__m_isTracked_1__pO__xAbFile(this, p_file)
     l_file = 0
     l_nativeFile = 0
     l_parentFile = 0
@@ -192,7 +192,9 @@ def GitProcessHelper__m_isTracked_1__pO(this, p_file)
             if (jexc != 0) then
                 break
             end
-            return ((jm_waitFor_0(l_process) == 0) + 0)
+            jreturn_N80558 = ((jm_waitFor_0(l_process) == 0) + 0)
+            if jexc != 0 then break end
+            return jreturn_N80558
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

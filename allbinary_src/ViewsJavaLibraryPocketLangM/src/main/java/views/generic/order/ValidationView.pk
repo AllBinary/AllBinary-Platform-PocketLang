@@ -63,14 +63,18 @@ def ValidationView__m_isValid_0(this)
         while true do
             l_valid = 1
             if (jm_isIdValid_0(ValidationView__uget_order(this)) == 0) then
-                return 0
+                jreturn_N75810 = 0
+                if jexc != 0 then break end
+                return jreturn_N75810
             else
                 ValidationView__uset_orderHistory(this, OrderHistoryFactory__s_getInstance_1__hS(jm_getId_0(ValidationView__uget_order(this))))
                 if (jexc != 0) then
                     break
                 end
                 if ((ValidationView__uget_orderHistory(this) == 0) or (jm_isValid_0(ValidationView__uget_orderHistory(this)) == 0)) then
-                    return 0
+                    jreturn_N75588 = 0
+                    if jexc != 0 then break end
+                    return jreturn_N75588
                 end
                 l_orderItems = OrderItemsEntity__new_0()
                 if (jexc != 0) then
@@ -81,16 +85,20 @@ def ValidationView__m_isValid_0(this)
                     break
                 end
                 if ((ValidationView__uget_basketReview(this) == 0) or (jm_isValid_0(ValidationView__uget_basketReview(this)) == 0)) then
-                    return 0
+                    jreturn_N75780 = 0
+                    if jexc != 0 then break end
+                    return jreturn_N75780
                 end
             end
-            return l_valid
+            jreturn_N75833 = l_valid
+            if jexc != 0 then break end
+            return jreturn_N75833
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(ValidationView__uget_logUtil(this), jr_str(jr_lit("jls_c123a8d84bcd477d")), this, jgetf_IS_VALID(ValidationView__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -173,13 +181,15 @@ def ValidationView__m_validationInfo_0(this)
                     end
                 end
             end
-            return jm_toString_0(l_stringBuffer)
+            jreturn_N76797 = jm_toString_0(l_stringBuffer)
+            if jexc != 0 then break end
+            return jreturn_N76797
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(ValidationView__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -198,7 +208,7 @@ def ValidationView__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def ValidationView__m_toValidationInfoNode_1__pO(this, p_document)
+def ValidationView__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0

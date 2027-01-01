@@ -61,7 +61,7 @@ def InputAutomationRobotChangeEvent__m_getInputAutomationRobotInterfaceWrapper_0
     return 0
     return 0
 end
-def InputAutomationRobotChangeEvent__m_setInputAutomationRobotInterfaceWrapper_1__pO(this, p_inputAutomationRobotInterfaceWrapper)
+def InputAutomationRobotChangeEvent__m_setInputAutomationRobotInterfaceWrapper_1__pO__xInputAutomationRobotInterfaceWrapper(this, p_inputAutomationRobotInterfaceWrapper)
     l_inputAutomationRobotInterfaceWrapper = 0
     l_inputAutomationRobotInterfaceWrapper = p_inputAutomationRobotInterfaceWrapper
         InputAutomationRobotChangeEvent__uset_inputAutomationRobotInterfaceWrapper(this, l_inputAutomationRobotInterfaceWrapper)

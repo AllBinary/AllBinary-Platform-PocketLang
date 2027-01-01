@@ -68,7 +68,7 @@ def ImageRotationUtil__new_0()
     return this
     return 0
 end
-def ImageRotationUtil__m_createRotatedImage_2__pOI(this, p_originalImage, p_rotationInDegrees)
+def ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int(this, p_originalImage, p_rotationInDegrees)
     l_originalImage = 0
     l_rotationInDegrees = 0
     l_image = 0
@@ -107,7 +107,7 @@ def ImageRotationUtil__m_createRotatedImage_2__pOI(this, p_originalImage, p_rota
             if (jexc != 0) then
                 return 0
             end
-            jm_translate_2__hUU(l_canvasSurface, jidiv(jm_width_0(l_originalPlayNImage), 2), jidiv(jm_height_0(l_originalPlayNImage), 2))
+            jm_translate_2__hPP(l_canvasSurface, jidiv(jm_width_0(l_originalPlayNImage), 2), jidiv(jm_height_0(l_originalPlayNImage), 2))
             if (jexc != 0) then
                 return 0
             end
@@ -115,7 +115,7 @@ def ImageRotationUtil__m_createRotatedImage_2__pOI(this, p_originalImage, p_rota
             if (jexc != 0) then
                 return 0
             end
-            jm_drawImage_3__hOUU(l_canvasSurface, l_originalPlayNImage, jidiv(ji((0 - jm_width_0(l_originalPlayNImage))), 2), jidiv(ji((0 - jm_height_0(l_originalPlayNImage))), 2))
+            jm_drawImage_3__hOPP(l_canvasSurface, l_originalPlayNImage, jidiv(ji((0 - jm_width_0(l_originalPlayNImage))), 2), jidiv(ji((0 - jm_height_0(l_originalPlayNImage))), 2))
             if (jexc != 0) then
                 return 0
             end

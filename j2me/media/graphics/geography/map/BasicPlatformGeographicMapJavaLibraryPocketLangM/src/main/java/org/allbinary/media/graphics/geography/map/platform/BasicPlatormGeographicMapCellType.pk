@@ -40,7 +40,7 @@ def BasicPlatormGeographicMapCellType__s_createType_1__pI(p_type)
         if (jexc != 0) then
             return 0
         end
-        jm_add_1__hU(l_types, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), l_type))
+        jm_add_1__hU__xInteger(l_types, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), l_type))
         if (jexc != 0) then
             return 0
         end
@@ -59,7 +59,7 @@ def BasicPlatormGeographicMapCellType__init_1(this, p_types)
     l_typeAsInteger = 0
     l_type = 0
     l_index = 0
-    jfirst_N67208 = 0
+    jfirst_N67325 = 0
     l_types = p_types
     Object__init_0(this)
     if (jexc != 0) then
@@ -77,12 +77,12 @@ def BasicPlatormGeographicMapCellType__init_1(this, p_types)
         l_typeAsInteger = 0
         l_type = 0
         l_index = 0
-        jfirst_N67208 = 1
+        jfirst_N67325 = 1
         while true do
-            if (not (jfirst_N67208 != 0)) then
+            if (not (jfirst_N67325 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N67208 = 0
+            jfirst_N67325 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -94,7 +94,7 @@ def BasicPlatormGeographicMapCellType__init_1(this, p_types)
             if (jexc != 0) then
                 break
             end
-            GeographicMapCellType__new_2(l_type, 0)
+            GeographicMapCellTypeFactory__s_getOrCreate_1__hI(l_type)
             if (jexc != 0) then
                 break
             end
@@ -121,7 +121,7 @@ def BasicPlatormGeographicMapCellType__new_1(p_types)
     return this
     return 0
 end
-def BasicPlatormGeographicMapCellType__m_isType_1__pO(this, p_type)
+def BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType(this, p_type)
     l_type = 0
     l_type = p_type
         return jm_hasType_1__hI(this, jm_getType_0(l_type))
@@ -132,16 +132,16 @@ def BasicPlatormGeographicMapCellType__m_hasType_1__pI(this, p_type)
     l_type = 0
     l_size = 0
     l_index = 0
-    jfirst_N67657 = 0
+    jfirst_N67774 = 0
     l_type = p_type
         l_size = jr_alen(BasicPlatormGeographicMapCellType__uget_types(this))
         l_index = 0
-        jfirst_N67657 = 1
+        jfirst_N67774 = 1
         while true do
-            if (not (jfirst_N67657 != 0)) then
+            if (not (jfirst_N67774 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N67657 = 0
+            jfirst_N67774 = 0
             if (not (l_index < l_size)) then
                 break
             end

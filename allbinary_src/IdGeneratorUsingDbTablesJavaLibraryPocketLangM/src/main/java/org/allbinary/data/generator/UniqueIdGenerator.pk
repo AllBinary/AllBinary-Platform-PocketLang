@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.data.generator
 # jclass UniqueIdGenerator extends Object implements IdGeneratorInterface
-# jfield UniqueIdGenerator logUtil idGeneratorEntity name
+# jfield UniqueIdGenerator lockObject logUtil idGeneratorEntity name
 UniqueIdGenerator__sinit = 0
 UniqueIdGenerator__sv_EXT = 0
 def UniqueIdGenerator__sget_EXT()
@@ -40,6 +40,10 @@ def UniqueIdGenerator__clinit()
     return 0
 end
 def UniqueIdGenerator__initFields(this)
+    UniqueIdGenerator__uset_lockObject(this, Object__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     UniqueIdGenerator__uset_logUtil(this, LogUtil__s_getInstance_0())
     if (jexc != 0) then
         return 0
@@ -99,7 +103,7 @@ def UniqueIdGenerator__m_initialize_1__pI(this, p_value)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_commonStrings = CommonStrings__s_getInstance_0()
                 if (jexc != 0) then
                     return 0
@@ -121,7 +125,8 @@ def UniqueIdGenerator__m_setFile_2__pSS(this, p_filePathName, p_name)
     l_name = 0
     l_filePathName = p_filePathName
     l_name = p_name
-        UniqueIdGenerator__uset_name(this, l_name)
+        
+            UniqueIdGenerator__uset_name(this, l_name)
     return 0
     return 0
 end
@@ -130,40 +135,43 @@ def UniqueIdGenerator__m_getNext_0(this)
     l_newValue = 0
     l_e = 0
     l_commonStrings = 0
-        while true do
-            l_idLong = jm_get_1__hS(UniqueIdGenerator__uget_idGeneratorEntity(this), UniqueIdGenerator__uget_name(this))
-            if (jexc != 0) then
-                break
-            end
-            l_newValue = Long__s_valueOf_1__hL(jladd(jm_longValue_0(l_idLong), 1))
-            if (jexc != 0) then
-                break
-            end
-            jm_update_2__hSO__xString_Long(UniqueIdGenerator__uget_idGeneratorEntity(this), UniqueIdGenerator__uget_name(this), l_newValue)
-            if (jexc != 0) then
-                break
-            end
-            return jm_toString_0(l_idLong)
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                l_commonStrings = CommonStrings__s_getInstance_0()
+        
+            while true do
+                l_idLong = jm_get_1__hS(UniqueIdGenerator__uget_idGeneratorEntity(this), UniqueIdGenerator__uget_name(this))
                 if (jexc != 0) then
-                    return 0
+                    break
                 end
-                jm_put_4__hSOSU(UniqueIdGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_ea16df8e8d94d016")), l_e)
+                l_newValue = Long__s_valueOf_1__hL(jladd(jm_longValue_0(l_idLong), 1))
                 if (jexc != 0) then
-                    return 0
+                    break
                 end
+                jm_update_2__hSO__xString_Long(UniqueIdGenerator__uget_idGeneratorEntity(this), UniqueIdGenerator__uget_name(this), l_newValue)
+                if (jexc != 0) then
+                    break
+                end
+                jreturn_N74884 = jm_toString_0(l_idLong)
+                if jexc != 0 then break end
+                return jreturn_N74884
+                break
             end
-            return jr_str(jr_lit("jls_af57223e36cdc7bf"))
-        end
-        if (jexc != 0) then
-            return 0
-        end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    l_commonStrings = CommonStrings__s_getInstance_0()
+                    if (jexc != 0) then
+                        return 0
+                    end
+                    jm_put_4__hSOSU(UniqueIdGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_ea16df8e8d94d016")), l_e)
+                    if (jexc != 0) then
+                        return 0
+                    end
+                end
+                return jr_str(jr_lit("jls_af57223e36cdc7bf"))
+            end
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end

@@ -66,7 +66,7 @@ def MotionRectanglesResultsEvent__m_getMotionRectangles_0(this)
     return 0
     return 0
 end
-def MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO(this, p_motionRectangles)
+def MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO__xMotionRectangles(this, p_motionRectangles)
     l_motionRectangles = 0
     l_motionRectangles = p_motionRectangles
         MotionRectanglesResultsEvent__uset_motionRectangles(this, l_motionRectangles)

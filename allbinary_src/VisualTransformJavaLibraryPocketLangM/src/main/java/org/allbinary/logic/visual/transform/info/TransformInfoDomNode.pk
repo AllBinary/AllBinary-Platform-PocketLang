@@ -57,7 +57,7 @@ def TransformInfoDomNode__init_1(this, p_node)
         return 0
     end
     TransformInfoDomNode__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(TransformInfoDomNode__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_b85696901558335e")), jr_strOf(jm_getNodeName_0(l_node))), this, jr_str(jr_lit("jls_a85ce2c83cf0cdfb")))
             if (jexc != 0) then
                 return 0
@@ -84,7 +84,7 @@ def TransformInfoDomNode__init_1(this, p_node)
             return 0
         end
         if (jm_getLength_0(l_nodeList) > 1) then
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
                     return 0
@@ -101,7 +101,7 @@ def TransformInfoDomNode__init_1(this, p_node)
                 if (jexc != 0) then
                     return 0
                 end
-                jm_appendint_1__hU(l_stringBuffer, ji(jm_getLength_0(l_nodeList)))
+                jm_appendint_1__hI(l_stringBuffer, jm_getLength_0(l_nodeList))
                 if (jexc != 0) then
                     return 0
                 end
@@ -151,7 +151,7 @@ def TransformInfoDomNode__init_1(this, p_node)
                 return 0
             end
         else
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
                     return 0
@@ -168,7 +168,7 @@ def TransformInfoDomNode__init_1(this, p_node)
                 if (jexc != 0) then
                     return 0
                 end
-                jm_appendint_1__hU(l_stringBuffer, ji(jm_getLength_0(l_nodeList)))
+                jm_appendint_1__hI(l_stringBuffer, jm_getLength_0(l_nodeList))
                 if (jexc != 0) then
                     return 0
                 end
@@ -330,7 +330,7 @@ def TransformInfoDomNode__m_getReplaceKey_0(this)
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(TransformInfoDomNode__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_fc76ab9e85931709")), l_key), this, jr_str(jr_lit("jls_7dfd09d557053646")))
             if (jexc != 0) then
                 return 0

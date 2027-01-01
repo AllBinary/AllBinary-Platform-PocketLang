@@ -60,7 +60,7 @@ def UserConfigurationDomDocumentMapping__m_toXmlDoc_0(this)
         if (jexc != 0) then
             return 0
         end
-        l_node = jm_toXmlNode_1__hO__xDocument(UserConfigurationView__new_1(UserConfigurationDomDocumentMapping__uget_userConfigurationInterface(this)), l_document)
+        l_node = jm_toXmlNode_1__hO__xDocument(UserConfigurationView__new_b_1(UserConfigurationDomDocumentMapping__uget_userConfigurationInterface(this)), l_document)
         if (jexc != 0) then
             return 0
         end

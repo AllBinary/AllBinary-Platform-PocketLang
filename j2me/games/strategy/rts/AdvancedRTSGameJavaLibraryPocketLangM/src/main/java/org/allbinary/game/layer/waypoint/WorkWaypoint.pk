@@ -64,7 +64,7 @@ def WorkWaypoint__new_1(p_ownerLayer)
     return this
     return 0
 end
-def WorkWaypoint__m_visit_1__pO(this, p_unitLayer)
+def WorkWaypoint__m_visit_1__pO__xUnitLayer(this, p_unitLayer)
     l_unitLayer = 0
     l_size = 0
     l_occupyList = 0
@@ -72,7 +72,7 @@ def WorkWaypoint__m_visit_1__pO(this, p_unitLayer)
     l_geologicalGeographicMapCellPosition = 0
     l_geologicalResource = 0
     l_index = 0
-    jfirst_N79331 = 0
+    jfirst_N79381 = 0
     l_maxResourceLoad = 0
     l_waypointInfoHudPaintable = 0
     l_unitWaypointBehavior = 0
@@ -94,9 +94,9 @@ def WorkWaypoint__m_visit_1__pO(this, p_unitLayer)
             l_geologicalGeographicMapCellPosition = 0
             l_geologicalResource = 0
             l_index = jm_size_0(l_occupyList)
-            jfirst_N79331 = 1
+            jfirst_N79381 = 1
             while true do
-                jfirst_N79331 = 0
+                jfirst_N79381 = 0
                 l_index = ji(l_index - 1)
                 if (not (l_index >= 0)) then
                     break
@@ -115,7 +115,7 @@ def WorkWaypoint__m_visit_1__pO(this, p_unitLayer)
                     if (jexc != 0) then
                         break
                     end
-                    jm_removeAt_1(l_geologicalResource, l_maxResourceLoad)
+                    jm_remove_1__hI(l_geologicalResource, l_maxResourceLoad)
                     if (jexc != 0) then
                         break
                     end

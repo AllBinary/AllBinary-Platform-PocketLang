@@ -67,7 +67,7 @@ def AboutCommandProcessor__s_getInstance_0()
     return 0
     return 0
 end
-def AboutCommandProcessor__m_process_3__pOOO(this, p_midletCommandListener, p_command, p_canvas)
+def AboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas(this, p_midletCommandListener, p_command, p_canvas)
     l_midletCommandListener = 0
     l_command = 0
     l_canvas = 0

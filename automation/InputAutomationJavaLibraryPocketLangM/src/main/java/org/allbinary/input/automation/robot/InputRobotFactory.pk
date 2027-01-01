@@ -66,7 +66,7 @@ def InputRobotFactory__init_0(this)
     l_screens = 0
     l_inputRobotInterface = 0
     l_i = 0
-    jfirst_N70404 = 0
+    jfirst_N71633 = 0
     l_e = 0
     Object__init_0(this)
     if (jexc != 0) then
@@ -84,12 +84,12 @@ def InputRobotFactory__init_0(this)
             end
             l_inputRobotInterface = 0
             l_i = 0
-            jfirst_N70404 = 1
+            jfirst_N71633 = 1
             while true do
-                if (not (jfirst_N70404 != 0)) then
+                if (not (jfirst_N71633 != 0)) then
                     l_i = ji((l_i + 1))
                 end
-                jfirst_N70404 = 0
+                jfirst_N71633 = 0
                 if (not (l_i < jr_alen(l_screens))) then
                     break
                 end
@@ -140,14 +140,14 @@ def InputRobotFactory__new_0()
     return this
     return 0
 end
-def InputRobotFactory__m_addListener_1__pO(this, p_helpSetListenerInterface)
+def InputRobotFactory__m_addListener_1__pO__xHelpSetListener(this, p_helpSetListenerInterface)
     l_helpSetListenerInterface = 0
     l_helpSetListenerInterface = p_helpSetListenerInterface
         InputRobotFactory__uset_helpSetListenerInterface(this, l_helpSetListenerInterface)
     return 0
     return 0
 end
-def InputRobotFactory__m_add_1__pO(this, p_inputRobotInterface)
+def InputRobotFactory__m_add_1__pO__xInputRobotInterface(this, p_inputRobotInterface)
     l_inputRobotInterface = 0
     l_helpSet = 0
     l_helpSetEvent = 0
@@ -196,7 +196,7 @@ def InputRobotFactory__m_loadLibraries_0(this)
     l_nameArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N71653 = 0
+    jfirst_N72882 = 0
     l_inputRobotInterface = 0
         l_set = jm_keySet_0(jm_get_0(this))
         if (jexc != 0) then
@@ -212,12 +212,12 @@ def InputRobotFactory__m_loadLibraries_0(this)
         end
         l_size = jr_alen(l_nameArray)
         l_index = 0
-        jfirst_N71653 = 1
+        jfirst_N72882 = 1
         while true do
-            if (not (jfirst_N71653 != 0)) then
+            if (not (jfirst_N72882 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71653 = 0
+            jfirst_N72882 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -276,7 +276,7 @@ def InputRobotFactory__s_loadLibrary_1__pO(p_inputRobotInterface)
         if (jexc != 0) then
             return 0
         end
-        if (InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface(jr_str(jr_lit("jls_b0af598e180f6a69")), l_inputRobotInterface) != 0) then
+        if (InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface(jr_classObject(jcid_SecuredNativeLibraryInterface), l_inputRobotInterface) != 0) then
             jm_putF_3__hSSS(l_logUtil, jr_concat(jr_str(jr_lit("jls_c614412c19b2e328")), jm_getName_0(l_inputRobotInterface)), jr_str(jr_lit("jls_073b959a0fec9e08")), jr_str(jr_lit("jls_c40d29a7f15537eb")))
             if (jexc != 0) then
                 return 0
@@ -296,7 +296,7 @@ def InputRobotFactory__m_unloadLibraries_0(this)
     l_inputRobotArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N72668 = 0
+    jfirst_N73897 = 0
     l_securedNativeLibraryInterface = 0
         jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_str(jr_lit("jls_0cea98bed9b1839c")), this, jr_str(jr_lit("jls_d00f5936ab556326")))
         if (jexc != 0) then
@@ -313,12 +313,12 @@ def InputRobotFactory__m_unloadLibraries_0(this)
         end
         l_size = jr_alen(l_inputRobotArray)
         l_index = 0
-        jfirst_N72668 = 1
+        jfirst_N73897 = 1
         while true do
-            if (not (jfirst_N72668 != 0)) then
+            if (not (jfirst_N73897 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72668 = 0
+            jfirst_N73897 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -326,7 +326,7 @@ def InputRobotFactory__m_unloadLibraries_0(this)
             if (jexc != 0) then
                 break
             end
-            if (InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface(jr_str(jr_lit("jls_b0af598e180f6a69")), l_inputRobotInterface) != 0) then
+            if (InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface(jr_classObject(jcid_SecuredNativeLibraryInterface), l_inputRobotInterface) != 0) then
                 jm_putF_3__hSOS(InputRobotFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_a60ab6c0c4c17d97")), jm_getName_0(l_inputRobotInterface)), this, jr_str(jr_lit("jls_d00f5936ab556326")))
                 if (jexc != 0) then
                     break
@@ -371,7 +371,6 @@ jlsc["jls_49491689a92baefd"] = [78, 111, 32, 72, 101, 108, 112, 83, 101, 116, 32
 jlsc["jls_ef188ebf6aa9cba9"] = [76, 111, 97, 100, 105, 110, 103, 32, 76, 105, 98, 114, 97, 114, 105, 101, 115]
 jlsc["jls_c40d29a7f15537eb"] = [108, 111, 97, 100, 76, 105, 98, 114, 97, 114, 105, 101, 115]
 jlsc["jls_073b959a0fec9e08"] = [73, 110, 112, 117, 116, 82, 111, 98, 111, 116, 70, 97, 99, 116, 111, 114, 121]
-jlsc["jls_b0af598e180f6a69"] = [83, 101, 99, 117, 114, 101, 100, 78, 97, 116, 105, 118, 101, 76, 105, 98, 114, 97, 114, 121, 73, 110, 116, 101, 114, 102, 97, 99, 101]
 jlsc["jls_c614412c19b2e328"] = [76, 111, 97, 100, 105, 110, 103, 32, 76, 105, 98, 114, 97, 114, 121, 58, 32]
 jlsc["jls_0cea98bed9b1839c"] = [85, 110, 108, 111, 97, 100, 105, 110, 103, 32, 76, 105, 98, 114, 97, 114, 105, 101, 115]
 jlsc["jls_d00f5936ab556326"] = [117, 110, 108, 111, 97, 100, 76, 105, 98, 114, 97, 114, 105, 101, 115]

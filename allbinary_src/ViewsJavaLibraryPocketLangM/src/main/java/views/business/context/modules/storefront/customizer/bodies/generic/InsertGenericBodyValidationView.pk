@@ -43,11 +43,11 @@ def InsertGenericBodyValidationView__init_1(this, p_transformInfoInterface)
             return 0
         end
         InsertGenericBodyValidationView__initFields(this)
-        l_requestHashMap = jm_toHashMap_0(RequestParams__new_1(jm_getPageContext_0(this)))
+        l_requestHashMap = jm_toHashMap_0(RequestParams__new_b_1(jm_getPageContext_0(this)))
         if (jexc != 0) then
             return 0
         end
-        InsertGenericBodyValidationView__uset_body(this, GenericBodyValidation__new_1(l_requestHashMap))
+        InsertGenericBodyValidationView__uset_body(this, GenericBodyValidation__new_b_1(l_requestHashMap))
         if (jexc != 0) then
             return 0
         end
@@ -74,7 +74,7 @@ def InsertGenericBodyValidationView__m_isValid_0(this)
     l_isValid = 0
     l_e = 0
         while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(InsertGenericBodyValidationView__uget_logUtil(this), jr_str(jr_lit("jls_62414c80922aa012")), this, jgetf_IS_VALID(InsertGenericBodyValidationView__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
@@ -90,13 +90,15 @@ def InsertGenericBodyValidationView__m_isValid_0(this)
                     break
                 end
             end
-            return l_isValid
+            jreturn_N72976 = l_isValid
+            if jexc != 0 then break end
+            return jreturn_N72976
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(InsertGenericBodyValidationView__uget_logUtil(this), jr_str(jr_lit("jls_3d7dc30b9b4abc2a")), this, jgetf_IS_VALID(InsertGenericBodyValidationView__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -118,17 +120,19 @@ def InsertGenericBodyValidationView__m_validationInfo_0(this)
             if (jexc != 0) then
                 break
             end
-            jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(InsertGenericBodyValidationView__uget_body(this)))
+            jm_append_1__hU__xString(l_stringBuffer, jm_validationInfo_0(InsertGenericBodyValidationView__uget_body(this)))
             if (jexc != 0) then
                 break
             end
-            return jm_toString_0(l_stringBuffer)
+            jreturn_N73283 = jm_toString_0(l_stringBuffer)
+            if jexc != 0 then break end
+            return jreturn_N73283
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(InsertGenericBodyValidationView__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -147,7 +151,7 @@ def InsertGenericBodyValidationView__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def InsertGenericBodyValidationView__m_toValidationInfoNode_1__pO(this, p_document)
+def InsertGenericBodyValidationView__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0
@@ -157,13 +161,15 @@ end
 def InsertGenericBodyValidationView__m_view_0(this)
     l_e = 0
         while true do
-            return jm_generate_2__hUO(StoreCustomizerComponentUtil__s_getInstance_0(), InsertGenericBodyValidationView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this))
+            jreturn_N73584 = jm_generate_2__hUO__xAbeClientInformationInterface_TransformInfoInterface(StoreCustomizerComponentUtil__s_getInstance_0(), InsertGenericBodyValidationView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this))
+            if jexc != 0 then break end
+            return jreturn_N73584
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(InsertGenericBodyValidationView__uget_logUtil(this), jgetf_EXCEPTION(InsertGenericBodyValidationView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
                 if (jexc != 0) then
                     return 0

@@ -16,6 +16,18 @@
 # jpackage org.allbinary.logic.communication.log.config
 # jclass LoggingInitInfo extends Object
 LoggingInitInfo__sinit = 0
+LoggingInitInfo__sv_CLASS_LOCK_OBJECT = 0
+def LoggingInitInfo__sget_CLASS_LOCK_OBJECT()
+    LoggingInitInfo__clinit()
+    return LoggingInitInfo__sv_CLASS_LOCK_OBJECT
+    return 0
+end
+def LoggingInitInfo__sset_CLASS_LOCK_OBJECT(v)
+    LoggingInitInfo__clinit()
+    LoggingInitInfo__sv_CLASS_LOCK_OBJECT = v
+    return v
+    return 0
+end
 LoggingInitInfo__sv_INITFILENAME = 0
 def LoggingInitInfo__sget_INITFILENAME()
     LoggingInitInfo__clinit()
@@ -70,6 +82,7 @@ def LoggingInitInfo__clinit()
     end
     LoggingInitInfo__sinit = 1
     Object__clinit()
+    LoggingInitInfo__sv_CLASS_LOCK_OBJECT = Object__new_0()
     LoggingInitInfo__sv_INITFILENAME = jr_str(jr_lit("jls_cd9209f701d8b067"))
     LoggingInitInfo__sv_PACKAGE = jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0())
     LoggingInitInfo__sv_logConfigInfoList = 0
@@ -107,44 +120,46 @@ def LoggingInitInfo__s_getDoc_0()
     l_file = 0
     l_document = 0
     LoggingInitInfo__clinit()
-        l_path = jr_concat(URLGLOBALS__s_getWebappPath_0(), LoggingInitInfo__sget_PACKAGE())
-        if (jexc != 0) then
-            return 0
-        end
-        l_FILEABPATH = AbPath__new_2(l_path, LoggingInitInfo__uget_INITFILENAME(0))
-        if (jexc != 0) then
-            return 0
-        end
-        l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
-        if (jexc != 0) then
-            return 0
-        end
-        l_document = DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream(AbFileLocalInputStream__new_1(l_file))
-        if (jexc != 0) then
-            return 0
-        end
-        return l_document
+        
+            l_path = jr_concat(URLGLOBALS__s_getWebappPath_0(), LoggingInitInfo__sget_PACKAGE())
+            if (jexc != 0) then
+                return 0
+            end
+            l_FILEABPATH = AbPath__new_2(l_path, LoggingInitInfo__uget_INITFILENAME(0))
+            if (jexc != 0) then
+                return 0
+            end
+            l_file = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_FILEABPATH)
+            if (jexc != 0) then
+                return 0
+            end
+            l_document = DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream(AbFileLocalInputStream__new_1(l_file))
+            if (jexc != 0) then
+                return 0
+            end
+            return l_document
     return 0
     return 0
 end
 def LoggingInitInfo__s_write_0()
     l_e = 0
     LoggingInitInfo__clinit()
-        while true do
-            LoggingInitInfo__sset_hasRead(0)
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            jthrow(l_e)
+        
+            while true do
+                LoggingInitInfo__sset_hasRead(0)
+                break
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                jthrow(l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
             if (jexc != 0) then
                 return 0
             end
-        end
-        if (jexc != 0) then
-            return 0
-        end
     return 0
     return 0
 end
@@ -155,75 +170,76 @@ def LoggingInitInfo__s_read_0()
     l_logConfigNodeVector = 0
     l_size = 0
     l_i = 0
-    jfirst_N71818 = 0
+    jfirst_N73555 = 0
     l_node = 0
     l_logConfigInfo = 0
     l_e = 0
     LoggingInitInfo__clinit()
-        while true do
-            l_document = LoggingInitInfo__s_getDoc_0()
-            if (jexc != 0) then
-                break
-            end
-            l_logConfigsNodeList = jm_getElementsByTagName_1__hS(l_document, jgetf_NAME(LogConfigsData__s_getInstance_0()))
-            if (jexc != 0) then
-                break
-            end
-            l_logConfigsNode = jm_item_1__hI(l_logConfigsNodeList, 0)
-            if (jexc != 0) then
-                break
-            end
-            l_logConfigNodeVector = DomSearchHelper__s_getAllNodes_2__hSU(jgetf_NAME(LogConfigData__s_getInstance_0()), jm_getChildNodes_0(l_logConfigsNode))
-            if (jexc != 0) then
-                break
-            end
-            LoggingInitInfo__sset_logConfigInfoList(BasicArrayListD__new_0())
-            if (jexc != 0) then
-                break
-            end
-            l_size = jm_size_0(l_logConfigNodeVector)
-            if (jexc != 0) then
-                break
-            end
-            l_i = 0
-            jfirst_N71818 = 1
+        
             while true do
-                if (not (jfirst_N71818 != 0)) then
-                    l_i = ji((l_i + 1))
-                end
-                jfirst_N71818 = 0
-                if (not (l_i < l_size)) then
-                    break
-                end
-                l_node = jm_get_1__hI(l_logConfigNodeVector, l_i)
+                l_document = LoggingInitInfo__s_getDoc_0()
                 if (jexc != 0) then
                     break
                 end
-                l_logConfigInfo = LogConfig__new_1(l_node)
+                l_logConfigsNodeList = jm_getElementsByTagName_1__hS(l_document, jgetf_NAME(LogConfigsData__s_getInstance_0()))
                 if (jexc != 0) then
                     break
                 end
-                jm_add_1__hO__xLogConfig(LoggingInitInfo__sget_logConfigInfoList(), l_logConfigInfo)
+                l_logConfigsNode = jm_item_1__hI(l_logConfigsNodeList, 0)
                 if (jexc != 0) then
                     break
                 end
-            end
-            if (jexc != 0) then
+                l_logConfigNodeVector = DomSearchHelper__s_getAllNodes_2__hSU(jgetf_NAME(LogConfigData__s_getInstance_0()), jm_getChildNodes_0(l_logConfigsNode))
+                if (jexc != 0) then
+                    break
+                end
+                LoggingInitInfo__sset_logConfigInfoList(BasicArrayListD__new_0())
+                if (jexc != 0) then
+                    break
+                end
+                l_size = jm_size_0(l_logConfigNodeVector)
+                if (jexc != 0) then
+                    break
+                end
+                l_i = 0
+                jfirst_N73555 = 1
+                while true do
+                    if (not (jfirst_N73555 != 0)) then
+                        l_i = ji((l_i + 1))
+                    end
+                    jfirst_N73555 = 0
+                    if (not (l_i < l_size)) then
+                        break
+                    end
+                    l_node = jm_get_1__hI(l_logConfigNodeVector, l_i)
+                    if (jexc != 0) then
+                        break
+                    end
+                    l_logConfigInfo = LogConfig__new_1(l_node)
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_add_1__hO__xLogConfig(LoggingInitInfo__sget_logConfigInfoList(), l_logConfigInfo)
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+                if (jexc != 0) then
+                    break
+                end
                 break
             end
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            jthrow(l_e)
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                jthrow(l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
             if (jexc != 0) then
                 return 0
             end
-        end
-        if (jexc != 0) then
-            return 0
-        end
     return 0
     return 0
 end
@@ -231,32 +247,36 @@ def LoggingInitInfo__s_setHasRead_1__pZ(p_value)
     l_value = 0
     LoggingInitInfo__clinit()
     l_value = p_value
-        LoggingInitInfo__sset_hasRead(l_value)
+        
+            LoggingInitInfo__sset_hasRead(l_value)
     return 0
     return 0
 end
 def LoggingInitInfo__s_updateIfNeeded_0()
     LoggingInitInfo__clinit()
-        if (not (LoggingInitInfo__sget_hasRead() != 0)) then
-            LoggingInitInfo__s_read_0()
-            if (jexc != 0) then
-                return 0
-            end
-            LoggingInitInfo__sset_hasRead(1)
-            if (LoggingInitInfo__sget_logConfigInfoList() == 0) then
-                jthrow(Exception__new_1(jr_str(jr_lit("jls_e9bbe760bb86b50c"))))
+        
+            if (not (LoggingInitInfo__sget_hasRead() != 0)) then
+                LoggingInitInfo__s_read_0()
                 if (jexc != 0) then
                     return 0
                 end
+                LoggingInitInfo__sset_hasRead(1)
+                if (LoggingInitInfo__sget_logConfigInfoList() == 0) then
+                    jthrow(Exception__new_1(jr_str(jr_lit("jls_e9bbe760bb86b50c"))))
+                    if (jexc != 0) then
+                        return 0
+                    end
+                end
             end
-        end
     return 0
     return 0
 end
 def LoggingInitInfo__m_isValid_0(this)
     l_e = 0
         while true do
-            return 1
+            jreturn_N74215 = 1
+            if jexc != 0 then break end
+            return jreturn_N74215
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -271,7 +291,8 @@ def LoggingInitInfo__s_set_1__pO(p_logConfigInfoVector)
     l_logConfigInfoVector = 0
     LoggingInitInfo__clinit()
     l_logConfigInfoVector = p_logConfigInfoVector
-        LoggingInitInfo__sset_logConfigInfoList(l_logConfigInfoVector)
+        
+            LoggingInitInfo__sset_logConfigInfoList(l_logConfigInfoVector)
     return 0
     return 0
 end
@@ -289,7 +310,7 @@ def LoggingInitInfo__s_getTypeNameList_0()
     l_allLogTypeVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N72777 = 0
+    jfirst_N74598 = 0
     l_logConfigInfo = 0
     l_logTypeVector = 0
     LoggingInitInfo__clinit()
@@ -306,12 +327,12 @@ def LoggingInitInfo__s_getTypeNameList_0()
             return 0
         end
         l_index = 0
-        jfirst_N72777 = 1
+        jfirst_N74598 = 1
         while true do
-            if (not (jfirst_N72777 != 0)) then
+            if (not (jfirst_N74598 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72777 = 0
+            jfirst_N74598 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -341,7 +362,7 @@ def LoggingInitInfo__s_getTypeList_0()
     l_allLogTypeVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N73211 = 0
+    jfirst_N75032 = 0
     l_logConfigInfo = 0
     l_logTypeVector = 0
     LoggingInitInfo__clinit()
@@ -358,12 +379,12 @@ def LoggingInitInfo__s_getTypeList_0()
             return 0
         end
         l_index = 0
-        jfirst_N73211 = 1
+        jfirst_N75032 = 1
         while true do
-            if (not (jfirst_N73211 != 0)) then
+            if (not (jfirst_N75032 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N73211 = 0
+            jfirst_N75032 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -402,7 +423,9 @@ def LoggingInitInfo__m_toString_0(this)
             if (jexc != 0) then
                 break
             end
-            return XmlDocumentHelper__s_toString_1__hO__xDocument(l_document)
+            jreturn_N75476 = XmlDocumentHelper__s_toString_1__hO__xDocument(l_document)
+            if jexc != 0 then break end
+            return jreturn_N75476
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

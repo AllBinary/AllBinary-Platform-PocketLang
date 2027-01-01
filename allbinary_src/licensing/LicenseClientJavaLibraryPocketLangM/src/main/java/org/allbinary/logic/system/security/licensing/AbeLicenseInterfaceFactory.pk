@@ -93,7 +93,7 @@ def AbeLicenseInterfaceFactory__new_0()
     return this
     return 0
 end
-def AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO(this, p_abeClientInformation)
+def AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_abeClientInformation = p_abeClientInformation
         if (AbeLicenseInterfaceFactory__u_isTimeToGetKey_0(this) != 0) then
@@ -104,7 +104,7 @@ def AbeLicenseInterfaceFactory__m_getLicenseInstance_1__pO(this, p_abeClientInfo
     return 0
     return 0
 end
-def AbeLicenseInterfaceFactory__m_get_1__pO(this, p_abeClientInformation)
+def AbeLicenseInterfaceFactory__m_get_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_licenseClient = 0
     l_e = 0
@@ -132,7 +132,9 @@ def AbeLicenseInterfaceFactory__m_get_1__pO(this, p_abeClientInformation)
                     break
                 end
             end
-            return AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this)
+            jreturn_N70106 = AbeLicenseInterfaceFactory__uget_abeLicenseInterface(this)
+            if jexc != 0 then break end
+            return jreturn_N70106
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_IOException)) != 0)) then
@@ -153,7 +155,7 @@ def AbeLicenseInterfaceFactory__m_get_1__pO(this, p_abeClientInformation)
             if (jexc != 0) then
                 return 0
             end
-            jthrow(LicensingException__new_1(jr_concat(jr_str(jr_lit("jls_59bafbebad2e574d")), jr_classNameOf(this))))
+            jthrow(LicensingException__new_1(jr_concat(jr_str(jr_lit("jls_59bafbebad2e574d")), jm_getName_0(Object__m_getClass_0(this)))))
             if (jexc != 0) then
                 return 0
             end

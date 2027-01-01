@@ -93,7 +93,7 @@ def CustomUriResolver__m_resolve_2__pSS(this, p_href, p_base)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
                 if (jexc != 0) then
                     break
@@ -143,7 +143,9 @@ def CustomUriResolver__m_resolve_2__pSS(this, p_href, p_base)
                     break
                 end
             end
-            return StreamSource__new_1(jm_getInputStream_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath))
+            jreturn_N70996 = StreamSource__new_1(jm_getInputStream_1__hO__xAbPath(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_fileAbPath))
+            if jexc != 0 then break end
+            return jreturn_N70996
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_TransformerException)) != 0)) then

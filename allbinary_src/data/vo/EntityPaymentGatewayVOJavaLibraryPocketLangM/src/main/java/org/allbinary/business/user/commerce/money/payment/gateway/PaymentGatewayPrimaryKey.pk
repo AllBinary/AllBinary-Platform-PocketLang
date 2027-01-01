@@ -92,11 +92,11 @@ def PaymentGatewayPrimaryKey__m_toString_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_str(jr_lit("jls_ea3199e01c62d017"))))
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classObject(jcid_PaymentGatewayPrimaryKey)))
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_str(jr_lit("jls_53eb896cf810e0cc"))))
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classObject(jcid_StoreFront)))
         if (jexc != 0) then
             return 0
         end
@@ -104,7 +104,7 @@ def PaymentGatewayPrimaryKey__m_toString_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getStoreName_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getStoreName_0(this))
         if (jexc != 0) then
             return 0
         end
@@ -112,7 +112,7 @@ def PaymentGatewayPrimaryKey__m_toString_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_str(jr_lit("jls_ead0958924de8465"))))
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classObject(jcid_PaymentGateway)))
         if (jexc != 0) then
             return 0
         end
@@ -129,9 +129,6 @@ def PaymentGatewayPrimaryKey__m_toString_0(this)
     return 0
 end
 # The String literals (UTF-16 code units) of this file
-jlsc["jls_ea3199e01c62d017"] = [80, 97, 121, 109, 101, 110, 116, 71, 97, 116, 101, 119, 97, 121, 80, 114, 105, 109, 97, 114, 121, 75, 101, 121]
-jlsc["jls_53eb896cf810e0cc"] = [83, 116, 111, 114, 101, 70, 114, 111, 110, 116]
 jlsc["jls_859f40989b1f8824"] = [32, 61]
-jlsc["jls_ead0958924de8465"] = [80, 97, 121, 109, 101, 110, 116, 71, 97, 116, 101, 119, 97, 121]
 jlsc["jls_f83ba479f0a70ee1"] = [61]
 

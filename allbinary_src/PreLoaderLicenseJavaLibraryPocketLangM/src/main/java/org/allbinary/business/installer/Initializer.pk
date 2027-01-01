@@ -94,7 +94,7 @@ def Initializer__init_1(this, p_map)
     l_keyArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N72888 = 0
+    jfirst_N73860 = 0
     l_key = 0
     l_values = 0
     l_map = p_map
@@ -121,12 +121,12 @@ def Initializer__init_1(this, p_map)
         end
         l_size = jr_alen(l_keyArray)
         l_index = 0
-        jfirst_N72888 = 1
+        jfirst_N73860 = 1
         while true do
-            if (not (jfirst_N72888 != 0)) then
+            if (not (jfirst_N73860 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72888 = 0
+            jfirst_N73860 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -214,7 +214,7 @@ def Initializer__new_b_1(p_initHashMap)
     return this
     return 0
 end
-def Initializer__m_getFormData_1__pO(this, p_hashMap)
+def Initializer__m_getFormData_1__pO__xHashMap(this, p_hashMap)
     l_hashMap = 0
     l_initializerData = 0
     l_e = 0
@@ -390,13 +390,15 @@ def Initializer__m_isJdbcDriverValid_1__pS(this, p_jdbcDriverClassPathString)
             if (jexc != 0) then
                 break
             end
-            return 1
+            jreturn_N77065 = 1
+            if jexc != 0 then break end
+            return jreturn_N77065
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_commonStrings = CommonStrings__s_getInstance_0()
                 if (jexc != 0) then
                     return 0
@@ -567,7 +569,7 @@ def Initializer__m_getInvalidInfo_0(this)
         end
         if (not (jm_isJdbcDriverValid_1__hS(this, Initializer__uget_userJdbcDriver(this)) != 0)) then
             l_isJdbcDriversValid = 0
-            jm_append_1(l_stringBuffer, jr_strOf(jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_userJdbcDriver(this))))
+            jm_append_1__hO(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_userJdbcDriver(this)))
             if (jexc != 0) then
                 return 0
             end
@@ -596,7 +598,7 @@ def Initializer__m_getInvalidInfo_0(this)
         end
         if (not (jm_isJdbcDriverValid_1__hS(this, Initializer__uget_historyJdbcDriver(this)) != 0)) then
             l_isJdbcDriversValid = 0
-            jm_append_1(l_stringBuffer, jr_strOf(jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_historyJdbcDriver(this))))
+            jm_append_1__hO(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_historyJdbcDriver(this)))
             if (jexc != 0) then
                 return 0
             end
@@ -621,7 +623,7 @@ def Initializer__m_getInvalidInfo_0(this)
         end
         if (not (jm_isJdbcDriverValid_1__hS(this, Initializer__uget_logJdbcDriver(this)) != 0)) then
             l_isJdbcDriversValid = 0
-            jm_append_1(l_stringBuffer, jr_strOf(jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_logJdbcDriver(this))))
+            jm_append_1__hO(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_logJdbcDriver(this)))
             if (jexc != 0) then
                 return 0
             end
@@ -646,7 +648,7 @@ def Initializer__m_getInvalidInfo_0(this)
         end
         if (not (jm_isJdbcDriverValid_1__hS(this, Initializer__uget_inventoryJdbcDriver(this)) != 0)) then
             l_isJdbcDriversValid = 0
-            jm_append_1(l_stringBuffer, jr_strOf(jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_inventoryJdbcDriver(this))))
+            jm_append_1__hO(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_inventoryJdbcDriver(this)))
             if (jexc != 0) then
                 return 0
             end
@@ -671,7 +673,7 @@ def Initializer__m_getInvalidInfo_0(this)
         end
         if (not (jm_isJdbcDriverValid_1__hS(this, Initializer__uget_staticPagesJdbcDriver(this)) != 0)) then
             l_isJdbcDriversValid = 0
-            jm_append_1(l_stringBuffer, jr_strOf(jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_staticPagesJdbcDriver(this))))
+            jm_append_1__hO(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hS(this, Initializer__uget_staticPagesJdbcDriver(this)))
             if (jexc != 0) then
                 return 0
             end
@@ -695,7 +697,7 @@ def Initializer__m_getInvalidInfo_0(this)
             end
         end
         if (not (l_isJdbcDriversValid != 0)) then
-            jm_append_1(l_stringBuffer, jr_strOf(Initializer__u_getJdbcDriverSolutionInfo_0(this)))
+            jm_append_1__hO(l_stringBuffer, Initializer__u_getJdbcDriverSolutionInfo_0(this))
             if (jexc != 0) then
                 return 0
             end

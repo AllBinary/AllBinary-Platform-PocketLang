@@ -68,7 +68,7 @@ def PacePatrolAI__new_3(p_hashtable, p_ownerLayerInterface, p_gameInput)
     return this
     return 0
 end
-def PacePatrolAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
+def PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
     l_allBinaryLayerManager = 0
     l_direction = 0
     l_directionFactory = 0
@@ -87,7 +87,7 @@ def PacePatrolAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
         end
         if (l_direction == jgetf_LEFT(l_directionFactory)) then
             if ((PacePatrolAI__uget_lastKeyDirection(this) != PacePatrolAI__uget_keyDirection(this)) or (not (PacePatrolAI__uget_isFollowLimitedByTerrain(this) != 0))) then
-                BasePatrolAI__m_processKeyAI_1__hU(this, Canvas__sget_LEFT())
+                BasePatrolAI__m_processKeyAI_1__hU__xint(this, Canvas__sget_LEFT())
                 if (jexc != 0) then
                     return 0
                 end
@@ -101,7 +101,7 @@ def PacePatrolAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
             end
         elif (l_direction == jgetf_RIGHT(l_directionFactory)) then
             if ((PacePatrolAI__uget_lastKeyDirection(this) != PacePatrolAI__uget_keyDirection(this)) or (not (PacePatrolAI__uget_isFollowLimitedByTerrain(this) != 0))) then
-                BasePatrolAI__m_processKeyAI_1__hU(this, Canvas__sget_RIGHT())
+                BasePatrolAI__m_processKeyAI_1__hU__xint(this, Canvas__sget_RIGHT())
                 if (jexc != 0) then
                     return 0
                 end
@@ -114,7 +114,7 @@ def PacePatrolAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
                 return 0
             end
         else
-            BasePatrolAI__m_processKeyAI_1__hU(this, PacePatrolAI__uget_keyDirection(this))
+            BasePatrolAI__m_processKeyAI_1__hU__xint(this, PacePatrolAI__uget_keyDirection(this))
             if (jexc != 0) then
                 return 0
             end
@@ -131,7 +131,7 @@ def PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(this)
     l_directionCompositeInterface = 0
     l_size = 0
     l_index = 0
-    jfirst_N79276 = 0
+    jfirst_N79463 = 0
     l_x = 0
     l_y = 0
     l_yDistance = 0
@@ -155,12 +155,12 @@ def PacePatrolAI__m_setFiringDirectionForTargetIfInRange_0(this)
             return 0
         end
         l_index = 0
-        jfirst_N79276 = 1
+        jfirst_N79463 = 1
         while true do
-            if (not (jfirst_N79276 != 0)) then
+            if (not (jfirst_N79463 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N79276 = 0
+            jfirst_N79463 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -221,7 +221,7 @@ def PacePatrolAI__m_disable_0(this)
     return 0
     return 0
 end
-def PacePatrolAI__m_onEvent_1__pO(this, p_eventObject)
+def PacePatrolAI__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -231,7 +231,7 @@ def PacePatrolAI__m_onEvent_1__pO(this, p_eventObject)
     return 0
     return 0
 end
-def PacePatrolAI__m_onMovement_1__pO(this, p_trackingEvent)
+def PacePatrolAI__m_onMovement_1__pO__xTrackingEvent(this, p_trackingEvent)
     l_trackingEvent = 0
     l_trackingEvent = p_trackingEvent
         jm_clear_0(PacePatrolAI__uget_trackingList(this))

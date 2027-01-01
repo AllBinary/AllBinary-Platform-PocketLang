@@ -48,7 +48,7 @@ def GeographicMapCellPositionBaseFactory__new_0()
     return this
     return 0
 end
-def GeographicMapCellPositionBaseFactory__m_getInstance_1__pO(this, p_geographicMapInterface)
+def GeographicMapCellPositionBaseFactory__m_getInstance_1__pO__xBasicGeographicMap(this, p_geographicMapInterface)
     l_geographicMapInterface = 0
     l_geographicMapInterface = p_geographicMapInterface
         return BasicGeographicMapCellPositionFactory__new_1(l_geographicMapInterface)

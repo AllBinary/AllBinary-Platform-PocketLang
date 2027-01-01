@@ -205,7 +205,7 @@ def LogConfig__m_getDoc_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getFileName_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getFileName_0(this))
         if (jexc != 0) then
             return 0
         end
@@ -229,7 +229,7 @@ def LogConfig__m_getTypeVector_0(this)
     l_logConfigTypeNodeVector = 0
     l_size = 0
     l_i = 0
-    jfirst_N73083 = 0
+    jfirst_N74640 = 0
     l_node = 0
     l_logType = 0
         l_logKeyVector = BasicArrayListD__new_0()
@@ -257,12 +257,12 @@ def LogConfig__m_getTypeVector_0(this)
             return 0
         end
         l_i = 0
-        jfirst_N73083 = 1
+        jfirst_N74640 = 1
         while true do
-            if (not (jfirst_N73083 != 0)) then
+            if (not (jfirst_N74640 != 0)) then
                 l_i = ji((l_i + 1))
             end
-            jfirst_N73083 = 0
+            jfirst_N74640 = 0
             if (not (l_i < l_size)) then
                 break
             end

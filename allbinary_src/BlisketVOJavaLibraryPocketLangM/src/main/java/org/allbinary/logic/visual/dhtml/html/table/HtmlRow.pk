@@ -82,7 +82,7 @@ def HtmlRow__new_2(p_before, p_after)
     return this
     return 0
 end
-def HtmlRow__m_addCell_1__pO(this, p_htmlCell)
+def HtmlRow__m_addCell_1__pO__xHtmlCell(this, p_htmlCell)
     l_htmlCell = 0
     l_htmlCell = p_htmlCell
         jm_add_1__hO__xHtmlCell(HtmlRow__uget_htmlCellsVector(this), l_htmlCell)
@@ -105,10 +105,10 @@ def HtmlRow__m_toString_0(this)
     l_attributeSize = 0
     l_cellSize = 0
     l_i = 0
-    jfirst_N68501 = 0
+    jfirst_N69170 = 0
     l_key = 0
     l_value = 0
-    jfirst_N68896 = 0
+    jfirst_N69565 = 0
         l_stringUtil = StringUtil__s_getInstance_0()
         if (jexc != 0) then
             return 0
@@ -127,12 +127,12 @@ def HtmlRow__m_toString_0(this)
         l_result = jr_concat(l_result, HtmlRow__uget_START(this))
         l_result = jr_concat(l_result, jr_str(jr_lit("jls_9286618fe0b2c104")))
         l_i = 0
-        jfirst_N68501 = 1
+        jfirst_N69170 = 1
         while true do
-            if (not (jfirst_N68501 != 0)) then
+            if (not (jfirst_N69170 != 0)) then
                 l_i = ji((l_i + 1))
             end
-            jfirst_N68501 = 0
+            jfirst_N69170 = 0
             if (not (l_i < l_attributeSize)) then
                 break
             end
@@ -156,12 +156,12 @@ def HtmlRow__m_toString_0(this)
         end
         l_result = jr_concat(l_result, HtmlRow__uget_END(this))
         l_i = 0
-        jfirst_N68896 = 1
+        jfirst_N69565 = 1
         while true do
-            if (not (jfirst_N68896 != 0)) then
+            if (not (jfirst_N69565 != 0)) then
                 l_i = ji((l_i + 1))
             end
-            jfirst_N68896 = 0
+            jfirst_N69565 = 0
             if (not (l_i < l_cellSize)) then
                 break
             end

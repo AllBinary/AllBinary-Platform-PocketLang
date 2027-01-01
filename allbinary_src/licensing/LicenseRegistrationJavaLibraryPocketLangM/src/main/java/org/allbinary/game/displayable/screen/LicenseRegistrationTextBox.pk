@@ -94,18 +94,18 @@ def LicenseRegistrationTextBox__new_3(p_cmdListener, p_backgrounBasicColor, p_fo
     return this
     return 0
 end
-def LicenseRegistrationTextBox__m_initCommands_1__pO(this, p_cmdListener)
+def LicenseRegistrationTextBox__m_initCommands_1__pO__xCommandListener(this, p_cmdListener)
     l_cmdListener = 0
     l_cmdListener = p_cmdListener
         jm_removeAllCommands_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()))
+        jm_addCommand_1__hU__xCommand(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()))
         if (jexc != 0) then
             return 0
         end
-        jm_addCommand_1__hU(this, jgetf_TOGGLE_KEYBOARD(GameCommandsFactory__s_getInstance_0()))
+        jm_addCommand_1__hU__xCommand(this, jgetf_TOGGLE_KEYBOARD(GameCommandsFactory__s_getInstance_0()))
         if (jexc != 0) then
             return 0
         end
@@ -128,7 +128,7 @@ def LicenseRegistrationTextBox__m_open_0(this)
             if (jexc != 0) then
                 break
             end
-            jm_fireEvent_1__hU(l_virtualKeyboardEventHandler, jgetf_SHOW_EVENT(l_virtualKeyboardEventHandler))
+            jm_fireEvent_1__hU__xVirtualKeyboardEvent(l_virtualKeyboardEventHandler, jgetf_SHOW_EVENT(l_virtualKeyboardEventHandler))
             if (jexc != 0) then
                 break
             end
@@ -168,7 +168,7 @@ def LicenseRegistrationTextBox__m_close_0(this)
             if (jexc != 0) then
                 break
             end
-            jm_fireEvent_1__hU(l_virtualKeyboardEventHandler, jgetf_HIDE_EVENT(l_virtualKeyboardEventHandler))
+            jm_fireEvent_1__hU__xVirtualKeyboardEvent(l_virtualKeyboardEventHandler, jgetf_HIDE_EVENT(l_virtualKeyboardEventHandler))
             if (jexc != 0) then
                 break
             end
@@ -197,7 +197,7 @@ def LicenseRegistrationTextBox__m_close_0(this)
     return 0
     return 0
 end
-def LicenseRegistrationTextBox__m_paint_1__pO(this, p_graphics)
+def LicenseRegistrationTextBox__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
         CustomTextBox__m_paint_1__hO__xGraphics(this, l_graphics)

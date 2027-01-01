@@ -65,7 +65,7 @@ def ImageArrayRotationAnimationInfo__new_5(p_imageArray, p_angleIncrement, p_tot
     return this
     return 0
 end
-def ImageArrayRotationAnimationInfo__m_setImageArray_1__pA(this, p_imageArray)
+def ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA(this, p_imageArray)
     l_imageArray = 0
     l_imageArray = p_imageArray
         ImageArrayRotationAnimationInfo__uset_imageArray(this, l_imageArray)

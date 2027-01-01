@@ -173,7 +173,7 @@ def XmlRpcAbeClient__new_2(p_clientInfo, p_remoteMethod)
     return this
     return 0
 end
-def XmlRpcAbeClient__m_get_1__pO(this, p_anyType)
+def XmlRpcAbeClient__m_get_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_anyType = p_anyType
         ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(XmlRpcAbeClient__uget_commonStrings(this)), this)
@@ -184,7 +184,7 @@ def XmlRpcAbeClient__m_get_1__pO(this, p_anyType)
     return 0
     return 0
 end
-def XmlRpcAbeClient__m_tryAnother_1__pO(this, p_anyType)
+def XmlRpcAbeClient__m_tryAnother_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_anyType = p_anyType
         if (XmlRpcAbeClient__u_getServer_0(this) < XmlRpcAbeClient__u_getMaxServers_0(this)) then
@@ -223,7 +223,7 @@ def XmlRpcAbeClient__m_getClient_0(this)
     return 0
     return 0
 end
-def XmlRpcAbeClient__m_setClient_1__pO(this, p_client)
+def XmlRpcAbeClient__m_setClient_1__pO__xXmlRpcClient(this, p_client)
     l_client = 0
     l_client = p_client
         XmlRpcAbeClient__uset_client(this, l_client)

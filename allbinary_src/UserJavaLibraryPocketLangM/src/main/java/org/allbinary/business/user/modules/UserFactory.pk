@@ -49,10 +49,10 @@ def UserFactory__new_0()
     return this
     return 0
 end
-def UserFactory__m_getInstance_1__pO(this, p_hashMap)
+def UserFactory__m_getInstance_1__pO__xHashMap(this, p_hashMap)
     l_hashMap = 0
     l_hashMap = p_hashMap
-        return User__new_1(l_hashMap)
+        return User__new_b_1(l_hashMap)
     return 0
     return 0
 end

@@ -150,7 +150,7 @@ def BuildingLayer__new_17(p_remoteInfo, p_buildingPropertiesFactory, p_advancedR
     return this
     return 0
 end
-def BuildingLayer__m_initVisibility_1__pO(this, p_rtsPlayerLayerInterface)
+def BuildingLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface(this, p_rtsPlayerLayerInterface)
     l_rtsPlayerLayerInterface = 0
     l_advancedRTSPlayerLayerInterface = 0
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
@@ -171,7 +171,7 @@ def BuildingLayer__m_initVisibility_1__pO(this, p_rtsPlayerLayerInterface)
     return 0
     return 0
 end
-def BuildingLayer__m_construct_1__pO(this, p_rtsPlayerLayerInterface)
+def BuildingLayer__m_construct_1__pO__xRTSPlayerLayerInterface(this, p_rtsPlayerLayerInterface)
     l_rtsPlayerLayerInterface = 0
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
         AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
@@ -185,7 +185,7 @@ def BuildingLayer__m_construct_1__pO(this, p_rtsPlayerLayerInterface)
     return 0
     return 0
 end
-def BuildingLayer__m_onMovement_1__pO(this, p_trackingEvent)
+def BuildingLayer__m_onMovement_1__pO__xTrackingEvent(this, p_trackingEvent)
     l_trackingEvent = 0
     l_layerInterface = 0
     l_e = 0
@@ -217,13 +217,13 @@ def BuildingLayer__m_onMovement_1__pO(this, p_trackingEvent)
     return 0
     return 0
 end
-def BuildingLayer__m_processBuiltTick_1__pO(this, p_allBinaryLayerManager)
+def BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
     l_allBinaryLayerManager = 0
     l_currentFrame = 0
     l_size = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
         if (jm_isDamaged_0(jm_getHealthInterface_0(this)) != 0) then
-            jm_setAnimationInterface_1__hU(this, BuildingLayer__uget_destroyAnimationInterface(this))
+            jm_setAnimationInterface_1__hU__xIndexedAnimation(this, BuildingLayer__uget_destroyAnimationInterface(this))
             if (jexc != 0) then
                 return 0
             end
@@ -252,11 +252,11 @@ def BuildingLayer__m_processBuiltTick_1__pO(this, p_allBinaryLayerManager)
                     end
                 end
             else
-                jm_setAnimationInterface_1__hU(this, BuildingLayer__uget_destroyAnimationInterface(this))
+                jm_setAnimationInterface_1__hU__xIndexedAnimation(this, BuildingLayer__uget_destroyAnimationInterface(this))
                 if (jexc != 0) then
                     return 0
                 end
-                jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0())
+                jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0())
                 if (jexc != 0) then
                     return 0
                 end
@@ -264,7 +264,7 @@ def BuildingLayer__m_processBuiltTick_1__pO(this, p_allBinaryLayerManager)
                 if (jexc != 0) then
                     return 0
                 end
-                jm_vibrate_3__hUII(BuildingLayer__uget_vibration(this), BuildingLayer__uget_duration(this), 0, 0)
+                jm_vibrate_3__hUII__xint_int_int(BuildingLayer__uget_vibration(this), BuildingLayer__uget_duration(this), 0, 0)
                 if (jexc != 0) then
                     return 0
                 end
@@ -415,9 +415,9 @@ def BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this)
     l_surroundGeographicMapCellPosition = 0
     l_list = 0
     l_index2 = 0
-    jfirst_N90315 = 0
+    jfirst_N91648 = 0
     l_index = 0
-    jfirst_N90408 = 0
+    jfirst_N91741 = 0
         l_occupyList = jm_getOccupyingGeographicMapCellPositionList_0(BuildingLayer__uget_geographicMapCellPositionAreaBase(this))
         if (jexc != 0) then
             return 0
@@ -439,12 +439,12 @@ def BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this)
         l_surroundGeographicMapCellPosition = 0
         l_list = 0
         l_index2 = ji((jm_size_0(l_occupyList) - 1))
-        jfirst_N90315 = 1
+        jfirst_N91648 = 1
         while true do
-            if (not (jfirst_N90315 != 0)) then
+            if (not (jfirst_N91648 != 0)) then
                 l_index2 = ji((l_index2 - 1))
             end
-            jfirst_N90315 = 0
+            jfirst_N91648 = 0
             if (not (l_index2 >= 0)) then
                 break
             end
@@ -457,12 +457,12 @@ def BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this)
                 break
             end
             l_index = ji((jm_size_0(l_surroundList) - 1))
-            jfirst_N90408 = 1
+            jfirst_N91741 = 1
             while true do
-                if (not (jfirst_N90408 != 0)) then
+                if (not (jfirst_N91741 != 0)) then
                     l_index = ji((l_index - 1))
                 end
-                jfirst_N90408 = 0
+                jfirst_N91741 = 0
                 if (not (l_index >= 0)) then
                     break
                 end
@@ -499,7 +499,7 @@ def BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0(this)
     return 0
     return 0
 end
-def BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO(this, p_geographicMapCellPosition)
+def BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition)
     l_geographicMapCellPosition = 0
     l_pathsList = 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
@@ -521,7 +521,7 @@ def BuildingLayer__m_shouldHandleStartSameAsEnd_0(this)
     return 0
     return 0
 end
-def BuildingLayer__m_paint_1__pO(this, p_graphics)
+def BuildingLayer__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
         if (jm_isVisible_0(this) != 0) then
@@ -645,7 +645,7 @@ def BuildingLayer__m_setDestroyed_1__pZ(this, p_destroyed)
                     return 0
                 end
                 if (l_damage > 10) then
-                    jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0())
+                    jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0())
                     if (jexc != 0) then
                         return 0
                     end
@@ -654,7 +654,7 @@ def BuildingLayer__m_setDestroyed_1__pZ(this, p_destroyed)
                         if (jexc != 0) then
                             return 0
                         end
-                        jm_vibrate_3__hUII(BuildingLayer__uget_vibration(this), BuildingLayer__uget_duration(this), 0, 0)
+                        jm_vibrate_3__hUII__xint_int_int(BuildingLayer__uget_vibration(this), BuildingLayer__uget_duration(this), 0, 0)
                         if (jexc != 0) then
                             return 0
                         end
@@ -663,7 +663,7 @@ def BuildingLayer__m_setDestroyed_1__pZ(this, p_destroyed)
                         if (jexc != 0) then
                             return 0
                         end
-                        jm_vibrate_3__hUII(BuildingLayer__uget_vibration(this), ji(jr_imul(BuildingLayer__uget_duration(this), 2)), 0, 0)
+                        jm_vibrate_3__hPII(BuildingLayer__uget_vibration(this), ji(jr_imul(BuildingLayer__uget_duration(this), 2)), 0, 0)
                         if (jexc != 0) then
                             return 0
                         end
@@ -672,7 +672,7 @@ def BuildingLayer__m_setDestroyed_1__pZ(this, p_destroyed)
                         if (jexc != 0) then
                             return 0
                         end
-                        jm_vibrate_3__hUII(BuildingLayer__uget_vibration(this), ji(jr_imul(BuildingLayer__uget_duration(this), 4)), 0, 0)
+                        jm_vibrate_3__hPII(BuildingLayer__uget_vibration(this), ji(jr_imul(BuildingLayer__uget_duration(this), 4)), 0, 0)
                         if (jexc != 0) then
                             return 0
                         end
@@ -689,7 +689,7 @@ def BuildingLayer__m_createHudPaintable_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_setBasicColorP_1__hU(l_buildingInfoHudPaintable, jm_getForegroundBasicColor_0(BuildingLayer__uget_allBinaryGameLayerManagerP(this)))
+        jm_setBasicColorP_1__hU__xBasicColor(l_buildingInfoHudPaintable, jm_getForegroundBasicColor_0(BuildingLayer__uget_allBinaryGameLayerManagerP(this)))
         if (jexc != 0) then
             return 0
         end

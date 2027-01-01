@@ -73,7 +73,7 @@ def PaymentTransactionInterfaceFactory__new_0()
     return this
     return 0
 end
-def PaymentTransactionInterfaceFactory__m_getInstance_1__pO(this, p_orderReview)
+def PaymentTransactionInterfaceFactory__m_getInstance_1__pO__xOrderHistory(this, p_orderReview)
     l_orderReview = 0
     l_gatewayName = 0
     l_paymentType = 0
@@ -100,7 +100,9 @@ def PaymentTransactionInterfaceFactory__m_getInstance_1__pO(this, p_orderReview)
                 if (jexc != 0) then
                     break
                 end
-                return l_paymentTransactionInterface
+                jreturn_N70965 = l_paymentTransactionInterface
+                if jexc != 0 then break end
+                return jreturn_N70965
             end
             jthrow(Exception__new_1(jr_concat(jr_concat(jr_str(jr_lit("jls_984d4bfad8b94149")), jr_str(jr_lit("jls_e06f78bce2dc8d12"))), l_gatewayName)))
             if (jexc != 0) then
@@ -111,7 +113,7 @@ def PaymentTransactionInterfaceFactory__m_getInstance_1__pO(this, p_orderReview)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENTERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_commonStrings = CommonStrings__s_getInstance_0()
                 if (jexc != 0) then
                     return 0

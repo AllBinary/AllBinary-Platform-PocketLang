@@ -203,7 +203,7 @@ def UnitLayer__init_25(this, p_remoteInfo, p_parentLayer, p_advancedRTSPropertie
             return 0
         end
         UnitLayer__uset_moveSoundInterface(this, l_moveSoundInterface)
-        if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_DAMAGE_FLOATERS(GameFeatureFactory__s_getInstance_0())) != 0) then
+        if (jm_isFeature_1__hU__xGameFeature(Features__s_getInstance_0(), jgetf_DAMAGE_FLOATERS(GameFeatureFactory__s_getInstance_0())) != 0) then
             UnitLayer__uset_damageFloaters(this, PtsDamageFloaters__new_1(this))
             if (jexc != 0) then
                 return 0
@@ -219,7 +219,7 @@ def UnitLayer__init_25(this, p_remoteInfo, p_parentLayer, p_advancedRTSPropertie
                 return 0
             end
         end
-        if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_HEALTH_BARS(GameFeatureFactory__s_getInstance_0())) != 0) then
+        if (jm_isFeature_1__hU__xGameFeature(Features__s_getInstance_0(), jgetf_HEALTH_BARS(GameFeatureFactory__s_getInstance_0())) != 0) then
             UnitLayer__uset_healthBar(this, HealthBar__new_4(this, jm_getHealthInterface_0(this), HealthBarTwodAnimation__new_2(this, jgetf_BOTTOMLEFT(BasicHudFactory__s_getInstance_0())), ((-1))))
             if (jexc != 0) then
                 return 0
@@ -278,7 +278,7 @@ def UnitLayer__new_25(p_remoteInfo, p_parentLayer, p_advancedRTSProperties, p_gr
     return this
     return 0
 end
-def UnitLayer__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGameLayerManager)
+def UnitLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this, p_allBinaryGameLayerManager)
     l_allBinaryGameLayerManager = 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
         AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
@@ -292,18 +292,18 @@ def UnitLayer__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGameLayerMa
     return 0
     return 0
 end
-def UnitLayer__m_updateWaypointBehavior_1__pO(this, p_geographicMapInterface)
+def UnitLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap(this, p_geographicMapInterface)
     l_geographicMapInterface = 0
     l_hashtable = 0
     l_features = 0
-    jtmp_N103661 = 0
+    jtmp_N105399 = 0
     l_waypoint = 0
     l_geographicMapInterface = p_geographicMapInterface
         l_hashtable = jm_createHashtable_0(StdUtil__s_getInstance_0())
         if (jexc != 0) then
             return 0
         end
-        jm_put_2__hUU(l_hashtable, jgetf_ID(UnitLayer__uget_groupCommonFactory(this)), jm_getGroupInterface_0(this))
+        jm_put_2__hUU__xInteger_GroupA(l_hashtable, jgetf_ID(UnitLayer__uget_groupCommonFactory(this)), jm_getGroupInterface_0(this))
         if (jexc != 0) then
             return 0
         end
@@ -311,11 +311,11 @@ def UnitLayer__m_updateWaypointBehavior_1__pO(this, p_geographicMapInterface)
         if (jexc != 0) then
             return 0
         end
-        jm_put_2__hUU(l_hashtable, AllBinaryGameLayerManager__sget_ID(), UnitLayer__uget_allBinaryGameLayerManagerP(this))
+        jm_put_2__hUU__xInteger_AllBinaryGameLayerManager(l_hashtable, AllBinaryGameLayerManager__sget_ID(), UnitLayer__uget_allBinaryGameLayerManagerP(this))
         if (jexc != 0) then
             return 0
         end
-        jm_setWaypointBehavior_1__hO__xUnitWaypointBehavior2(this, UnitWaypointBehavior2__new_2(this, jm_getNextInstance_4__hOUUU(UnitLayer__uget_waypointLayerInterfaceFactoryInterface(this), l_hashtable, UnitLayer__uget_x(this), UnitLayer__uget_y(this), UnitLayer__uget_z(this))))
+        jm_setWaypointBehavior_1__hO__xUnitWaypointBehavior2(this, UnitWaypointBehavior2__new_2(this, jm_getNextInstance_4__hOUUU__xABHashtable_int_int_int(UnitLayer__uget_waypointLayerInterfaceFactoryInterface(this), l_hashtable, UnitLayer__uget_x(this), UnitLayer__uget_y(this), UnitLayer__uget_z(this))))
         if (jexc != 0) then
             return 0
         end
@@ -324,11 +324,11 @@ def UnitLayer__m_updateWaypointBehavior_1__pO(this, p_geographicMapInterface)
             return 0
         end
         if (J2MEUtil__s_isHTML_0() != 0) then
-            jtmp_N103661 = MultipassNoCacheWaypoint__new_2(this, AttackSound__s_getInstance_0())
+            jtmp_N105399 = MultipassNoCacheWaypoint__new_2(this, AttackSound__s_getInstance_0())
         else
-            jtmp_N103661 = NoCacheWaypoint__new_2(this, AttackSound__s_getInstance_0())
+            jtmp_N105399 = NoCacheWaypoint__new_2(this, AttackSound__s_getInstance_0())
         end
-        l_waypoint = jtmp_N103661
+        l_waypoint = jtmp_N105399
         if (jexc != 0) then
             return 0
         end
@@ -347,7 +347,7 @@ def UnitLayer__m_updateWaypointBehavior_1__pO(this, p_geographicMapInterface)
     return 0
     return 0
 end
-def UnitLayer__m_construct_1__pO(this, p_rtsPlayerLayerInterface)
+def UnitLayer__m_construct_1__pO__xRTSPlayerLayerInterface(this, p_rtsPlayerLayerInterface)
     l_rtsPlayerLayerInterface = 0
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface
         AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface)
@@ -358,7 +358,7 @@ def UnitLayer__m_construct_1__pO(this, p_rtsPlayerLayerInterface)
         if (jexc != 0) then
             return 0
         end
-        jm_addListenerInterface_1__hO(WaypointEventHandlerFactory__s_getInstance_1__hU(jr_aget(jm_getGroupInterface_0(this), 0)), jm_getUnitWaypointBehavior_0(this))
+        jm_addListenerInterface_1__hO(WaypointEventHandlerFactory__s_getInstance_1__hU__xGroup(jr_aget(jm_getGroupInterface_0(this), 0)), jm_getUnitWaypointBehavior_0(this))
         if (jexc != 0) then
             return 0
         end
@@ -374,7 +374,7 @@ def UnitLayer__m_construct_1__pO(this, p_rtsPlayerLayerInterface)
         if (jexc != 0) then
             return 0
         end
-        jm_setLastPathGeographicMapCellPosition_1__hU(jm_getUnitWaypointBehavior_0(this), jm_getCurrentPathGeographicMapCellPosition_0(jm_getUnitWaypointBehavior_0(this)))
+        jm_setLastPathGeographicMapCellPosition_1__hU__xGeographicMapCellPosition(jm_getUnitWaypointBehavior_0(this), jm_getCurrentPathGeographicMapCellPosition_0(jm_getUnitWaypointBehavior_0(this)))
         if (jexc != 0) then
             return 0
         end
@@ -396,9 +396,9 @@ def UnitLayer__m_updateSensorGeographicMapCellPositionList_0(this)
     l_firstColumn = 0
     l_firstRow = 0
     l_index = 0
-    jfirst_N105285 = 0
+    jfirst_N107023 = 0
     l_index2 = 0
-    jfirst_N105293 = 0
+    jfirst_N107031 = 0
     l_geographicMapCellPosition = 0
         if (jm_shouldProcess_0(VisibleCellPositionsSingleton__s_getInstance_0()) != 0) then
             l_currentGeographicMapCellPosition = jm_getCurrentGeographicMapCellPosition_0(this)
@@ -462,22 +462,22 @@ def UnitLayer__m_updateSensorGeographicMapCellPositionList_0(this)
                 l_firstRow = 0
             end
             l_index = ji((l_lastColumn - 1))
-            jfirst_N105285 = 1
+            jfirst_N107023 = 1
             while true do
-                if (not (jfirst_N105285 != 0)) then
+                if (not (jfirst_N107023 != 0)) then
                     l_index = ji((l_index - 1))
                 end
-                jfirst_N105285 = 0
+                jfirst_N107023 = 0
                 if (not (l_index >= l_firstColumn)) then
                     break
                 end
                 l_index2 = ji((l_lastRow - 1))
-                jfirst_N105293 = 1
+                jfirst_N107031 = 1
                 while true do
-                    if (not (jfirst_N105293 != 0)) then
+                    if (not (jfirst_N107031 != 0)) then
                         l_index2 = ji((l_index2 - 1))
                     end
-                    jfirst_N105293 = 0
+                    jfirst_N107031 = 0
                     if (not (l_index2 >= l_firstRow)) then
                         break
                     end
@@ -562,13 +562,13 @@ def UnitLayer__m_setSelected_1__pZ(this, p_selected)
     return 0
     return 0
 end
-def UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(this, p_pathsList)
+def UnitLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList(this, p_pathsList)
     l_pathsList = 0
     l_closestIndex = 0
     l_shortestDistance = 0
     l_currentDistance = 0
     l_index = 0
-    jfirst_N106319 = 0
+    jfirst_N108057 = 0
     l_geographicMapCellPositionBasicArrayList = 0
     l_geographicMapCellPosition = 0
     l_pathsList = p_pathsList
@@ -580,12 +580,12 @@ def UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(this, p_pathsList)
         l_shortestDistance = Integer__sget_MAX_VALUE()
         l_currentDistance = Integer__sget_MAX_VALUE()
         l_index = ji((jm_size_0(l_pathsList) - 1))
-        jfirst_N106319 = 1
+        jfirst_N108057 = 1
         while true do
-            if (not (jfirst_N106319 != 0)) then
+            if (not (jfirst_N108057 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N106319 = 0
+            jfirst_N108057 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -626,7 +626,7 @@ def UnitLayer__m_setClosestGeographicMapCellHistory_1__pO(this, p_pathsList)
     return 0
     return 0
 end
-def UnitLayer__m_init_2__pOO(this, p_geographicMapCellHistory, p_geographicMapCellPositionBasicArrayList)
+def UnitLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList(this, p_geographicMapCellHistory, p_geographicMapCellPositionBasicArrayList)
     l_geographicMapCellHistory = 0
     l_geographicMapCellPositionBasicArrayList = 0
     l_geographicMapCellHistory = p_geographicMapCellHistory
@@ -638,7 +638,7 @@ def UnitLayer__m_init_2__pOO(this, p_geographicMapCellHistory, p_geographicMapCe
     return 0
     return 0
 end
-def UnitLayer__m_onMovement_1__pO(this, p_trackingEvent)
+def UnitLayer__m_onMovement_1__pO__xTrackingEvent(this, p_trackingEvent)
     l_trackingEvent = 0
     l_layerInterface = 0
     l_e = 0
@@ -674,7 +674,7 @@ def UnitLayer__m_onMovement_1__pO(this, p_trackingEvent)
     return 0
     return 0
 end
-def UnitLayer__m_onMovementFound_1__pO(this, p_trackingEvent)
+def UnitLayer__m_onMovementFound_1__pO__xTrackingEvent(this, p_trackingEvent)
     l_trackingEvent = 0
     l_layerInterface = 0
     l_trackingEvent = p_trackingEvent
@@ -707,12 +707,12 @@ def UnitLayer__m_initRangeHack_0(this)
         if (jexc != 0) then
             return 0
         end
-        UnitLayer__uset_initRangeAnimation(this, AdjustedCircleAnimation__s_createW_4__hIIIU(UnitLayer__uget_weaponRange(this), UnitLayer__uget_weaponRange(this), jm_getWidth_0(this), jgetf_GREEN(UnitLayer__uget_basicColorFactory(this))))
+        UnitLayer__uset_initRangeAnimation(this, AdjustedCircleAnimation__s_createW_4__hIIIU__xint_int_int_BasicColor(UnitLayer__uget_weaponRange(this), UnitLayer__uget_weaponRange(this), jm_getWidth_0(this), jgetf_GREEN(UnitLayer__uget_basicColorFactory(this))))
         if (jexc != 0) then
             return 0
         end
         l_sensorRange = ji(jr_imul(UnitLayer__uget_weaponRange(this), UnitLayer__sget_SENSOR_RANGE_MULTIPLIER()))
-        UnitLayer__uset_initSensorRangeAnimation(this, AdjustedCircleAnimation__s_createW_4__hIIIU(l_sensorRange, l_sensorRange, jm_getWidth_0(this), jgetf_RED(UnitLayer__uget_basicColorFactory(this))))
+        UnitLayer__uset_initSensorRangeAnimation(this, AdjustedCircleAnimation__s_createW_4__hIIIU__xint_int_int_BasicColor(l_sensorRange, l_sensorRange, jm_getWidth_0(this), jgetf_RED(UnitLayer__uget_basicColorFactory(this))))
         if (jexc != 0) then
             return 0
         end
@@ -727,7 +727,7 @@ def UnitLayer__m_initRangeHack_0(this)
     return 0
     return 0
 end
-def UnitLayer__m_processBuiltTick_1__pO(this, p_allBinaryLayerManager)
+def UnitLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
     l_allBinaryLayerManager = 0
     l_currentFrame = 0
     l_size = 0
@@ -756,11 +756,11 @@ def UnitLayer__m_processBuiltTick_1__pO(this, p_allBinaryLayerManager)
                     end
                 end
             else
-                jm_setAnimationInterface_1__hU(this, UnitLayer__uget_destroyAnimationInterface(this))
+                jm_setAnimationInterface_1__hU__xIndexedAnimation(this, UnitLayer__uget_destroyAnimationInterface(this))
                 if (jexc != 0) then
                     return 0
                 end
-                jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0())
+                jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0())
                 if (jexc != 0) then
                     return 0
                 end
@@ -768,7 +768,7 @@ def UnitLayer__m_processBuiltTick_1__pO(this, p_allBinaryLayerManager)
                 if (jexc != 0) then
                     return 0
                 end
-                jm_vibrate_3__hUII(UnitLayer__uget_vibration(this), UnitLayer__uget_duration(this), 0, 0)
+                jm_vibrate_3__hUII__xint_int_int(UnitLayer__uget_vibration(this), UnitLayer__uget_duration(this), 0, 0)
                 if (jexc != 0) then
                     return 0
                 end
@@ -794,7 +794,7 @@ def UnitLayer__m_processBuiltTick_1__pO(this, p_allBinaryLayerManager)
     return 0
     return 0
 end
-def UnitLayer__m_teleportTo_1__pO(this, p_geographicMapCellPosition)
+def UnitLayer__m_teleportTo_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition)
     l_geographicMapCellPosition = 0
     l_point = 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
@@ -802,7 +802,7 @@ def UnitLayer__m_teleportTo_1__pO(this, p_geographicMapCellPosition)
         if (jexc != 0) then
             return 0
         end
-        jm_setPosition_3__hIIU(this, ji((jm_getX_0(l_point) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_point) - jm_getHalfHeight_0(this))), UnitLayer__uget_z(this))
+        jm_setPosition_3__hIIU__xint_int_int(this, ji((jm_getX_0(l_point) - jm_getHalfWidth_0(this))), ji((jm_getY_0(l_point) - jm_getHalfHeight_0(this))), UnitLayer__uget_z(this))
         if (jexc != 0) then
             return 0
         end
@@ -819,7 +819,7 @@ def UnitLayer__m_getCurrentGeographicMapCellPosition_0(this)
         if (jexc != 0) then
             return 0
         end
-        l_geographicMapCellPosition = jm_getCellPositionAtXY_2__hUU(l_geographicMapInterface, ji((UnitLayer__uget_x(this) + jm_getHalfWidth_0(this))), ji((UnitLayer__uget_y(this) + jm_getHalfHeight_0(this))))
+        l_geographicMapCellPosition = jm_getCellPositionAtXY_2__hPP(l_geographicMapInterface, ji((UnitLayer__uget_x(this) + jm_getHalfWidth_0(this))), ji((UnitLayer__uget_y(this) + jm_getHalfHeight_0(this))))
         if (jexc != 0) then
             return 0
         end
@@ -834,7 +834,7 @@ def UnitLayer__m_getCurrentGeographicMapCellPosition_0(this)
     return 0
     return 0
 end
-def UnitLayer__m_fire_2__pOO(this, p_layerManager, p_gameKeyEvent)
+def UnitLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this, p_layerManager, p_gameKeyEvent)
     l_layerManager = 0
     l_gameKeyEvent = 0
     l_layerManager = p_layerManager
@@ -947,12 +947,12 @@ def UnitLayer__m_initInputProcessors_0(this)
     return 0
     return 0
 end
-def UnitLayer__m_processInput_1__pO(this, p_layerManager)
+def UnitLayer__m_processInput_1__pO__xAllBinaryLayerManager(this, p_layerManager)
     l_layerManager = 0
     l_list = 0
     l_size = 0
     l_index = 0
-    jfirst_N110784 = 0
+    jfirst_N112522 = 0
     l_anyType = 0
     l_key = 0
     l_layerManager = p_layerManager
@@ -965,12 +965,12 @@ def UnitLayer__m_processInput_1__pO(this, p_layerManager)
             return 0
         end
         l_index = 0
-        jfirst_N110784 = 1
+        jfirst_N112522 = 1
         while true do
-            if (not (jfirst_N110784 != 0)) then
+            if (not (jfirst_N112522 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N110784 = 0
+            jfirst_N112522 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -982,7 +982,7 @@ def UnitLayer__m_processInput_1__pO(this, p_layerManager)
             if (jexc != 0) then
                 break
             end
-            jm_processEvent_2__hOU(jr_aget(UnitLayer__uget_inputProcessorArray(this), l_key), l_layerManager, GameKeyEvent__sget_NONE())
+            jm_processEvent_2__hOU__xAllBinaryLayerManager_GameKeyEvent(jr_aget(UnitLayer__uget_inputProcessorArray(this), l_key), l_layerManager, GameKeyEvent__sget_NONE())
             if (jexc != 0) then
                 break
             end
@@ -1005,7 +1005,7 @@ def UnitLayer__m_processInput_1__pO(this, p_layerManager)
     return 0
     return 0
 end
-def UnitLayer__m_accelerate_1__pO(this, p_accelerate)
+def UnitLayer__m_accelerate_1__pO__xBasicDecimal(this, p_accelerate)
     l_accelerate = 0
     l_accelerate = p_accelerate
         jm_addVelocityi_3__hLII(jm_getVelocityProperties_0(jm_getVehicleProperties_0(this)), jm_getUnscaled_0(l_accelerate), jm_getAngle_0(jm_getAngleInfoP_0(UnitLayer__uget_rotationAnimationInterfaceP(this))), 90)
@@ -1015,7 +1015,7 @@ def UnitLayer__m_accelerate_1__pO(this, p_accelerate)
     return 0
     return 0
 end
-def UnitLayer__m_fireAll_1__pO(this, p_layerManager)
+def UnitLayer__m_fireAll_1__pO__xAllBinaryLayerManager(this, p_layerManager)
     l_layerManager = 0
     l_angleInfo = 0
     l_angle = 0
@@ -1029,7 +1029,7 @@ def UnitLayer__m_fireAll_1__pO(this, p_layerManager)
         if (jexc != 0) then
             return 0
         end
-        jm_put_2__hUU(UnitLayer__uget_hashtable(this), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 1), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), ji(jm_getValue_0(jm_getAt_1__hI(AngleFactory__s_getInstance_0(), l_angle)))))
+        jm_put_2__hUU__xInteger_Integer(UnitLayer__uget_hashtable(this), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 1), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), ji(jm_getValue_0(jm_getAt_1__hI(AngleFactory__s_getInstance_0(), l_angle)))))
         if (jexc != 0) then
             return 0
         end
@@ -1072,7 +1072,7 @@ def UnitLayer__m_groundFriction_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_friction_2__hUI(jm_getVehicleFrictionProperties_0(jm_getVehicleProperties_0(this)), jm_getVelocityProperties_0(jm_getVehicleProperties_0(this)), jm_getTireFrictionNominator_0(l_vehicleFrictionProperties))
+        jm_friction_2__hUI__xVelocityProperties_int(jm_getVehicleFrictionProperties_0(jm_getVehicleProperties_0(this)), jm_getVelocityProperties_0(jm_getVehicleProperties_0(this)), jm_getTireFrictionNominator_0(l_vehicleFrictionProperties))
         if (jexc != 0) then
             return 0
         end
@@ -1253,7 +1253,7 @@ def UnitLayer__m_turnTo_3__pIII(this, p_dx, p_dy, p_targetAngle)
                     if (jexc != 0) then
                         return 0
                     end
-                    jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_RIGHT()))
+                    jm_add_1__hU__xGameKeyEvent(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_RIGHT()))
                     if (jexc != 0) then
                         return 0
                     end
@@ -1262,7 +1262,7 @@ def UnitLayer__m_turnTo_3__pIII(this, p_dx, p_dy, p_targetAngle)
                     if (jexc != 0) then
                         return 0
                     end
-                    jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_LEFT()))
+                    jm_add_1__hU__xGameKeyEvent(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_LEFT()))
                     if (jexc != 0) then
                         return 0
                     end
@@ -1337,7 +1337,7 @@ def UnitLayer__m_trackToDXYTargetAngle_3__pIII(this, p_dx, p_dy, p_targetAngle)
     l_targetAngle = 0
     l_list = 0
     l_index = 0
-    jfirst_N115749 = 0
+    jfirst_N117487 = 0
     l_steeringVisitor = 0
     l_anyType = 0
     l_dx = p_dx
@@ -1349,12 +1349,12 @@ def UnitLayer__m_trackToDXYTargetAngle_3__pIII(this, p_dx, p_dy, p_targetAngle)
         end
         if (jm_size_0(l_list) > 0) then
             l_index = ji((jm_size_0(l_list) - 1))
-            jfirst_N115749 = 1
+            jfirst_N117487 = 1
             while true do
-                if (not (jfirst_N115749 != 0)) then
+                if (not (jfirst_N117487 != 0)) then
                     l_index = ji((l_index - 1))
                 end
-                jfirst_N115749 = 0
+                jfirst_N117487 = 0
                 if (not (l_index >= 0)) then
                     break
                 end
@@ -1401,17 +1401,17 @@ def UnitLayer__m_fireOrMove_0(this)
                 return 0
             end
             if ((UnitLayer__uget_showMoreCaptionStates(this) != 0) and (not (jm_isShowing_0(UnitLayer__uget_captionAnimationHelper(this)) != 0))) then
-                jm_update_2__hSU(UnitLayer__uget_captionAnimationHelper(this), UnitLayer__sget_MOVE(), jgetf_GREEN(UnitLayer__uget_basicColorFactory(this)))
+                jm_update_2__hSU__xString_BasicColor(UnitLayer__uget_captionAnimationHelper(this), UnitLayer__sget_MOVE(), jgetf_GREEN(UnitLayer__uget_basicColorFactory(this)))
                 if (jexc != 0) then
                     return 0
                 end
             end
-            jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_UP()))
+            jm_add_1__hU__xGameKeyEvent(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOU(l_gameKeyEventFactory, this, Canvas__sget_UP()))
             if (jexc != 0) then
                 return 0
             end
         else
-            jm_update_2__hSU(UnitLayer__uget_captionAnimationHelper(this), jgetf_FIRE(CommonPhoneStrings__s_getInstance_0()), jgetf_RED(UnitLayer__uget_basicColorFactory(this)))
+            jm_update_2__hSU__xString_BasicColor(UnitLayer__uget_captionAnimationHelper(this), jgetf_FIRE(CommonPhoneStrings__s_getInstance_0()), jgetf_RED(UnitLayer__uget_basicColorFactory(this)))
             if (jexc != 0) then
                 return 0
             end
@@ -1423,7 +1423,7 @@ def UnitLayer__m_fireOrMove_0(this)
             if (jexc != 0) then
                 return 0
             end
-            jm_add_1__hU(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOI(l_gameKeyEventFactory, this, Canvas__sget_KEY_NUM0()))
+            jm_add_1__hU__xGameKeyEvent(jm_getGameKeyEventList_0(this), jm_getInstanceForKey_2__hOI(l_gameKeyEventFactory, this, Canvas__sget_KEY_NUM0()))
             if (jexc != 0) then
                 return 0
             end
@@ -1479,7 +1479,7 @@ def UnitLayer__m_move_0(this)
                 if (jexc != 0) then
                     break
                 end
-                l_cellPosition = jm_getCellPositionWithDrop_1__hU(DropCellPositionHistory__s_getInstance_0(), UnitLayer__s_getPartialpositionlist_0())
+                l_cellPosition = jm_getCellPositionWithDrop_1__hU__xBasicArrayList(DropCellPositionHistory__s_getInstance_0(), UnitLayer__s_getPartialpositionlist_0())
                 if (jexc != 0) then
                     break
                 end
@@ -1502,7 +1502,7 @@ def UnitLayer__m_move_0(this)
                     if (jexc != 0) then
                         break
                     end
-                    jm_setPosition_3__hIIU(this, l_x, l_y, UnitLayer__uget_z(this))
+                    jm_setPosition_3__hIIU__xint_int_int(this, l_x, l_y, UnitLayer__uget_z(this))
                     if (jexc != 0) then
                         break
                     end
@@ -1571,7 +1571,7 @@ def UnitLayer__m_allStop_0(this)
     return 0
     return 0
 end
-def UnitLayer__m_paint_1__pO(this, p_graphics)
+def UnitLayer__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_viewPosition = 0
     l_viewX = 0
@@ -1630,7 +1630,7 @@ def UnitLayer__m_paint_1__pO(this, p_graphics)
     return 0
     return 0
 end
-def UnitLayer__m_onBuildingEvent_1__pO(this, p_event)
+def UnitLayer__m_onBuildingEvent_1__pO__xRTSLayerEvent(this, p_event)
     l_event = 0
     l_buildingLayer = 0
     l_event = p_event
@@ -1692,7 +1692,7 @@ def UnitLayer__m_setDestroyed_1__pZ(this, p_destroyed)
             return 0
         end
         if (jm_isDestroyed_0(this) != 0) then
-            jm_removeListener_1__hO(WaypointEventHandlerFactory__s_getInstance_1__hU(jr_aget(jm_getGroupInterface_0(this), 0)), jm_getUnitWaypointBehavior_0(this))
+            jm_removeListener_1__hO(WaypointEventHandlerFactory__s_getInstance_1__hU__xGroup(jr_aget(jm_getGroupInterface_0(this), 0)), jm_getUnitWaypointBehavior_0(this))
             if (jexc != 0) then
                 return 0
             end
@@ -1710,7 +1710,7 @@ def UnitLayer__m_setDestroyed_1__pZ(this, p_destroyed)
                     return 0
                 end
                 if (l_damage > 10) then
-                    jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0())
+                    jm_add_1__hU__xSound(SecondaryPlayerQueueFactory__s_getInstance_0(), ExplosionBasicSound__s_getInstance_0())
                     if (jexc != 0) then
                         return 0
                     end
@@ -1719,7 +1719,7 @@ def UnitLayer__m_setDestroyed_1__pZ(this, p_destroyed)
                         if (jexc != 0) then
                             return 0
                         end
-                        jm_vibrate_3__hUII(UnitLayer__uget_vibration(this), UnitLayer__uget_duration(this), 0, 0)
+                        jm_vibrate_3__hUII__xint_int_int(UnitLayer__uget_vibration(this), UnitLayer__uget_duration(this), 0, 0)
                         if (jexc != 0) then
                             return 0
                         end
@@ -1728,7 +1728,7 @@ def UnitLayer__m_setDestroyed_1__pZ(this, p_destroyed)
                         if (jexc != 0) then
                             return 0
                         end
-                        jm_vibrate_3__hUII(UnitLayer__uget_vibration(this), ji(jr_imul(UnitLayer__uget_duration(this), 2)), 0, 0)
+                        jm_vibrate_3__hPII(UnitLayer__uget_vibration(this), ji(jr_imul(UnitLayer__uget_duration(this), 2)), 0, 0)
                         if (jexc != 0) then
                             return 0
                         end
@@ -1737,7 +1737,7 @@ def UnitLayer__m_setDestroyed_1__pZ(this, p_destroyed)
                         if (jexc != 0) then
                             return 0
                         end
-                        jm_vibrate_3__hUII(UnitLayer__uget_vibration(this), ji(jr_imul(UnitLayer__uget_duration(this), 4)), 0, 0)
+                        jm_vibrate_3__hPII(UnitLayer__uget_vibration(this), ji(jr_imul(UnitLayer__uget_duration(this), 4)), 0, 0)
                         if (jexc != 0) then
                             return 0
                         end
@@ -1783,7 +1783,7 @@ def UnitLayer__m_addLoad_1__pI(this, p_resource)
     return 0
     return 0
 end
-def UnitLayer__m_handleCost_1__pO(this, p_ownerLayer)
+def UnitLayer__m_handleCost_1__pO__xPathFindingLayerInterface(this, p_ownerLayer)
     l_ownerLayer = 0
     l_ownerLayer = p_ownerLayer
         if (jm_getLoad_0(this) > 0) then
@@ -1809,7 +1809,7 @@ def UnitLayer__m_createHudPaintable_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_setBasicColorP_1__hU(l_rtsLayerHudPaintable, jm_getForegroundBasicColor_0(UnitLayer__uget_allBinaryGameLayerManagerP(this)))
+        jm_setBasicColorP_1__hU__xBasicColor(l_rtsLayerHudPaintable, jm_getForegroundBasicColor_0(UnitLayer__uget_allBinaryGameLayerManagerP(this)))
         if (jexc != 0) then
             return 0
         end

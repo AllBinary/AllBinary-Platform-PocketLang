@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.media.image.comparison
 # jclass SaveImageComparisonWorker extends Object implements ImageComparisonResultsListener
-# jfield SaveImageComparisonWorker logUtil commonStrings running imageComparisonInfoVector
+# jfield SaveImageComparisonWorker lockObject logUtil commonStrings running imageComparisonInfoVector
 SaveImageComparisonWorker__sinit = 0
 def SaveImageComparisonWorker__clinit()
     if (SaveImageComparisonWorker__sinit != 0) then
@@ -27,6 +27,10 @@ def SaveImageComparisonWorker__clinit()
     return 0
 end
 def SaveImageComparisonWorker__initFields(this)
+    SaveImageComparisonWorker__uset_lockObject(this, SynchObject__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     SaveImageComparisonWorker__uset_logUtil(this, LogUtil__s_getInstance_0())
     if (jexc != 0) then
         return 0
@@ -62,7 +66,7 @@ def SaveImageComparisonWorker__new_0()
     return this
     return 0
 end
-def SaveImageComparisonWorker__m_onImageComparisonResultsEvent_1__pO(this, p_imageComparisonResultsEvent)
+def SaveImageComparisonWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent(this, p_imageComparisonResultsEvent)
     l_imageComparisonResultsEvent = 0
     l_imageComparisonResultsEvent = p_imageComparisonResultsEvent
         jm_add_1__hO__xImageComparisonResultsEvent(SaveImageComparisonWorker__uget_imageComparisonInfoVector(this), l_imageComparisonResultsEvent)
@@ -76,7 +80,7 @@ def SaveImageComparisonWorker__m_onImageComparisonResultsEvent_1__pO(this, p_ima
     return 0
     return 0
 end
-def SaveImageComparisonWorker__m_onEvent_1__pO(this, p_allBinaryEventObject)
+def SaveImageComparisonWorker__m_onEvent_1__pO__xAllBinaryEventObject(this, p_allBinaryEventObject)
     l_allBinaryEventObject = 0
     l_allBinaryEventObject = p_allBinaryEventObject
         jm_onImageComparisonResultsEvent_1__hO__xImageComparisonResultsEvent(this, l_allBinaryEventObject)
@@ -87,14 +91,16 @@ def SaveImageComparisonWorker__m_onEvent_1__pO(this, p_allBinaryEventObject)
     return 0
 end
 def SaveImageComparisonWorker__m_isRunning_0(this)
-        return SaveImageComparisonWorker__uget_running(this)
+        
+            return SaveImageComparisonWorker__uget_running(this)
     return 0
     return 0
 end
 def SaveImageComparisonWorker__m_setRunning_1__pZ(this, p_running)
     l_running = 0
     l_running = p_running
-        SaveImageComparisonWorker__uset_running(this, l_running)
+        
+            SaveImageComparisonWorker__uset_running(this, l_running)
     return 0
     return 0
 end
@@ -132,7 +138,7 @@ def SaveImageComparisonWorker__m_run_0(this)
             if (jexc != 0) then
                 break
             end
-            jm_save_2__hOU(ComparisonImageInputOutput__new_0(), l_imageComparisonInfo, jm_getFrameTwo_0(l_imageComparisonInfo))
+            jm_save_2__hOU__xImageComparisonResult_Long(ComparisonImageInputOutput__new_0(), l_imageComparisonInfo, jm_getFrameTwo_0(l_imageComparisonInfo))
             if (jexc != 0) then
                 break
             end

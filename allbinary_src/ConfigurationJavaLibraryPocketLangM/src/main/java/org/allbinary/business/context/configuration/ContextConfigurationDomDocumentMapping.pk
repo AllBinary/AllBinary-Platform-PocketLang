@@ -60,7 +60,7 @@ def ContextConfigurationDomDocumentMapping__m_toXmlDoc_0(this)
         if (jexc != 0) then
             return 0
         end
-        l_node = jm_toXmlNode_1__hO__xDocument(ContextConfigurationView__new_1(ContextConfigurationDomDocumentMapping__uget_contextConfigurationInterface(this)), l_document)
+        l_node = jm_toXmlNode_1__hO__xDocument(ContextConfigurationView__new_b_1(ContextConfigurationDomDocumentMapping__uget_contextConfigurationInterface(this)), l_document)
         if (jexc != 0) then
             return 0
         end

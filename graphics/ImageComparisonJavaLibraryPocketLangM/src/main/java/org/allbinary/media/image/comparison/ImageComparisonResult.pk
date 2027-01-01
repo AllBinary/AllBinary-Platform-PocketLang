@@ -158,7 +158,7 @@ def ImageComparisonResult__m_getMatchingPercent_0(this)
     return 0
     return 0
 end
-def ImageComparisonResult__m_add_1__pO(this, p_pixel)
+def ImageComparisonResult__m_add_1__pO__xPixelDelta(this, p_pixel)
     l_pixel = 0
     l_pixel = p_pixel
         jm_add_1__hO__xPixelDelta(ImageComparisonResult__uget_nonMatchingPixelVector(this), l_pixel)

@@ -49,7 +49,7 @@ def JvmStatisticsView__new_0()
     return this
     return 0
 end
-def JvmStatisticsView__m_toXmlNode_1__pO(this, p_document)
+def JvmStatisticsView__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_hashMap = 0
     l_node = 0

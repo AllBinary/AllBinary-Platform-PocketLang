@@ -88,9 +88,9 @@ def BasicGeographicMapCellPositionFactory__m_init_0(this)
     l_width = 0
     l_height = 0
     l_column = 0
-    jfirst_N70566 = 0
+    jfirst_N70578 = 0
     l_row = 0
-    jfirst_N70574 = 0
+    jfirst_N70586 = 0
         l_tiledLayer = BasicGeographicMapCellPositionFactory__uget_tiledLayer(this)
         l_columns = jm_getColumns_0(this)
         if (jexc != 0) then
@@ -109,22 +109,22 @@ def BasicGeographicMapCellPositionFactory__m_init_0(this)
             return 0
         end
         l_column = 0
-        jfirst_N70566 = 1
+        jfirst_N70578 = 1
         while true do
-            if (not (jfirst_N70566 != 0)) then
+            if (not (jfirst_N70578 != 0)) then
                 l_column = ji((l_column + 1))
             end
-            jfirst_N70566 = 0
+            jfirst_N70578 = 0
             if (not (l_column < l_columns)) then
                 break
             end
             l_row = 0
-            jfirst_N70574 = 1
+            jfirst_N70586 = 1
             while true do
-                if (not (jfirst_N70574 != 0)) then
+                if (not (jfirst_N70586 != 0)) then
                     l_row = ji((l_row + 1))
                 end
-                jfirst_N70574 = 0
+                jfirst_N70586 = 0
                 if (not (l_row < l_rows)) then
                     break
                 end
@@ -143,16 +143,16 @@ def BasicGeographicMapCellPositionFactory__m_init_0(this)
     return 0
     return 0
 end
-def BasicGeographicMapCellPositionFactory__m_visit_1__pO(this, p_geographicMapCelPositionFactoryInitVisitorInterface)
+def BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface(this, p_geographicMapCelPositionFactoryInitVisitorInterface)
     l_geographicMapCelPositionFactoryInitVisitorInterface = 0
     l_tiledLayer = 0
     l_columns = 0
     l_rows = 0
     l_cellPosition = 0
     l_column = 0
-    jfirst_N70970 = 0
+    jfirst_N70982 = 0
     l_row = 0
-    jfirst_N70978 = 0
+    jfirst_N70990 = 0
     l_e = 0
     l_commonSeps = 0
     l_geographicMapCelPositionFactoryInitVisitorInterface = p_geographicMapCelPositionFactoryInitVisitorInterface
@@ -168,22 +168,22 @@ def BasicGeographicMapCellPositionFactory__m_visit_1__pO(this, p_geographicMapCe
         while true do
             l_cellPosition = 0
             l_column = 0
-            jfirst_N70970 = 1
+            jfirst_N70982 = 1
             while true do
-                if (not (jfirst_N70970 != 0)) then
+                if (not (jfirst_N70982 != 0)) then
                     l_column = ji((l_column + 1))
                 end
-                jfirst_N70970 = 0
+                jfirst_N70982 = 0
                 if (not (l_column < l_columns)) then
                     break
                 end
                 l_row = 0
-                jfirst_N70978 = 1
+                jfirst_N70990 = 1
                 while true do
-                    if (not (jfirst_N70978 != 0)) then
+                    if (not (jfirst_N70990 != 0)) then
                         l_row = ji((l_row + 1))
                     end
-                    jfirst_N70978 = 0
+                    jfirst_N70990 = 0
                     if (not (l_row < l_rows)) then
                         break
                     end
@@ -236,7 +236,7 @@ def BasicGeographicMapCellPositionFactory__m_getAt_2__pII(this, p_i_column, p_i_
     return 0
     return 0
 end
-def BasicGeographicMapCellPositionFactory__m_getInstance_1__pO(this, p_anotherMapGeographicMapCellPosition)
+def BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition(this, p_anotherMapGeographicMapCellPosition)
     l_anotherMapGeographicMapCellPosition = 0
     l_anotherMapGeographicMapCellPosition = p_anotherMapGeographicMapCellPosition
         return jm_getAt_2__hII(this, jm_getColumn_0(l_anotherMapGeographicMapCellPosition), jm_getRow_0(l_anotherMapGeographicMapCellPosition))

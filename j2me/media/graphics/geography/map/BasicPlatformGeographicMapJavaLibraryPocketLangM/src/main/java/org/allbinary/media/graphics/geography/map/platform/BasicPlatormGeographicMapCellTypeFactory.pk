@@ -64,7 +64,7 @@ def BasicPlatormGeographicMapCellTypeFactory__init_2(this, p_tileTypeToTileIdsMa
             return 0
         end
         BasicPlatormGeographicMapCellTypeFactory__uset_maxTileId(this, l_maxTileId)
-        GeographicMapCellType__new_2(0, 0)
+        GeographicMapCellTypeFactory__s_getOrCreate_1__hI(0)
         if (jexc != 0) then
             return 0
         end
@@ -117,13 +117,17 @@ def BasicPlatormGeographicMapCellTypeFactory__init_2(this, p_tileTypeToTileIdsMa
         BasicPlatormGeographicMapCellTypeFactory__uset_BLOCK_CELL_TYPE(this, l_BLOCK_CELL_TYPE)
         BasicPlatormGeographicMapCellTypeFactory__uset_JUMP_THRU_CELL_TYPE(this, l_JUMP_THRU_CELL_TYPE)
         BasicPlatormGeographicMapCellTypeFactory__uset_LADDER_CELL_TYPE(this, l_LADDER_CELL_TYPE)
-        GeographicMapCellType__new_2(ji((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) - 1)), 0)
-        if (jexc != 0) then
-            return 0
+        if (BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) >= 1) then
+            GeographicMapCellTypeFactory__s_getOrCreate_1__hI(ji((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) - 1)))
+            if (jexc != 0) then
+                return 0
+            end
         end
-        GeographicMapCellType__new_2(ji((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) - 2)), 0)
-        if (jexc != 0) then
-            return 0
+        if (BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) >= 2) then
+            GeographicMapCellTypeFactory__s_getOrCreate_1__hI(ji((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) - 2)))
+            if (jexc != 0) then
+                return 0
+            end
         end
     return 0
     return 0
@@ -154,7 +158,7 @@ def BasicPlatormGeographicMapCellTypeFactory__m_getEmptyType_0(this)
     return 0
     return 0
 end
-def BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO(this, p_cellType)
+def BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(this, p_cellType)
     l_cellType = 0
     l_cellType = p_cellType
         if (jm_getType_0(l_cellType) == 0) then

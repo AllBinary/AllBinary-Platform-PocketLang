@@ -54,7 +54,7 @@ def AdjustOrderStoreAdminUserFactory__m_getInstance_0(this)
     return 0
     return 0
 end
-def AdjustOrderStoreAdminUserFactory__m_getInstance_1__pO(this, p_hashMap)
+def AdjustOrderStoreAdminUserFactory__m_getInstance_1__pO__xHashMap(this, p_hashMap)
     l_hashMap = 0
     l_hashMap = p_hashMap
         return AdjustOrderStoreAdminUser__new_1(l_hashMap)

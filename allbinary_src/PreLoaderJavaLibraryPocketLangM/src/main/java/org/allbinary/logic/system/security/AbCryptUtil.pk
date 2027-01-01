@@ -73,12 +73,12 @@ def AbCryptUtil__new_0()
     return this
     return 0
 end
-def AbCryptUtil__m_decrypt_2__pOS(this, p_inputStream, p_key)
+def AbCryptUtil__m_decrypt_2__pOS__xInputStream_String(this, p_inputStream, p_key)
     l_inputStream = 0
     l_key = 0
     l_outputStream = 0
     l_abCrypt = 0
-    jsave_N68465 = 0
+    jsave_N68650 = 0
     l_inputStream = p_inputStream
     l_key = p_key
         l_outputStream = 0
@@ -95,10 +95,24 @@ def AbCryptUtil__m_decrypt_2__pOS(this, p_inputStream, p_key)
             if (jexc != 0) then
                 break
             end
-            return jm_decrypt_1__hU(l_abCrypt, jm_toByteArray_0(l_outputStream))
+            jreturn_N68927 = jm_decrypt_1__hU__xbyteA(l_abCrypt, jm_toByteArray_0(l_outputStream))
+            if jexc != 0 then break end
+            while true do
+            jm_close_1__hO__xByteArrayOutputStream(AbCryptUtil__uget_streamUtil(this), l_outputStream)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_close_1__hO__xInputStream(AbCryptUtil__uget_streamUtil(this), l_inputStream)
+            if (jexc != 0) then
+                return 0
+            end
             break
         end
-        jsave_N68465 = jexc
+        if jexc != 0 then return 0 end
+            return jreturn_N68927
+            break
+        end
+        jsave_N68650 = jexc
         jexc = 0
             jm_close_1__hO__xByteArrayOutputStream(AbCryptUtil__uget_streamUtil(this), l_outputStream)
             if (jexc != 0) then
@@ -109,7 +123,7 @@ def AbCryptUtil__m_decrypt_2__pOS(this, p_inputStream, p_key)
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N68465
+            jexc = jsave_N68650
         end
         if (jexc != 0) then
             return 0

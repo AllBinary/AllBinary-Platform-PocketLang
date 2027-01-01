@@ -59,7 +59,7 @@ def ImageColorRangeResults__m_getColorRangeInterface_0(this)
     return 0
     return 0
 end
-def ImageColorRangeResults__m_setColorRangeInterface_1__pO(this, p_colorRangeInterface)
+def ImageColorRangeResults__m_setColorRangeInterface_1__pO__xColorRangeInterface(this, p_colorRangeInterface)
     l_colorRangeInterface = 0
     l_colorRangeInterface = p_colorRangeInterface
         ImageColorRangeResults__uset_colorRangeInterface(this, l_colorRangeInterface)

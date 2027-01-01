@@ -105,11 +105,11 @@ def AbFileSystem__m_readAsString_1__pS(this, p_fileName)
         if (jexc != 0) then
             return 0
         end
-        return jm_readAsString_2__hSA(this, l_fileName, l_bytes)
+        return jm_readAsString_2__hSA__xString_byteA(this, l_fileName, l_bytes)
     return 0
     return 0
 end
-def AbFileSystem__m_readAsString_2__pSA(this, p_fileName, p_bytes)
+def AbFileSystem__m_readAsString_2__pSA__xString_byteA(this, p_fileName, p_bytes)
     l_fileName = 0
     l_bytes = 0
     l_fileName = p_fileName
@@ -118,7 +118,7 @@ def AbFileSystem__m_readAsString_2__pSA(this, p_fileName, p_bytes)
     return 0
     return 0
 end
-def AbFileSystem__m_close_1__pO(this, p_closeable)
+def AbFileSystem__m_close_1__pO__xAny(this, p_closeable)
     l_closeable = 0
     l_inputStream = 0
     l_e = 0
@@ -131,7 +131,9 @@ def AbFileSystem__m_close_1__pO(this, p_closeable)
                     break
                 end
             end
-            return 1
+            jreturn_N69699 = 1
+            if jexc != 0 then break end
+            return jreturn_N69699
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

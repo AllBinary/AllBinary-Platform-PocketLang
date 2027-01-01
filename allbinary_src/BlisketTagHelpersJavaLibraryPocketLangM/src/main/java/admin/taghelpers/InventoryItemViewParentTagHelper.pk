@@ -67,14 +67,14 @@ def InventoryItemViewParentTagHelper__s_getInstance_0()
     return 0
     return 0
 end
-def InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO(this, p_inventoryTag)
+def InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO__xHelperTag(this, p_inventoryTag)
     l_inventoryTag = 0
     l_validationViewHelper = 0
     l_viewObject = 0
     l_stringBuffer = 0
     l_inventoryTag = p_inventoryTag
         if (l_inventoryTag != 0) then
-            jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag))
+            jm_checkForValidationViewHelper_1__hU__xAny(this, jm_getHelper_0(l_inventoryTag))
             if (jexc != 0) then
                 return 0
             end
@@ -99,7 +99,7 @@ def InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO(this, p_inven
                 if (jexc != 0) then
                     return 0
                 end
-                jm_append_1__hS(l_stringBuffer, jr_classNameOf(jm_getHelper_0(l_inventoryTag)))
+                jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(jm_getHelper_0(l_inventoryTag))))
                 if (jexc != 0) then
                     return 0
                 end
@@ -118,14 +118,14 @@ def InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO(this, p_inven
     return 0
     return 0
 end
-def InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO(this, p_inventoryTag)
+def InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO__xHelperTag(this, p_inventoryTag)
     l_inventoryTag = 0
     l_validationViewHelper = 0
     l_viewObject = 0
     l_stringBuffer = 0
     l_inventoryTag = p_inventoryTag
         if (l_inventoryTag != 0) then
-            jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag))
+            jm_checkForValidationViewHelper_1__hU__xAny(this, jm_getHelper_0(l_inventoryTag))
             if (jexc != 0) then
                 return 0
             end
@@ -150,7 +150,7 @@ def InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO(t
                 if (jexc != 0) then
                     return 0
                 end
-                jm_append_1__hS(l_stringBuffer, jr_classNameOf(jm_getHelper_0(l_inventoryTag)))
+                jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(jm_getHelper_0(l_inventoryTag))))
                 if (jexc != 0) then
                     return 0
                 end
@@ -169,14 +169,14 @@ def InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO(t
     return 0
     return 0
 end
-def InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO(this, p_inventoryTag)
+def InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO__xHelperTag(this, p_inventoryTag)
     l_inventoryTag = 0
     l_validationViewHelper = 0
     l_viewObject = 0
     l_stringBuffer = 0
     l_inventoryTag = p_inventoryTag
         if (l_inventoryTag != 0) then
-            jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag))
+            jm_checkForValidationViewHelper_1__hU__xAny(this, jm_getHelper_0(l_inventoryTag))
             if (jexc != 0) then
                 return 0
             end
@@ -201,7 +201,7 @@ def InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO(this, p_inv
                 if (jexc != 0) then
                     return 0
                 end
-                jm_append_1__hS(l_stringBuffer, jr_classNameOf(jm_getHelper_0(l_inventoryTag)))
+                jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(jm_getHelper_0(l_inventoryTag))))
                 if (jexc != 0) then
                     return 0
                 end
@@ -220,7 +220,7 @@ def InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO(this, p_inv
     return 0
     return 0
 end
-def InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO(this, p_helperObject)
+def InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO__xAny(this, p_helperObject)
     l_helperObject = 0
     l_stringBuffer = 0
     l_helperObject = p_helperObject
@@ -241,7 +241,7 @@ def InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO(this,
             if (jexc != 0) then
                 return 0
             end
-            jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_helperObject))
+            jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(l_helperObject)))
             if (jexc != 0) then
                 return 0
             end

@@ -96,7 +96,7 @@ def GenericProfileActionScriptJPanel__m_getGenericProfileActionScript_0(this)
     return 0
     return 0
 end
-def GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO(this, p_genericProfileActionScript)
+def GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript(this, p_genericProfileActionScript)
     l_genericProfileActionScript = 0
     l_genericProfileActionScript = p_genericProfileActionScript
         GenericProfileActionScriptJPanel__uset_genericProfileActionScript(this, l_genericProfileActionScript)
@@ -108,7 +108,7 @@ def GenericProfileActionScriptJPanel__m_getActionScriptJTree_0(this)
     return 0
     return 0
 end
-def GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO(this, p_actionScriptJTree)
+def GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO__xJTree(this, p_actionScriptJTree)
     l_actionScriptJTree = 0
     l_actionScriptJTree = p_actionScriptJTree
         GenericProfileActionScriptJPanel__uset_actionScriptJTree(this, l_actionScriptJTree)
@@ -147,7 +147,7 @@ def GenericProfileActionScriptJPanel__m_initComponents_0(this)
     return 0
     return 0
 end
-def GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO(this, p_evt)
+def GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO__xMouseEvent(this, p_evt)
     l_evt = 0
     l_button = 0
     l_treePath = 0
@@ -175,7 +175,7 @@ def GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO(thi
                     if (jexc != 0) then
                         return 0
                     end
-                    jm_show_3__hOUU(l_jPopupMenu, jm_getSource_0(l_evt), jm_getX_0(l_evt), jm_getY_0(l_evt))
+                    jm_show_3__hOII__xJComponent_int_int(l_jPopupMenu, jm_getSource_0(l_evt), jm_getX_0(l_evt), jm_getY_0(l_evt))
                     if (jexc != 0) then
                         return 0
                     end
@@ -185,7 +185,7 @@ def GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO(thi
     return 0
     return 0
 end
-def GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO(this, p_evt)
+def GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO__xMouseEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
     return 0
@@ -217,20 +217,20 @@ def GenericProfileActionScriptJPanel_1__new_1(p_jouter)
     return this
     return 0
 end
-def GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO(this, p_evt)
+def GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO__xMouseEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-                GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseClicked_1__hU(this, l_evt)
+                GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseClicked_1__hU__xMouseEvent(this, l_evt)
                 if (jexc != 0) then
                     return 0
                 end
     return 0
     return 0
 end
-def GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO(this, p_evt)
+def GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO__xMouseEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-                GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseReleased_1__hU(this, l_evt)
+                GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseReleased_1__hU__xMouseEvent(this, l_evt)
                 if (jexc != 0) then
                     return 0
                 end

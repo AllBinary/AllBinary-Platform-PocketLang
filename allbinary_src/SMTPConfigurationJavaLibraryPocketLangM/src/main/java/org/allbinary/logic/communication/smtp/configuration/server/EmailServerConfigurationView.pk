@@ -104,7 +104,7 @@ def EmailServerConfigurationView__m_getEmailConfigurationInterface_0(this)
     return 0
     return 0
 end
-def EmailServerConfigurationView__m_toXmlNode_1__pO(this, p_document)
+def EmailServerConfigurationView__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_emailConfigurationMapping = 0
     l_hashMap = 0

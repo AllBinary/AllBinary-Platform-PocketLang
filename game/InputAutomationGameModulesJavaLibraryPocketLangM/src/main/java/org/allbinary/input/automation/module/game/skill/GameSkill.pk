@@ -106,7 +106,7 @@ def GameSkill__m_getGameSkillType_0(this)
     return 0
     return 0
 end
-def GameSkill__m_setGameSkillType_1__pO(this, p_gameSkillType)
+def GameSkill__m_setGameSkillType_1__pO__xGameSkillType(this, p_gameSkillType)
     l_gameSkillType = 0
     l_gameSkillType = p_gameSkillType
         GameSkill__uset_gameSkillType(this, l_gameSkillType)
@@ -137,7 +137,7 @@ def GameSkill__m_setTime_1__pI(this, p_time)
     return 0
     return 0
 end
-def GameSkill__m_addProperty_1__pO(this, p_gameSkillPropertyInterface)
+def GameSkill__m_addProperty_1__pO__xGameSkillPropertyInterface(this, p_gameSkillPropertyInterface)
     l_gameSkillPropertyInterface = 0
     l_gameSkillPropertyInterface = p_gameSkillPropertyInterface
         jm_add_1__hO__xGameSkillPropertyInterface(GameSkill__uget_vector(this), l_gameSkillPropertyInterface)
@@ -189,7 +189,7 @@ def GameSkill__m_toString_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getExtra_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getExtra_0(this))
         if (jexc != 0) then
             return 0
         end

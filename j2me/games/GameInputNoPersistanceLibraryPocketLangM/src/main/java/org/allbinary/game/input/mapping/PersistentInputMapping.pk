@@ -120,7 +120,7 @@ def PersistentInputMapping__m_getDefault_0(this)
     return 0
     return 0
 end
-def PersistentInputMapping__m_setDefault_1__pO(this, p_abeClientInformation)
+def PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_abeClientInformation = p_abeClientInformation
         jm_removeAll_0(jm_getInputMapping_0(this))
@@ -138,7 +138,7 @@ def PersistentInputMapping__m_setDefault_1__pO(this, p_abeClientInformation)
     return 0
     return 0
 end
-def PersistentInputMapping__m_update_1__pO(this, p_abeClientInformation)
+def PersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_abeClientInformation = p_abeClientInformation
         jm_deleteAll_1__hO__xAbeClientInformationInterface(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation)
@@ -152,10 +152,10 @@ def PersistentInputMapping__m_update_1__pO(this, p_abeClientInformation)
     return 0
     return 0
 end
-def PersistentInputMapping__m_save_1__pO(this, p_abeClientInformation)
+def PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_abeClientInformation = p_abeClientInformation
-        jm_save_2__hOU(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation, jm_getHashtable_0(jm_getInputMapping_0(this)))
+        jm_save_2__hOU__xAbeClientInformationInterface_ABHashtable(PersistentInputMapping__uget_inputPersistance(this), l_abeClientInformation, jm_getHashtable_0(jm_getInputMapping_0(this)))
         if (jexc != 0) then
             return 0
         end
@@ -172,7 +172,7 @@ def PersistentInputMapping__m_save_1__pO(this, p_abeClientInformation)
     return 0
     return 0
 end
-def PersistentInputMapping__m_init_1__pO(this, p_abeClientInformation)
+def PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_e = 0
     l_list = 0
@@ -183,7 +183,7 @@ def PersistentInputMapping__m_init_1__pO(this, p_abeClientInformation)
     l_mappedToInput = 0
     l_gameActionInput = 0
     l_index = 0
-    jfirst_N72047 = 0
+    jfirst_N72133 = 0
     l_stringBuffer = 0
     l_abeClientInformation = p_abeClientInformation
         jm_putF_3__hSOS(PersistentInputMapping__uget_logUtil(this), jgetf_START(PersistentInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PersistentInputMapping__uget_commonStrings(this)))
@@ -234,12 +234,12 @@ def PersistentInputMapping__m_init_1__pO(this, p_abeClientInformation)
         l_mappedToInput = 0
         l_gameActionInput = 0
         l_index = 0
-        jfirst_N72047 = 1
+        jfirst_N72133 = 1
         while true do
-            if (not (jfirst_N72047 != 0)) then
+            if (not (jfirst_N72133 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72047 = 0
+            jfirst_N72133 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -300,7 +300,7 @@ def PersistentInputMapping__m_init_1__pO(this, p_abeClientInformation)
     return 0
     return 0
 end
-def PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO(this, p_inputMappingEventListenerInterface)
+def PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface(this, p_inputMappingEventListenerInterface)
     l_inputMappingEventListenerInterface = 0
     l_inputMappingEventListenerInterface = p_inputMappingEventListenerInterface
         PersistentInputMapping__uset_inputMappingEventListenerInterface(this, l_inputMappingEventListenerInterface)
@@ -317,7 +317,7 @@ def PersistentInputMapping__m_getInputMapping_0(this)
     return 0
     return 0
 end
-def PersistentInputMapping__m_isDelete_1__pO(this, p_input)
+def PersistentInputMapping__m_isDelete_1__pO__xInput(this, p_input)
     l_input = 0
     l_input = p_input
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this))))
@@ -327,7 +327,7 @@ def PersistentInputMapping__m_isDelete_1__pO(this, p_input)
     return 0
     return 0
 end
-def PersistentInputMapping__m_isSystemInput_1__pO(this, p_input)
+def PersistentInputMapping__m_isSystemInput_1__pO__xInput(this, p_input)
     l_input = 0
     l_input = p_input
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(PersistentInputMapping__uget_commonStrings(this))))

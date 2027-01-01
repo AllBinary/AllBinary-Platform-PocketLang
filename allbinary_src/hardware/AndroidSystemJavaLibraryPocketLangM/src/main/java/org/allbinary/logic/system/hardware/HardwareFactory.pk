@@ -77,7 +77,7 @@ def HardwareFactory__new_0()
     return this
     return 0
 end
-def HardwareFactory__m_getInstance_1__pO(this, p_os)
+def HardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem(this, p_os)
     l_os = 0
     l_operatingSystems = 0
     l_e = 0
@@ -89,9 +89,13 @@ def HardwareFactory__m_getInstance_1__pO(this, p_os)
                 break
             end
             if (jm_compareTo_2__hSS(HardwareFactory__uget_tsUtil(this), jm_getName_0(l_os), jgetf_ANDROID(l_operatingSystems)) == 0) then
-                return AndroidHardware__new_0()
+                jreturn_N68925 = AndroidHardware__new_0()
+                if jexc != 0 then break end
+                return jreturn_N68925
             elif (jm_compareTo_2__hSS(HardwareFactory__uget_tsUtil(this), jm_getName_0(l_os), jgetf_HARMONY(l_operatingSystems)) == 0) then
-                return AndroidHardware__new_0()
+                jreturn_N68901 = AndroidHardware__new_0()
+                if jexc != 0 then break end
+                return jreturn_N68901
             end
             jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_fb05a5cd33138504")), jm_getName_0(l_os))))
             if (jexc != 0) then

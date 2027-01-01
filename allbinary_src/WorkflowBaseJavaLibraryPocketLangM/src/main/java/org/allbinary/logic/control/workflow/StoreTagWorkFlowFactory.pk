@@ -73,7 +73,7 @@ def StoreTagWorkFlowFactory__new_0()
     return this
     return 0
 end
-def StoreTagWorkFlowFactory__m_getInstance_3__pOOO(this, p_abeClientInformation, p_propertiesHashMap, p_pageContext)
+def StoreTagWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext(this, p_abeClientInformation, p_propertiesHashMap, p_pageContext)
     l_abeClientInformation = 0
     l_propertiesHashMap = 0
     l_pageContext = 0
@@ -91,7 +91,7 @@ def StoreTagWorkFlowFactory__m_getInstance_3__pOOO(this, p_abeClientInformation,
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
                     break
@@ -108,7 +108,7 @@ def StoreTagWorkFlowFactory__m_getInstance_3__pOOO(this, p_abeClientInformation,
                 if (jexc != 0) then
                     break
                 end
-                jm_append_1__hS(l_stringBuffer, jr_classNameOf(StoreTagWorkFlowFactory__sget_instance()))
+                jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(StoreTagWorkFlowFactory__sget_instance())))
                 if (jexc != 0) then
                     break
                 end
@@ -129,7 +129,7 @@ def StoreTagWorkFlowFactory__m_getInstance_3__pOOO(this, p_abeClientInformation,
             if (jexc != 0) then
                 break
             end
-            jr_aset(l_classes, 0, jr_classNameOf(l_propertiesHashMap))
+            jr_aset(l_classes, 0, Object__m_getClass_0(l_propertiesHashMap))
             if (jexc != 0) then
                 break
             end
@@ -145,13 +145,15 @@ def StoreTagWorkFlowFactory__m_getInstance_3__pOOO(this, p_abeClientInformation,
             if (jexc != 0) then
                 break
             end
-            return jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params)
+            jreturn_N71097 = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params)
+            if jexc != 0 then break end
+            return jreturn_N71097
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_workFlowClassName = jm_get_1__hS(l_propertiesHashMap, DynamicObjectData__sget_NAME())
                 if (jexc != 0) then
                     return 0
@@ -172,7 +174,7 @@ def StoreTagWorkFlowFactory__m_getInstance_3__pOOO(this, p_abeClientInformation,
                 if (jexc != 0) then
                     return 0
                 end
-                jm_append_1__hS(l_stringBuffer, jr_classNameOf(StoreTagWorkFlowFactory__sget_instance()))
+                jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(StoreTagWorkFlowFactory__sget_instance())))
                 if (jexc != 0) then
                     return 0
                 end
@@ -192,7 +194,7 @@ def StoreTagWorkFlowFactory__m_getInstance_3__pOOO(this, p_abeClientInformation,
         elif ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_workFlowClassName = jm_get_1__hS(l_propertiesHashMap, DynamicObjectData__sget_NAME())
                 if (jexc != 0) then
                     return 0
@@ -213,7 +215,7 @@ def StoreTagWorkFlowFactory__m_getInstance_3__pOOO(this, p_abeClientInformation,
                 if (jexc != 0) then
                     return 0
                 end
-                jm_append_1__hS(l_stringBuffer, jr_classNameOf(StoreTagWorkFlowFactory__sget_instance()))
+                jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(StoreTagWorkFlowFactory__sget_instance())))
                 if (jexc != 0) then
                     return 0
                 end

@@ -54,7 +54,7 @@ def PropertiesJPanel__new_0()
     return this
     return 0
 end
-def PropertiesJPanel__m_set_1__pO(this, p_panel)
+def PropertiesJPanel__m_set_1__pO__xJPanel(this, p_panel)
     l_panel = 0
     l_panel = p_panel
         jm_add_1__hO__xJPanel(PropertiesJPanel__uget_workAreaPropertiesJPanel(this), l_panel)

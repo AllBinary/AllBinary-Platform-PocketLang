@@ -90,7 +90,7 @@ def NotificationUtil__new_0()
     return this
     return 0
 end
-def NotificationUtil__m_notify_3__pOSS(this, p_command, p_resource, p_message)
+def NotificationUtil__m_notify_3__pOSS__xCommand_String_String(this, p_command, p_resource, p_message)
     l_command = 0
     l_resource = 0
     l_message = 0
@@ -99,7 +99,7 @@ def NotificationUtil__m_notify_3__pOSS(this, p_command, p_resource, p_message)
     l_integer = 0
     l_FLAG_IMMUTABLE = 0
     l_SDK_VERSION = 0
-    jtmp_N71192 = 0
+    jtmp_N72777 = 0
     l_pendingIntent = 0
     l_commonStrings = 0
     l_command = p_command
@@ -123,11 +123,11 @@ def NotificationUtil__m_notify_3__pOSS(this, p_command, p_resource, p_message)
             return 0
         end
         if (l_SDK_VERSION > 22) then
-            jtmp_N71192 = l_FLAG_IMMUTABLE
+            jtmp_N72777 = l_FLAG_IMMUTABLE
         else
-            jtmp_N71192 = 0
+            jtmp_N72777 = 0
         end
-        l_pendingIntent = PendingIntent__s_getActivity_4__hOIOI__xContext_int_Intent_int(l_context, 0, l_intent, jtmp_N71192)
+        l_pendingIntent = PendingIntent__s_getActivity_4__hOIOI__xContext_int_Intent_int(l_context, 0, l_intent, jtmp_N72777)
         if (jexc != 0) then
             return 0
         end

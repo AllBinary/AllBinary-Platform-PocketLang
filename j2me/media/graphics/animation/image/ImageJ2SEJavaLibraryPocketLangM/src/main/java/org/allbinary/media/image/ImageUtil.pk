@@ -110,11 +110,11 @@ def ImageUtil__m_create_2__pII(this, p_width, p_height)
         if (jexc != 0) then
             return 0
         end
-        return jm_createCompatibleImage_3__hIIU(l_graphicsConfiguration, l_width, l_height, Transparency__sget_TRANSLUCENT())
+        return jm_createCompatibleImage_3__hIII(l_graphicsConfiguration, l_width, l_height, Transparency__sget_TRANSLUCENT())
     return 0
     return 0
 end
-def ImageUtil__m_createBufferedImageForResize_3__pAIZ(this, p_bufferedImageArray, p_percent, p_scale)
+def ImageUtil__m_createBufferedImageForResize_3__pAIZ__xBufferedImageA_int_boolean(this, p_bufferedImageArray, p_percent, p_scale)
     l_bufferedImageArray = 0
     l_percent = 0
     l_scale = 0
@@ -122,7 +122,7 @@ def ImageUtil__m_createBufferedImageForResize_3__pAIZ(this, p_bufferedImageArray
     l_scaledBufferedImageArray = 0
     l_bufferedImage = 0
     l_index = 0
-    jfirst_N72239 = 0
+    jfirst_N74578 = 0
     l_newWidth = 0
     l_newHeight = 0
     l_bufferedImageArray = p_bufferedImageArray
@@ -135,12 +135,12 @@ def ImageUtil__m_createBufferedImageForResize_3__pAIZ(this, p_bufferedImageArray
         end
         l_bufferedImage = 0
         l_index = 0
-        jfirst_N72239 = 1
+        jfirst_N74578 = 1
         while true do
-            if (not (jfirst_N72239 != 0)) then
+            if (not (jfirst_N74578 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72239 = 0
+            jfirst_N74578 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -168,7 +168,7 @@ def ImageUtil__m_createBufferedImageForResize_3__pAIZ(this, p_bufferedImageArray
     return 0
     return 0
 end
-def ImageUtil__m_createBufferedImage2_3__pADZ(this, p_bufferedImageArray, p_percent, p_scale)
+def ImageUtil__m_createBufferedImage2_3__pADZ__xBufferedImageA_float_boolean(this, p_bufferedImageArray, p_percent, p_scale)
     l_bufferedImageArray = 0
     l_percent = 0
     l_scale = 0
@@ -176,7 +176,7 @@ def ImageUtil__m_createBufferedImage2_3__pADZ(this, p_bufferedImageArray, p_perc
     l_scaledBufferedImageArray = 0
     l_bufferedImage = 0
     l_index = 0
-    jfirst_N72854 = 0
+    jfirst_N75193 = 0
     l_newWidth = 0
     l_newHeight = 0
     l_bufferedImageArray = p_bufferedImageArray
@@ -189,12 +189,12 @@ def ImageUtil__m_createBufferedImage2_3__pADZ(this, p_bufferedImageArray, p_perc
         end
         l_bufferedImage = 0
         l_index = 0
-        jfirst_N72854 = 1
+        jfirst_N75193 = 1
         while true do
-            if (not (jfirst_N72854 != 0)) then
+            if (not (jfirst_N75193 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72854 = 0
+            jfirst_N75193 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -222,7 +222,7 @@ def ImageUtil__m_createBufferedImage2_3__pADZ(this, p_bufferedImageArray, p_perc
     return 0
     return 0
 end
-def ImageUtil__m_createBufferedImage3_4__pAIIZ(this, p_bufferedImageArray, p_width, p_height, p_scale)
+def ImageUtil__m_createBufferedImage3_4__pAIIZ__xBufferedImageA_int_int_boolean(this, p_bufferedImageArray, p_width, p_height, p_scale)
     l_bufferedImageArray = 0
     l_width = 0
     l_height = 0
@@ -230,7 +230,7 @@ def ImageUtil__m_createBufferedImage3_4__pAIIZ(this, p_bufferedImageArray, p_wid
     l_size = 0
     l_scaledBufferedImageArray = 0
     l_index = 0
-    jfirst_N73424 = 0
+    jfirst_N75763 = 0
     l_bufferedImageArray = p_bufferedImageArray
     l_width = p_width
     l_height = p_height
@@ -241,12 +241,12 @@ def ImageUtil__m_createBufferedImage3_4__pAIIZ(this, p_bufferedImageArray, p_wid
             return 0
         end
         l_index = 0
-        jfirst_N73424 = 1
+        jfirst_N75763 = 1
         while true do
-            if (not (jfirst_N73424 != 0)) then
+            if (not (jfirst_N75763 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N73424 = 0
+            jfirst_N75763 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -262,7 +262,7 @@ def ImageUtil__m_createBufferedImage3_4__pAIIZ(this, p_bufferedImageArray, p_wid
     return 0
     return 0
 end
-def ImageUtil__m_createBufferedImageForSave_3__pOII(this, p_bufferedImage, p_newWidth, p_newHeight)
+def ImageUtil__m_createBufferedImageForSave_3__pOII__xBufferedImage_int_int(this, p_bufferedImage, p_newWidth, p_newHeight)
     l_bufferedImage = 0
     l_newWidth = 0
     l_newHeight = 0
@@ -273,7 +273,7 @@ def ImageUtil__m_createBufferedImageForSave_3__pOII(this, p_bufferedImage, p_new
     return 0
     return 0
 end
-def ImageUtil__m_createBufferedImage_4__pOIIZ(this, p_bufferedImage, p_newWidth, p_newHeight, p_scale)
+def ImageUtil__m_createBufferedImage_4__pOIIZ__xBufferedImage_int_int_boolean(this, p_bufferedImage, p_newWidth, p_newHeight, p_scale)
     l_bufferedImage = 0
     l_newWidth = 0
     l_newHeight = 0
@@ -286,7 +286,7 @@ def ImageUtil__m_createBufferedImage_4__pOIIZ(this, p_bufferedImage, p_newWidth,
     return 0
     return 0
 end
-def ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ(this, p_bufferedImage, p_newWidth, p_newHeight, p_scale, p_allowTranslate)
+def ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ__xBufferedImage_int_int_boolean_boolean(this, p_bufferedImage, p_newWidth, p_newHeight, p_scale, p_allowTranslate)
     l_bufferedImage = 0
     l_newWidth = 0
     l_newHeight = 0
@@ -356,7 +356,7 @@ def ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ(this, p_bufferedIma
     return 0
     return 0
 end
-def ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII(this, p_bufferedImage, p_newWidth, p_newHeight)
+def ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII__xBufferedImage_int_int(this, p_bufferedImage, p_newWidth, p_newHeight)
     l_bufferedImage = 0
     l_newWidth = 0
     l_newHeight = 0
@@ -411,7 +411,7 @@ def ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII(this, p_bufferedIma
     return 0
     return 0
 end
-def ImageUtil__m_convertToBufferedImage_1__pO(this, p_toolkitImage)
+def ImageUtil__m_convertToBufferedImage_1__pO__xjava_awt_Image(this, p_toolkitImage)
     l_toolkitImage = 0
     l_bufferedImage = 0
     l_g2d = 0
@@ -439,7 +439,7 @@ def ImageUtil__m_convertToBufferedImage_1__pO(this, p_toolkitImage)
     return 0
     return 0
 end
-def ImageUtil__m_getBufferedImage_1__pO(this, p_image)
+def ImageUtil__m_getBufferedImage_1__pO__xImage(this, p_image)
     l_image = 0
     l_bufferedImage = 0
     l_j2seImage = 0
@@ -462,7 +462,7 @@ def ImageUtil__m_getBufferedImage_1__pO(this, p_image)
     return 0
     return 0
 end
-def ImageUtil__m_toString_1__pO(this, p_bufferedImage)
+def ImageUtil__m_toString_1__pO__xBufferedImage(this, p_bufferedImage)
     l_bufferedImage = 0
     l_commonLabels = 0
     l_stringBuffer = 0

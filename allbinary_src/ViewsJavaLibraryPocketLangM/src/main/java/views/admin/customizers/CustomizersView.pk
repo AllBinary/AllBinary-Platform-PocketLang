@@ -64,16 +64,16 @@ def CustomizersView__new_1(p_transformInfoInterface)
     return this
     return 0
 end
-def CustomizersView__m_toXmlNode_1__pO(this, p_document)
+def CustomizersView__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_unsortedCustomizerViewVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N73153 = 0
+    jfirst_N76781 = 0
     l_viewName = 0
     l_objectArray = 0
-    jfirst_N73675 = 0
+    jfirst_N77303 = 0
     l_viewNameNode = 0
     l_e = 0
     l_document = p_document
@@ -91,12 +91,12 @@ def CustomizersView__m_toXmlNode_1__pO(this, p_document)
                 break
             end
             l_index = 0
-            jfirst_N73153 = 1
+            jfirst_N76781 = 1
             while true do
-                if (not (jfirst_N73153 != 0)) then
+                if (not (jfirst_N76781 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N73153 = 0
+                jfirst_N76781 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -118,17 +118,17 @@ def CustomizersView__m_toXmlNode_1__pO(this, p_document)
             if (jexc != 0) then
                 break
             end
-            Arrays__s_sort_2__hAO(l_objectArray, StringComparator__new_0())
+            Arrays__s_sort_2__hAO__xAnyA_StringComparator(l_objectArray, StringComparator__new_0())
             if (jexc != 0) then
                 break
             end
             l_index = 0
-            jfirst_N73675 = 1
+            jfirst_N77303 = 1
             while true do
-                if (not (jfirst_N73675 != 0)) then
+                if (not (jfirst_N77303 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N73675 = 0
+                jfirst_N77303 = 0
                 if (not (l_index < jr_alen(l_objectArray))) then
                     break
                 end
@@ -148,13 +148,15 @@ def CustomizersView__m_toXmlNode_1__pO(this, p_document)
             if (jexc != 0) then
                 break
             end
-            return l_node
+            jreturn_N77625 = l_node
+            if jexc != 0 then break end
+            return jreturn_N77625
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CustomizersView__uget_logUtil(this), jgetf_FAILURE(CustomizersView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_54c2c814e0bd60a8")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -183,13 +185,15 @@ def CustomizersView__m_view_0(this)
             if (jexc != 0) then
                 break
             end
-            return HttpStoreComponentView__m_view_0(this)
+            jreturn_N77938 = HttpStoreComponentView__m_view_0(this)
+            if jexc != 0 then break end
+            return jreturn_N77938
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CustomizersView__uget_logUtil(this), jgetf_EXCEPTION(CustomizersView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
                 if (jexc != 0) then
                     return 0

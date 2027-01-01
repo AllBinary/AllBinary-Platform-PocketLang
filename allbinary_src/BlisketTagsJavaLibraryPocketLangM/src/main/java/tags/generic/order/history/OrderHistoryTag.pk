@@ -73,7 +73,7 @@ def OrderHistoryTag__m_setOrderStatus_0(this)
             if (jexc != 0) then
                 break
             end
-            l_helperClass = jr_classNameOf(l_anyType)
+            l_helperClass = Object__m_getClass_0(l_anyType)
             if (jexc != 0) then
                 break
             end
@@ -85,7 +85,9 @@ def OrderHistoryTag__m_setOrderStatus_0(this)
             if (jexc != 0) then
                 break
             end
-            return l_result
+            jreturn_N71574 = l_result
+            if jexc != 0 then break end
+            return jreturn_N71574
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
@@ -99,7 +101,7 @@ def OrderHistoryTag__m_setOrderStatus_0(this)
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_56518ba6a7c533dd"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(OrderHistoryTag__uget_logUtil(this), jgetf_EXCEPTION(OrderHistoryTag__uget_commonStrings(this)), this, jr_str(jr_lit("jls_7e21d2c19b0a4f96")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -130,18 +132,20 @@ def OrderHistoryTag__m_doStartTag_0(this)
                     if (jexc != 0) then
                         break
                     end
-                    jm_print_1(jm_getOut_0(OrderHistoryTag__uget_pageContext(this)), jr_strOf(jm_setOrderStatus_0(this)))
+                    jm_print_1__hO(jm_getOut_0(OrderHistoryTag__uget_pageContext(this)), jm_setOrderStatus_0(this))
                     if (jexc != 0) then
                         break
                     end
-                elif (jm_compareTo_1__hU(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0) then
+                elif (jm_compareTo_1__hU__xString(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0) then
                 else
-                    jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_2a429857243b2311")), jr_strOf(jm_getCommand_0(this)))))
+                    jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_2a429857243b2311")), jm_getCommand_0(this))))
                     if (jexc != 0) then
                         break
                     end
                 end
-                return StoreValidationTransformTag__m_doStartTag_0(this)
+                jreturn_N72202 = StoreValidationTransformTag__m_doStartTag_0(this)
+                if jexc != 0 then break end
+                return jreturn_N72202
             end
             jthrow(Exception__new_1(jr_str(jr_lit("jls_f4a326b5ac1faccd"))))
             if (jexc != 0) then

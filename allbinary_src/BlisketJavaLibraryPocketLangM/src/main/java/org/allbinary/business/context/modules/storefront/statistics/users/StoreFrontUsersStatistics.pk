@@ -36,7 +36,7 @@ def StoreFrontUsersStatistics__init_1(this, p_storeFrontInterface)
     l_userVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N70029 = 0
+    jfirst_N71193 = 0
     l_userInterface = 0
     l_nextUserRole = 0
     l_currentNumberOfUsersForRole = 0
@@ -67,12 +67,12 @@ def StoreFrontUsersStatistics__init_1(this, p_storeFrontInterface)
             return 0
         end
         l_index = 0
-        jfirst_N70029 = 1
+        jfirst_N71193 = 1
         while true do
-            if (not (jfirst_N70029 != 0)) then
+            if (not (jfirst_N71193 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70029 = 0
+            jfirst_N71193 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -110,7 +110,7 @@ def StoreFrontUsersStatistics__new_1(p_storeFrontInterface)
     return this
     return 0
 end
-def StoreFrontUsersStatistics__m_getNewTotal_1__pO(this, p_userRole)
+def StoreFrontUsersStatistics__m_getNewTotal_1__pO__xUserRole(this, p_userRole)
     l_userRole = 0
     l_numberOfUsersForRoleLong = 0
     l_userRole = p_userRole
@@ -152,7 +152,7 @@ def StoreFrontUsersStatistics__m_toHashMap_0(this)
     l_userRoleArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N71049 = 0
+    jfirst_N72213 = 0
     l_totalForRole = 0
         l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0())
         if (jexc != 0) then
@@ -173,12 +173,12 @@ def StoreFrontUsersStatistics__m_toHashMap_0(this)
         end
         l_size = jr_alen(l_userRoleArray)
         l_index = 0
-        jfirst_N71049 = 1
+        jfirst_N72213 = 1
         while true do
-            if (not (jfirst_N71049 != 0)) then
+            if (not (jfirst_N72213 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71049 = 0
+            jfirst_N72213 = 0
             if (not (l_index < l_size)) then
                 break
             end

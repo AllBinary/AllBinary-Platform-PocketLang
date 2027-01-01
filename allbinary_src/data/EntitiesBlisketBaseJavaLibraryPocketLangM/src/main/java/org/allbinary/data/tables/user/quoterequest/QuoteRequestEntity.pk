@@ -62,7 +62,7 @@ def QuoteRequestEntity__new_0()
     return this
     return 0
 end
-def QuoteRequestEntity__m_insert_1__pO(this, p_values)
+def QuoteRequestEntity__m_insert_1__pO__xBasicArrayList(this, p_values)
     l_values = 0
     l_e = 0
     l_values = p_values
@@ -71,7 +71,7 @@ def QuoteRequestEntity__m_insert_1__pO(this, p_values)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOU(QuoteRequestEntity__uget_logUtil(this), jgetf_SUCCESS(QuoteRequestEntity__uget_commonStrings(this)), this, QuoteRequestEntity__uget_INSERT(this))
                 if (jexc != 0) then
                     break
@@ -82,7 +82,7 @@ def QuoteRequestEntity__m_insert_1__pO(this, p_values)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOUU(QuoteRequestEntity__uget_logUtil(this), jgetf_FAILURE(QuoteRequestEntity__uget_commonStrings(this)), this, QuoteRequestEntity__uget_INSERT(this), l_e)
                 if (jexc != 0) then
                     return 0
@@ -144,7 +144,7 @@ def QuoteRequestEntity__m_deleteWhere_2__pSS(this, p_key, p_value)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(QuoteRequestEntity__uget_logUtil(this), jgetf_SUCCESS(QuoteRequestEntity__uget_commonStrings(this)), this, jr_str(jr_lit("jls_f9b11ef48107ad4b")))
                 if (jexc != 0) then
                     break
@@ -155,7 +155,7 @@ def QuoteRequestEntity__m_deleteWhere_2__pSS(this, p_key, p_value)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(QuoteRequestEntity__uget_logUtil(this), jgetf_FAILURE(QuoteRequestEntity__uget_commonStrings(this)), this, jr_str(jr_lit("jls_f9b11ef48107ad4b")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -282,7 +282,7 @@ def QuoteRequestEntity__m_dropTable_0(this)
     return 0
     return 0
 end
-def QuoteRequestEntity__m_update_2__pSO(this, p_userName, p_updatedValues)
+def QuoteRequestEntity__m_update_2__pSO__xString_HashMap(this, p_userName, p_updatedValues)
     l_userName = 0
     l_updatedValues = 0
     l_userName = p_userName

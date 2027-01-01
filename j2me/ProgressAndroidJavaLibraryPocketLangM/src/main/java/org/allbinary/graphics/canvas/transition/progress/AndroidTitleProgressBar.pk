@@ -80,7 +80,7 @@ def AndroidTitleProgressBar__new_3(p_title, p_backgroundBasicColor, p_foreground
     return this
     return 0
 end
-def AndroidTitleProgressBar__m_init_1__pO(this, p_activity)
+def AndroidTitleProgressBar__m_init_1__pO__xProgressActivityInterface(this, p_activity)
     l_activity = 0
     l_activity = p_activity
         AndroidTitleProgressBar__uset_progressActivity(this, l_activity)
@@ -257,7 +257,7 @@ def AndroidTitleProgressBar__m_waitUntilDisplayed_0(this)
     return 0
     return 0
 end
-def AndroidTitleProgressBar__m_paint_1__pO(this, p_graphics)
+def AndroidTitleProgressBar__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
     return 0

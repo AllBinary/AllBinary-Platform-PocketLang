@@ -83,7 +83,7 @@ def AdvertisementCampaign__m_setName_1__pS(this, p_name)
     return 0
     return 0
 end
-def AdvertisementCampaign__m_search_1__pO(this, p_advertisementSearchInterface)
+def AdvertisementCampaign__m_search_1__pO__xAdvertisementSearchInterface(this, p_advertisementSearchInterface)
     l_advertisementSearchInterface = 0
     l_advertisementSearchInterface = p_advertisementSearchInterface
         return 0

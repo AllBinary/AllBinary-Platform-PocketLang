@@ -88,7 +88,7 @@ def RemoveActionScriptItemJPanel__m_initComponents_0(this)
     return 0
     return 0
 end
-def RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO(this, p_evt)
+def RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO__xActionEvent(this, p_evt)
     l_evt = 0
     l_genericProfileAction = 0
     l_evt = p_evt
@@ -140,10 +140,10 @@ def RemoveActionScriptItemJPanel_1__new_1(p_jouter)
     return this
     return 0
 end
-def RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO(this, p_evt)
+def RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO__xActionEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-                RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU(this, l_evt)
+                RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if (jexc != 0) then
                     return 0
                 end

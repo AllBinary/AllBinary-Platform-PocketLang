@@ -64,7 +64,7 @@ def XmlRpcRemoteLicenseRegistrationClient__new_1(p_clientInfo)
     return this
     return 0
 end
-def XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO(this, p_anyType, p_cryptInterface)
+def XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO__xAny_CryptInterface(this, p_anyType, p_cryptInterface)
     l_anyType = 0
     l_cryptInterface = 0
     l_server = 0
@@ -87,7 +87,7 @@ def XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO(this, p_anyType, p_crypt
             if (jexc != 0) then
                 break
             end
-            jm_append_1__hU(l_stringBuffer, XmlRpcRemoteLicenseRegistrationClient__uget_TRYING(this))
+            jm_append_1__hU__xString(l_stringBuffer, XmlRpcRemoteLicenseRegistrationClient__uget_TRYING(this))
             if (jexc != 0) then
                 break
             end
@@ -95,7 +95,7 @@ def XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO(this, p_anyType, p_crypt
             if (jexc != 0) then
                 break
             end
-            jm_append_1__hU(l_stringBuffer, XmlRpcRemoteLicenseRegistrationClient__uget_SEP(this))
+            jm_append_1__hU__xString(l_stringBuffer, XmlRpcRemoteLicenseRegistrationClient__uget_SEP(this))
             if (jexc != 0) then
                 break
             end
@@ -136,7 +136,7 @@ def XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO(this, p_anyType, p_crypt
                 break
             end
             l_hashtable = l_anyType
-            jm_putF_3__hSOS(XmlRpcRemoteLicenseRegistrationClient__uget_logUtil(this), jr_concat(jr_strOf(XmlRpcRemoteLicenseRegistrationClient__uget_CLIENT_INFO(this)), jm_toString_0(l_hashtable)), this, jgetf_GET(XmlRpcRemoteLicenseRegistrationClient__uget_commonStrings(this)))
+            jm_putF_3__hSOS(XmlRpcRemoteLicenseRegistrationClient__uget_logUtil(this), jr_concat(XmlRpcRemoteLicenseRegistrationClient__uget_CLIENT_INFO(this), jm_toString_0(l_hashtable)), this, jgetf_GET(XmlRpcRemoteLicenseRegistrationClient__uget_commonStrings(this)))
             if (jexc != 0) then
                 break
             end
@@ -144,26 +144,28 @@ def XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO(this, p_anyType, p_crypt
             if (jexc != 0) then
                 break
             end
-            l_result = jm_executeWithCrypt_3__hUOO(l_xmlRpcClient, jm_getRemoteMethod_0(this), l_param, l_cryptInterface)
+            l_result = jm_executeWithCrypt_3__hUOO__xString_BasicArrayList_CryptInterface(l_xmlRpcClient, jm_getRemoteMethod_0(this), l_param, l_cryptInterface)
             if (jexc != 0) then
                 break
             end
-            jm_putF_3__hSOS(XmlRpcRemoteLicenseRegistrationClient__uget_logUtil(this), jr_concat(jr_strOf(XmlRpcRemoteLicenseRegistrationClient__uget_RESULT(this)), jm_toString_0(l_result)), this, jgetf_GET(XmlRpcRemoteLicenseRegistrationClient__uget_commonStrings(this)))
+            jm_putF_3__hSOS(XmlRpcRemoteLicenseRegistrationClient__uget_logUtil(this), jr_concat(XmlRpcRemoteLicenseRegistrationClient__uget_RESULT(this), jm_toString_0(l_result)), this, jgetf_GET(XmlRpcRemoteLicenseRegistrationClient__uget_commonStrings(this)))
             if (jexc != 0) then
                 break
             end
             XmlRpcRemoteLicenseRegistrationClient__uset_isOnline(this, 1)
-            return l_result
+            jreturn_N72153 = l_result
+            if jexc != 0 then break end
+            return jreturn_N72153
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_IOException)) != 0)) then
             l_e = jexc
             jexc = 0
-            jm_putF_3__hSOS(XmlRpcRemoteLicenseRegistrationClient__uget_logUtil(this), jr_concat(jr_strOf(XmlRpcRemoteLicenseRegistrationClient__uget_TRYING_OTHER_SERVERS(this)), jm_getStackTrace_1__hU(ExceptionUtil__s_getInstance_0(), l_e)), this, jgetf_GET(XmlRpcRemoteLicenseRegistrationClient__uget_commonStrings(this)))
+            jm_putF_3__hSOS(XmlRpcRemoteLicenseRegistrationClient__uget_logUtil(this), jr_concat(XmlRpcRemoteLicenseRegistrationClient__uget_TRYING_OTHER_SERVERS(this), jm_getStackTrace_1__hU__xIOException(ExceptionUtil__s_getInstance_0(), l_e)), this, jgetf_GET(XmlRpcRemoteLicenseRegistrationClient__uget_commonStrings(this)))
             if (jexc != 0) then
                 return 0
             end
-            if (not (jm_startsWith_1__hU(jm_getMessage_0(l_e), XmlRpcRemoteLicenseRegistrationClient__uget_HOST_NOT_RESOLVED(this)) != 0)) then
+            if (not (jm_startsWith_1__hU__xString(jm_getMessage_0(l_e), XmlRpcRemoteLicenseRegistrationClient__uget_HOST_NOT_RESOLVED(this)) != 0)) then
                 return jm_tryAnother_1__hO__xAny(this, l_anyType)
             else
                 jthrow(Exception__new_1(XmlRpcRemoteLicenseRegistrationClient__uget_HOST_NOT_RESOLVED_MSG(this)))

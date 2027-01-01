@@ -16,6 +16,18 @@
 # jpackage org.allbinary.graphics.j2me.workarea.tools.event
 # jclass MyGraphicItemEventService extends Object
 MyGraphicItemEventService__sinit = 0
+MyGraphicItemEventService__sv_CLASS_LOCK_OBJECT = 0
+def MyGraphicItemEventService__sget_CLASS_LOCK_OBJECT()
+    MyGraphicItemEventService__clinit()
+    return MyGraphicItemEventService__sv_CLASS_LOCK_OBJECT
+    return 0
+end
+def MyGraphicItemEventService__sset_CLASS_LOCK_OBJECT(v)
+    MyGraphicItemEventService__clinit()
+    MyGraphicItemEventService__sv_CLASS_LOCK_OBJECT = v
+    return v
+    return 0
+end
 MyGraphicItemEventService__sv_listenerList = 0
 def MyGraphicItemEventService__sget_listenerList()
     MyGraphicItemEventService__clinit()
@@ -94,6 +106,7 @@ def MyGraphicItemEventService__clinit()
     end
     MyGraphicItemEventService__sinit = 1
     Object__clinit()
+    MyGraphicItemEventService__sv_CLASS_LOCK_OBJECT = SynchObject__new_0()
     MyGraphicItemEventService__sv_listenerList = EventListenerList__new_0()
     MyGraphicItemEventService__sv_DELETE = jr_str(jr_lit("jls_1b85f341c1c5e1dc"))
     MyGraphicItemEventService__sv_DESELECT = jr_str(jr_lit("jls_9b7c99b7d9af0173"))
@@ -131,10 +144,11 @@ def MyGraphicItemEventService__s_addListener_1__pO(p_listener)
     l_listener = 0
     MyGraphicItemEventService__clinit()
     l_listener = p_listener
-        jm_add_2__hOO__xClass_EventListener(MyGraphicItemEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener)
-        if (jexc != 0) then
-            return 0
-        end
+        
+            jm_add_2__hOO__xClass_EventListener(MyGraphicItemEventService__sget_listenerList(), Object__m_getClass_0(l_listener), l_listener)
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
@@ -142,10 +156,11 @@ def MyGraphicItemEventService__s_removeListener_1__pO(p_listener)
     l_listener = 0
     MyGraphicItemEventService__clinit()
     l_listener = p_listener
-        jm_remove_2__hOO__xClass_EventListener(MyGraphicItemEventService__sget_listenerList(), jr_classNameOf(l_listener), l_listener)
-        if (jexc != 0) then
-            return 0
-        end
+        
+            jm_remove_2__hOO__xClass_EventListener(MyGraphicItemEventService__sget_listenerList(), Object__m_getClass_0(l_listener), l_listener)
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
@@ -153,55 +168,56 @@ def MyGraphicItemEventService__s_fire_1__pO(p_evt)
     l_evt = 0
     l_listeners = 0
     l_i = 0
-    jfirst_N67172 = 0
+    jfirst_N67416 = 0
     MyGraphicItemEventService__clinit()
     l_evt = p_evt
-        l_listeners = jm_getListenerList_0(MyGraphicItemEventService__uget_listenerList(0))
-        if (jexc != 0) then
-            return 0
-        end
-        l_i = 0
-        jfirst_N67172 = 1
-        while true do
-            if (not (jfirst_N67172 != 0)) then
-                l_i = ji((l_i + 2))
+        
+            l_listeners = jm_getListenerList_0(MyGraphicItemEventService__uget_listenerList(0))
+            if (jexc != 0) then
+                return 0
             end
-            jfirst_N67172 = 0
-            if (not (l_i < jr_alen(l_listeners))) then
-                break
-            end
-            if (jr_aget(l_listeners, l_i) == jr_classNameOf(jr_aget(l_listeners, ji((l_i + 1))))) then
-                if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_SELECT()) == 0) then
-                    jm_highlight_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
-                    if (jexc != 0) then
-                        break
-                    end
-                elif (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DESELECT()) == 0) then
-                    jm_deselect_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
-                    if (jexc != 0) then
-                        break
-                    end
-                elif (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DELETE()) == 0) then
-                    jm_delete_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
-                    if (jexc != 0) then
-                        break
-                    end
-                elif (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DUPLICATE()) == 0) then
-                    jm_duplicate_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
-                    if (jexc != 0) then
-                        break
-                    end
-                elif (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_ROTATE()) == 0) then
-                    jm_rotate_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
-                    if (jexc != 0) then
-                        break
+            l_i = 0
+            jfirst_N67416 = 1
+            while true do
+                if (not (jfirst_N67416 != 0)) then
+                    l_i = ji((l_i + 2))
+                end
+                jfirst_N67416 = 0
+                if (not (l_i < jr_alen(l_listeners))) then
+                    break
+                end
+                if (jr_aget(l_listeners, l_i) == Object__m_getClass_0(jr_aget(l_listeners, ji((l_i + 1))))) then
+                    if (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_SELECT()) == 0) then
+                        jm_highlight_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+                        if (jexc != 0) then
+                            break
+                        end
+                    elif (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DESELECT()) == 0) then
+                        jm_deselect_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+                        if (jexc != 0) then
+                            break
+                        end
+                    elif (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DELETE()) == 0) then
+                        jm_delete_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+                        if (jexc != 0) then
+                            break
+                        end
+                    elif (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_DUPLICATE()) == 0) then
+                        jm_duplicate_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+                        if (jexc != 0) then
+                            break
+                        end
+                    elif (jm_compareTo_1__hS(jm_getCommand_0(l_evt), MyGraphicItemEventService__sget_ROTATE()) == 0) then
+                        jm_rotate_1__hO__xMyGraphicItemEvent((jr_aget(l_listeners, ji((l_i + 1)))), l_evt)
+                        if (jexc != 0) then
+                            break
+                        end
                     end
                 end
             end
-        end
-        if (jexc != 0) then
-            return 0
-        end
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end

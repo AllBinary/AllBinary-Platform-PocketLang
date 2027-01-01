@@ -36,7 +36,7 @@ def StoreFrontInventoryStatistics__init_1(this, p_storeFrontInterface)
     l_itemVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N69906 = 0
+    jfirst_N70580 = 0
     l_itemInterface = 0
     l_numberInStock = 0
     l_itemPriceMoney = 0
@@ -63,12 +63,12 @@ def StoreFrontInventoryStatistics__init_1(this, p_storeFrontInterface)
             return 0
         end
         l_index = 0
-        jfirst_N69906 = 1
+        jfirst_N70580 = 1
         while true do
-            if (not (jfirst_N69906 != 0)) then
+            if (not (jfirst_N70580 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69906 = 0
+            jfirst_N70580 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -76,7 +76,7 @@ def StoreFrontInventoryStatistics__init_1(this, p_storeFrontInterface)
             if (jexc != 0) then
                 break
             end
-            l_numberInStock = jm_intValue_0(Integer__s_valueOf_1__hU(jm_getNumber_0(l_itemInterface)))
+            l_numberInStock = jm_intValue_0(Integer__s_valueOf_1__hU__xString(jm_getNumber_0(l_itemInterface)))
             if (jexc != 0) then
                 break
             end

@@ -229,7 +229,7 @@ def UnitGameResources__m_append_2__pSS(this, p_ROOT, p_sizeString)
 end
 def UnitGameResources__m_getString_0(this)
         if (AndroidUtil__s_isAndroid_0() != 0) then
-            return jm_getStringForFeature_1__hU(GameGraphicsResourceUtil__s_getInstance_0(), jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(GraphicsFeatureFactory__s_getInstance_0()))
+            return jm_getStringForFeature_1__hU__xGraphicsFeature(GameGraphicsResourceUtil__s_getInstance_0(), jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(GraphicsFeatureFactory__s_getInstance_0()))
         else
             return BasicGameResources__m_getString_0(this)
         end

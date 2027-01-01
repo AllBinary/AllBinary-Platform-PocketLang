@@ -67,7 +67,7 @@ def ImageUnifierCell__m_getWidth_0(this)
     return 0
     return 0
 end
-def ImageUnifierCell__m_setWidth_1__pO(this, p_width)
+def ImageUnifierCell__m_setWidth_1__pO__xInteger(this, p_width)
     l_width = 0
     l_width = p_width
         ImageUnifierCell__uset_width(this, l_width)
@@ -79,7 +79,7 @@ def ImageUnifierCell__m_getHeight_0(this)
     return 0
     return 0
 end
-def ImageUnifierCell__m_setHeight_1__pO(this, p_height)
+def ImageUnifierCell__m_setHeight_1__pO__xInteger(this, p_height)
     l_height = 0
     l_height = p_height
         ImageUnifierCell__uset_height(this, l_height)

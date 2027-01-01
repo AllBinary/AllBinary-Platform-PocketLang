@@ -111,7 +111,7 @@ def RaceTrackData__new_7(p_id, p_cellWidth, p_cellHeight, p_miniCellWidth, p_min
     return this
     return 0
 end
-def RaceTrackData__m_setMapArray_1__pA(this, p_mapArray)
+def RaceTrackData__m_setMapArray_1__pA__xintAA(this, p_mapArray)
     l_mapArray = 0
     l_mapArray = p_mapArray
         RaceTrackData__uset_mapArray(this, l_mapArray)
@@ -123,7 +123,7 @@ def RaceTrackData__m_getMapArray_0(this)
     return 0
     return 0
 end
-def RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA(this, p_cellTypeIdToGeographicMapCellTypeArray)
+def RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA(this, p_cellTypeIdToGeographicMapCellTypeArray)
     l_cellTypeIdToGeographicMapCellTypeArray = 0
     l_cellTypeIdToGeographicMapCellTypeArray = p_cellTypeIdToGeographicMapCellTypeArray
         RaceTrackData__uset_cellTypeIdToGeographicMapCellTypeArray(this, l_cellTypeIdToGeographicMapCellTypeArray)
@@ -164,7 +164,7 @@ def RaceTrackData__m_getOverPassGeographicMapCellPositionArray_0(this)
     return 0
     return 0
 end
-def RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA(this, p_overPassGeographicMapCellPositionArray)
+def RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA(this, p_overPassGeographicMapCellPositionArray)
     l_overPassGeographicMapCellPositionArray = 0
     l_overPassGeographicMapCellPositionArray = p_overPassGeographicMapCellPositionArray
         RaceTrackData__uset_overPassGeographicMapCellPositionArray(this, l_overPassGeographicMapCellPositionArray)
@@ -176,7 +176,7 @@ def RaceTrackData__m_getTileSetImage_0(this)
     return 0
     return 0
 end
-def RaceTrackData__m_setTileSetImage_1__pO(this, p_tileSetImage)
+def RaceTrackData__m_setTileSetImage_1__pO__xImage(this, p_tileSetImage)
     l_tileSetImage = 0
     l_tileSetImage = p_tileSetImage
         RaceTrackData__uset_tileSetImage(this, l_tileSetImage)
@@ -188,7 +188,7 @@ def RaceTrackData__m_getMiniTileSetImage_0(this)
     return 0
     return 0
 end
-def RaceTrackData__m_setMiniTileSetImage_1__pO(this, p_miniTileSetImage)
+def RaceTrackData__m_setMiniTileSetImage_1__pO__xImage(this, p_miniTileSetImage)
     l_miniTileSetImage = 0
     l_miniTileSetImage = p_miniTileSetImage
         RaceTrackData__uset_miniTileSetImage(this, l_miniTileSetImage)
@@ -219,7 +219,7 @@ def RaceTrackData__m_setMiniCellHeight_1__pI(this, p_miniCellHeight)
     return 0
     return 0
 end
-def RaceTrackData__m_setId_1__pO(this, p_id)
+def RaceTrackData__m_setId_1__pO__xInteger(this, p_id)
     l_id = 0
     l_id = p_id
         RaceTrackData__uset_id(this, l_id)

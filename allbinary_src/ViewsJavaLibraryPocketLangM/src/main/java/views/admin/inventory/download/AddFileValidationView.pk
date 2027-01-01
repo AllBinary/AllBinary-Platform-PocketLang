@@ -109,20 +109,22 @@ def AddFileValidationView__m_isValid_0(this)
                 break
             end
             if ((jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_command) != 0) or (((jm_compareTo_1__hS(l_command, AddFileValidationView__sget_ADDPRODUCT()) != 0) and (jm_compareTo_1__hS(l_command, AddFileValidationView__uget_ADDANOTHERDOWNLOADABLE(this)) != 0)))) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_dfc4c4c01324afc8")), l_command), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)))
                     if (jexc != 0) then
                         break
                     end
                 end
-                return 0
+                jreturn_N80430 = 0
+                if jexc != 0 then break end
+                return jreturn_N80430
             end
             while true do
                 l_inventoryEntity = jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0())
                 if (jexc != 0) then
                     break
                 end
-                AddFileValidationView__uset_itemInterface(this, jm_getItem_1__hU(l_inventoryEntity, AddFileValidationView__uget_id(this)))
+                AddFileValidationView__uset_itemInterface(this, jm_getItem_1__hU__xString(l_inventoryEntity, AddFileValidationView__uget_id(this)))
                 if (jexc != 0) then
                     break
                 end
@@ -131,7 +133,7 @@ def AddFileValidationView__m_isValid_0(this)
             if ((jexc != 0) and ((jr_catch(jcid_MoneyException)) != 0)) then
                 l_e = jexc
                 jexc = 0
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_put_4__hSOSU(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit("jls_1cecf3d7c89b5b37")), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)), l_e)
                     if (jexc != 0) then
                         break
@@ -142,22 +144,26 @@ def AddFileValidationView__m_isValid_0(this)
                 break
             end
             if (AddFileValidationView__uget_itemInterface(this) == 0) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit("jls_c68e5e30ed4eda90")), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)))
                     if (jexc != 0) then
                         break
                     end
                 end
-                return 0
+                jreturn_N80859 = 0
+                if jexc != 0 then break end
+                return jreturn_N80859
             end
             if (jm_isValid_0(BasicItemValidation__new_1(AddFileValidationView__uget_itemInterface(this))) == 0) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit("jls_c11b3a7c4a75f50d")), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)))
                     if (jexc != 0) then
                         break
                     end
                 end
-                return 0
+                jreturn_N81059 = 0
+                if jexc != 0 then break end
+                return jreturn_N81059
             end
             l_storeFrontInterface = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getWeblisketSession_0(this)))
             if (jexc != 0) then
@@ -172,15 +178,17 @@ def AddFileValidationView__m_isValid_0(this)
                 break
             end
             if (not (jm_isDirectory_0(l_categoryFile) != 0)) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_def6d637392eba7b")), l_fullCategory), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)))
                     if (jexc != 0) then
                         break
                     end
                 end
-                return 0
+                jreturn_N81496 = 0
+                if jexc != 0 then break end
+                return jreturn_N81496
             end
-            l_downloadableFileObject = jm_get_1__hU(jm_getRequestHashMap_0(this), DownloadItemData__sget_FILE())
+            l_downloadableFileObject = jm_get_1__hU__xString(jm_getRequestHashMap_0(this), DownloadItemData__sget_FILE())
             if (jexc != 0) then
                 break
             end
@@ -199,7 +207,9 @@ def AddFileValidationView__m_isValid_0(this)
                     break
                 end
                 if (jm_isValid_2__hSL(this, l_fileName, l_size) == 0) then
-                    return 0
+                    jreturn_N82001 = 0
+                    if jexc != 0 then break end
+                    return jreturn_N82001
                 else
                     jm_processFile_1__hO__xFileItem(this, l_fileItem)
                     if (jexc != 0) then
@@ -211,7 +221,7 @@ def AddFileValidationView__m_isValid_0(this)
                     end
                 end
             else
-                jm_remove_1__hU(jm_getRequestHashMap_0(this), DownloadItemData__sget_FILE())
+                jm_remove_1__hU__xString(jm_getRequestHashMap_0(this), DownloadItemData__sget_FILE())
                 if (jexc != 0) then
                     break
                 end
@@ -305,22 +315,22 @@ def AddFileValidationView__m_isValid_0(this)
                     break
                 end
             end
-            l_fileObject = jm_get_1__hU(l_hashMap, DownloadItemData__sget_FILE())
+            l_fileObject = jm_get_1__hU__xString(l_hashMap, DownloadItemData__sget_FILE())
             if (jexc != 0) then
                 break
             end
             if (l_fileObject != 0) then
-                jm_put_2__hUS(l_hashMap, DownloadItemData__sget_FILE(), jm_getName_0((l_fileObject)))
+                jm_put_2__hUS__xString_String(l_hashMap, DownloadItemData__sget_FILE(), jm_getName_0((l_fileObject)))
                 if (jexc != 0) then
                     break
                 end
             else
-                jm_put_2__hUS(l_hashMap, DownloadItemData__sget_FILE(), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
+                jm_put_2__hUS__xString_String(l_hashMap, DownloadItemData__sget_FILE(), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
                 if (jexc != 0) then
                     break
                 end
             end
-            AddFileValidationView__uset_downloadableItem(this, DownloadableItem__new_1(l_hashMap))
+            AddFileValidationView__uset_downloadableItem(this, DownloadableItem__new_b_1(l_hashMap))
             if (jexc != 0) then
                 break
             end
@@ -329,21 +339,25 @@ def AddFileValidationView__m_isValid_0(this)
                 break
             end
             if (jm_isValid_0(l_downloadableItemValidation) == 0) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit("jls_6153dbc20e5b3384")), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)))
                     if (jexc != 0) then
                         break
                     end
                 end
-                return 0
+                jreturn_N83686 = 0
+                if jexc != 0 then break end
+                return jreturn_N83686
             end
-            return 1
+            jreturn_N83709 = 1
+            if jexc != 0 then break end
+            return jreturn_N83709
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit("jls_ba9b3206e42a927e")), this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -362,7 +376,7 @@ def AddFileValidationView__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def AddFileValidationView__m_toValidationInfoNode_1__pO(this, p_document)
+def AddFileValidationView__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0
@@ -396,24 +410,28 @@ def AddFileValidationView__m_validationInfo_0(this)
                 break
             end
             if ((jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_command) != 0) or (((jm_compareTo_1__hS(l_command, AddFileValidationView__sget_ADDPRODUCT()) != 0) and (jm_compareTo_1__hS(l_command, AddFileValidationView__uget_ADDANOTHERDOWNLOADABLE(this)) != 0)))) then
-                return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+                jreturn_N84290 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+                if jexc != 0 then break end
+                return jreturn_N84290
             end
             if (AddFileValidationView__uget_itemInterface(this) == 0) then
                 l_ITEM_NOT_FOUND = jr_str(jr_lit("jls_c68e5e30ed4eda90"))
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), l_ITEM_NOT_FOUND, this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")))
                     if (jexc != 0) then
                         break
                     end
                 end
-                return l_ITEM_NOT_FOUND
+                jreturn_N84493 = l_ITEM_NOT_FOUND
+                if jexc != 0 then break end
+                return jreturn_N84493
             end
             l_basicItemValidation = BasicItemValidation__new_1(AddFileValidationView__uget_itemInterface(this))
             if (jexc != 0) then
                 break
             end
             if (jm_isValid_0(l_basicItemValidation) == 0) then
-                jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(l_basicItemValidation))
+                jm_append_1__hU__xString(l_stringBuffer, jm_validationInfo_0(l_basicItemValidation))
                 if (jexc != 0) then
                     break
                 end
@@ -430,7 +448,7 @@ def AddFileValidationView__m_validationInfo_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_a987c58cffda1a84")), l_fullCategory), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")))
                 if (jexc != 0) then
                     break
@@ -458,7 +476,7 @@ def AddFileValidationView__m_validationInfo_0(this)
                     break
                 end
             end
-            l_downloadableFileObject = jm_get_1__hU(jm_getRequestHashMap_0(this), DownloadItemData__sget_FILE())
+            l_downloadableFileObject = jm_get_1__hU__xString(jm_getRequestHashMap_0(this), DownloadItemData__sget_FILE())
             if (jexc != 0) then
                 break
             end
@@ -536,7 +554,7 @@ def AddFileValidationView__m_validationInfo_0(this)
                     if (jexc != 0) then
                         break
                     end
-                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                         jm_putF_3__hSOS(AddFileValidationView__uget_logUtil(this), l_log, this, jgetf_IS_VALID(AddFileValidationView__uget_commonStrings(this)))
                         if (jexc != 0) then
                             break
@@ -552,13 +570,15 @@ def AddFileValidationView__m_validationInfo_0(this)
                     end
                 end
             end
-            return jm_toString_0(l_stringBuffer)
+            jreturn_N86462 = jm_toString_0(l_stringBuffer)
+            if jexc != 0 then break end
+            return jreturn_N86462
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(AddFileValidationView__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -586,7 +606,7 @@ def AddFileValidationView__m_isValid_2__pSL(this, p_fileName, p_size)
         if (l_size > jgetf_MINDOWNLOADABLEFILESIZE(l_fileData)) then
             if (l_size < jgetf_MAXDOWNLOADABLEFILESIZE(l_fileData)) then
                 if (not (jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_fileName, jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)) != 0)) then
-                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                         l_stringBuffer = StringMaker__new_0()
                         if (jexc != 0) then
                             return 0
@@ -608,7 +628,7 @@ def AddFileValidationView__m_isValid_2__pSL(this, p_fileName, p_size)
                 else
                 end
             else
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     l_stringBuffer = StringMaker__new_0()
                     if (jexc != 0) then
                         return 0
@@ -637,7 +657,7 @@ def AddFileValidationView__m_isValid_2__pSL(this, p_fileName, p_size)
                 return 0
             end
         else
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
                     return 0
@@ -669,7 +689,7 @@ def AddFileValidationView__m_isValid_2__pSL(this, p_fileName, p_size)
     return 0
     return 0
 end
-def AddFileValidationView__m_validationInfo_3__pOSL(this, p_stringBuffer, p_fileName, p_size)
+def AddFileValidationView__m_validationInfo_3__pOSL__xStringMaker_String_long(this, p_stringBuffer, p_fileName, p_size)
     l_stringBuffer = 0
     l_fileName = 0
     l_size = 0

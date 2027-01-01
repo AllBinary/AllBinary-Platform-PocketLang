@@ -61,7 +61,7 @@ def AutoValidationInventoryView__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def AutoValidationInventoryView__m_toValidationInfoNode_1__pO(this, p_document)
+def AutoValidationInventoryView__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0

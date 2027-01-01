@@ -58,7 +58,9 @@ end
 def NewValidationView__m_isValid_0(this)
     l_e = 0
         while true do
-            return 1
+            jreturn_N71683 = 1
+            if jexc != 0 then break end
+            return jreturn_N71683
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -74,7 +76,7 @@ def NewValidationView__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def NewValidationView__m_toValidationInfoNode_1__pO(this, p_document)
+def NewValidationView__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0

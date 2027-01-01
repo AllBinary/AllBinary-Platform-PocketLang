@@ -55,7 +55,7 @@ def BasicArrayListResetablePool__m_clear_0(this)
     return 0
     return 0
 end
-def BasicArrayListResetablePool__m_remove_1__pO(this, p_key)
+def BasicArrayListResetablePool__m_remove_1__pO__xAny(this, p_key)
     l_key = 0
     l_size = 0
     l_key = p_key

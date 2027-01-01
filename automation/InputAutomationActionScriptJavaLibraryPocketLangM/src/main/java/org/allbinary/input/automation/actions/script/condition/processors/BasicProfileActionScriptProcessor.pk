@@ -75,7 +75,7 @@ def BasicProfileActionScriptProcessor__new_1(p_label)
     return this
     return 0
 end
-def BasicProfileActionScriptProcessor__m_actionPerformed_1__pO(this, p_actionEvent)
+def BasicProfileActionScriptProcessor__m_actionPerformed_1__pO__xActionEvent(this, p_actionEvent)
     l_actionEvent = 0
     l_profileActionScriptConditionInterface = 0
     l_actionEvent = p_actionEvent
@@ -83,7 +83,7 @@ def BasicProfileActionScriptProcessor__m_actionPerformed_1__pO(this, p_actionEve
         if (jexc != 0) then
             return 0
         end
-        if (jm_compareTo_1__hU(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptProcessor__uget_DELETE(this)) == 0) then
+        if (jm_compareTo_1__hU__xString(jm_getActionCommand_0(l_actionEvent), BasicProfileActionScriptProcessor__uget_DELETE(this)) == 0) then
             if (jisa(jclass(jm_getParent_0(this)), jcid_ProfileActionScriptConditionInterface) != 0) then
                 l_profileActionScriptConditionInterface = jm_getParent_0(this)
                 if (jexc != 0) then
@@ -102,7 +102,7 @@ def BasicProfileActionScriptProcessor__m_actionPerformed_1__pO(this, p_actionEve
     return 0
     return 0
 end
-def BasicProfileActionScriptProcessor__m_toXmlNode_1__pO(this, p_document)
+def BasicProfileActionScriptProcessor__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_document = p_document

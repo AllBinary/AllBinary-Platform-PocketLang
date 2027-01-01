@@ -56,20 +56,20 @@ def InventoryView__new_1(p_transformInfoInterface)
     return this
     return 0
 end
-def InventoryView__m_toXmlNode_1__pO(this, p_document)
+def InventoryView__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_inventoryEntityInterface = 0
     l_inventoryNode = 0
     l_itemVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N75994 = 0
+    jfirst_N77160 = 0
     l_itemInterface = 0
     l_node = 0
     l_e = 0
     l_document = p_document
         while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(InventoryView__uget_logUtil(this), jr_str(jr_lit("jls_1a53ceb7b7995044")), this, jr_str(jr_lit("jls_54c2c814e0bd60a8")))
                 if (jexc != 0) then
                     break
@@ -83,11 +83,11 @@ def InventoryView__m_toXmlNode_1__pO(this, p_document)
             if (jexc != 0) then
                 break
             end
-            l_itemVector = jm_getItems_1__hU(l_inventoryEntityInterface, StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getTransformInfoInterface_0(this))))
+            l_itemVector = jm_getItems_1__hU__xStoreFront(l_inventoryEntityInterface, StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getTransformInfoInterface_0(this))))
             if (jexc != 0) then
                 break
             end
-            jm_appendChild_1__hU(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(jm_size_0(l_itemVector)))))
+            jm_appendChild_1__hU__xNode(l_inventoryNode, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE(), jm_toString_0(Integer__new_1(jm_size_0(l_itemVector)))))
             if (jexc != 0) then
                 break
             end
@@ -96,12 +96,12 @@ def InventoryView__m_toXmlNode_1__pO(this, p_document)
                 break
             end
             l_index = 0
-            jfirst_N75994 = 1
+            jfirst_N77160 = 1
             while true do
-                if (not (jfirst_N75994 != 0)) then
+                if (not (jfirst_N77160 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N75994 = 0
+                jfirst_N77160 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -128,13 +128,15 @@ def InventoryView__m_toXmlNode_1__pO(this, p_document)
             if (jexc != 0) then
                 break
             end
-            return l_inventoryNode
+            jreturn_N77487 = l_inventoryNode
+            if jexc != 0 then break end
+            return jreturn_N77487
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(InventoryView__uget_logUtil(this), jgetf_FAILURE(InventoryView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_54c2c814e0bd60a8")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -167,14 +169,16 @@ def InventoryView__m_view_0(this)
             if (jexc != 0) then
                 break
             end
-            return HttpStoreComponentView__m_view_0(this)
+            jreturn_N77809 = HttpStoreComponentView__m_view_0(this)
+            if jexc != 0 then break end
+            return jreturn_N77809
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_c0183af0e7593c1e"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(InventoryView__uget_logUtil(this), jgetf_EXCEPTION(InventoryView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
                 if (jexc != 0) then
                     return 0

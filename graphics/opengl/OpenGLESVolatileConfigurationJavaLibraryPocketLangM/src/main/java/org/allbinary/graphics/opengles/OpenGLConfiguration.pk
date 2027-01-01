@@ -113,14 +113,14 @@ def OpenGLConfiguration__m_init_0(this)
         if (jexc != 0) then
             return 0
         end
-        if (jm_isChangedFeature_1__hU(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0())) != 0) then
+        if (jm_isChangedFeature_1__hU__xFeature(ChangedGameFeatureListener__s_getInstance_0(), jgetf_STATIC(MainFeatureFactory__s_getInstance_0())) != 0) then
             if (jm_isOpenGL_0(this) != 0) then
-                if (not (jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0)) then
+                if (not (jm_isDefault_1__hU__xOpenGLFeature(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0)) then
                     jm_putF_3__hSOS(OpenGLConfiguration__uget_logUtil(this), jr_str(jr_lit("jls_3cb4096b9ffe0bed")), this, jgetf_INIT(OpenGLConfiguration__uget_commonStrings(this)))
                     if (jexc != 0) then
                         return 0
                     end
-                    jm_addDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))
+                    jm_addDefault_1__hU__xOpenGLFeature(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))
                     if (jexc != 0) then
                         return 0
                     end
@@ -164,7 +164,7 @@ def OpenGLConfiguration__m_init_0(this)
                 end
             end
         else
-            if ((jm_isOpenGL_0(this) != 0) and (not (jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0))) then
+            if ((jm_isOpenGL_0(this) != 0) and (not (jm_isDefault_1__hU__xOpenGLFeature(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0))) then
                 PreLogUtil__s_put_3__hSOS(jr_str(jr_lit("jls_6fb45148bf9aa3ea")), this, jgetf_INIT(OpenGLConfiguration__uget_commonStrings(this)))
                 if (jexc != 0) then
                     return 0
@@ -178,7 +178,7 @@ def OpenGLConfiguration__m_init_0(this)
     return 0
     return 0
 end
-def OpenGLConfiguration__m_update_2__pOZ(this, p_gameFeature, p_colorLocked)
+def OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean(this, p_gameFeature, p_colorLocked)
     l_gameFeature = 0
     l_colorLocked = 0
     l_features = 0
@@ -234,17 +234,17 @@ def OpenGLConfiguration__m_update_2__pOZ(this, p_gameFeature, p_colorLocked)
                     end
                     if (l_colorLocked != 0) then
                         if (l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_4444(l_openGLFeatureFactory)) then
-                            jm_setColor_1__hU(this, jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory))
+                            jm_setColor_1__hU__xOpenGLFeature(this, jgetf_OPENGL_COLOR_DEPTH_4444(l_openGLFeatureFactory))
                             if (jexc != 0) then
                                 return 0
                             end
                         elif (l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_565(l_openGLFeatureFactory)) then
-                            jm_setColor_1__hU(this, jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory))
+                            jm_setColor_1__hU__xOpenGLFeature(this, jgetf_OPENGL_COLOR_DEPTH_565(l_openGLFeatureFactory))
                             if (jexc != 0) then
                                 return 0
                             end
                         elif (l_gameFeature == jgetf_IMAGE_COLOR_DEPTH_8888(l_openGLFeatureFactory)) then
-                            jm_setColor_1__hU(this, jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory))
+                            jm_setColor_1__hU__xOpenGLFeature(this, jgetf_OPENGL_COLOR_DEPTH_8888(l_openGLFeatureFactory))
                             if (jexc != 0) then
                                 return 0
                             end
@@ -289,7 +289,7 @@ def OpenGLConfiguration__m_isOpenGL_0(this)
     return 0
     return 0
 end
-def OpenGLConfiguration__m_setImageColor_1__pO(this, p_imageColor)
+def OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature(this, p_imageColor)
     l_imageColor = 0
     l_imageColor = p_imageColor
         OpenGLConfiguration__uset_imageColor(this, l_imageColor)
@@ -301,7 +301,7 @@ def OpenGLConfiguration__m_getImageColor_0(this)
     return 0
     return 0
 end
-def OpenGLConfiguration__m_setColor_1__pO(this, p_color)
+def OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature(this, p_color)
     l_color = 0
     l_color = p_color
         OpenGLConfiguration__uset_color(this, l_color)
@@ -313,7 +313,7 @@ def OpenGLConfiguration__m_getColor_0(this)
     return 0
     return 0
 end
-def OpenGLConfiguration__m_setVersionSelector_1__pO(this, p_versionSelector)
+def OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature(this, p_versionSelector)
     l_versionSelector = 0
     l_versionSelector = p_versionSelector
         OpenGLConfiguration__uset_versionSelector(this, l_versionSelector)
@@ -325,7 +325,7 @@ def OpenGLConfiguration__m_getVersionSelector_0(this)
     return 0
     return 0
 end
-def OpenGLConfiguration__m_setType_1__pO(this, p_type)
+def OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature(this, p_type)
     l_type = 0
     l_type = p_type
         OpenGLConfiguration__uset_type(this, l_type)

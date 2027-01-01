@@ -70,7 +70,7 @@ def SimpleStateTaxModule__new_0()
     return this
     return 0
 end
-def SimpleStateTaxModule__m_getTaxRate_2__pOO(this, p_streetAddress, p_storeFrontInterface)
+def SimpleStateTaxModule__m_getTaxRate_2__pOO__xStreetAddress_StoreFrontInterface(this, p_streetAddress, p_storeFrontInterface)
     l_streetAddress = 0
     l_storeFrontInterface = 0
     l_fileAbPath = 0
@@ -79,7 +79,7 @@ def SimpleStateTaxModule__m_getTaxRate_2__pOO(this, p_streetAddress, p_storeFron
     l_country = 0
     l_nodeList = 0
     l_index = 0
-    jfirst_N72908 = 0
+    jfirst_N74062 = 0
     l_node = 0
     l_taxNodeChildren = 0
     l_streetAddressNode = 0
@@ -104,7 +104,7 @@ def SimpleStateTaxModule__m_getTaxRate_2__pOO(this, p_streetAddress, p_storeFron
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(SimpleStateTaxModule__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_b32f0a5dab8f8032")), XmlDocumentHelper__s_toString_1__hO(SimpleStateTaxModule__uget_document(this))), this, jr_str(jr_lit("jls_4e06f77262537841")))
             if (jexc != 0) then
                 return 0
@@ -127,12 +127,12 @@ def SimpleStateTaxModule__m_getTaxRate_2__pOO(this, p_streetAddress, p_storeFron
             return 0
         end
         l_index = 0
-        jfirst_N72908 = 1
+        jfirst_N74062 = 1
         while true do
-            if (not (jfirst_N72908 != 0)) then
+            if (not (jfirst_N74062 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72908 = 0
+            jfirst_N74062 = 0
             if (not (l_index < jm_getLength_0(l_nodeList))) then
                 break
             end
@@ -181,7 +181,7 @@ def SimpleStateTaxModule__m_getTaxRate_2__pOO(this, p_streetAddress, p_storeFron
     return 0
     return 0
 end
-def SimpleStateTaxModule__m_isValid_2__pOO(this, p_streetAddress, p_storeFrontInterface)
+def SimpleStateTaxModule__m_isValid_2__pOO__xStreetAddress_StoreFrontInterface(this, p_streetAddress, p_storeFrontInterface)
     l_streetAddress = 0
     l_storeFrontInterface = 0
     l_fileAbPath = 0
@@ -190,7 +190,7 @@ def SimpleStateTaxModule__m_isValid_2__pOO(this, p_streetAddress, p_storeFrontIn
     l_rootNode = 0
     l_nodeList = 0
     l_index = 0
-    jfirst_N74525 = 0
+    jfirst_N75679 = 0
     l_node = 0
     l_taxNodeChildren = 0
     l_streetAddressNode = 0
@@ -216,7 +216,7 @@ def SimpleStateTaxModule__m_isValid_2__pOO(this, p_streetAddress, p_storeFrontIn
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(SimpleStateTaxModule__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_b32f0a5dab8f8032")), XmlDocumentHelper__s_toString_1__hO(SimpleStateTaxModule__uget_document(this))), this, jgetf_IS_VALID(SimpleStateTaxModule__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
@@ -235,12 +235,12 @@ def SimpleStateTaxModule__m_isValid_2__pOO(this, p_streetAddress, p_storeFrontIn
                 break
             end
             l_index = 0
-            jfirst_N74525 = 1
+            jfirst_N75679 = 1
             while true do
-                if (not (jfirst_N74525 != 0)) then
+                if (not (jfirst_N75679 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N74525 = 0
+                jfirst_N75679 = 0
                 if (not (l_index < jm_getLength_0(l_nodeList))) then
                     break
                 end
@@ -256,7 +256,7 @@ def SimpleStateTaxModule__m_isValid_2__pOO(this, p_streetAddress, p_storeFrontIn
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     l_stringBuffer = StringMaker__new_0()
                     if (jexc != 0) then
                         break
@@ -281,7 +281,7 @@ def SimpleStateTaxModule__m_isValid_2__pOO(this, p_streetAddress, p_storeFrontIn
                     if (jexc != 0) then
                         break
                     end
-                    jm_appendint_1__hU(l_stringBuffer, ji(jm_getLength_0(jm_getChildNodes_0(l_streetAddressNode))))
+                    jm_appendint_1__hI(l_stringBuffer, jm_getLength_0(jm_getChildNodes_0(l_streetAddressNode)))
                     if (jexc != 0) then
                         break
                     end
@@ -299,7 +299,9 @@ def SimpleStateTaxModule__m_isValid_2__pOO(this, p_streetAddress, p_storeFrontIn
                     break
                 end
                 if (((not (jm_isEmpty_1__hS(l_stringValidationUtil, l_country) != 0)) and (not (jm_isEmpty_1__hS(l_stringValidationUtil, jm_getCountry_0(l_taxableStreetAddress)) != 0))) and (jm_compareTo_1__hS(jm_getCountry_0(l_taxableStreetAddress), SimpleStateTaxModule__uget_ALL(this)) == 0)) then
-                    return 1
+                    jreturn_N76470 = 1
+                    if jexc != 0 then break end
+                    return jreturn_N76470
                 end
                 if (((not (jm_isEmpty_1__hS(l_stringValidationUtil, l_country) != 0)) and (not (jm_isEmpty_1__hS(l_stringValidationUtil, jm_getCountry_0(l_taxableStreetAddress)) != 0))) and (jm_compareTo_1__hS(l_country, jm_getCountry_0(l_taxableStreetAddress)) == 0)) then
                     l_state = jm_getState_0(SimpleStateTaxModule__uget_streetAddress(this))
@@ -307,20 +309,24 @@ def SimpleStateTaxModule__m_isValid_2__pOO(this, p_streetAddress, p_storeFrontIn
                         break
                     end
                     if (l_state != 0) then
-                        return 1
+                        jreturn_N76697 = 1
+                        if jexc != 0 then break end
+                        return jreturn_N76697
                     end
                 end
             end
             if (jexc != 0) then
                 break
             end
-            return 0
+            jreturn_N76801 = 0
+            if jexc != 0 then break end
+            return jreturn_N76801
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(SimpleStateTaxModule__uget_logUtil(this), jr_str(jr_lit("jls_3d7dc30b9b4abc2a")), this, jgetf_IS_VALID(SimpleStateTaxModule__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0

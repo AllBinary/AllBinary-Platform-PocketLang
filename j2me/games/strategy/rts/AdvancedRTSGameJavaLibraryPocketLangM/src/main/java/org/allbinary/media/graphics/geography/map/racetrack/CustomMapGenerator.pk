@@ -85,9 +85,9 @@ def CustomMapGenerator__m_copyMapIntoCustomMap_0(this)
     l_mapArray = 0
     l_startIndex2 = 0
     l_index = 0
-    jfirst_N77438 = 0
+    jfirst_N77478 = 0
     l_index2 = 0
-    jfirst_N77446 = 0
+    jfirst_N77486 = 0
         l_mapArray = jm_getMapArray_0(jm_getRaceTrackData_0(CustomMapGenerator__uget_raceTrackGeographicMap(this)))
         if (jexc != 0) then
             return 0
@@ -97,26 +97,26 @@ def CustomMapGenerator__m_copyMapIntoCustomMap_0(this)
             return 0
         end
         l_index = ji((jr_alen(l_mapArray) - 1))
-        jfirst_N77438 = 1
+        jfirst_N77478 = 1
         while true do
-            if (not (jfirst_N77438 != 0)) then
+            if (not (jfirst_N77478 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N77438 = 0
+            jfirst_N77478 = 0
             if (not (l_index >= 0)) then
                 break
             end
             l_index2 = l_startIndex2
-            jfirst_N77446 = 1
+            jfirst_N77486 = 1
             while true do
-                if (not (jfirst_N77446 != 0)) then
+                if (not (jfirst_N77486 != 0)) then
                     l_index2 = ji((l_index2 - 1))
                 end
-                jfirst_N77446 = 0
+                jfirst_N77486 = 0
                 if (not (l_index2 >= 0)) then
                     break
                 end
-                jr_aset(jr_aget(CustomMapGenerator__uget_customMapArray(this), l_index), l_index2, jm_getCustomType_3__hIIU(this, l_index2, l_index, jr_aget(jr_aget(l_mapArray, l_index), l_index2)))
+                jr_aset(jr_aget(CustomMapGenerator__uget_customMapArray(this), l_index), l_index2, jm_getCustomType_3__hIIU__xint_int_int(this, l_index2, l_index, jr_aget(jr_aget(l_mapArray, l_index), l_index2)))
                 if (jexc != 0) then
                     break
                 end

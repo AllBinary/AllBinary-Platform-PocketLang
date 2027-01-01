@@ -60,7 +60,7 @@ def AdvertisementAreaView__new_1(p_transformInfoInterface)
     return this
     return 0
 end
-def AdvertisementAreaView__m_toXmlNode_1__pO(this, p_document)
+def AdvertisementAreaView__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_advertisementAreasEntityInterface = 0
     l_advertisementAreaInterface = 0
@@ -75,13 +75,15 @@ def AdvertisementAreaView__m_toXmlNode_1__pO(this, p_document)
             if (jexc != 0) then
                 break
             end
-            return 0
+            jreturn_N71730 = 0
+            if jexc != 0 then break end
+            return jreturn_N71730
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(AdvertisementAreaView__uget_logUtil(this), jgetf_FAILURE(AdvertisementAreaView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_54c2c814e0bd60a8")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -113,13 +115,15 @@ def AdvertisementAreaView__m_view_0(this)
             if (jexc != 0) then
                 break
             end
-            return HttpStoreComponentView__m_view_0(this)
+            jreturn_N72051 = HttpStoreComponentView__m_view_0(this)
+            if jexc != 0 then break end
+            return jreturn_N72051
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(AdvertisementAreaView__uget_logUtil(this), jgetf_EXCEPTION(AdvertisementAreaView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
                 if (jexc != 0) then
                     return 0

@@ -147,7 +147,7 @@ def Money__m_isValid_0(this)
     return 0
     return 0
 end
-def Money__m_add_1__pO(this, p_moreMoney)
+def Money__m_add_1__pO__xMoney(this, p_moreMoney)
     l_moreMoney = 0
     l_moreMoney = p_moreMoney
         jm_add_1__hS(this, jm_toString_0(l_moreMoney))
@@ -177,7 +177,7 @@ def Money__m_subtract_1__pS(this, p_usDollarStr)
     return 0
     return 0
 end
-def Money__m_multiply_1__pO(this, p_multiplier)
+def Money__m_multiply_1__pO__xFloat(this, p_multiplier)
     l_multiplier = 0
     l_multiplier = p_multiplier
         Money__uset_units(this, Long__new_1(jm_longValue_0(Float__new_1(jr_f32((jr_f32(jm_longValue_0(Money__uget_units(this))) * jm_floatValue_0(l_multiplier)))))))

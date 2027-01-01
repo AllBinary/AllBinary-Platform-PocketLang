@@ -73,7 +73,7 @@ def DbWorkFlowFactory__new_0()
     return this
     return 0
 end
-def DbWorkFlowFactory__m_getInstance_2__pOO(this, p_abeClientInformation, p_hashMap)
+def DbWorkFlowFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_HashMap(this, p_abeClientInformation, p_hashMap)
     l_abeClientInformation = 0
     l_hashMap = 0
     l_className = 0
@@ -97,7 +97,7 @@ def DbWorkFlowFactory__m_getInstance_2__pOO(this, p_abeClientInformation, p_hash
             if (jexc != 0) then
                 break
             end
-            jr_aset(l_classes, 0, jr_classNameOf(l_hashMap))
+            jr_aset(l_classes, 0, Object__m_getClass_0(l_hashMap))
             if (jexc != 0) then
                 break
             end
@@ -105,17 +105,19 @@ def DbWorkFlowFactory__m_getInstance_2__pOO(this, p_abeClientInformation, p_hash
             if (jexc != 0) then
                 break
             end
-            l_anyType = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, l_classes, l_params)
+            l_anyType = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, l_classes, l_params)
             if (jexc != 0) then
                 break
             end
-            return WorkFlowWrapper__new_1(l_anyType)
+            jreturn_N70735 = WorkFlowWrapper__new_1(l_anyType)
+            if jexc != 0 then break end
+            return jreturn_N70735
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_commonStrings = CommonStrings__s_getInstance_0()
                 if (jexc != 0) then
                     return 0
@@ -132,7 +134,7 @@ def DbWorkFlowFactory__m_getInstance_2__pOO(this, p_abeClientInformation, p_hash
         elif ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_commonStrings = CommonStrings__s_getInstance_0()
                 if (jexc != 0) then
                     return 0

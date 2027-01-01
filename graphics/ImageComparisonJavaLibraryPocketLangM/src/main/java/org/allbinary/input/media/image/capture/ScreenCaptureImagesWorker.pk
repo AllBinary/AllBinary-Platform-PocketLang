@@ -79,18 +79,20 @@ def ScreenCaptureImagesWorker__new_0()
     return 0
 end
 def ScreenCaptureImagesWorker__m_isRunning_0(this)
-        return ScreenCaptureImagesWorker__uget_running(this)
+        
+            return ScreenCaptureImagesWorker__uget_running(this)
     return 0
     return 0
 end
 def ScreenCaptureImagesWorker__m_setRunning_1__pZ(this, p_running)
     l_running = 0
     l_running = p_running
-        ScreenCaptureImagesWorker__uset_running(this, l_running)
+        
+            ScreenCaptureImagesWorker__uset_running(this, l_running)
     return 0
     return 0
 end
-def ScreenCaptureImagesWorker__m_setThread_1__pO(this, p_thread)
+def ScreenCaptureImagesWorker__m_setThread_1__pO__xThread(this, p_thread)
     l_thread = 0
     l_thread = p_thread
     return 0

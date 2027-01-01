@@ -67,7 +67,7 @@ def DecalAnimationInterfaceFactory__s_getInstance_0()
     return 0
     return 0
 end
-def DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO(this, p_basicGameResources, p_basicColor)
+def DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor(this, p_basicGameResources, p_basicColor)
     l_basicGameResources = 0
     l_basicColor = 0
     l_animationInterfaceFactoryInterface = 0

@@ -101,7 +101,7 @@ def OrderStatusEmail__m_notifyStoreAdmin_0(this)
     l_storeAdminUserEmailEventHandler = 0
     l_e = 0
         while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(OrderStatusEmail__uget_logUtil(this), jr_str(jr_lit("jls_a0e00ba3888335a7")), this, jr_str(jr_lit("jls_02ecc14895fbb90f")))
                 if (jexc != 0) then
                     break
@@ -156,7 +156,7 @@ def OrderStatusEmail__m_notifyStoreAdmin_0(this)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hUOSU(OrderStatusEmail__uget_logUtil(this), jgetf_EXCEPTION(OrderStatusEmail__uget_commonStrings(this)), this, jr_str(jr_lit("jls_c88b6b5c55adaa02")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -178,7 +178,7 @@ def OrderStatusEmail__m_notifyUser_0(this)
     l_userEmailEventHandler = 0
     l_e = 0
         while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(OrderStatusEmail__uget_logUtil(this), jr_str(jr_lit("jls_078dbd110742c542")), this, jr_str(jr_lit("jls_bc143f796158b15d")))
                 if (jexc != 0) then
                     break
@@ -217,7 +217,7 @@ def OrderStatusEmail__m_notifyUser_0(this)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hUOSU(OrderStatusEmail__uget_logUtil(this), jgetf_EXCEPTION(OrderStatusEmail__uget_commonStrings(this)), this, jr_str(jr_lit("jls_b0bb67df0f805b54")), l_e)
                 if (jexc != 0) then
                     return 0

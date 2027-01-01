@@ -75,7 +75,7 @@ def Grid__init_1(this, p_grid)
     end
     Grid__initFields(this)
         Grid__uset_grid(this, jgetf_grid(l_grid))
-        jm_showGrid_1__hU(this, jgetf_isGridOn(l_grid))
+        jm_showGrid_1__hU__xboolean(this, jgetf_isGridOn(l_grid))
         if (jexc != 0) then
             return 0
         end

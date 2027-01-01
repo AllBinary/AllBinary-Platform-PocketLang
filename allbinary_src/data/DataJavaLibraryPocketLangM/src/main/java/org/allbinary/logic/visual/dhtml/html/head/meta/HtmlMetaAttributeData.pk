@@ -56,7 +56,7 @@ def HtmlMetaAttributeData__new_2(p_id, p_value)
     return this
     return 0
 end
-def HtmlMetaAttributeData__m_equals_1__pO(this, p_htmlMetaAttributeData)
+def HtmlMetaAttributeData__m_equals_1__pO__xHtmlMetaAttributeData(this, p_htmlMetaAttributeData)
     l_htmlMetaAttributeData = 0
     l_htmlMetaAttributeData = p_htmlMetaAttributeData
         if (jgetf_id(l_htmlMetaAttributeData) == HtmlMetaAttributeData__uget_id(this)) then

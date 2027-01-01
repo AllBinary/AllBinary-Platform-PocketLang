@@ -74,7 +74,7 @@ def WorkFlowEntity__new_0()
     return this
     return 0
 end
-def WorkFlowEntity__m_insert_1__pO(this, p_values)
+def WorkFlowEntity__m_insert_1__pO__xBasicArrayList(this, p_values)
     l_values = 0
     l_e = 0
     l_values = p_values
@@ -83,7 +83,7 @@ def WorkFlowEntity__m_insert_1__pO(this, p_values)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOU(WorkFlowEntity__uget_logUtil(this), jgetf_SUCCESS(WorkFlowEntity__uget_commonStrings(this)), this, WorkFlowEntity__uget_INSERT(this))
                 if (jexc != 0) then
                     break
@@ -94,7 +94,7 @@ def WorkFlowEntity__m_insert_1__pO(this, p_values)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOUU(WorkFlowEntity__uget_logUtil(this), jgetf_FAILURE(WorkFlowEntity__uget_commonStrings(this)), this, WorkFlowEntity__uget_INSERT(this), l_e)
                 if (jexc != 0) then
                     return 0
@@ -131,7 +131,7 @@ def WorkFlowEntity__m_delete_2__pSS(this, p_name, p_storeName)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(WorkFlowEntity__uget_logUtil(this), jgetf_SUCCESS(WorkFlowEntity__uget_commonStrings(this)), this, jgetf_delete(WorkFlowEntity__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
@@ -142,7 +142,7 @@ def WorkFlowEntity__m_delete_2__pSS(this, p_name, p_storeName)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(WorkFlowEntity__uget_logUtil(this), jgetf_FAILURE(WorkFlowEntity__uget_commonStrings(this)), this, jgetf_delete(WorkFlowEntity__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -180,13 +180,15 @@ def WorkFlowEntity__m_get_2__pSS(this, p_name, p_storeName)
             if (jexc != 0) then
                 break
             end
-            return jm_getInstance_2__hOO(DbWorkFlowFactory__s_getInstance_0(), WorkFlowEntity__uget_abeClientInformation(this), l_hashMap)
+            jreturn_N75856 = jm_getInstance_2__hOO(DbWorkFlowFactory__s_getInstance_0(), WorkFlowEntity__uget_abeClientInformation(this), l_hashMap)
+            if jexc != 0 then break end
+            return jreturn_N75856
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(WorkFlowEntity__uget_logUtil(this), jgetf_FAILURE(WorkFlowEntity__uget_commonStrings(this)), this, WorkFlowEntity__uget_METHOD_GET(this), l_e)
                 if (jexc != 0) then
                     return 0
@@ -199,7 +201,7 @@ def WorkFlowEntity__m_get_2__pSS(this, p_name, p_storeName)
         elif ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(WorkFlowEntity__uget_logUtil(this), jgetf_FAILURE(WorkFlowEntity__uget_commonStrings(this)), this, WorkFlowEntity__uget_METHOD_GET(this), l_e)
                 if (jexc != 0) then
                     return 0
@@ -223,7 +225,7 @@ def WorkFlowEntity__m_get_1__pS(this, p_storeName)
     l_hashMapVector = 0
     l_size = 0
     l_i = 0
-    jfirst_N75882 = 0
+    jfirst_N76597 = 0
     l_workFlowHashMap = 0
     l_e = 0
     l_storeName = p_storeName
@@ -249,12 +251,12 @@ def WorkFlowEntity__m_get_1__pS(this, p_storeName)
                 break
             end
             l_i = 0
-            jfirst_N75882 = 1
+            jfirst_N76597 = 1
             while true do
-                if (not (jfirst_N75882 != 0)) then
+                if (not (jfirst_N76597 != 0)) then
                     l_i = ji((l_i + 1))
                 end
-                jfirst_N75882 = 0
+                jfirst_N76597 = 0
                 if (not (l_i < l_size)) then
                     break
                 end
@@ -263,7 +265,7 @@ def WorkFlowEntity__m_get_1__pS(this, p_storeName)
                     break
                 end
                 if (l_workFlowHashMap != 0) then
-                    jm_add_1__hU(l_workFlowsVector, jm_getInstance_2__hOO__xAbeClientInformationInterface_HashMap(DbWorkFlowFactory__s_getInstance_0(), WorkFlowEntity__uget_abeClientInformation(this), l_workFlowHashMap))
+                    jm_add_1__hU__xWorkFlowInterface(l_workFlowsVector, jm_getInstance_2__hOO__xAbeClientInformationInterface_HashMap(DbWorkFlowFactory__s_getInstance_0(), WorkFlowEntity__uget_abeClientInformation(this), l_workFlowHashMap))
                     if (jexc != 0) then
                         break
                     end
@@ -272,13 +274,15 @@ def WorkFlowEntity__m_get_1__pS(this, p_storeName)
             if (jexc != 0) then
                 break
             end
-            return l_workFlowsVector
+            jreturn_N76830 = l_workFlowsVector
+            if jexc != 0 then break end
+            return jreturn_N76830
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(WorkFlowEntity__uget_logUtil(this), jgetf_FAILURE(WorkFlowEntity__uget_commonStrings(this)), this, WorkFlowEntity__uget_METHOD_GET(this), l_e)
                 if (jexc != 0) then
                     return 0
@@ -292,7 +296,7 @@ def WorkFlowEntity__m_get_1__pS(this, p_storeName)
     return 0
     return 0
 end
-def WorkFlowEntity__m_update_1__pO(this, p_updatedValues)
+def WorkFlowEntity__m_update_1__pO__xHashMap(this, p_updatedValues)
     l_updatedValues = 0
     l_wherekeysAndValues = 0
     l_e = 0
@@ -319,7 +323,7 @@ def WorkFlowEntity__m_update_1__pO(this, p_updatedValues)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(WorkFlowEntity__uget_logUtil(this), jgetf_FAILURE(WorkFlowEntity__uget_commonStrings(this)), this, WorkFlowEntity__uget_METHOD_UPDATE(this), l_e)
                 if (jexc != 0) then
                     return 0

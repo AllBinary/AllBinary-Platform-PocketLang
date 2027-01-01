@@ -57,7 +57,7 @@ def GenericProfileActionScript__init_2(this, p_genericProfileActionJPanel, p_nod
     l_actionScriptNode = 0
     l_nodeList = 0
     l_index = 0
-    jfirst_N70421 = 0
+    jfirst_N76440 = 0
     l_actionConditionNode = 0
     l_genericProfileActionJPanel = p_genericProfileActionJPanel
     l_node = p_node
@@ -81,12 +81,12 @@ def GenericProfileActionScript__init_2(this, p_genericProfileActionJPanel, p_nod
                 return 0
             end
             l_index = 0
-            jfirst_N70421 = 1
+            jfirst_N76440 = 1
             while true do
-                if (not (jfirst_N70421 != 0)) then
+                if (not (jfirst_N76440 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N70421 = 0
+                jfirst_N76440 = 0
                 if (not (l_index < jm_getLength_0(l_nodeList))) then
                     break
                 end
@@ -95,7 +95,7 @@ def GenericProfileActionScript__init_2(this, p_genericProfileActionJPanel, p_nod
                     break
                 end
                 if (jm_getNodeType_0(l_actionConditionNode) == Node__sget_ELEMENT_NODE()) then
-                    jm_addCondition_1__hU(this, ProfileActionScriptConditionFactory__s_getInstance_1__hO__xNode(l_actionConditionNode))
+                    jm_addCondition_1__hU__xProfileActionScriptConditionInterface(this, ProfileActionScriptConditionFactory__s_getInstance_1__hO__xNode(l_actionConditionNode))
                     if (jexc != 0) then
                         break
                     end
@@ -151,7 +151,7 @@ def GenericProfileActionScript__new_1(p_genericProfileActionJPanel)
     return this
     return 0
 end
-def GenericProfileActionScript__m_addCondition_1__pO(this, p_profileActionScriptNodeInterface)
+def GenericProfileActionScript__m_addCondition_1__pO__xProfileActionScriptNodeInterface(this, p_profileActionScriptNodeInterface)
     l_profileActionScriptNodeInterface = 0
     l_profileActionScriptNodeInterface = p_profileActionScriptNodeInterface
         jm_putF_3__hSOS(GenericProfileActionScript__uget_logUtil(this), jgetf_START(GenericProfileActionScript__uget_commonStrings(this)), this, jr_str(jr_lit("jls_9c4a19403304522e")))
@@ -169,7 +169,7 @@ def GenericProfileActionScript__m_addCondition_1__pO(this, p_profileActionScript
     return 0
     return 0
 end
-def GenericProfileActionScript__m_removeCondition_1__pO(this, p_profileActionScriptNodeInterface)
+def GenericProfileActionScript__m_removeCondition_1__pO__xProfileActionScriptNodeInterface(this, p_profileActionScriptNodeInterface)
     l_profileActionScriptNodeInterface = 0
     l_profileActionScriptNodeInterface = p_profileActionScriptNodeInterface
         jm_putF_3__hSOS(GenericProfileActionScript__uget_logUtil(this), jgetf_START(GenericProfileActionScript__uget_commonStrings(this)), this, jr_str(jr_lit("jls_730b7588bd9b1d87")))
@@ -206,20 +206,20 @@ def GenericProfileActionScript__m_getProfileActionConditionInterfaceVector_0(thi
     return 0
     return 0
 end
-def GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO(this, p_profileActionConditionInterfaceVector)
+def GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO__xBasicArrayList(this, p_profileActionConditionInterfaceVector)
     l_profileActionConditionInterfaceVector = 0
     l_profileActionConditionInterfaceVector = p_profileActionConditionInterfaceVector
         GenericProfileActionScript__uset_profileActionConditionInterfaceVector(this, l_profileActionConditionInterfaceVector)
     return 0
     return 0
 end
-def GenericProfileActionScript__m_toXmlNode_1__pO(this, p_document)
+def GenericProfileActionScript__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_vector = 0
     l_size = 0
     l_index = 0
-    jfirst_N71570 = 0
+    jfirst_N77589 = 0
     l_profileActionConditionInterface = 0
     l_document = p_document
         l_node = jm_createElement_1__hS(l_document, GenericProfileActionData__sget_SCRIPT())
@@ -235,12 +235,12 @@ def GenericProfileActionScript__m_toXmlNode_1__pO(this, p_document)
             return 0
         end
         l_index = 0
-        jfirst_N71570 = 1
+        jfirst_N77589 = 1
         while true do
-            if (not (jfirst_N71570 != 0)) then
+            if (not (jfirst_N77589 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71570 = 0
+            jfirst_N77589 = 0
             if (not (l_index < l_size)) then
                 break
             end

@@ -83,10 +83,10 @@ def EditValidationView__m_isValid_0(this)
     l_downloadable = 0
     l_downloadItemsEntity = 0
     l_vector = 0
-        if ((EditValidationView__uget_id(this) == 0) or (not (jm_isNumber_1__hU(StringValidationUtil__s_getInstance_0(), EditValidationView__uget_id(this)) != 0))) then
+        if ((EditValidationView__uget_id(this) == 0) or (not (jm_isNumber_1__hU__xString(StringValidationUtil__s_getInstance_0(), EditValidationView__uget_id(this)) != 0))) then
             return 0
         end
-        EditValidationView__uset_itemInterface(this, jm_getItem_1__hU(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), EditValidationView__uget_id(this)))
+        EditValidationView__uset_itemInterface(this, jm_getItem_1__hU__xString(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), EditValidationView__uget_id(this)))
         if (jexc != 0) then
             return 0
         end
@@ -102,7 +102,7 @@ def EditValidationView__m_isValid_0(this)
             if (jexc != 0) then
                 return 0
             end
-            l_vector = jm_getForItem_2__hUS(l_downloadItemsEntity, EditValidationView__uget_id(this), EditValidationView__uget_downloadItemId(this))
+            l_vector = jm_getForItem_2__hUS__xString_String(l_downloadItemsEntity, EditValidationView__uget_id(this), EditValidationView__uget_downloadItemId(this))
             if (jexc != 0) then
                 return 0
             end
@@ -125,7 +125,7 @@ def EditValidationView__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def EditValidationView__m_toValidationInfoNode_1__pO(this, p_document)
+def EditValidationView__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0
@@ -139,13 +139,13 @@ def EditValidationView__m_validationInfo_0(this)
         if (jexc != 0) then
             return 0
         end
-        if ((EditValidationView__uget_id(this) == 0) or (not (jm_isNumber_1__hU(StringValidationUtil__s_getInstance_0(), EditValidationView__uget_id(this)) != 0))) then
+        if ((EditValidationView__uget_id(this) == 0) or (not (jm_isNumber_1__hU__xString(StringValidationUtil__s_getInstance_0(), EditValidationView__uget_id(this)) != 0))) then
             jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_5a4fe8e98c6cc97f")))
             if (jexc != 0) then
                 return 0
             end
         end
-        if (jm_getItem_1__hU(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), EditValidationView__uget_id(this)) == 0) then
+        if (jm_getItem_1__hU__xString(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), EditValidationView__uget_id(this)) == 0) then
             jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_cec479ff5852a886")))
             if (jexc != 0) then
                 return 0

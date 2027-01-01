@@ -74,7 +74,7 @@ def CategoryRequestHelper__init_2(this, p_hashMap, p_pageContext)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_c64bfa1a9c39d2ad")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -148,7 +148,7 @@ def CategoryRequestHelper__m_getXmlData_0(this)
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(CategoryRequestHelper__uget_logUtil(this), l_xmlRequest, this, jr_str(jr_lit("jls_30267f62f600045c")))
                     if (jexc != 0) then
                         break
@@ -162,7 +162,7 @@ def CategoryRequestHelper__m_getXmlData_0(this)
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(CategoryRequestHelper__uget_logUtil(this), XmlDocumentHelper__s_toString_1__hO__xDocument(l_document), this, jr_str(jr_lit("jls_30267f62f600045c")))
                     if (jexc != 0) then
                         break
@@ -188,7 +188,7 @@ def CategoryRequestHelper__m_getXmlData_0(this)
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_log_0(CategoryRequestHelper__uget_categoryInterface(this))
                     if (jexc != 0) then
                         break
@@ -203,7 +203,7 @@ def CategoryRequestHelper__m_getXmlData_0(this)
                     break
                 end
                 if (l_childCategoryNode != 0) then
-                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                         jm_putF_3__hSOS(CategoryRequestHelper__uget_logUtil(this), jr_str(jr_lit("jls_6ea760e8a89f3595")), this, jr_str(jr_lit("jls_30267f62f600045c")))
                         if (jexc != 0) then
                             break
@@ -213,7 +213,7 @@ def CategoryRequestHelper__m_getXmlData_0(this)
                     if (jexc != 0) then
                         break
                     end
-                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                         jm_log_0(CategoryRequestHelper__uget_childCategoryInterface(this))
                         if (jexc != 0) then
                             break
@@ -232,7 +232,7 @@ def CategoryRequestHelper__m_getXmlData_0(this)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_30267f62f600045c")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -245,7 +245,7 @@ def CategoryRequestHelper__m_getXmlData_0(this)
     return 0
     return 0
 end
-def CategoryRequestHelper__m_setCategoryLoader_1__pO(this, p_requestNode)
+def CategoryRequestHelper__m_setCategoryLoader_1__pO__xNode(this, p_requestNode)
     l_requestNode = 0
     l_storeNameNode = 0
     l_storeName = 0
@@ -300,7 +300,7 @@ def CategoryRequestHelper__m_insert_0(this)
     l_error = 0
         while true do
             l_success = jr_str(jr_lit("jls_c3e9e4ce89b5491f"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(CategoryRequestHelper__uget_logUtil(this), jr_str(jr_lit("jls_61aff219db959903")), this, jr_str(jr_lit("jls_90f51d2511b08461")))
                 if (jexc != 0) then
                     break
@@ -310,20 +310,22 @@ def CategoryRequestHelper__m_insert_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(CategoryRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_90f51d2511b08461")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_success
+            jreturn_N78704 = l_success
+            if jexc != 0 then break end
+            return jreturn_N78704
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_4315c5b156e1c9a4"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_90f51d2511b08461")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -347,7 +349,7 @@ def CategoryRequestHelper__m_delete_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(CategoryRequestHelper__uget_logUtil(this), jr_str(jr_lit("jls_045e8ecd8b48bc84")), this, jr_str(jr_lit("jls_ca18c6b7ff7e0bf2")))
                 if (jexc != 0) then
                     break
@@ -357,13 +359,15 @@ def CategoryRequestHelper__m_delete_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(CategoryRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_ca18c6b7ff7e0bf2")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_success
+            jreturn_N79300 = l_success
+            if jexc != 0 then break end
+            return jreturn_N79300
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -374,20 +378,22 @@ def CategoryRequestHelper__m_delete_0(this)
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_put_4__hSOSU(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_ca18c6b7ff7e0bf2")), l_e)
                     if (jexc != 0) then
                         break
                     end
                 end
-                return l_error
+                jreturn_N79509 = l_error
+                if jexc != 0 then break end
+                return jreturn_N79509
                 break
             end
             if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
                 l_e2 = jexc
                 jexc = 0
                 l_error = jr_str(jr_lit("jls_14815f6394341782"))
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_put_4__hSOSU(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_ca18c6b7ff7e0bf2")), l_e2)
                     if (jexc != 0) then
                         return 0
@@ -419,20 +425,22 @@ def CategoryRequestHelper__m_viewCategory_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(CategoryRequestHelper__uget_logUtil(this), l_xmlString, this, jr_str(jr_lit("jls_a56b6a27edef854c")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_xmlString
+            jreturn_N79998 = l_xmlString
+            if jexc != 0 then break end
+            return jreturn_N79998
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_8b2ce3ab188c49c5"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_a56b6a27edef854c")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -455,20 +463,22 @@ def CategoryRequestHelper__m_viewCategories_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(CategoryRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_3751ea8a2d6fad16")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_success
+            jreturn_N80405 = l_success
+            if jexc != 0 then break end
+            return jreturn_N80405
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_76d7b9c0dc81af87"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_3751ea8a2d6fad16")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -488,20 +498,22 @@ def CategoryRequestHelper__m_update_0(this)
     l_error = 0
         while true do
             l_success = jr_str(jr_lit("jls_15253e762e53ccc9"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(CategoryRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_8d46c0eba03b9e90")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_success
+            jreturn_N80792 = l_success
+            if jexc != 0 then break end
+            return jreturn_N80792
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_18109940dce3e1d8"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CategoryRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(CategoryRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_8d46c0eba03b9e90")), l_e)
                 if (jexc != 0) then
                     return 0

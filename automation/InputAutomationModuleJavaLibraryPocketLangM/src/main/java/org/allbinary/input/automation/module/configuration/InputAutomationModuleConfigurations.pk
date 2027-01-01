@@ -46,7 +46,7 @@ def InputAutomationModuleConfigurations__init_2(this, p_abeClientInformation, p_
     l_nodeList = 0
     l_nameNodeList = 0
     l_index = 0
-    jfirst_N78286 = 0
+    jfirst_N79587 = 0
     l_node = 0
     l_abeClientInformation = p_abeClientInformation
     l_file = p_file
@@ -67,7 +67,7 @@ def InputAutomationModuleConfigurations__init_2(this, p_abeClientInformation, p_
         if (jexc != 0) then
             return 0
         end
-        l_length = jm_read_1__hA(l_idFile, l_bytes)
+        l_length = jm_read_1__hA__xbyteA(l_idFile, l_bytes)
         if (jexc != 0) then
             return 0
         end
@@ -92,17 +92,17 @@ def InputAutomationModuleConfigurations__init_2(this, p_abeClientInformation, p_
             if (jexc != 0) then
                 return 0
             end
-            jm_putF_3__hSOS(InputAutomationModuleConfigurations__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_864b58f81fb9eb53")), jr_strOf(jm_getLength_0(l_nameNodeList))), this, jr_str(jr_lit("jls_2df6bd72b229b6d4")))
+            jm_putF_3__hSOS(InputAutomationModuleConfigurations__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_864b58f81fb9eb53")), jr_strOfLong(jm_getLength_0(l_nameNodeList))), this, jr_str(jr_lit("jls_2df6bd72b229b6d4")))
             if (jexc != 0) then
                 return 0
             end
             l_index = 0
-            jfirst_N78286 = 1
+            jfirst_N79587 = 1
             while true do
-                if (not (jfirst_N78286 != 0)) then
+                if (not (jfirst_N79587 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N78286 = 0
+                jfirst_N79587 = 0
                 if (not (l_index < jm_getLength_0(l_nameNodeList))) then
                     break
                 end
@@ -138,7 +138,7 @@ def InputAutomationModuleConfigurations__init_b_2(this, p_abeClientInformation, 
     l_document = 0
     l_nameNodeList = 0
     l_index = 0
-    jfirst_N78722 = 0
+    jfirst_N80023 = 0
     l_node = 0
     l_abeClientInformation = p_abeClientInformation
     l_document = p_document
@@ -155,17 +155,17 @@ def InputAutomationModuleConfigurations__init_b_2(this, p_abeClientInformation, 
         if (jexc != 0) then
             return 0
         end
-        jm_putF_3__hSOS(InputAutomationModuleConfigurations__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_864b58f81fb9eb53")), jr_strOf(jm_getLength_0(l_nameNodeList))), this, jr_str(jr_lit("jls_2df6bd72b229b6d4")))
+        jm_putF_3__hSOS(InputAutomationModuleConfigurations__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_864b58f81fb9eb53")), jr_strOfLong(jm_getLength_0(l_nameNodeList))), this, jr_str(jr_lit("jls_2df6bd72b229b6d4")))
         if (jexc != 0) then
             return 0
         end
         l_index = 0
-        jfirst_N78722 = 1
+        jfirst_N80023 = 1
         while true do
-            if (not (jfirst_N78722 != 0)) then
+            if (not (jfirst_N80023 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N78722 = 0
+            jfirst_N80023 = 0
             if (not (l_index < jm_getLength_0(l_nameNodeList))) then
                 break
             end
@@ -200,7 +200,7 @@ def InputAutomationModuleConfigurations__init_1(this, p_inputAutomationModuleCon
     l_size = 0
     l_inputAutomationModuleConfiguration = 0
     l_index = 0
-    jfirst_N79094 = 0
+    jfirst_N80395 = 0
     l_inputAutomationModuleConfigurationList = p_inputAutomationModuleConfigurationList
     Object__init_0(this)
     if (jexc != 0) then
@@ -217,12 +217,12 @@ def InputAutomationModuleConfigurations__init_1(this, p_inputAutomationModuleCon
         end
         l_inputAutomationModuleConfiguration = 0
         l_index = 0
-        jfirst_N79094 = 1
+        jfirst_N80395 = 1
         while true do
-            if (not (jfirst_N79094 != 0)) then
+            if (not (jfirst_N80395 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N79094 = 0
+            jfirst_N80395 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -276,7 +276,7 @@ def InputAutomationModuleConfigurations__new_0()
     return this
     return 0
 end
-def InputAutomationModuleConfigurations__m_add_1__pO(this, p_inputAutomationModuleConfiguration)
+def InputAutomationModuleConfigurations__m_add_1__pO__xInputAutomationModuleConfiguration(this, p_inputAutomationModuleConfiguration)
     l_inputAutomationModuleConfiguration = 0
     l_inputAutomationModuleConfiguration = p_inputAutomationModuleConfiguration
         jm_put_2__hSO__xString_InputAutomationModuleConfiguration(jm_getHashMap_0(this), jm_getClassName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleConfiguration)
@@ -286,7 +286,7 @@ def InputAutomationModuleConfigurations__m_add_1__pO(this, p_inputAutomationModu
     return 0
     return 0
 end
-def InputAutomationModuleConfigurations__m_remove_1__pO(this, p_inputAutomationModuleConfiguration)
+def InputAutomationModuleConfigurations__m_remove_1__pO__xInputAutomationModuleConfiguration(this, p_inputAutomationModuleConfiguration)
     l_inputAutomationModuleConfiguration = 0
     l_inputAutomationModuleConfiguration = p_inputAutomationModuleConfiguration
         jm_remove_1__hS(jm_getHashMap_0(this), jm_getClassName_0(l_inputAutomationModuleConfiguration))
@@ -301,7 +301,7 @@ def InputAutomationModuleConfigurations__m_getHashMap_0(this)
     return 0
     return 0
 end
-def InputAutomationModuleConfigurations__m_setHashMap_1__pO(this, p_hashMap)
+def InputAutomationModuleConfigurations__m_setHashMap_1__pO__xHashMap(this, p_hashMap)
     l_hashMap = 0
     l_hashMap = p_hashMap
         InputAutomationModuleConfigurations__uset_hashMap(this, l_hashMap)

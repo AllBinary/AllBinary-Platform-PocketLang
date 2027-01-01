@@ -74,7 +74,7 @@ def BasicTextJDialog__m_setText_1__pS(this, p_text)
     return 0
     return 0
 end
-def BasicTextJDialog__m_addCloseListener_1__pO(this, p_closeListenerInterface)
+def BasicTextJDialog__m_addCloseListener_1__pO__xCloseJDialogListenerInterface(this, p_closeListenerInterface)
     l_closeListenerInterface = 0
     l_closeListenerInterface = p_closeListenerInterface
         BasicTextJDialog__uset_closeListenerInterface(this, l_closeListenerInterface)
@@ -121,7 +121,7 @@ def BasicTextJDialog__m_initComponents_0(this)
         if (jexc != 0) then
             return 0
         end
-        BasicTextJDialog__u_setDefaultCloseOperation_1__hU(this, WindowConstants__sget_DISPOSE_ON_CLOSE())
+        BasicTextJDialog__u_setDefaultCloseOperation_1__hI(this, WindowConstants__sget_DISPOSE_ON_CLOSE())
         if (jexc != 0) then
             return 0
         end
@@ -145,11 +145,11 @@ def BasicTextJDialog__m_initComponents_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_layout), 80, 80, 80), BasicTextJDialog__uget_jButton1(this))), jm_addComponent_4__hOUII(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), BasicTextJDialog__uget_textJLabel(this), GroupLayout__sget_DEFAULT_SIZE(), 184, Short__sget_MAX_VALUE()))))))
+        jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hI(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hI(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_layout), 80, 80, 80), BasicTextJDialog__uget_jButton1(this))), jm_addComponent_4__hOIII__xJLabel_int_int_short(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), BasicTextJDialog__uget_textJLabel(this), GroupLayout__sget_DEFAULT_SIZE(), 184, Short__sget_MAX_VALUE()))))))
         if (jexc != 0) then
             return 0
         end
-        jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_addComponent_4__hOUIU(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_layout), 20, 20, 20), BasicTextJDialog__uget_textJLabel(this), GroupLayout__sget_PREFERRED_SIZE(), 20, GroupLayout__sget_PREFERRED_SIZE()), 30, 30, 30), BasicTextJDialog__uget_jButton1(this))))
+        jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hI(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_addComponent_4__hOIII__xJLabel_int_int_int(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_layout), 20, 20, 20), BasicTextJDialog__uget_textJLabel(this), GroupLayout__sget_PREFERRED_SIZE(), 20, GroupLayout__sget_PREFERRED_SIZE()), 30, 30, 30), BasicTextJDialog__uget_jButton1(this))))
         if (jexc != 0) then
             return 0
         end
@@ -160,7 +160,7 @@ def BasicTextJDialog__m_initComponents_0(this)
     return 0
     return 0
 end
-def BasicTextJDialog__m_jButton1ActionPerformed_1__pO(this, p_evt)
+def BasicTextJDialog__m_jButton1ActionPerformed_1__pO__xActionEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
         jm_setVisible_1__hZ(this, 0)
@@ -213,10 +213,10 @@ def BasicTextJDialog_1__new_1(p_jouter)
     return this
     return 0
 end
-def BasicTextJDialog_1__m_actionPerformed_1__pO(this, p_evt)
+def BasicTextJDialog_1__m_actionPerformed_1__pO__xActionEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-                BasicTextJDialog_1__u_jButton1ActionPerformed_1__hU(this, l_evt)
+                BasicTextJDialog_1__u_jButton1ActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if (jexc != 0) then
                     return 0
                 end

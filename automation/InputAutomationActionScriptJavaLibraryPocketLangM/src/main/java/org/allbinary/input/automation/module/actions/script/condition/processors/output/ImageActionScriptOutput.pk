@@ -60,7 +60,7 @@ def ImageActionScriptOutput__init_1(this, p_node)
     l_actionNode = 0
     l_nodeList = 0
     l_index = 0
-    jfirst_N70459 = 0
+    jfirst_N76501 = 0
     l_childNode = 0
     l_booleanString = 0
     l_node = p_node
@@ -83,12 +83,12 @@ def ImageActionScriptOutput__init_1(this, p_node)
                 return 0
             end
             l_index = 0
-            jfirst_N70459 = 1
+            jfirst_N76501 = 1
             while true do
-                if (not (jfirst_N70459 != 0)) then
+                if (not (jfirst_N76501 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N70459 = 0
+                jfirst_N76501 = 0
                 if (not (l_index < jm_getLength_0(l_nodeList))) then
                     break
                 end
@@ -216,7 +216,7 @@ def ImageActionScriptOutput__m_toHashMap_0(this)
     return 0
     return 0
 end
-def ImageActionScriptOutput__m_toXmlNode_1__pO(this, p_document)
+def ImageActionScriptOutput__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_newNode = 0
@@ -229,7 +229,7 @@ def ImageActionScriptOutput__m_toXmlNode_1__pO(this, p_document)
         if (jexc != 0) then
             return 0
         end
-        jm_appendChild_1__hU(l_newNode, jm_toXmlNode_1__hO__xDocument(jm_getImageTypes_0(this), l_document))
+        jm_appendChild_1__hU__xNode(l_newNode, jm_toXmlNode_1__hO__xDocument(jm_getImageTypes_0(this), l_document))
         if (jexc != 0) then
             return 0
         end
@@ -241,7 +241,7 @@ def ImageActionScriptOutput__m_toXmlNode_1__pO(this, p_document)
     return 0
     return 0
 end
-def ImageActionScriptOutput__m_process_1__pO(this, p_frame)
+def ImageActionScriptOutput__m_process_1__pO__xLong(this, p_frame)
     l_frame = 0
     l_frame = p_frame
         ImageActionScriptOutputProcessor__s_process_2__hOO(this, l_frame)
@@ -330,7 +330,7 @@ def ImageActionScriptOutput__m_getImageTypes_0(this)
     return 0
     return 0
 end
-def ImageActionScriptOutput__m_setImageTypes_1__pO(this, p_imageTypes)
+def ImageActionScriptOutput__m_setImageTypes_1__pO__xImageTypes(this, p_imageTypes)
     l_imageTypes = 0
     l_imageTypes = p_imageTypes
         ImageActionScriptOutput__uset_imageTypes(this, l_imageTypes)

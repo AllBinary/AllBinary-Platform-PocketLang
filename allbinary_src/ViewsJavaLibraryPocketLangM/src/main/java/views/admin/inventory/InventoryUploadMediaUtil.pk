@@ -100,7 +100,7 @@ def InventoryUploadMediaUtil__new_2(p_storeFrontInterface, p_itemInterface)
     return this
     return 0
 end
-def InventoryUploadMediaUtil__m_saveFiles_3__pASO(this, p_byteArray, p_fileName, p_mediaData)
+def InventoryUploadMediaUtil__m_saveFiles_3__pASO__xbyteA_String_MediaData(this, p_byteArray, p_fileName, p_mediaData)
     l_byteArray = 0
     l_fileName = 0
     l_mediaData = 0
@@ -121,7 +121,7 @@ def InventoryUploadMediaUtil__m_saveFiles_3__pASO(this, p_byteArray, p_fileName,
     l_byteArray = p_byteArray
     l_fileName = p_fileName
     l_mediaData = p_mediaData
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_1d4c6b0c54bfb35f")), l_fileName), this, jr_str(jr_lit("jls_fc65233d94543aa8")))
             if (jexc != 0) then
                 return 0
@@ -191,7 +191,7 @@ def InventoryUploadMediaUtil__m_saveFiles_3__pASO(this, p_byteArray, p_fileName,
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_ce0d05e0a5d1d6ae")), jr_strOf(l_originalImageFile)), this, jr_str(jr_lit("jls_fc65233d94543aa8")))
             if (jexc != 0) then
                 return 0
@@ -213,7 +213,7 @@ def InventoryUploadMediaUtil__m_saveFiles_3__pASO(this, p_byteArray, p_fileName,
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
             if (jexc != 0) then
                 return 0
@@ -252,7 +252,7 @@ def InventoryUploadMediaUtil__m_saveFiles_3__pASO(this, p_byteArray, p_fileName,
             if (jexc != 0) then
                 return 0
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
                 if (jexc != 0) then
                     return 0
@@ -287,7 +287,7 @@ def InventoryUploadMediaUtil__m_saveFiles_3__pASO(this, p_byteArray, p_fileName,
                 end
             end
             if (l_isMediaResizable != 0) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_cf2e7a78bdfc5b27")), jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this))), this, jr_str(jr_lit("jls_fc65233d94543aa8")))
                     if (jexc != 0) then
                         return 0
@@ -310,7 +310,7 @@ def InventoryUploadMediaUtil__m_saveFiles_3__pASO(this, p_byteArray, p_fileName,
                 if (jexc != 0) then
                     return 0
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
                     if (jexc != 0) then
                         return 0
@@ -345,7 +345,7 @@ def InventoryUploadMediaUtil__m_saveFiles_3__pASO(this, p_byteArray, p_fileName,
                     end
                 end
                 if (l_isConvertable != 0) then
-                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                         jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_cf2e7a78bdfc5b27")), jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this))), this, jr_str(jr_lit("jls_fc65233d94543aa8")))
                         if (jexc != 0) then
                             return 0
@@ -403,7 +403,7 @@ def InventoryUploadMediaUtil__m_saveFiles_3__pASO(this, p_byteArray, p_fileName,
                 end
             end
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_commonStrings = CommonStrings__s_getInstance_0()
             if (jexc != 0) then
                 return 0

@@ -155,7 +155,7 @@ def PaymentTypeUtil__new_0()
     return this
     return 0
 end
-def PaymentTypeUtil__m_add_1__pO(this, p_paymentType)
+def PaymentTypeUtil__m_add_1__pO__xPaymentType(this, p_paymentType)
     l_paymentType = 0
     l_paymentType = p_paymentType
         jm_add_1__hO__xPaymentType(PaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType)
@@ -169,7 +169,7 @@ def PaymentTypeUtil__m_get_1__pS(this, p_paymentTypeString)
     l_paymentTypeString = 0
     l_size = 0
     l_i = 0
-    jfirst_N72947 = 0
+    jfirst_N74935 = 0
     l_paymentType = 0
     l_paymentTypeString = p_paymentTypeString
         l_size = jm_size_0(PaymentTypeUtil__uget_paymentTypeVector(this))
@@ -177,12 +177,12 @@ def PaymentTypeUtil__m_get_1__pS(this, p_paymentTypeString)
             return 0
         end
         l_i = 0
-        jfirst_N72947 = 1
+        jfirst_N74935 = 1
         while true do
-            if (not (jfirst_N72947 != 0)) then
+            if (not (jfirst_N74935 != 0)) then
                 l_i = ji((l_i + 1))
             end
-            jfirst_N72947 = 0
+            jfirst_N74935 = 0
             if (not (l_i < l_size)) then
                 break
             end
@@ -212,12 +212,12 @@ def PaymentTypeUtil__m_initDefault_1__pS(this, p_storeName)
     l_document = 0
     l_nodeList = 0
     l_index = 0
-    jfirst_N73966 = 0
+    jfirst_N75954 = 0
     l_node = 0
     l_defaultPaymentGatewayNode = 0
     l_defaultPaymentGatewayNodeValue = 0
     l_storeName = p_storeName
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(PaymentTypeUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_3e2a32fb52fc7401")), PaymentTypeUtil__uget_defaultName(this)), this, jr_str(jr_lit("jls_85134f3155c7182f")))
             if (jexc != 0) then
                 return 0
@@ -265,12 +265,12 @@ def PaymentTypeUtil__m_initDefault_1__pS(this, p_storeName)
                 return 0
             end
             l_index = 0
-            jfirst_N73966 = 1
+            jfirst_N75954 = 1
             while true do
-                if (not (jfirst_N73966 != 0)) then
+                if (not (jfirst_N75954 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N73966 = 0
+                jfirst_N75954 = 0
                 if (not (l_index < jm_getLength_0(l_nodeList))) then
                     break
                 end
@@ -286,7 +286,7 @@ def PaymentTypeUtil__m_initDefault_1__pS(this, p_storeName)
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(PaymentTypeUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_ff574d5809dc96d6")), l_defaultPaymentGatewayNodeValue), this, jr_str(jr_lit("jls_85134f3155c7182f")))
                     if (jexc != 0) then
                         break
@@ -306,7 +306,7 @@ end
 def PaymentTypeUtil__m_getDefault_1__pS(this, p_storeName)
     l_storeName = 0
     l_storeName = p_storeName
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(PaymentTypeUtil__uget_logUtil(this), jgetf_START(PaymentTypeUtil__uget_commonStrings(this)), this, jr_str(jr_lit("jls_282e694791965893")))
             if (jexc != 0) then
                 return 0
@@ -326,19 +326,19 @@ def PaymentTypeUtil__m_getDefault_1__pS(this, p_storeName)
     return 0
     return 0
 end
-def PaymentTypeUtil__m_isContain_1__pO(this, p_paymentType)
+def PaymentTypeUtil__m_isContain_1__pO__xPaymentType(this, p_paymentType)
     l_paymentType = 0
     l_paymentType = p_paymentType
         return jm_contains_1__hO__xPaymentType(PaymentTypeUtil__uget_paymentTypeVector(this), l_paymentType)
     return 0
     return 0
 end
-def PaymentTypeUtil__m_difference_1__pO(this, p_a_PaymentTypeVector)
+def PaymentTypeUtil__m_difference_1__pO__xBasicArrayList(this, p_a_PaymentTypeVector)
     l_a_PaymentTypeVector = 0
     l_diff = 0
     l_size = 0
     l_i = 0
-    jfirst_N74984 = 0
+    jfirst_N76972 = 0
     l_paymentType = 0
     l_a_PaymentTypeVector = p_a_PaymentTypeVector
         l_diff = BasicArrayListD__new_0()
@@ -350,12 +350,12 @@ def PaymentTypeUtil__m_difference_1__pO(this, p_a_PaymentTypeVector)
             return 0
         end
         l_i = 0
-        jfirst_N74984 = 1
+        jfirst_N76972 = 1
         while true do
-            if (not (jfirst_N74984 != 0)) then
+            if (not (jfirst_N76972 != 0)) then
                 l_i = ji((l_i + 1))
             end
-            jfirst_N74984 = 0
+            jfirst_N76972 = 0
             if (not (l_i < l_size)) then
                 break
             end

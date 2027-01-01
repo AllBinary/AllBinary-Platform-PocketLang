@@ -81,7 +81,7 @@ def UpgradableRTSLayerHudPaintable__new_0()
     return this
     return 0
 end
-def UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO(this, p_graphics)
+def UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
@@ -146,7 +146,7 @@ def UpgradableRTSLayerHudPaintable__m_updateSelectionInfo_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_setAnimationInterface_1__hU(this, jm_getVerticleBuildAnimationInterface_0(l_rtsLayer))
+        jm_setAnimationInterface_1__hU__xAnimation(this, jm_getVerticleBuildAnimationInterface_0(l_rtsLayer))
         if (jexc != 0) then
             return 0
         end
@@ -185,7 +185,7 @@ def UpgradableRTSLayerHudPaintable__m_updateInfo_0(this)
     return 0
     return 0
 end
-def UpgradableRTSLayerHudPaintable__m_paint_1__pO(this, p_graphics)
+def UpgradableRTSLayerHudPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
         SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
@@ -196,7 +196,7 @@ def UpgradableRTSLayerHudPaintable__m_paint_1__pO(this, p_graphics)
         if (jexc != 0) then
             return 0
         end
-        jm_drawChars_6__hAIIUII(l_graphics, UpgradableRTSLayerHudPaintable__uget_percentCompleteArray(this), 0, UpgradableRTSLayerHudPaintable__uget_currentTotalDigits(this), ji((UpgradableRTSLayerHudPaintable__uget_imageX(this) + UpgradableRTSLayerHudPaintable__uget_percentCompleteX(this))), UpgradableRTSLayerHudPaintable__uget_costY(this), 0)
+        jm_drawChars_6__hAIIPII(l_graphics, UpgradableRTSLayerHudPaintable__uget_percentCompleteArray(this), 0, UpgradableRTSLayerHudPaintable__uget_currentTotalDigits(this), ji((UpgradableRTSLayerHudPaintable__uget_imageX(this) + UpgradableRTSLayerHudPaintable__uget_percentCompleteX(this))), UpgradableRTSLayerHudPaintable__uget_costY(this), 0)
         if (jexc != 0) then
             return 0
         end
@@ -204,14 +204,14 @@ def UpgradableRTSLayerHudPaintable__m_paint_1__pO(this, p_graphics)
         if (jexc != 0) then
             return 0
         end
-        jm_paintXY_3__hOUU(jm_getAnimationInterface_0(this), l_graphics, UpgradableRTSLayerHudPaintable__uget_imageX(this), UpgradableRTSLayerHudPaintable__uget_y(this))
+        jm_paintXY_3__hOUU__xGraphics_int_int(jm_getAnimationInterface_0(this), l_graphics, UpgradableRTSLayerHudPaintable__uget_imageX(this), UpgradableRTSLayerHudPaintable__uget_y(this))
         if (jexc != 0) then
             return 0
         end
     return 0
     return 0
 end
-def UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO(this, p_rtsLayer)
+def UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer(this, p_rtsLayer)
     l_rtsLayer = 0
     l_rtsLayer = p_rtsLayer
         UpgradableRTSLayerHudPaintable__uset_rtsLayer(this, l_rtsLayer)

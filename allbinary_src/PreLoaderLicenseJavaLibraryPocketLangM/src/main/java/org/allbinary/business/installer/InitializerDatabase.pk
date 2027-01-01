@@ -95,7 +95,7 @@ def InitializerDatabase__init_2(this, p_abeClientInformation, p_map)
     l_keyArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N71897 = 0
+    jfirst_N72864 = 0
     l_key = 0
     l_values = 0
     l_abeClientInformation = p_abeClientInformation
@@ -123,12 +123,12 @@ def InitializerDatabase__init_2(this, p_abeClientInformation, p_map)
         end
         l_size = jr_alen(l_keyArray)
         l_index = 0
-        jfirst_N71897 = 1
+        jfirst_N72864 = 1
         while true do
-            if (not (jfirst_N71897 != 0)) then
+            if (not (jfirst_N72864 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71897 = 0
+            jfirst_N72864 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -218,7 +218,7 @@ def InitializerDatabase__new_b_2(p_abeClientInformation, p_initHashMap)
     return this
     return 0
 end
-def InitializerDatabase__m_getFormData_2__pOO(this, p_abeClientInformation, p_hashMap)
+def InitializerDatabase__m_getFormData_2__pOO__xAbeClientInformationInterface_HashMap(this, p_abeClientInformation, p_hashMap)
     l_abeClientInformation = 0
     l_hashMap = 0
     l_initializerData = 0
@@ -322,13 +322,15 @@ def InitializerDatabase__m_isJdbcDriverValid_1__pS(this, p_jdbcDriverClassPathSt
             if (jexc != 0) then
                 break
             end
-            return 1
+            jreturn_N74607 = 1
+            if jexc != 0 then break end
+            return jreturn_N74607
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_commonStrings = CommonStrings__s_getInstance_0()
                 if (jexc != 0) then
                     return 0
@@ -404,7 +406,7 @@ def InitializerDatabase__m_getInvalidInfo_0(this)
         end
         if (not (jm_isJdbcDriverValid_1__hS(this, InitializerDatabase__uget_adminJdbcDriver(this)) != 0)) then
             l_isJdbcDriversValid = 0
-            jm_append_1(l_stringBuffer, jr_strOf(jm_getJdbcDriverValidationInfo_1__hO(this, jm_getAdminJdbcDriver_0(this))))
+            jm_append_1__hO(l_stringBuffer, jm_getJdbcDriverValidationInfo_1__hO(this, jm_getAdminJdbcDriver_0(this)))
             if (jexc != 0) then
                 return 0
             end
@@ -442,7 +444,9 @@ def InitializerDatabase__m_createUsers_0(this)
             if (jexc != 0) then
                 break
             end
-            return 1
+            jreturn_N76174 = 1
+            if jexc != 0 then break end
+            return jreturn_N76174
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -467,7 +471,9 @@ def InitializerDatabase__m_createDatabases_0(this)
             if (jexc != 0) then
                 break
             end
-            return 1
+            jreturn_N76330 = 1
+            if jexc != 0 then break end
+            return jreturn_N76330
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -492,7 +498,9 @@ def InitializerDatabase__m_createTables_0(this)
             if (jexc != 0) then
                 break
             end
-            return 1
+            jreturn_N76482 = 1
+            if jexc != 0 then break end
+            return jreturn_N76482
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

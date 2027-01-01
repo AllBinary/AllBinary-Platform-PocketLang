@@ -48,7 +48,7 @@ def TileMapPlacementVisitor__new_0()
     return this
     return 0
 end
-def TileMapPlacementVisitor__m_visit_2__pOA(this, p_lastMap, p_mapData)
+def TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA(this, p_lastMap, p_mapData)
     l_lastMap = 0
     l_mapData = 0
     l_lastMap = p_lastMap

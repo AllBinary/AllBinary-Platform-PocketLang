@@ -67,7 +67,7 @@ def ComparisonImageInputOutput__new_0()
     return this
     return 0
 end
-def ComparisonImageInputOutput__m_save_1__pO(this, p_frame)
+def ComparisonImageInputOutput__m_save_1__pO__xLong(this, p_frame)
     l_frame = 0
     l_commonStrings = 0
     l_imageComparisonResultFrameCacheable = 0
@@ -87,7 +87,7 @@ def ComparisonImageInputOutput__m_save_1__pO(this, p_frame)
                 if (jexc != 0) then
                     return 0
                 end
-                jm_save_2__hOU(this, l_imageComparisonResult, jm_getFrame_0(l_imageComparisonResultFrameCacheable))
+                jm_save_2__hOU__xImageComparisonResult_Long(this, l_imageComparisonResult, jm_getFrame_0(l_imageComparisonResultFrameCacheable))
                 if (jexc != 0) then
                     return 0
                 end
@@ -106,7 +106,7 @@ def ComparisonImageInputOutput__m_save_1__pO(this, p_frame)
     return 0
     return 0
 end
-def ComparisonImageInputOutput__m_save_2__pOO(this, p_imageComparisonResult, p_frame)
+def ComparisonImageInputOutput__m_save_2__pOO__xImageComparisonResult_Long(this, p_imageComparisonResult, p_frame)
     l_imageComparisonResult = 0
     l_frame = 0
     l_commonStrings = 0

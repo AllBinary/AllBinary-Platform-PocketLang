@@ -143,7 +143,7 @@ def OrderHelper__m_setPaymentGateway_0(this)
                 end
                 l_paymentGatewayBoolean = 1
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
                     break
@@ -169,13 +169,15 @@ def OrderHelper__m_setPaymentGateway_0(this)
                     break
                 end
             end
-            return l_paymentGatewayBoolean
+            jreturn_N77764 = l_paymentGatewayBoolean
+            if jexc != 0 then break end
+            return jreturn_N77764
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
                     return 0
@@ -249,13 +251,15 @@ def OrderHelper__m_process_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(OrderHelper__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_7da287844902d9c7")), l_result), this, jr_str(jr_lit("jls_eb572238c722ce50")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_result
+            jreturn_N78597 = l_result
+            if jexc != 0 then break end
+            return jreturn_N78597
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -291,7 +295,7 @@ def OrderHelper__m_process_0(this)
             if (jexc != 0) then
                 return 0
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(OrderHelper__uget_logUtil(this), jgetf_EXCEPTION(OrderHelper__uget_commonStrings(this)), this, jgetf_PROCESS(OrderHelper__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0

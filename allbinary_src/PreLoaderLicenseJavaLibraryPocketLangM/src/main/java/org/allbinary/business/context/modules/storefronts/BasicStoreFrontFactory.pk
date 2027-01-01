@@ -84,13 +84,15 @@ def BasicStoreFrontFactory__m_getInstance_1__pS(this, p_storeName)
             if (jexc != 0) then
                 break
             end
-            return jm_getStoreFrontInterface_1__hS(l_storeFronts, l_storeName)
+            jreturn_N70984 = jm_getStoreFrontInterface_1__hS(l_storeFronts, l_storeName)
+            if jexc != 0 then break end
+            return jreturn_N70984
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_commonStrings = CommonStrings__s_getInstance_0()
                 if (jexc != 0) then
                     return 0

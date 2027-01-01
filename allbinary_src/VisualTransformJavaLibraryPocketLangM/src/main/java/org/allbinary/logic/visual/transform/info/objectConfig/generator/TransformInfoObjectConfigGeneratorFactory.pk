@@ -73,7 +73,7 @@ def TransformInfoObjectConfigGeneratorFactory__new_0()
     return this
     return 0
 end
-def TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO(this, p_transformInfoInterface)
+def TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO__xTransformInfoInterface(this, p_transformInfoInterface)
     l_transformInfoInterface = 0
     l_type = 0
     l_commonStrings = 0
@@ -82,7 +82,7 @@ def TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO(this, p_trans
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_commonStrings = CommonStrings__s_getInstance_0()
             if (jexc != 0) then
                 return 0

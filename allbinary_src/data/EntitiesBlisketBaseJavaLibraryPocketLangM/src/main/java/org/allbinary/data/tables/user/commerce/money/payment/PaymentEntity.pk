@@ -69,7 +69,7 @@ def PaymentEntity__m_getLastId_1__pS(this, p_userName)
     return 0
     return 0
 end
-def PaymentEntity__m_setDefault_2__pSO(this, p_userName, p_index)
+def PaymentEntity__m_setDefault_2__pSO__xString_Integer(this, p_userName, p_index)
     l_userName = 0
     l_index = 0
     l_updateKeyAndValue = 0
@@ -121,7 +121,7 @@ def PaymentEntity__m_setDefault_2__pSO(this, p_userName, p_index)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(PaymentEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentEntity__uget_commonStrings(this)), this, jr_str(jr_lit("jls_26316a850ab6d1b9")))
                 if (jexc != 0) then
                     break
@@ -132,7 +132,7 @@ def PaymentEntity__m_setDefault_2__pSO(this, p_userName, p_index)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(PaymentEntity__uget_logUtil(this), jgetf_FAILURE(PaymentEntity__uget_commonStrings(this)), this, jr_str(jr_lit("jls_26316a850ab6d1b9")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -152,7 +152,7 @@ def PaymentEntity__m_get_1__pS(this, p_userName)
     l_paymentList = 0
     l_size = 0
     l_index = 0
-    jfirst_N76910 = 0
+    jfirst_N78426 = 0
     l_paymentHashMap = 0
     l_payment = 0
     l_e = 0
@@ -179,12 +179,12 @@ def PaymentEntity__m_get_1__pS(this, p_userName)
                 break
             end
             l_index = 0
-            jfirst_N76910 = 1
+            jfirst_N78426 = 1
             while true do
-                if (not (jfirst_N76910 != 0)) then
+                if (not (jfirst_N78426 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N76910 = 0
+                jfirst_N78426 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -206,13 +206,15 @@ def PaymentEntity__m_get_1__pS(this, p_userName)
             if (jexc != 0) then
                 break
             end
-            return l_paymentVector
+            jreturn_N78674 = l_paymentVector
+            if jexc != 0 then break end
+            return jreturn_N78674
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(PaymentEntity__uget_logUtil(this), jgetf_FAILURE(PaymentEntity__uget_commonStrings(this)), this, jgetf_GET(PaymentEntity__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -259,22 +261,26 @@ def PaymentEntity__m_getDefault_1__pS(this, p_userName)
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(PaymentEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentEntity__uget_commonStrings(this)), this, jr_str(jr_lit("jls_282e694791965893")))
                     if (jexc != 0) then
                         break
                     end
                 end
-                return l_payment
+                jreturn_N79383 = l_payment
+                if jexc != 0 then break end
+                return jreturn_N79383
             else
-                return 0
+                jreturn_N79205 = 0
+                if jexc != 0 then break end
+                return jreturn_N79205
             end
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(PaymentEntity__uget_logUtil(this), jgetf_FAILURE(PaymentEntity__uget_commonStrings(this)), this, jr_str(jr_lit("jls_282e694791965893")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -288,7 +294,7 @@ def PaymentEntity__m_getDefault_1__pS(this, p_userName)
     return 0
     return 0
 end
-def PaymentEntity__m_remove_2__pSO(this, p_userName, p_index)
+def PaymentEntity__m_remove_2__pSO__xString_Integer(this, p_userName, p_index)
     l_userName = 0
     l_index = 0
     l_whereHashMap = 0
@@ -312,7 +318,7 @@ def PaymentEntity__m_remove_2__pSO(this, p_userName, p_index)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(PaymentEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentEntity__uget_commonStrings(this)), this, jr_str(jr_lit("jls_4c644a517cef73f9")))
                 if (jexc != 0) then
                     break
@@ -323,7 +329,7 @@ def PaymentEntity__m_remove_2__pSO(this, p_userName, p_index)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(PaymentEntity__uget_logUtil(this), jgetf_FAILURE(PaymentEntity__uget_commonStrings(this)), this, jr_str(jr_lit("jls_4c644a517cef73f9")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -336,7 +342,7 @@ def PaymentEntity__m_remove_2__pSO(this, p_userName, p_index)
     return 0
     return 0
 end
-def PaymentEntity__m_add_2__pSO(this, p_userName, p_paymentInterface)
+def PaymentEntity__m_add_2__pSO__xString_PaymentInterface(this, p_userName, p_paymentInterface)
     l_userName = 0
     l_paymentInterface = 0
     l_vector = 0
@@ -371,7 +377,7 @@ def PaymentEntity__m_add_2__pSO(this, p_userName, p_paymentInterface)
             if (jexc != 0) then
                 break
             end
-            jm_add_1__hU(l_vector, jm_getExpiration_0(l_paymentInterface))
+            jm_add_1__hU__xString(l_vector, jm_getExpiration_0(l_paymentInterface))
             if (jexc != 0) then
                 break
             end
@@ -379,7 +385,7 @@ def PaymentEntity__m_add_2__pSO(this, p_userName, p_paymentInterface)
             if (jexc != 0) then
                 break
             end
-            jm_add_1__hU(l_vector, jm_encrypt_1__hS(SuperCrypt__new_1(l_random), jm_getNumber_0(l_paymentInterface)))
+            jm_add_1__hU__xString(l_vector, jm_encrypt_1__hS(SuperCrypt__new_1(l_random), jm_getNumber_0(l_paymentInterface)))
             if (jexc != 0) then
                 break
             end
@@ -403,7 +409,7 @@ def PaymentEntity__m_add_2__pSO(this, p_userName, p_paymentInterface)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(PaymentEntity__uget_logUtil(this), jgetf_SUCCESS(PaymentEntity__uget_commonStrings(this)), this, jr_str(jr_lit("jls_ca677246a9cde1b0")))
                 if (jexc != 0) then
                     break
@@ -414,7 +420,7 @@ def PaymentEntity__m_add_2__pSO(this, p_userName, p_paymentInterface)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(PaymentEntity__uget_logUtil(this), jgetf_FAILURE(PaymentEntity__uget_commonStrings(this)), this, jr_str(jr_lit("jls_ca677246a9cde1b0")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -456,7 +462,7 @@ def PaymentEntity__m_drop_0(this)
     return 0
     return 0
 end
-def PaymentEntity__m_insert_1__pO(this, p_values)
+def PaymentEntity__m_insert_1__pO__xBasicArrayList(this, p_values)
     l_values = 0
     l_values = p_values
         AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)

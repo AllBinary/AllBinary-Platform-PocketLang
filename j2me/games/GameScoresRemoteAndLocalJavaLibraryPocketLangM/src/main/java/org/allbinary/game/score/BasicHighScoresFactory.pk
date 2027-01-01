@@ -84,7 +84,7 @@ def BasicHighScoresFactory__new_2(p_abeClientInformation, p_softwareInformation)
     return this
     return 0
 end
-def BasicHighScoresFactory__m_fetchHighScores_2__pOO(this, p_gameInfo, p_highScoresResultsListener)
+def BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener(this, p_gameInfo, p_highScoresResultsListener)
     l_gameInfo = 0
     l_highScoresResultsListener = 0
     l_gameInfo = p_gameInfo
@@ -100,7 +100,7 @@ def BasicHighScoresFactory__m_fetchHighScores_2__pOO(this, p_gameInfo, p_highSco
     return 0
     return 0
 end
-def BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ(this, p_gameInfo, p_highScoresResultsListener, p_preload)
+def BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean(this, p_gameInfo, p_highScoresResultsListener, p_preload)
     l_gameInfo = 0
     l_highScoresResultsListener = 0
     l_preload = 0
@@ -198,7 +198,7 @@ def BasicHighScoresFactory_1__m_run_0(this)
                             break
                         end
                     end
-                    jr_aset(BasicHighScoresFactory_1__uget_highScoresArray(this), 1, RemoteHighScores__s_getInstancePreload_7__hOOOSSUZ(BasicHighScoresFactory_1__uget_abeClientInformation(this), BasicHighScoresFactory_1__uget_softwareInformation(this), l_gameInfo2, BasicHighScoresFactory_1__uget_WORLD_TOP_SCORES(this), BasicHighScoresFactory_1__uget_SCORES(this), jgetf_FALSE(BooleanFactory__s_getInstance_0()), BasicHighScoresFactory_1__uget_c_preload(this)))
+                    jr_aset(BasicHighScoresFactory_1__uget_highScoresArray(this), 1, RemoteHighScores__s_getInstancePreload_7__hOOOSSUZ__xAbeClientInformationInterface_SoftwareInformation_GameInfo_String_String_Boolean_boolean(BasicHighScoresFactory_1__uget_abeClientInformation(this), BasicHighScoresFactory_1__uget_softwareInformation(this), l_gameInfo2, BasicHighScoresFactory_1__uget_WORLD_TOP_SCORES(this), BasicHighScoresFactory_1__uget_SCORES(this), jgetf_FALSE(BooleanFactory__s_getInstance_0()), BasicHighScoresFactory_1__uget_c_preload(this)))
                     if (jexc != 0) then
                         break
                     end
@@ -210,7 +210,7 @@ def BasicHighScoresFactory_1__m_run_0(this)
                     if (jexc != 0) then
                         break
                     end
-                    jm_setHighScoresArray_1__hA(BasicHighScoresFactory_1__uget_c_highScoresResultsListener(this), BasicHighScoresFactory_1__uget_highScoresArray(this))
+                    jm_setHighScoresArray_1__hA__xHighScoresA(BasicHighScoresFactory_1__uget_c_highScoresResultsListener(this), BasicHighScoresFactory_1__uget_highScoresArray(this))
                     if (jexc != 0) then
                         break
                     end

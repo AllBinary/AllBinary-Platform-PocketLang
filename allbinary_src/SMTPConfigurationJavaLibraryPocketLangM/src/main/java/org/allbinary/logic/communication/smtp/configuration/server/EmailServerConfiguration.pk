@@ -41,7 +41,7 @@ def EmailServerConfiguration__init_0(this)
         return 0
     end
     EmailServerConfiguration__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_commonStrings = CommonStrings__s_getInstance_0()
             if (jexc != 0) then
                 return 0
@@ -78,7 +78,7 @@ def EmailServerConfiguration__init_1(this, p_hashMap)
         return 0
     end
     EmailServerConfiguration__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_commonStrings = CommonStrings__s_getInstance_0()
             if (jexc != 0) then
                 return 0
@@ -131,7 +131,7 @@ def EmailServerConfiguration__init_3(this, p_account, p_password, p_server)
         return 0
     end
     EmailServerConfiguration__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_commonStrings = CommonStrings__s_getInstance_0()
             if (jexc != 0) then
                 return 0
@@ -208,7 +208,7 @@ def EmailServerConfiguration__m_setPassword_1__pS(this, p_password)
     return 0
 end
 def EmailServerConfiguration__m_log_0(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(EmailServerConfiguration__uget_logUtil(this), jm_toString_0(this), this, jr_str(jr_lit("jls_4c663edd686ed1ed")))
             if (jexc != 0) then
                 return 0

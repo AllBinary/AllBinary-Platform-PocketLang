@@ -72,7 +72,7 @@ def NotificationUtil__s_getInstance_0()
     return 0
     return 0
 end
-def NotificationUtil__m_notify_3__pOSS(this, p_command, p_resource, p_message)
+def NotificationUtil__m_notify_3__pOSS__xCommand_String_String(this, p_command, p_resource, p_message)
     l_command = 0
     l_resource = 0
     l_message = 0

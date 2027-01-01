@@ -80,7 +80,7 @@ def ShippingMethods__m_getShippingInterface_1__pS(this, p_name)
     l_shipping = 0
     l_size = 0
     l_index = 0
-    jfirst_N70384 = 0
+    jfirst_N70499 = 0
     l_error = 0
     l_name = p_name
         l_shipping = 0
@@ -89,12 +89,12 @@ def ShippingMethods__m_getShippingInterface_1__pS(this, p_name)
             return 0
         end
         l_index = 0
-        jfirst_N70384 = 1
+        jfirst_N70499 = 1
         while true do
-            if (not (jfirst_N70384 != 0)) then
+            if (not (jfirst_N70499 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70384 = 0
+            jfirst_N70499 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -110,7 +110,7 @@ def ShippingMethods__m_getShippingInterface_1__pS(this, p_name)
             return 0
         end
         l_error = jr_concat(jr_str(jr_lit("jls_da558afb5a53924d")), l_name)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SHIPPINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SHIPPINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(ShippingMethods__uget_logUtil(this), jgetf_EXCEPTION(ShippingMethods__uget_commonStrings(this)), this, jr_str(jr_lit("jls_704f0042342c9707")))
             if (jexc != 0) then
                 return 0

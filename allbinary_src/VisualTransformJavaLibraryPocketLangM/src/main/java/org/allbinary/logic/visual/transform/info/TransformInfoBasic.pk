@@ -67,7 +67,7 @@ def TransformInfoBasic__m_log_0(this)
     return 0
     return 0
 end
-def TransformInfoBasic__m_override_1__pO(this, p_hashMap)
+def TransformInfoBasic__m_override_1__pO__xHashMap(this, p_hashMap)
     l_hashMap = 0
     l_hashMap = p_hashMap
     return 0
@@ -93,7 +93,7 @@ def TransformInfoBasic__m_getObjectConfigInterface_0(this)
     return 0
     return 0
 end
-def TransformInfoBasic__m_setObjectConfigInterface_1__pO(this, p_transformInfoObjectConfigInterface)
+def TransformInfoBasic__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface(this, p_transformInfoObjectConfigInterface)
     l_transformInfoObjectConfigInterface = 0
     l_transformInfoObjectConfigInterface = p_transformInfoObjectConfigInterface
     return 0
@@ -150,7 +150,7 @@ def TransformInfoBasic__m_setObjectFile_1__pS(this, p_value)
     return 0
     return 0
 end
-def TransformInfoBasic__m_setObject_1__pO(this, p_anyType)
+def TransformInfoBasic__m_setObject_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_anyType = p_anyType
     return 0

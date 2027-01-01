@@ -97,7 +97,7 @@ def ImageScaleUtil__new_0()
     return this
     return 0
 end
-def ImageScaleUtil__m_createImage2_7__pOODDDDZ(this, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached)
+def ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean(this, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached)
     l_imageCache = 0
     l_originalImage = 0
     l_scaleNominatorX = 0
@@ -116,7 +116,7 @@ def ImageScaleUtil__m_createImage2_7__pOODDDDZ(this, p_imageCache, p_originalIma
     return 0
     return 0
 end
-def ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached, p_mutable)
+def ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, p_imageCache, p_originalImage, p_scaleNominatorX, p_scaleDenominatorX, p_scaleNominatorY, p_scaleDenominatorY, p_cached, p_mutable)
     l_imageCache = 0
     l_originalImage = 0
     l_scaleNominatorX = 0
@@ -141,7 +141,7 @@ def ImageScaleUtil__m_createImage3_8__pOODDDDZZ(this, p_imageCache, p_originalIm
     return 0
     return 0
 end
-def ImageScaleUtil__m_createImage_5__pOODDZ(this, p_imageCache, p_originalImage, p_scaleX, p_scaleY, p_cached)
+def ImageScaleUtil__m_createImage_5__pOODDZ__xImageCache_Image_float_float_boolean(this, p_imageCache, p_originalImage, p_scaleX, p_scaleY, p_cached)
     l_imageCache = 0
     l_originalImage = 0
     l_scaleX = 0
@@ -230,7 +230,7 @@ def ImageScaleUtil__m_createImage_5__pOODDZ(this, p_imageCache, p_originalImage,
     return 0
     return 0
 end
-def ImageScaleUtil__m_getScaledImage_7__pOODDIIZ(this, p_imageCache, p_originalImage, p_scaleX, p_scaleY, p_width, p_height, p_cached)
+def ImageScaleUtil__m_getScaledImage_7__pOODDIIZ__xImageCache_Image_float_float_int_int_boolean(this, p_imageCache, p_originalImage, p_scaleX, p_scaleY, p_width, p_height, p_cached)
     l_imageCache = 0
     l_originalImage = 0
     l_scaleX = 0
@@ -249,7 +249,7 @@ def ImageScaleUtil__m_getScaledImage_7__pOODDIIZ(this, p_imageCache, p_originalI
     l_cached = p_cached
         l_image = NullImage__sget_NULL_IMAGE()
         if (l_cached != 0) then
-            l_image = jm_get_3__hSII(l_imageCache, jr_classNameOf(this), l_width, l_height)
+            l_image = jm_get_3__hSII(l_imageCache, jm_getName_0(Object__m_getClass_0(this)), l_width, l_height)
             if (jexc != 0) then
                 return 0
             end
@@ -282,7 +282,7 @@ def ImageScaleUtil__m_getScaledImage_7__pOODDIIZ(this, p_imageCache, p_originalI
     return 0
     return 0
 end
-def ImageScaleUtil__m_scale_4__pOODD(this, p_image, p_matrix, p_scaleX, p_scaleY)
+def ImageScaleUtil__m_scale_4__pOODD__xImage_Matrix_float_float(this, p_image, p_matrix, p_scaleX, p_scaleY)
     l_image = 0
     l_matrix = 0
     l_scaleX = 0

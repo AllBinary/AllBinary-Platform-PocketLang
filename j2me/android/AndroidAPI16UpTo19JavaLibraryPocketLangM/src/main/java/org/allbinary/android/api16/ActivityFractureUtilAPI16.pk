@@ -67,7 +67,7 @@ def ActivityFractureUtilAPI16__s_getInstance_0()
     return 0
     return 0
 end
-def ActivityFractureUtilAPI16__m_setFullScreen_1__pO(this, p_activity)
+def ActivityFractureUtilAPI16__m_setFullScreen_1__pO__xActivity(this, p_activity)
     l_activity = 0
     l_decorView = 0
     l_visibility = 0

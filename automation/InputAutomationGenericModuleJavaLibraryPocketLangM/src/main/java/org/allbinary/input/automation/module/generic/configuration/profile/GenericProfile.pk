@@ -38,7 +38,7 @@ def GenericProfile__init_1(this, p_node)
     l_node = 0
     l_nodeList = 0
     l_index = 0
-    jfirst_N71119 = 0
+    jfirst_N76641 = 0
     l_profileNode = 0
     l_genericProfileDataWorkerType = 0
     l_node = p_node
@@ -59,17 +59,17 @@ def GenericProfile__init_1(this, p_node)
         if (jexc != 0) then
             return 0
         end
-        jm_putF_3__hSOS(GenericProfile__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_5e76f9640107b2bb")), jm_getName_0(this)), jr_str(jr_lit("jls_d5d83e041301c7d1"))), jr_strOf(jm_getLength_0(l_nodeList))), this, jr_str(jr_lit("jls_2df6bd72b229b6d4")))
+        jm_putF_3__hSOS(GenericProfile__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_5e76f9640107b2bb")), jm_getName_0(this)), jr_str(jr_lit("jls_d5d83e041301c7d1"))), jr_strOfLong(jm_getLength_0(l_nodeList))), this, jr_str(jr_lit("jls_2df6bd72b229b6d4")))
         if (jexc != 0) then
             return 0
         end
         l_index = 0
-        jfirst_N71119 = 1
+        jfirst_N76641 = 1
         while true do
-            if (not (jfirst_N71119 != 0)) then
+            if (not (jfirst_N76641 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71119 = 0
+            jfirst_N76641 = 0
             if (not (l_index < jm_getLength_0(l_nodeList))) then
                 break
             end
@@ -144,7 +144,7 @@ def GenericProfile__m_getGenericProfileDataWorkerTypeVector_0(this)
     return 0
     return 0
 end
-def GenericProfile__m_add_1__pO(this, p_genericProfileDataWorkerType)
+def GenericProfile__m_add_1__pO__xGenericProfileDataWorkerType(this, p_genericProfileDataWorkerType)
     l_genericProfileDataWorkerType = 0
     l_genericProfileDataWorkerType = p_genericProfileDataWorkerType
         if (not (jm_contains_1__hO__xGenericProfileDataWorkerType(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType) != 0)) then
@@ -156,7 +156,7 @@ def GenericProfile__m_add_1__pO(this, p_genericProfileDataWorkerType)
     return 0
     return 0
 end
-def GenericProfile__m_remove_1__pO(this, p_genericProfileDataWorkerType)
+def GenericProfile__m_remove_1__pO__xGenericProfileDataWorkerType(this, p_genericProfileDataWorkerType)
     l_genericProfileDataWorkerType = 0
     l_genericProfileDataWorkerType = p_genericProfileDataWorkerType
         jm_remove_1__hO__xGenericProfileDataWorkerType(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType)
@@ -166,12 +166,12 @@ def GenericProfile__m_remove_1__pO(this, p_genericProfileDataWorkerType)
     return 0
     return 0
 end
-def GenericProfile__m_toXmlNode_1__pO(this, p_document)
+def GenericProfile__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_size = 0
     l_index = 0
-    jfirst_N71978 = 0
+    jfirst_N77500 = 0
     l_genericProfileDataWorkerType = 0
     l_document = p_document
         l_node = ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String(l_document, GenericProfileData__sget_NAME(), GenericProfile__uget_name(this))
@@ -183,12 +183,12 @@ def GenericProfile__m_toXmlNode_1__pO(this, p_document)
             return 0
         end
         l_index = 0
-        jfirst_N71978 = 1
+        jfirst_N77500 = 1
         while true do
-            if (not (jfirst_N71978 != 0)) then
+            if (not (jfirst_N77500 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71978 = 0
+            jfirst_N77500 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -196,7 +196,7 @@ def GenericProfile__m_toXmlNode_1__pO(this, p_document)
             if (jexc != 0) then
                 break
             end
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_genericProfileDataWorkerType, l_document))
+            jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_genericProfileDataWorkerType, l_document))
             if (jexc != 0) then
                 break
             end
@@ -225,7 +225,7 @@ def GenericProfile__m_getGenericProfileActions_0(this)
     return 0
     return 0
 end
-def GenericProfile__m_setGenericProfileActions_1__pO(this, p_genericProfileActions)
+def GenericProfile__m_setGenericProfileActions_1__pO__xGenericProfileActions(this, p_genericProfileActions)
     l_genericProfileActions = 0
     l_genericProfileActions = p_genericProfileActions
         GenericProfile__uset_genericProfileActions(this, l_genericProfileActions)

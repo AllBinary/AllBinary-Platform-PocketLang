@@ -59,7 +59,7 @@ def BasketReview__m_isValid_0(this)
     return 0
     return 0
 end
-def BasketReview__m_addItem_1__pO(this, p_item)
+def BasketReview__m_addItem_1__pO__xItem(this, p_item)
     l_item = 0
     l_item = p_item
         jm_add_1__hO__xItem(BasketReview__uget_items(this), l_item)
@@ -79,7 +79,7 @@ def BasketReview__m_removeItem_1__pS(this, p_id)
     l_itemArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N72493 = 0
+    jfirst_N74638 = 0
     l_item = 0
     l_id = p_id
         l_itemArray = jm_toArray_0(BasketReview__uget_items(this))
@@ -88,12 +88,12 @@ def BasketReview__m_removeItem_1__pS(this, p_id)
         end
         l_size = jr_alen(l_itemArray)
         l_index = 0
-        jfirst_N72493 = 1
+        jfirst_N74638 = 1
         while true do
-            if (not (jfirst_N72493 != 0)) then
+            if (not (jfirst_N74638 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72493 = 0
+            jfirst_N74638 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -120,7 +120,7 @@ def BasketReview__m_adjustItem_2__pSS(this, p_id, p_num)
     l_itemArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N72864 = 0
+    jfirst_N75009 = 0
     l_item = 0
     l_id = p_id
     l_num = p_num
@@ -130,12 +130,12 @@ def BasketReview__m_adjustItem_2__pSS(this, p_id, p_num)
         end
         l_size = jr_alen(l_itemArray)
         l_index = 0
-        jfirst_N72864 = 1
+        jfirst_N75009 = 1
         while true do
-            if (not (jfirst_N72864 != 0)) then
+            if (not (jfirst_N75009 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72864 = 0
+            jfirst_N75009 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -161,7 +161,7 @@ def BasketReview__m_getTotalWeight_0(this)
     l_itemArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N73276 = 0
+    jfirst_N75421 = 0
     l_item = 0
         l_weightFloat = 0.0
         l_itemArray = jm_toArray_0(BasketReview__uget_items(this))
@@ -170,12 +170,12 @@ def BasketReview__m_getTotalWeight_0(this)
         end
         l_size = jr_alen(l_itemArray)
         l_index = 0
-        jfirst_N73276 = 1
+        jfirst_N75421 = 1
         while true do
-            if (not (jfirst_N73276 != 0)) then
+            if (not (jfirst_N75421 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N73276 = 0
+            jfirst_N75421 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -205,7 +205,7 @@ def BasketReview__m_getIds_0(this)
     l_itemArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N73741 = 0
+    jfirst_N75886 = 0
     l_item = 0
         l_idSet = HashSet__new_0()
         if (jexc != 0) then
@@ -217,12 +217,12 @@ def BasketReview__m_getIds_0(this)
         end
         l_size = jr_alen(l_itemArray)
         l_index = 0
-        jfirst_N73741 = 1
+        jfirst_N75886 = 1
         while true do
-            if (not (jfirst_N73741 != 0)) then
+            if (not (jfirst_N75886 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N73741 = 0
+            jfirst_N75886 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -247,7 +247,7 @@ def BasketReview__m_getNumberOf_1__pS(this, p_id)
     l_itemArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N74071 = 0
+    jfirst_N76216 = 0
     l_item = 0
     l_id = p_id
         l_itemArray = jm_toArray_0(BasketReview__uget_items(this))
@@ -256,12 +256,12 @@ def BasketReview__m_getNumberOf_1__pS(this, p_id)
         end
         l_size = jr_alen(l_itemArray)
         l_index = 0
-        jfirst_N74071 = 1
+        jfirst_N76216 = 1
         while true do
-            if (not (jfirst_N74071 != 0)) then
+            if (not (jfirst_N76216 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N74071 = 0
+            jfirst_N76216 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -280,13 +280,13 @@ def BasketReview__m_getNumberOf_1__pS(this, p_id)
     return 0
     return 0
 end
-def BasketReview__m_toXmlNode_1__pO(this, p_document)
+def BasketReview__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_itemArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N74533 = 0
+    jfirst_N76678 = 0
     l_item = 0
     l_document = p_document
         l_node = jm_createElement_1__hS(l_document, BasketData__sget_BASKET())
@@ -299,12 +299,12 @@ def BasketReview__m_toXmlNode_1__pO(this, p_document)
         end
         l_size = jr_alen(l_itemArray)
         l_index = 0
-        jfirst_N74533 = 1
+        jfirst_N76678 = 1
         while true do
-            if (not (jfirst_N74533 != 0)) then
+            if (not (jfirst_N76678 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N74533 = 0
+            jfirst_N76678 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -312,7 +312,7 @@ def BasketReview__m_toXmlNode_1__pO(this, p_document)
             if (jexc != 0) then
                 break
             end
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(ItemView__new_2(l_item, BasicArrayListD__new_0()), l_document))
+            jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(ItemView__new_2(l_item, BasicArrayListD__new_0()), l_document))
             if (jexc != 0) then
                 break
             end

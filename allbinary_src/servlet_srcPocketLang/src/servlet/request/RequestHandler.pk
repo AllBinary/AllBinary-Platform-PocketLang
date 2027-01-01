@@ -53,7 +53,7 @@ def RequestHandler__new_0()
     return this
     return 0
 end
-def RequestHandler__m_init_1__pO(this, p_config)
+def RequestHandler__m_init_1__pO__xServletConfig(this, p_config)
     l_config = 0
     l_config = p_config
         HttpServlet__m_init_1__hO__xServletConfig(this, l_config)
@@ -67,7 +67,7 @@ def RequestHandler__m_destroy_0(this)
     return 0
     return 0
 end
-def RequestHandler__m_processRequest_2__pOO(this, p_request, p_response)
+def RequestHandler__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse(this, p_request, p_response)
     l_request = 0
     l_response = 0
     l_out = 0
@@ -89,7 +89,7 @@ def RequestHandler__m_processRequest_2__pOO(this, p_request, p_response)
                 break
             end
             if (l_workflowInterface != 0) then
-                jm_print_1__hU(l_out, jm_process_0(l_workflowInterface))
+                jm_print_1__hU__xInteger(l_out, jm_process_0(l_workflowInterface))
                 if (jexc != 0) then
                     break
                 end
@@ -107,26 +107,26 @@ def RequestHandler__m_processRequest_2__pOO(this, p_request, p_response)
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(RequestHandler__uget_logUtil(this), jr_str(jr_lit("jls_531fa6280e9ae682")), this, jr_str(jr_lit("jls_d391f95661861f72")), l_e)
                 if (jexc != 0) then
                     return 0
                 end
             end
-            jm_sendRedirect_1__hU(l_response, jgetf_LICENSEERRORPAGE(jgetf_URLGLOBALS(jgetf_globals(RequestHandler__uget_abcs(this)))))
+            jm_sendRedirect_1__hU(l_response, URLGLOBALS__sget_LICENSEERRORPAGE())
             if (jexc != 0) then
                 return 0
             end
         elif ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(RequestHandler__uget_logUtil(this), jr_str(jr_lit("jls_2ad86cf2e0c72883")), this, jr_str(jr_lit("jls_d391f95661861f72")), l_e)
                 if (jexc != 0) then
                     return 0
                 end
             end
-            jm_sendRedirect_1__hU(l_response, jgetf_ERRORPAGE(jgetf_URLGLOBALS(jgetf_globals(RequestHandler__uget_abcs(this)))))
+            jm_sendRedirect_1__hU(l_response, URLGLOBALS__sget_ERRORPAGE())
             if (jexc != 0) then
                 return 0
             end
@@ -137,7 +137,7 @@ def RequestHandler__m_processRequest_2__pOO(this, p_request, p_response)
     return 0
     return 0
 end
-def RequestHandler__m_doGet_2__pOO(this, p_request, p_response)
+def RequestHandler__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse(this, p_request, p_response)
     l_request = 0
     l_response = 0
     l_request = p_request
@@ -149,7 +149,7 @@ def RequestHandler__m_doGet_2__pOO(this, p_request, p_response)
     return 0
     return 0
 end
-def RequestHandler__m_doPost_2__pOO(this, p_request, p_response)
+def RequestHandler__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse(this, p_request, p_response)
     l_request = 0
     l_response = 0
     l_request = p_request

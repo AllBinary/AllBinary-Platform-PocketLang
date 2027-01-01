@@ -56,7 +56,7 @@ def MeteredGameObject__init_4(this, p_bufferedImage, p_minX, p_maxX, p_y)
     l_maxX = 0
     l_y = 0
     l_index = 0
-    jfirst_N67251 = 0
+    jfirst_N68025 = 0
     l_nominator = 0
     l_bufferedImage = p_bufferedImage
     l_minX = p_minX
@@ -67,7 +67,7 @@ def MeteredGameObject__init_4(this, p_bufferedImage, p_minX, p_maxX, p_y)
         return 0
     end
     MeteredGameObject__initFields(this)
-        jm_setRatios_1__hA(this, jr_newArray(jr_alen(l_bufferedImage)))
+        jm_setRatios_1__hA__xDoubleA(this, jr_newArray(jr_alen(l_bufferedImage)))
         if (jexc != 0) then
             return 0
         end
@@ -83,17 +83,17 @@ def MeteredGameObject__init_4(this, p_bufferedImage, p_minX, p_maxX, p_y)
         if (jexc != 0) then
             return 0
         end
-        jm_setSize_1__hU(this, jlsub(l_maxX, l_minX))
+        jm_setSize_1__hP(this, jlsub(l_maxX, l_minX))
         if (jexc != 0) then
             return 0
         end
         l_index = 0
-        jfirst_N67251 = 1
+        jfirst_N68025 = 1
         while true do
-            if (not (jfirst_N67251 != 0)) then
+            if (not (jfirst_N68025 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N67251 = 0
+            jfirst_N68025 = 0
             if (not (l_index < jr_alen(l_bufferedImage))) then
                 break
             end
@@ -178,7 +178,7 @@ def MeteredGameObject__m_toString_0(this)
     l_stringBuffer = 0
     l_commonSeps = 0
     l_index = 0
-    jfirst_N68308 = 0
+    jfirst_N69082 = 0
         l_stringBuffer = StringMaker__new_0()
         if (jexc != 0) then
             return 0
@@ -196,12 +196,12 @@ def MeteredGameObject__m_toString_0(this)
             return 0
         end
         l_index = 0
-        jfirst_N68308 = 1
+        jfirst_N69082 = 1
         while true do
-            if (not (jfirst_N68308 != 0)) then
+            if (not (jfirst_N69082 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N68308 = 0
+            jfirst_N69082 = 0
             if (not (l_index < jr_alen(jm_getRatios_0(this)))) then
                 break
             end
@@ -247,7 +247,7 @@ def MeteredGameObject__m_toString_0(this)
     return 0
     return 0
 end
-def MeteredGameObject__m_setRatios_1__pA(this, p_ratios)
+def MeteredGameObject__m_setRatios_1__pA__xDoubleA(this, p_ratios)
     l_ratios = 0
     l_ratios = p_ratios
         MeteredGameObject__uset_ratios(this, l_ratios)
@@ -259,7 +259,7 @@ def MeteredGameObject__m_getMinX_0(this)
     return 0
     return 0
 end
-def MeteredGameObject__m_setMinX_1__pO(this, p_minX)
+def MeteredGameObject__m_setMinX_1__pO__xInteger(this, p_minX)
     l_minX = 0
     l_minX = p_minX
         MeteredGameObject__uset_minX(this, l_minX)
@@ -271,7 +271,7 @@ def MeteredGameObject__m_getMaxX_0(this)
     return 0
     return 0
 end
-def MeteredGameObject__m_setMaxX_1__pO(this, p_maxX)
+def MeteredGameObject__m_setMaxX_1__pO__xInteger(this, p_maxX)
     l_maxX = 0
     l_maxX = p_maxX
         MeteredGameObject__uset_maxX(this, l_maxX)
@@ -283,7 +283,7 @@ def MeteredGameObject__m_getY_0(this)
     return 0
     return 0
 end
-def MeteredGameObject__m_setY_1__pO(this, p_y)
+def MeteredGameObject__m_setY_1__pO__xInteger(this, p_y)
     l_y = 0
     l_y = p_y
         MeteredGameObject__uset_y(this, l_y)
@@ -295,7 +295,7 @@ def MeteredGameObject__m_getSize_0(this)
     return 0
     return 0
 end
-def MeteredGameObject__m_setSize_1__pO(this, p_size)
+def MeteredGameObject__m_setSize_1__pO__xInteger(this, p_size)
     l_size = 0
     l_size = p_size
         MeteredGameObject__uset_size(this, l_size)

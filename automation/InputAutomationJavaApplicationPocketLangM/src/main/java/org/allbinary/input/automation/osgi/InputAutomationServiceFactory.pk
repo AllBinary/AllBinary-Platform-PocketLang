@@ -77,7 +77,7 @@ def InputAutomationServiceFactory__s_getInstance_0()
     return 0
     return 0
 end
-def InputAutomationServiceFactory__m_getService_2__pOO(this, p_bundle, p_registration)
+def InputAutomationServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration(this, p_bundle, p_registration)
     l_bundle = 0
     l_registration = 0
     l_bundle = p_bundle
@@ -90,7 +90,7 @@ def InputAutomationServiceFactory__m_getService_2__pOO(this, p_bundle, p_registr
     return 0
     return 0
 end
-def InputAutomationServiceFactory__m_ungetService_3__pOOO(this, p_bundle, p_registration, p_service)
+def InputAutomationServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any(this, p_bundle, p_registration, p_service)
     l_bundle = 0
     l_registration = 0
     l_service = 0

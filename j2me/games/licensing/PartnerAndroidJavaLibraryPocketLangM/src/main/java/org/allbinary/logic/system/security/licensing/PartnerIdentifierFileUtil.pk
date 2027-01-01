@@ -102,7 +102,7 @@ def PartnerIdentifierFileUtil__m_get_0(this)
             if (jexc != 0) then
                 break
             end
-            l_size = jm_read_1__hA(l_inputStreamReader, l_chars)
+            l_size = jm_read_1__hA__xcharA(l_inputStreamReader, l_chars)
             if (jexc != 0) then
                 break
             end
@@ -120,7 +120,9 @@ def PartnerIdentifierFileUtil__m_get_0(this)
             if (jexc != 0) then
                 break
             end
-            return l_partnerString
+            jreturn_N71884 = l_partnerString
+            if jexc != 0 then break end
+            return jreturn_N71884
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

@@ -61,7 +61,7 @@ def NullProgressActivity__new_0()
     return this
     return 0
 end
-def NullProgressActivity__m_runOnUiThread_1__pO(this, p_action)
+def NullProgressActivity__m_runOnUiThread_1__pO__xRunnable(this, p_action)
     l_action = 0
     l_action = p_action
     return 0

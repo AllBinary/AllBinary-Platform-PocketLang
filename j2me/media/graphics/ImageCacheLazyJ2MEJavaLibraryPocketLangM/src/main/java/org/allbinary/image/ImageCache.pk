@@ -191,7 +191,7 @@ def ImageCache__m_firstProcess_0(this)
     return 0
     return 0
 end
-def ImageCache__m_addListener_1__pO(this, p_renderer)
+def ImageCache__m_addListener_1__pO__xAny(this, p_renderer)
     l_renderer = 0
     l_renderer = p_renderer
     return 0
@@ -385,7 +385,7 @@ def ImageCache__m_loadRemainingAnimations_0(this)
     return 0
     return 0
 end
-def ImageCache__m_loadImageForLazyAnimation_1__pO(this, p_lazyImageRotationAnimation)
+def ImageCache__m_loadImageForLazyAnimation_1__pO__xLazyImageRotationAnimation(this, p_lazyImageRotationAnimation)
     l_lazyImageRotationAnimation = 0
     l_image = 0
     l_lazyImageRotationAnimation = p_lazyImageRotationAnimation
@@ -422,7 +422,7 @@ def ImageCache__m_loadNextImage_0(this)
     return 0
     return 0
 end
-def ImageCache__m_loadImage_1__pO(this, p_image)
+def ImageCache__m_loadImage_1__pO__xImage(this, p_image)
     l_image = 0
     l_key = 0
     l_image2 = 0
@@ -453,7 +453,7 @@ def ImageCache__m_loadImage_1__pO(this, p_image)
                     end
                     return 1
                 else
-                    jm_setImage_1__hU(l_image, jm_getImage_0(l_image2))
+                    jm_setImage_1__hU__xAny(l_image, jm_getImage_0(l_image2))
                     if (jexc != 0) then
                         return 0
                     end
@@ -464,12 +464,12 @@ def ImageCache__m_loadImage_1__pO(this, p_image)
     return 0
     return 0
 end
-def ImageCache__m_init_2__pOO(this, p_image, p_image2)
+def ImageCache__m_init_2__pOO__xImage_Image(this, p_image, p_image2)
     l_image = 0
     l_image2 = 0
     l_image = p_image
     l_image2 = p_image2
-        jm_init_1__hU(l_image, jm_getImage_0(l_image2))
+        jm_init_1__hU__xAny(l_image, jm_getImage_0(l_image2))
         if (jexc != 0) then
             return 0
         end
@@ -550,7 +550,7 @@ def ImageCache__m_get_3__pSII(this, p_caller, p_width, p_height)
     return 0
     return 0
 end
-def ImageCache__m_getWithKey_1__pO(this, p_key)
+def ImageCache__m_getWithKey_1__pO__xAny(this, p_key)
     l_key = 0
     l_image = 0
     l_inputStream = 0
@@ -613,13 +613,13 @@ def ImageCache__m_getWithKey_1__pO(this, p_key)
     return 0
     return 0
 end
-def ImageCache__m_getIndex_1__pO(this, p_key)
+def ImageCache__m_getIndex_1__pO__xAny(this, p_key)
     l_key = 0
     l_gdResources = 0
     l_resourceStringArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N99331 = 0
+    jfirst_N99655 = 0
     l_key = p_key
         l_gdResources = GDResources__s_getInstance_0()
         if (jexc != 0) then
@@ -628,12 +628,12 @@ def ImageCache__m_getIndex_1__pO(this, p_key)
         l_resourceStringArray = jgetf_resourceStringArray(l_gdResources)
         l_size = jr_alen(l_resourceStringArray)
         l_index = 0
-        jfirst_N99331 = 1
+        jfirst_N99655 = 1
         while true do
-            if (not (jfirst_N99331 != 0)) then
+            if (not (jfirst_N99655 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N99331 = 0
+            jfirst_N99655 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -655,14 +655,14 @@ def ImageCache__m_getIndex_1__pO(this, p_key)
     return 0
     return 0
 end
-def ImageCache__m_createImageFromInputStream_2__pOO(this, p_key, p_inputStream)
+def ImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream(this, p_key, p_inputStream)
     l_key = 0
     l_inputStream = 0
     l_gdLazyResources = 0
     l_resourceStringArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N99803 = 0
+    jfirst_N100127 = 0
     l_width = 0
     l_height = 0
     l_image = 0
@@ -675,12 +675,12 @@ def ImageCache__m_createImageFromInputStream_2__pOO(this, p_key, p_inputStream)
         l_resourceStringArray = jgetf_requiredResourcesBeforeLoadingArray(l_gdLazyResources)
         l_size = jr_alen(l_resourceStringArray)
         l_index = 0
-        jfirst_N99803 = 1
+        jfirst_N100127 = 1
         while true do
-            if (not (jfirst_N99803 != 0)) then
+            if (not (jfirst_N100127 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N99803 = 0
+            jfirst_N100127 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -731,15 +731,15 @@ def ImageCache__m_createImageLater_3__pSII(this, p_key, p_width, p_height)
     return 0
     return 0
 end
-def ImageCache__m_getAssociated_1__pO(this, p_lazyImageRotationAnimation)
+def ImageCache__m_getAssociated_1__pO__xLazyImageRotationAnimation(this, p_lazyImageRotationAnimation)
     l_lazyImageRotationAnimation = 0
     l_list = 0
     l_lazyImageRotationAnimation2 = 0
     l_size = 0
     l_index = 0
-    jfirst_N100697 = 0
+    jfirst_N101021 = 0
     l_size2 = 0
-    jfirst_N100955 = 0
+    jfirst_N101279 = 0
     l_lazyImageRotationAnimation = p_lazyImageRotationAnimation
         l_list = BasicArrayListD__new_0()
         if (jexc != 0) then
@@ -752,12 +752,12 @@ def ImageCache__m_getAssociated_1__pO(this, p_lazyImageRotationAnimation)
                 return 0
             end
             l_index = 0
-            jfirst_N100697 = 1
+            jfirst_N101021 = 1
             while true do
-                if (not (jfirst_N100697 != 0)) then
+                if (not (jfirst_N101021 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N100697 = 0
+                jfirst_N101021 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -780,16 +780,16 @@ def ImageCache__m_getAssociated_1__pO(this, p_lazyImageRotationAnimation)
                 return 0
             end
             l_index = 0
-            jfirst_N100955 = 1
+            jfirst_N101279 = 1
             while true do
-                if (not (jfirst_N100955 != 0)) then
+                if (not (jfirst_N101279 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N100955 = 0
+                jfirst_N101279 = 0
                 if (not (l_index < l_size2)) then
                     break
                 end
-                jm_remove_1__hU(ImageCache__uget_loadAfterList(this), jm_get_1__hI(l_list, l_index))
+                jm_remove_1__hU__xAny(ImageCache__uget_loadAfterList(this), jm_get_1__hI(l_list, l_index))
                 if (jexc != 0) then
                     break
                 end
@@ -801,7 +801,7 @@ def ImageCache__m_getAssociated_1__pO(this, p_lazyImageRotationAnimation)
     return 0
     return 0
 end
-def ImageCache__m_add_1__pO(this, p_lazyImageRotationAnimation)
+def ImageCache__m_add_1__pO__xLazyImageRotationAnimation(this, p_lazyImageRotationAnimation)
     l_lazyImageRotationAnimation = 0
     l_lazyImageRotationAnimation = p_lazyImageRotationAnimation
         
@@ -812,7 +812,7 @@ def ImageCache__m_add_1__pO(this, p_lazyImageRotationAnimation)
     return 0
     return 0
 end
-def ImageCache__m_insertFirst_1__pO(this, p_lazyImageRotationAnimation)
+def ImageCache__m_insertFirst_1__pO__xLazyImageRotationAnimation(this, p_lazyImageRotationAnimation)
     l_lazyImageRotationAnimation = 0
     l_lazyImageRotationAnimation = p_lazyImageRotationAnimation
         if (jm_contains_1__hO__xLazyImageRotationAnimation(ImageCache__uget_loadNowList(this), l_lazyImageRotationAnimation) != 0) then

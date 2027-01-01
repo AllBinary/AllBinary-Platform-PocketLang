@@ -76,7 +76,7 @@ def PathAnimation__new_2(p_pathFindingLayer, p_linePathAnimation)
     return this
     return 0
 end
-def PathAnimation__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGameLayerManager)
+def PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this, p_allBinaryGameLayerManager)
     l_allBinaryGameLayerManager = 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
         PathAnimation__uset_allBinaryGameLayerManagerP(this, l_allBinaryGameLayerManager)
@@ -87,7 +87,7 @@ def PathAnimation__m_nextFrame_0(this)
     return 0
     return 0
 end
-def PathAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+def PathAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
     l_graphics = 0
     l_x = 0
     l_y = 0
@@ -103,7 +103,7 @@ def PathAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
     l_point = 0
     l_start = 0
     l_index = 0
-    jfirst_N76923 = 0
+    jfirst_N77004 = 0
     l_e = 0
     l_graphics = p_graphics
     l_x = p_x
@@ -141,12 +141,12 @@ def PathAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
                     l_point = 0
                     l_start = ji((l_size - 2))
                     l_index = 0
-                    jfirst_N76923 = 1
+                    jfirst_N77004 = 1
                     while true do
-                        if (not (jfirst_N76923 != 0)) then
+                        if (not (jfirst_N77004 != 0)) then
                             l_index = ji((l_index + 1))
                         end
-                        jfirst_N76923 = 0
+                        jfirst_N77004 = 0
                         if (not (l_index < ji((l_size - 1)))) then
                             break
                         end
@@ -155,7 +155,7 @@ def PathAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
                             if (jexc != 0) then
                                 break
                             end
-                            jm_setBasicColorP3_3__hOUI(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
+                            jm_setBasicColorP3_3__hOUI__xGraphics_BasicColor_int(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
                             if (jexc != 0) then
                                 break
                             end
@@ -164,7 +164,7 @@ def PathAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
                             if (jexc != 0) then
                                 break
                             end
-                            jm_setBasicColorP3_3__hOUI(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
+                            jm_setBasicColorP3_3__hOUI__xGraphics_BasicColor_int(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
                             if (jexc != 0) then
                                 break
                             end
@@ -173,7 +173,7 @@ def PathAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
                             if (jexc != 0) then
                                 break
                             end
-                            jm_setBasicColorP3_3__hOUI(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
+                            jm_setBasicColorP3_3__hOUI__xGraphics_BasicColor_int(PathAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this))
                             if (jexc != 0) then
                                 break
                             end

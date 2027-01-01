@@ -78,11 +78,11 @@ def StylesValidationFactory__m_getInstance_1__pO__xDocument(this, p_document)
     l_commonStrings = 0
     l_nodeList = 0
     l_index = 0
-    jfirst_N70095 = 0
+    jfirst_N71899 = 0
     l_stylesNode = 0
     l_styleNodeList = 0
     l_styleNodesIndex = 0
-    jfirst_N70379 = 0
+    jfirst_N72183 = 0
     l_styleNode = 0
     l_cssElementStyleNodeList = 0
     l_document = p_document
@@ -94,25 +94,25 @@ def StylesValidationFactory__m_getInstance_1__pO__xDocument(this, p_document)
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_32846b43f577ad99")), XmlDocumentHelper__s_toString_1__hO__xDocument(l_document)), this, jgetf_GET_INSTANCE(l_commonStrings))
             if (jexc != 0) then
                 return 0
             end
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-            jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_0f25bc3337cf7f33")), jr_strOf(jm_getLength_0(l_nodeList))), this, jgetf_GET_INSTANCE(l_commonStrings))
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_0f25bc3337cf7f33")), jr_strOfLong(jm_getLength_0(l_nodeList))), this, jgetf_GET_INSTANCE(l_commonStrings))
             if (jexc != 0) then
                 return 0
             end
         end
         l_index = 0
-        jfirst_N70095 = 1
+        jfirst_N71899 = 1
         while true do
-            if (not (jfirst_N70095 != 0)) then
+            if (not (jfirst_N71899 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70095 = 0
+            jfirst_N71899 = 0
             if (not (l_index < jm_getLength_0(l_nodeList))) then
                 break
             end
@@ -124,19 +124,19 @@ def StylesValidationFactory__m_getInstance_1__pO__xDocument(this, p_document)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_439088b13c63a6f2")), jr_strOfLong(jm_size_0(l_styleNodeList))), this, jgetf_GET_INSTANCE(l_commonStrings))
                 if (jexc != 0) then
                     break
                 end
             end
             l_styleNodesIndex = 0
-            jfirst_N70379 = 1
+            jfirst_N72183 = 1
             while true do
-                if (not (jfirst_N70379 != 0)) then
+                if (not (jfirst_N72183 != 0)) then
                     l_styleNodesIndex = ji((l_styleNodesIndex + 1))
                 end
-                jfirst_N70379 = 0
+                jfirst_N72183 = 0
                 if (not (l_styleNodesIndex < jm_size_0(l_styleNodeList))) then
                     break
                 end
@@ -148,7 +148,7 @@ def StylesValidationFactory__m_getInstance_1__pO__xDocument(this, p_document)
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_7d203654f6f2d5ae")), jr_strOfLong(jm_size_0(l_cssElementStyleNodeList))), this, jgetf_GET_INSTANCE(l_commonStrings))
                     if (jexc != 0) then
                         break
@@ -163,7 +163,7 @@ def StylesValidationFactory__m_getInstance_1__pO__xDocument(this, p_document)
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(StylesValidationFactory__uget_logUtil(this), jr_str(jr_lit("jls_b74ea1a5c6d306ed")), this, jgetf_GET_INSTANCE(l_commonStrings))
             if (jexc != 0) then
                 return 0

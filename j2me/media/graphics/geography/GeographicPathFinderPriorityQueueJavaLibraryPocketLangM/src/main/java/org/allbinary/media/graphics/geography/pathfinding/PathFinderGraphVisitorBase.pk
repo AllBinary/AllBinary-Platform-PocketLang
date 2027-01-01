@@ -48,7 +48,7 @@ def PathFinderGraphVisitorBase__new_0()
     return this
     return 0
 end
-def PathFinderGraphVisitorBase__m_visit_3__pOOO(this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList)
+def PathFinderGraphVisitorBase__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList(this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList)
     l_graph = 0
     l_startPathFindingNodeList = 0
     l_endPathFindingNodeList = 0
@@ -62,7 +62,7 @@ def PathFinderGraphVisitorBase__m_visit_3__pOOO(this, p_graph, p_startPathFindin
     return 0
     return 0
 end
-def PathFinderGraphVisitorBase__m_fixPath_3__pOOO(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList)
+def PathFinderGraphVisitorBase__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList)
     l_startPathFindingNodeList = 0
     l_endPathFindingNodeList = 0
     l_pathList = 0
@@ -76,7 +76,7 @@ def PathFinderGraphVisitorBase__m_fixPath_3__pOOO(this, p_startPathFindingNodeLi
     return 0
     return 0
 end
-def PathFinderGraphVisitorBase__m_isValid_1__pO(this, p_graphPath)
+def PathFinderGraphVisitorBase__m_isValid_1__pO__xAny(this, p_graphPath)
     l_graphPath = 0
     l_graphPath = p_graphPath
         jthrow(RuntimeException__new_0())
@@ -86,7 +86,7 @@ def PathFinderGraphVisitorBase__m_isValid_1__pO(this, p_graphPath)
     return 0
     return 0
 end
-def PathFinderGraphVisitorBase__m_getInvalidReason_1__pO(this, p_graphPath)
+def PathFinderGraphVisitorBase__m_getInvalidReason_1__pO__xAny(this, p_graphPath)
     l_graphPath = 0
     l_graphPath = p_graphPath
         jthrow(RuntimeException__new_0())

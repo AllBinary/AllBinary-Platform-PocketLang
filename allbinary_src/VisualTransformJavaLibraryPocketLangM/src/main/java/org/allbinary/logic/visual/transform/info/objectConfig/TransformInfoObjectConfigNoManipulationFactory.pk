@@ -73,7 +73,7 @@ def TransformInfoObjectConfigNoManipulationFactory__new_0()
     return this
     return 0
 end
-def TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO(this, p_transformInfoInterface, p_objectConfigFileAbPath)
+def TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO__xTransformInfoInterface_AbPath(this, p_transformInfoInterface, p_objectConfigFileAbPath)
     l_transformInfoInterface = 0
     l_objectConfigFileAbPath = 0
     l_transformInfoObjectConfigData = 0
@@ -91,7 +91,9 @@ def TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO(this, p
             if (jexc != 0) then
                 break
             end
-            return TransformInfoObjectConfig__new_2(l_transformInfoInterface, DomDocumentHelper__s_create_1__hS(l_data))
+            jreturn_N70217 = TransformInfoObjectConfig__new_2(l_transformInfoInterface, DomDocumentHelper__s_create_1__hS(l_data))
+            if jexc != 0 then break end
+            return jreturn_N70217
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -101,7 +103,7 @@ def TransformInfoObjectConfigNoManipulationFactory__m_getInstance_2__pOO(this, p
             if (jexc != 0) then
                 return 0
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(TransformInfoObjectConfigNoManipulationFactory__uget_logUtil(this), jr_str(jr_lit("jls_c7c4f18e2a2be1a7")), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
                 if (jexc != 0) then
                     return 0

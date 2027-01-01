@@ -40,11 +40,11 @@ def UserConfiguration__init_0(this)
         if (jexc != 0) then
             return 0
         end
-        UserConfiguration__uset_timeCreated(this, TimeCreated__new_1(0))
+        UserConfiguration__uset_timeCreated(this, TimeCreated__new_b_1(0))
         if (jexc != 0) then
             return 0
         end
-        UserConfiguration__uset_timeLastModified(this, TimeLastModified__new_1(0))
+        UserConfiguration__uset_timeLastModified(this, TimeLastModified__new_b_1(0))
         if (jexc != 0) then
             return 0
         end
@@ -101,7 +101,7 @@ def UserConfiguration__m_getUserEmailConfigurationInterface_0(this)
     return 0
     return 0
 end
-def UserConfiguration__m_setUserEmailConfigurationInterface_1__pO(this, p_userEmailConfigurationInterface)
+def UserConfiguration__m_setUserEmailConfigurationInterface_1__pO__xUserEmailConfigurationInterface(this, p_userEmailConfigurationInterface)
     l_userEmailConfigurationInterface = 0
     l_userEmailConfigurationInterface = p_userEmailConfigurationInterface
         UserConfiguration__uset_userEmailConfigurationInterface(this, l_userEmailConfigurationInterface)
@@ -118,14 +118,14 @@ def UserConfiguration__m_getTimeLastModified_0(this)
     return 0
     return 0
 end
-def UserConfiguration__m_setTimeCreated_1__pO(this, p_timeCreated)
+def UserConfiguration__m_setTimeCreated_1__pO__xTimeCreated(this, p_timeCreated)
     l_timeCreated = 0
     l_timeCreated = p_timeCreated
         UserConfiguration__uset_timeCreated(this, l_timeCreated)
     return 0
     return 0
 end
-def UserConfiguration__m_setTimeLastModified_1__pO(this, p_timeLastModified)
+def UserConfiguration__m_setTimeLastModified_1__pO__xTimeLastModified(this, p_timeLastModified)
     l_timeLastModified = 0
     l_timeLastModified = p_timeLastModified
         UserConfiguration__uset_timeLastModified(this, l_timeLastModified)

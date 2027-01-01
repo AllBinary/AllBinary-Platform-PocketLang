@@ -65,7 +65,7 @@ def NoMotionRectangleConstraints__new_0()
     return this
     return 0
 end
-def NoMotionRectangleConstraints__m_isValid_3__pOOO(this, p_frame, p_bufferedImage, p_rectangle)
+def NoMotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle(this, p_frame, p_bufferedImage, p_rectangle)
     l_frame = 0
     l_bufferedImage = 0
     l_rectangle = 0

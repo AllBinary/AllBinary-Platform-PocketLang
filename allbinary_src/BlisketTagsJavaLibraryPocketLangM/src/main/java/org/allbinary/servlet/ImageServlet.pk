@@ -57,7 +57,7 @@ def ImageServlet__new_0()
     return this
     return 0
 end
-def ImageServlet__m_processRequest_2__pOO(this, p_request, p_response)
+def ImageServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse(this, p_request, p_response)
     l_request = 0
     l_response = 0
     l_inputStream = 0
@@ -66,7 +66,7 @@ def ImageServlet__m_processRequest_2__pOO(this, p_request, p_response)
     l_outputStream = 0
     l_byteArray = 0
     l_e = 0
-    jsave_N71279 = 0
+    jsave_N71575 = 0
     l_request = p_request
     l_response = p_response
         l_inputStream = 0
@@ -99,23 +99,26 @@ def ImageServlet__m_processRequest_2__pOO(this, p_request, p_response)
             if (jexc != 0) then
                 break
             end
-            jm_write_1__hA(jm_getOutputStream_0(l_response), l_byteArray)
+            jm_write_1__hA__xbyteA(jm_getOutputStream_0(l_response), l_byteArray)
             if (jexc != 0) then
                 break
             end
             break
         end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(ImageServlet__uget_logUtil(this), jgetf_EXCEPTION(ImageServlet__uget_commonStrings(this)), this, jr_str(jr_lit("jls_d391f95661861f72")), l_e)
                 if (jexc != 0) then
-                    return 0
+                    break
                 end
             end
         end
-        jsave_N71279 = jexc
+            break
+        end
+        jsave_N71575 = jexc
         jexc = 0
             jm_close_1__hU(StreamUtil__s_getInstance_0(), jm_getOutputStream_0(l_response))
             if (jexc != 0) then
@@ -128,7 +131,7 @@ def ImageServlet__m_processRequest_2__pOO(this, p_request, p_response)
                 end
             end
         if (jexc == 0) then
-            jexc = jsave_N71279
+            jexc = jsave_N71575
         end
         if (jexc != 0) then
             return 0
@@ -136,7 +139,7 @@ def ImageServlet__m_processRequest_2__pOO(this, p_request, p_response)
     return 0
     return 0
 end
-def ImageServlet__m_doGet_2__pOO(this, p_request, p_response)
+def ImageServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse(this, p_request, p_response)
     l_request = 0
     l_response = 0
     l_request = p_request
@@ -148,7 +151,7 @@ def ImageServlet__m_doGet_2__pOO(this, p_request, p_response)
     return 0
     return 0
 end
-def ImageServlet__m_doPost_2__pOO(this, p_request, p_response)
+def ImageServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse(this, p_request, p_response)
     l_request = 0
     l_response = 0
     l_request = p_request

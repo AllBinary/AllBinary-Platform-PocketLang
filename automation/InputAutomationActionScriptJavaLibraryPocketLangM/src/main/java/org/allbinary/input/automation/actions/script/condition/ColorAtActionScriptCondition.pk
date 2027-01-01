@@ -56,7 +56,7 @@ def ColorAtActionScriptCondition__init_1(this, p_node)
     l_actionNode = 0
     l_nodeList = 0
     l_index = 0
-    jfirst_N72220 = 0
+    jfirst_N79391 = 0
     l_childNode = 0
     l_locationX = 0
     l_locationY = 0
@@ -81,12 +81,12 @@ def ColorAtActionScriptCondition__init_1(this, p_node)
                 return 0
             end
             l_index = 0
-            jfirst_N72220 = 1
+            jfirst_N79391 = 1
             while true do
-                if (not (jfirst_N72220 != 0)) then
+                if (not (jfirst_N79391 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N72220 = 0
+                jfirst_N79391 = 0
                 if (not (l_index < jm_getLength_0(l_nodeList))) then
                     break
                 end
@@ -117,7 +117,7 @@ def ColorAtActionScriptCondition__init_1(this, p_node)
                     if (jexc != 0) then
                         break
                     end
-                    jm_setMinRed_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
+                    jm_setMinRed_1__hU__xInteger(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
                     if (jexc != 0) then
                         break
                     end
@@ -126,7 +126,7 @@ def ColorAtActionScriptCondition__init_1(this, p_node)
                     if (jexc != 0) then
                         break
                     end
-                    jm_setMaxRed_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
+                    jm_setMaxRed_1__hU__xInteger(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
                     if (jexc != 0) then
                         break
                     end
@@ -135,7 +135,7 @@ def ColorAtActionScriptCondition__init_1(this, p_node)
                     if (jexc != 0) then
                         break
                     end
-                    jm_setMinGreen_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
+                    jm_setMinGreen_1__hU__xInteger(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
                     if (jexc != 0) then
                         break
                     end
@@ -144,7 +144,7 @@ def ColorAtActionScriptCondition__init_1(this, p_node)
                     if (jexc != 0) then
                         break
                     end
-                    jm_setMaxGreen_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
+                    jm_setMaxGreen_1__hU__xInteger(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
                     if (jexc != 0) then
                         break
                     end
@@ -153,7 +153,7 @@ def ColorAtActionScriptCondition__init_1(this, p_node)
                     if (jexc != 0) then
                         break
                     end
-                    jm_setMinBlue_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
+                    jm_setMinBlue_1__hU__xInteger(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
                     if (jexc != 0) then
                         break
                     end
@@ -162,7 +162,7 @@ def ColorAtActionScriptCondition__init_1(this, p_node)
                     if (jexc != 0) then
                         break
                     end
-                    jm_setMaxBlue_1__hU(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
+                    jm_setMaxBlue_1__hU__xInteger(jm_getColorRangeInterface_0(this), Integer__s_valueOfString_1(l_string))
                     if (jexc != 0) then
                         break
                     end
@@ -236,7 +236,7 @@ def ColorAtActionScriptCondition__m_getPoint_0(this)
     return 0
     return 0
 end
-def ColorAtActionScriptCondition__m_setPoint_1__pO(this, p_point)
+def ColorAtActionScriptCondition__m_setPoint_1__pO__xPoint(this, p_point)
     l_point = 0
     l_point = p_point
         ColorAtActionScriptCondition__uset_point(this, l_point)
@@ -297,7 +297,7 @@ def ColorAtActionScriptCondition__m_toHashMap_0(this)
     return 0
     return 0
 end
-def ColorAtActionScriptCondition__m_toXmlNode_1__pO(this, p_document)
+def ColorAtActionScriptCondition__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_document = p_document
@@ -305,7 +305,7 @@ def ColorAtActionScriptCondition__m_toXmlNode_1__pO(this, p_document)
         if (jexc != 0) then
             return 0
         end
-        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, ColorAtActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this)))
+        jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, ColorAtActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this)))
         if (jexc != 0) then
             return 0
         end
@@ -334,7 +334,7 @@ def ColorAtActionScriptCondition__m_shouldProcess_1__pL(this, p_frame)
         if (jexc != 0) then
             return 0
         end
-        l_colorInteger = Integer__s_valueOf_1__hU(jm_getRGB_2__hII(l_bufferedImage, jgetf_x(jm_getPoint_0(this)), jgetf_y(jm_getPoint_0(this))))
+        l_colorInteger = Integer__s_valueOf_1__hI(jm_getRGB_2__hII(l_bufferedImage, jgetf_x(jm_getPoint_0(this)), jgetf_y(jm_getPoint_0(this))))
         if (jexc != 0) then
             return 0
         end
@@ -371,7 +371,7 @@ def ColorAtActionScriptCondition__m_getColorRangeInterface_0(this)
     return 0
     return 0
 end
-def ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO(this, p_colorRangeInterface)
+def ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO__xColorRangeInterface(this, p_colorRangeInterface)
     l_colorRangeInterface = 0
     l_colorRangeInterface = p_colorRangeInterface
         ColorAtActionScriptCondition__uset_colorRangeInterface(this, l_colorRangeInterface)

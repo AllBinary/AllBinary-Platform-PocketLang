@@ -77,7 +77,7 @@ def PathFinder__new_0()
     return this
     return 0
 end
-def PathFinder__m_init_1__pO(this, p_geographicMapInterface)
+def PathFinder__m_init_1__pO__xBasicGeographicMap(this, p_geographicMapInterface)
     l_geographicMapInterface = 0
     l_tiledLayer = 0
     l_basicGeographicMapCellPositionFactory = 0
@@ -85,9 +85,9 @@ def PathFinder__m_init_1__pO(this, p_geographicMapInterface)
     l_sizeX = 0
     l_sizeY = 0
     l_column = 0
-    jfirst_N71817 = 0
+    jfirst_N72715 = 0
     l_row = 0
-    jfirst_N71825 = 0
+    jfirst_N72723 = 0
     l_geographicMapCellType = 0
     l_raceTrackGeographicMapCellType = 0
     l_geographicMapInterface = p_geographicMapInterface
@@ -111,26 +111,26 @@ def PathFinder__m_init_1__pO(this, p_geographicMapInterface)
             return 0
         end
         l_column = 0
-        jfirst_N71817 = 1
+        jfirst_N72715 = 1
         while true do
-            if (not (jfirst_N71817 != 0)) then
+            if (not (jfirst_N72715 != 0)) then
                 l_column = ji((l_column + 1))
             end
-            jfirst_N71817 = 0
+            jfirst_N72715 = 0
             if (not (l_column < l_sizeX)) then
                 break
             end
             l_row = 0
-            jfirst_N71825 = 1
+            jfirst_N72723 = 1
             while true do
-                if (not (jfirst_N71825 != 0)) then
+                if (not (jfirst_N72723 != 0)) then
                     l_row = ji((l_row + 1))
                 end
-                jfirst_N71825 = 0
+                jfirst_N72723 = 0
                 if (not (l_row < l_sizeY)) then
                     break
                 end
-                l_geographicMapCellType = jm_getCellTypeAt_1__hU(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row))
+                l_geographicMapCellType = jm_getCellTypeAt_1__hU__xGeographicMapCellPosition(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row))
                 if (jexc != 0) then
                     break
                 end
@@ -154,7 +154,7 @@ def PathFinder__m_init_1__pO(this, p_geographicMapInterface)
     return 0
     return 0
 end
-def PathFinder__m_searchTotalPath_3__pOOI(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths)
+def PathFinder__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths)
     l_startPathFindingNodeList = 0
     l_endPathFindingNodeList = 0
     l_totalPaths = 0
@@ -164,7 +164,9 @@ def PathFinder__m_searchTotalPath_3__pOOI(this, p_startPathFindingNodeList, p_en
     l_endPathFindingNodeList = p_endPathFindingNodeList
     l_totalPaths = p_totalPaths
         while true do
-            return jm_search_2__hOO__xPathFindingNode_PathFindingNode(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0))
+            jreturn_N73275 = jm_search_2__hOO__xPathFindingNode_PathFindingNode(this, jm_get_1__hI(l_startPathFindingNodeList, 0), jm_get_1__hI(l_endPathFindingNodeList, 0))
+            if jexc != 0 then break end
+            return jreturn_N73275
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -186,7 +188,7 @@ def PathFinder__m_searchTotalPath_3__pOOI(this, p_startPathFindingNodeList, p_en
     return 0
     return 0
 end
-def PathFinder__m_searchTotalPathN_4__pOOIO(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths, p_multipassState)
+def PathFinder__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_totalPaths, p_multipassState)
     l_startPathFindingNodeList = 0
     l_endPathFindingNodeList = 0
     l_totalPaths = 0
@@ -209,14 +211,14 @@ def PathFinder__m_searchTotalPathN_4__pOOIO(this, p_startPathFindingNodeList, p_
     return 0
     return 0
 end
-def PathFinder__m_search_2__pOO(this, p_startPathFindingNode, p_endPathFindingNode)
+def PathFinder__m_search_2__pOO__xPathFindingNode_PathFindingNode(this, p_startPathFindingNode, p_endPathFindingNode)
     l_startPathFindingNode = 0
     l_endPathFindingNode = 0
     l_list = 0
     l_pathList = 0
     l_startPathFindingNode = p_startPathFindingNode
     l_endPathFindingNode = p_endPathFindingNode
-        l_list = jm_findPath_2__hUU(this, jgetf_geographicMapCellPosition(l_startPathFindingNode), jgetf_geographicMapCellPosition(l_endPathFindingNode))
+        l_list = jm_findPath_2__hUU__xGeographicMapCellPosition_GeographicMapCellPosition(this, jgetf_geographicMapCellPosition(l_startPathFindingNode), jgetf_geographicMapCellPosition(l_endPathFindingNode))
         if (jexc != 0) then
             return 0
         end
@@ -232,21 +234,21 @@ def PathFinder__m_search_2__pOO(this, p_startPathFindingNode, p_endPathFindingNo
     return 0
     return 0
 end
-def PathFinder__m_searchStart_3__pOOO(this, p_startPathFindingNode, p_endPathFindingNode, p_multipassState)
+def PathFinder__m_searchStart_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState(this, p_startPathFindingNode, p_endPathFindingNode, p_multipassState)
     l_startPathFindingNode = 0
     l_endPathFindingNode = 0
     l_multipassState = 0
     l_startPathFindingNode = p_startPathFindingNode
     l_endPathFindingNode = p_endPathFindingNode
     l_multipassState = p_multipassState
-        jm_findPathStart_3__hUUO(this, jgetf_geographicMapCellPosition(l_startPathFindingNode), jgetf_geographicMapCellPosition(l_endPathFindingNode), l_multipassState)
+        jm_findPathStart_3__hUUO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState(this, jgetf_geographicMapCellPosition(l_startPathFindingNode), jgetf_geographicMapCellPosition(l_endPathFindingNode), l_multipassState)
         if (jexc != 0) then
             return 0
         end
     return 0
     return 0
 end
-def PathFinder__m_searchN_3__pOOO(this, p_startPathFindingNode, p_endPathFindingNode, p_multipassState)
+def PathFinder__m_searchN_3__pOOO__xPathFindingNode_PathFindingNode_MultipassState(this, p_startPathFindingNode, p_endPathFindingNode, p_multipassState)
     l_startPathFindingNode = 0
     l_endPathFindingNode = 0
     l_multipassState = 0
@@ -255,7 +257,7 @@ def PathFinder__m_searchN_3__pOOO(this, p_startPathFindingNode, p_endPathFinding
     l_startPathFindingNode = p_startPathFindingNode
     l_endPathFindingNode = p_endPathFindingNode
     l_multipassState = p_multipassState
-        l_list = jm_findPathEnd_3__hUUO(this, jgetf_geographicMapCellPosition(l_startPathFindingNode), jgetf_geographicMapCellPosition(l_endPathFindingNode), l_multipassState)
+        l_list = jm_findPathEnd_3__hUUO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState(this, jgetf_geographicMapCellPosition(l_startPathFindingNode), jgetf_geographicMapCellPosition(l_endPathFindingNode), l_multipassState)
         if (jexc != 0) then
             return 0
         end
@@ -276,7 +278,7 @@ def PathFinder__m_searchN_3__pOOO(this, p_startPathFindingNode, p_endPathFinding
     return 0
     return 0
 end
-def PathFinder__m_findPath_2__pOO(this, p_start, p_target)
+def PathFinder__m_findPath_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, p_start, p_target)
     l_start = 0
     l_target = 0
     l_discoveryCalculation = 0
@@ -286,21 +288,21 @@ def PathFinder__m_findPath_2__pOO(this, p_start, p_target)
     l_sizeX = 0
     l_sizeY = 0
     l_column = 0
-    jfirst_N74381 = 0
+    jfirst_N75279 = 0
     l_row = 0
-    jfirst_N74389 = 0
+    jfirst_N75287 = 0
     l_startNode = 0
     l_geographicMapInterface = 0
     l_basicGeographicMapCellPositionFactory = 0
     l_allBinaryTiledLayer = 0
     l_targetNode = 0
     l_current = 0
-    jfirst_N75163 = 0
+    jfirst_N76061 = 0
     l_neighbor = 0
     l_neighborInfo = 0
     l_calculatedCost = 0
-    jfirst_N75390 = 0
-    jfirst_N75398 = 0
+    jfirst_N76288 = 0
+    jfirst_N76296 = 0
     l_start = p_start
     l_target = p_target
         jm_clear_0(PathFinder__uget_openPriorityQueue(this))
@@ -327,22 +329,22 @@ def PathFinder__m_findPath_2__pOO(this, p_start, p_target)
             return 0
         end
         l_column = 0
-        jfirst_N74381 = 1
+        jfirst_N75279 = 1
         while true do
-            if (not (jfirst_N74381 != 0)) then
+            if (not (jfirst_N75279 != 0)) then
                 l_column = ji((l_column + 1))
             end
-            jfirst_N74381 = 0
+            jfirst_N75279 = 0
             if (not (l_column < l_sizeX)) then
                 break
             end
             l_row = 0
-            jfirst_N74389 = 1
+            jfirst_N75287 = 1
             while true do
-                if (not (jfirst_N74389 != 0)) then
+                if (not (jfirst_N75287 != 0)) then
                     l_row = ji((l_row + 1))
                 end
-                jfirst_N74389 = 0
+                jfirst_N75287 = 0
                 if (not (l_row < l_sizeY)) then
                     break
                 end
@@ -386,12 +388,12 @@ def PathFinder__m_findPath_2__pOO(this, p_start, p_target)
             return 0
         end
         l_current = 0
-        jfirst_N75163 = 1
+        jfirst_N76061 = 1
         while true do
-            if ((not (jfirst_N75163 != 0)) and (not (not (jm_isEmpty_0(PathFinder__uget_openPriorityQueue(this)) != 0)))) then
+            if ((not (jfirst_N76061 != 0)) and (not (not (jm_isEmpty_0(PathFinder__uget_openPriorityQueue(this)) != 0)))) then
                 break
             end
-            jfirst_N75163 = 0
+            jfirst_N76061 = 0
             l_current = jm_poll_0(PathFinder__uget_openPriorityQueue(this))
             if (jexc != 0) then
                 break
@@ -407,26 +409,26 @@ def PathFinder__m_findPath_2__pOO(this, p_start, p_target)
             l_neighborInfo = 0
             l_calculatedCost = 0
             l_column = ji((jm_getColumn_0(jgetf_geographicMapCellPosition(l_current)) - 1))
-            jfirst_N75390 = 1
+            jfirst_N76288 = 1
             while true do
-                if (not (jfirst_N75390 != 0)) then
+                if (not (jfirst_N76288 != 0)) then
                     l_column = ji((l_column + 1))
                 end
-                jfirst_N75390 = 0
+                jfirst_N76288 = 0
                 if (not (l_column < ji((jm_getColumn_0(jgetf_geographicMapCellPosition(l_current)) + 2)))) then
                     break
                 end
                 l_row = ji((jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) - 1))
-                jfirst_N75398 = 1
+                jfirst_N76296 = 1
                 while true do
-                    if (not (jfirst_N75398 != 0)) then
+                    if (not (jfirst_N76296 != 0)) then
                         l_row = ji((l_row + 1))
                     end
-                    jfirst_N75398 = 0
+                    jfirst_N76296 = 0
                     if (not (l_row < ji((jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) + 2)))) then
                         break
                     end
-                    if (((((l_column > 0) and (l_row > 0)) and (l_column < jm_getColumns_0(l_allBinaryTiledLayer))) and (l_row < jm_getRows_0(l_allBinaryTiledLayer))) and (jm_isOnMap_1__hU(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row)) != 0)) then
+                    if (((((l_column > 0) and (l_row > 0)) and (l_column < jm_getColumns_0(l_allBinaryTiledLayer))) and (l_row < jm_getRows_0(l_allBinaryTiledLayer))) and (jm_isOnMap_1__hU__xGeographicMapCellPosition(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row)) != 0)) then
                         l_neighbor = jr_aget(jr_aget(PathFinder__uget_costArray(this), l_column), l_row)
                         if (jexc != 0) then
                             break
@@ -440,7 +442,7 @@ def PathFinder__m_findPath_2__pOO(this, p_start, p_target)
                             jsetf_totalCostP(l_neighborInfo, l_calculatedCost)
                             jsetf_parent(l_neighbor, l_current)
                             if (not (jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor) != 0)) then
-                                if (jm_isOfFourDirections_2__hUU(l_geographicMapInterface, jgetf_geographicMapCellPosition(l_current), jgetf_geographicMapCellPosition(l_neighbor)) != 0) then
+                                if (jm_isOfFourDirections_2__hUU__xGeographicMapCellPosition_GeographicMapCellPosition(l_geographicMapInterface, jgetf_geographicMapCellPosition(l_current), jgetf_geographicMapCellPosition(l_neighbor)) != 0) then
                                     jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor)
                                     if (jexc != 0) then
                                         break
@@ -468,7 +470,7 @@ def PathFinder__m_findPath_2__pOO(this, p_start, p_target)
     return 0
     return 0
 end
-def PathFinder__m_findPathStart_3__pOOO(this, p_start, p_target, p_multipassState)
+def PathFinder__m_findPathStart_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState(this, p_start, p_target, p_multipassState)
     l_start = 0
     l_target = 0
     l_multipassState = 0
@@ -479,9 +481,9 @@ def PathFinder__m_findPathStart_3__pOOO(this, p_start, p_target, p_multipassStat
     l_sizeX = 0
     l_sizeY = 0
     l_column = 0
-    jfirst_N76756 = 0
+    jfirst_N77654 = 0
     l_row = 0
-    jfirst_N76764 = 0
+    jfirst_N77662 = 0
     l_startNode = 0
     l_start = p_start
     l_target = p_target
@@ -510,22 +512,22 @@ def PathFinder__m_findPathStart_3__pOOO(this, p_start, p_target, p_multipassStat
             return 0
         end
         l_column = 0
-        jfirst_N76756 = 1
+        jfirst_N77654 = 1
         while true do
-            if (not (jfirst_N76756 != 0)) then
+            if (not (jfirst_N77654 != 0)) then
                 l_column = ji((l_column + 1))
             end
-            jfirst_N76756 = 0
+            jfirst_N77654 = 0
             if (not (l_column < l_sizeX)) then
                 break
             end
             l_row = 0
-            jfirst_N76764 = 1
+            jfirst_N77662 = 1
             while true do
-                if (not (jfirst_N76764 != 0)) then
+                if (not (jfirst_N77662 != 0)) then
                     l_row = ji((l_row + 1))
                 end
-                jfirst_N76764 = 0
+                jfirst_N77662 = 0
                 if (not (l_row < l_sizeY)) then
                     break
                 end
@@ -559,7 +561,7 @@ def PathFinder__m_findPathStart_3__pOOO(this, p_start, p_target, p_multipassStat
     return 0
     return 0
 end
-def PathFinder__m_findPathEnd_3__pOOO(this, p_start, p_target, p_multipassState)
+def PathFinder__m_findPathEnd_3__pOOO__xGeographicMapCellPosition_GeographicMapCellPosition_MultipassState(this, p_start, p_target, p_multipassState)
     l_start = 0
     l_target = 0
     l_multipassState = 0
@@ -569,14 +571,14 @@ def PathFinder__m_findPathEnd_3__pOOO(this, p_start, p_target, p_multipassState)
     l_targetNode = 0
     l_current = 0
     l_total = 0
-    jfirst_N77709 = 0
+    jfirst_N78607 = 0
     l_neighbor = 0
     l_neighborInfo = 0
     l_calculatedCost = 0
     l_column = 0
-    jfirst_N77936 = 0
+    jfirst_N78834 = 0
     l_row = 0
-    jfirst_N77944 = 0
+    jfirst_N78842 = 0
     l_start = p_start
     l_target = p_target
     l_multipassState = p_multipassState
@@ -595,12 +597,12 @@ def PathFinder__m_findPathEnd_3__pOOO(this, p_start, p_target, p_multipassState)
         end
         l_current = 0
         l_total = 0
-        jfirst_N77709 = 1
+        jfirst_N78607 = 1
         while true do
-            if ((not (jfirst_N77709 != 0)) and (not (not (jm_isEmpty_0(PathFinder__uget_openPriorityQueue(this)) != 0)))) then
+            if ((not (jfirst_N78607 != 0)) and (not (not (jm_isEmpty_0(PathFinder__uget_openPriorityQueue(this)) != 0)))) then
                 break
             end
-            jfirst_N77709 = 0
+            jfirst_N78607 = 0
             l_current = jm_poll_0(PathFinder__uget_openPriorityQueue(this))
             if (jexc != 0) then
                 break
@@ -616,26 +618,26 @@ def PathFinder__m_findPathEnd_3__pOOO(this, p_start, p_target, p_multipassState)
             l_neighborInfo = 0
             l_calculatedCost = 0
             l_column = ji((jm_getColumn_0(jgetf_geographicMapCellPosition(l_current)) - 1))
-            jfirst_N77936 = 1
+            jfirst_N78834 = 1
             while true do
-                if (not (jfirst_N77936 != 0)) then
+                if (not (jfirst_N78834 != 0)) then
                     l_column = ji((l_column + 1))
                 end
-                jfirst_N77936 = 0
+                jfirst_N78834 = 0
                 if (not (l_column < ji((jm_getColumn_0(jgetf_geographicMapCellPosition(l_current)) + 2)))) then
                     break
                 end
                 l_row = ji((jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) - 1))
-                jfirst_N77944 = 1
+                jfirst_N78842 = 1
                 while true do
-                    if (not (jfirst_N77944 != 0)) then
+                    if (not (jfirst_N78842 != 0)) then
                         l_row = ji((l_row + 1))
                     end
-                    jfirst_N77944 = 0
+                    jfirst_N78842 = 0
                     if (not (l_row < ji((jm_getRow_0(jgetf_geographicMapCellPosition(l_current)) + 2)))) then
                         break
                     end
-                    if (((((l_column > 0) and (l_row > 0)) and (l_column < jm_getColumns_0(l_allBinaryTiledLayer))) and (l_row < jm_getRows_0(l_allBinaryTiledLayer))) and (jm_isOnMap_1__hU(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row)) != 0)) then
+                    if (((((l_column > 0) and (l_row > 0)) and (l_column < jm_getColumns_0(l_allBinaryTiledLayer))) and (l_row < jm_getRows_0(l_allBinaryTiledLayer))) and (jm_isOnMap_1__hU__xGeographicMapCellPosition(l_geographicMapInterface, jm_getAt_2__hII(l_basicGeographicMapCellPositionFactory, l_column, l_row)) != 0)) then
                         l_neighbor = jr_aget(jr_aget(PathFinder__uget_costArray(this), l_column), l_row)
                         if (jexc != 0) then
                             break
@@ -649,7 +651,7 @@ def PathFinder__m_findPathEnd_3__pOOO(this, p_start, p_target, p_multipassState)
                             jsetf_totalCostP(l_neighborInfo, l_calculatedCost)
                             jsetf_parent(l_neighbor, l_current)
                             if (not (jm_contains_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor) != 0)) then
-                                if (jm_isOfFourDirections_2__hUU(l_geographicMapInterface, jgetf_geographicMapCellPosition(l_current), jgetf_geographicMapCellPosition(l_neighbor)) != 0) then
+                                if (jm_isOfFourDirections_2__hUU__xGeographicMapCellPosition_GeographicMapCellPosition(l_geographicMapInterface, jgetf_geographicMapCellPosition(l_current), jgetf_geographicMapCellPosition(l_neighbor)) != 0) then
                                     jm_add_1__hO__xPathFindingNodeCost(PathFinder__uget_openPriorityQueue(this), l_neighbor)
                                     if (jexc != 0) then
                                         break
@@ -681,7 +683,7 @@ def PathFinder__m_findPathEnd_3__pOOO(this, p_start, p_target, p_multipassState)
     return 0
     return 0
 end
-def PathFinder__m_extractPath_2__pOO(this, p_start, p_current)
+def PathFinder__m_extractPath_2__pOO__xGeographicMapCellPosition_PathFindingNodeCost(this, p_start, p_current)
     l_start = 0
     l_current = 0
     l_path = 0
@@ -692,7 +694,7 @@ def PathFinder__m_extractPath_2__pOO(this, p_start, p_current)
             return 0
         end
         while (jgetf_parent(l_current) != jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) do
-            jm_add_1__hU(l_path, jgetf_geographicMapCellPosition(l_current))
+            jm_add_1__hU__xGeographicMapCellPosition(l_path, jgetf_geographicMapCellPosition(l_current))
             if (jexc != 0) then
                 break
             end

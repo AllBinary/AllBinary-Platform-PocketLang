@@ -49,7 +49,7 @@ def MotionEventProcessor__new_0()
     return this
     return 0
 end
-def MotionEventProcessor__m_process_1__pO(this, p_motionEvent)
+def MotionEventProcessor__m_process_1__pO__xMotionEvent(this, p_motionEvent)
     l_motionEvent = 0
     l_motionEvent = p_motionEvent
     return 0

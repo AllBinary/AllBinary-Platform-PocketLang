@@ -65,7 +65,7 @@ def AbstractInputRobot__m_getHelpSet_0(this)
     return 0
     return 0
 end
-def AbstractInputRobot__m_mouseMove_1__pO(this, p_point)
+def AbstractInputRobot__m_mouseMove_1__pO__xPoint(this, p_point)
     l_point = 0
     l_point = p_point
         jm_mouseMove_2__hII(this, jgetf_x(l_point), jgetf_y(l_point))
@@ -79,7 +79,7 @@ def AbstractInputRobot__m_mouseMove_1__pO(this, p_point)
     return 0
     return 0
 end
-def AbstractInputRobot__m_mouseMoveToTarget_3__pOOO(this, p_rectangle, p_x, p_y)
+def AbstractInputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer(this, p_rectangle, p_x, p_y)
     l_rectangle = 0
     l_x = 0
     l_y = 0
@@ -91,7 +91,7 @@ def AbstractInputRobot__m_mouseMoveToTarget_3__pOOO(this, p_rectangle, p_x, p_y)
         if (jexc != 0) then
             return 0
         end
-        jm_mouseMove_2__hUU(this, jladd(jgetf_x(l_point), l_x), jladd(jgetf_y(l_point), l_y))
+        jm_mouseMove_2__hPP(this, jladd(jgetf_x(l_point), l_x), jladd(jgetf_y(l_point), l_y))
         if (jexc != 0) then
             return 0
         end
@@ -102,7 +102,7 @@ def AbstractInputRobot__m_mouseMoveToTarget_3__pOOO(this, p_rectangle, p_x, p_y)
     return 0
     return 0
 end
-def AbstractInputRobot__m_mouseMoveToTarget_1__pO(this, p_rectangle)
+def AbstractInputRobot__m_mouseMoveToTarget_1__pO__xRectangle(this, p_rectangle)
     l_rectangle = 0
     l_rectangle = p_rectangle
         jm_mouseMoveToTarget_3__hOII__xRectangle_int_int(this, l_rectangle, 0, 0)
@@ -112,7 +112,7 @@ def AbstractInputRobot__m_mouseMoveToTarget_1__pO(this, p_rectangle)
     return 0
     return 0
 end
-def AbstractInputRobot__m_mouseMove_2__pOO(this, p_x, p_y)
+def AbstractInputRobot__m_mouseMove_2__pOO__xInteger_Integer(this, p_x, p_y)
     l_x = 0
     l_y = 0
     l_x = p_x
@@ -124,7 +124,7 @@ def AbstractInputRobot__m_mouseMove_2__pOO(this, p_x, p_y)
     return 0
     return 0
 end
-def AbstractInputRobot__m_setHelpSet_1__pO(this, p_helpSet)
+def AbstractInputRobot__m_setHelpSet_1__pO__xHelpSet(this, p_helpSet)
     l_helpSet = 0
     l_helpSet = p_helpSet
         AbstractInputRobot__uset_helpSet(this, l_helpSet)

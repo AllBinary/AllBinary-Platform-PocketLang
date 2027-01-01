@@ -66,7 +66,7 @@ def ImageComparatorConstraints__m_getAvoidVector_0(this)
     return 0
     return 0
 end
-def ImageComparatorConstraints__m_isColorAllowed_3__pIOO(this, p_frame, p_point, p_color)
+def ImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color(this, p_frame, p_point, p_color)
     l_frame = 0
     l_point = 0
     l_color = 0
@@ -86,7 +86,7 @@ def ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xRectang
     l_avoidVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N69179 = 0
+    jfirst_N70718 = 0
     l_avoidRectangle = 0
     l_rectangle = p_rectangle
         l_isCollsionWithAvoidRectangles = 0
@@ -99,12 +99,12 @@ def ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xRectang
             return 0
         end
         l_index = 0
-        jfirst_N69179 = 1
+        jfirst_N70718 = 1
         while true do
-            if (not (jfirst_N69179 != 0)) then
+            if (not (jfirst_N70718 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69179 = 0
+            jfirst_N70718 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -129,7 +129,7 @@ def ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xGPoint(
     l_avoidVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N69566 = 0
+    jfirst_N71105 = 0
     l_avoidRectangle = 0
     l_point = p_point
         l_isCollsionWithAvoidRectangles = 0
@@ -142,12 +142,12 @@ def ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xGPoint(
             return 0
         end
         l_index = 0
-        jfirst_N69566 = 1
+        jfirst_N71105 = 1
         while true do
-            if (not (jfirst_N69566 != 0)) then
+            if (not (jfirst_N71105 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69566 = 0
+            jfirst_N71105 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -167,7 +167,7 @@ def ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xGPoint(
     return 0
     return 0
 end
-def ImageComparatorConstraints__m_setAvoidVector_1__pO(this, p_avoidVector)
+def ImageComparatorConstraints__m_setAvoidVector_1__pO__xBasicArrayList(this, p_avoidVector)
     l_avoidVector = 0
     l_avoidVector = p_avoidVector
         ImageComparatorConstraints__uset_avoidVector(this, l_avoidVector)
@@ -203,7 +203,7 @@ def ImageComparatorConstraints__m_isFrameAllowed_1__pI(this, p_frame)
     return 0
     return 0
 end
-def ImageComparatorConstraints__m_isImageValid_1__pO(this, p_bufferedImage)
+def ImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage(this, p_bufferedImage)
     l_bufferedImage = 0
     l_bufferedImage = p_bufferedImage
         jthrow(RuntimeException__new_0())
@@ -217,7 +217,7 @@ def ImageComparatorConstraints__m_log_0(this)
     l_avoidVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N70439 = 0
+    jfirst_N71978 = 0
     l_avoidRectangle = 0
         l_avoidVector = jm_getAvoidVector_0(this)
         if (jexc != 0) then
@@ -228,12 +228,12 @@ def ImageComparatorConstraints__m_log_0(this)
             return 0
         end
         l_index = 0
-        jfirst_N70439 = 1
+        jfirst_N71978 = 1
         while true do
-            if (not (jfirst_N70439 != 0)) then
+            if (not (jfirst_N71978 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70439 = 0
+            jfirst_N71978 = 0
             if (not (l_index < l_size)) then
                 break
             end

@@ -48,7 +48,7 @@ def NoGeographicMapCellPositionFactoryInitVisitor__new_0()
     return this
     return 0
 end
-def NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO(this, p_tiledLayer, p_cellPosition)
+def NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition(this, p_tiledLayer, p_cellPosition)
     l_tiledLayer = 0
     l_cellPosition = 0
     l_tiledLayer = p_tiledLayer

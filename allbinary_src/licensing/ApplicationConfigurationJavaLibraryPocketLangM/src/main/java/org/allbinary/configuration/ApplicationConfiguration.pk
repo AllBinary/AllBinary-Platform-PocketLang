@@ -204,7 +204,7 @@ def ApplicationConfiguration__m_write_0(this)
     l_fileOutputStream = 0
     l_dataOutputStream = 0
     l_e = 0
-    jsave_N73076 = 0
+    jsave_N73399 = 0
         l_closeable = NullCloseable__sget_NULL_CLOSEABLE()
         while true do
             jm_putF_3__hSOS(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_6bcb755cd2c2cbdb")), jm_toString_0(this)), this, jr_str(jr_lit("jls_80d0afcb851477df")))
@@ -263,22 +263,25 @@ def ApplicationConfiguration__m_write_0(this)
             end
             break
         end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             jthrow(l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N73076 = jexc
+            break
+        end
+        jsave_N73399 = jexc
         jexc = 0
             jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable)
             if (jexc != 0) then
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N73076
+            jexc = jsave_N73399
         end
         if (jexc != 0) then
             return 0
@@ -286,7 +289,7 @@ def ApplicationConfiguration__m_write_0(this)
     return 0
     return 0
 end
-def ApplicationConfiguration__m_update_1__pO(this, p_gameFeature)
+def ApplicationConfiguration__m_update_1__pO__xFeature(this, p_gameFeature)
     l_gameFeature = 0
     l_features = 0
     l_gameFeature = p_gameFeature

@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.game.terrain
 # jclass TerrainEventCircularStaticPool extends Object
-# jfield TerrainEventCircularStaticPool EVENT_POOL
+# jfield TerrainEventCircularStaticPool lockObject EVENT_POOL
 TerrainEventCircularStaticPool__sinit = 0
 TerrainEventCircularStaticPool__sv_instance = 0
 def TerrainEventCircularStaticPool__sget_instance()
@@ -40,6 +40,10 @@ def TerrainEventCircularStaticPool__clinit()
     return 0
 end
 def TerrainEventCircularStaticPool__initFields(this)
+    TerrainEventCircularStaticPool__uset_lockObject(this, Object__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     TerrainEventCircularStaticPool__uset_EVENT_POOL(this, AllBinaryEventCircularPool__new_1(20))
     if (jexc != 0) then
         return 0
@@ -80,19 +84,20 @@ def TerrainEventCircularStaticPool__m_init_0(this)
     return 0
     return 0
 end
-def TerrainEventCircularStaticPool__m_getNext_1__pO(this, p_basicTerrainInfo)
+def TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo(this, p_basicTerrainInfo)
     l_basicTerrainInfo = 0
     l_trackingEvent = 0
     l_basicTerrainInfo = p_basicTerrainInfo
-        l_trackingEvent = jm_getNextInstance_0(TerrainEventCircularStaticPool__uget_EVENT_POOL(this))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo(l_trackingEvent, l_basicTerrainInfo)
-        if (jexc != 0) then
-            return 0
-        end
-        return l_trackingEvent
+        
+            l_trackingEvent = jm_getNextInstance_0(TerrainEventCircularStaticPool__uget_EVENT_POOL(this))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo(l_trackingEvent, l_basicTerrainInfo)
+            if (jexc != 0) then
+                return 0
+            end
+            return l_trackingEvent
     return 0
     return 0
 end

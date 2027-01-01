@@ -74,7 +74,7 @@ def VisualWaypointLayer__m_createHudPaintable_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_setBasicColorP_1__hU(l_rtsLayerHudPaintable, jm_getForegroundBasicColor_0(VisualWaypointLayer__uget_allBinaryGameLayerManagerP(this)))
+        jm_setBasicColorP_1__hU__xBasicColor(l_rtsLayerHudPaintable, jm_getForegroundBasicColor_0(VisualWaypointLayer__uget_allBinaryGameLayerManagerP(this)))
         if (jexc != 0) then
             return 0
         end

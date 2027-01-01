@@ -72,7 +72,7 @@ def OpenGLESGraphicsCompositeFactory__s_getInstance_0()
     return 0
     return 0
 end
-def OpenGLESGraphicsCompositeFactory__m_set_1__pO(this, p_openGLESGraphicsFactory)
+def OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory(this, p_openGLESGraphicsFactory)
     l_openGLESGraphicsFactory = 0
     l_openGLESGraphicsFactory = p_openGLESGraphicsFactory
         OpenGLESGraphicsCompositeFactory__uset_openGLESGraphicsFactory(this, l_openGLESGraphicsFactory)

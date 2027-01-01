@@ -58,7 +58,7 @@ def InputAutomationModuleServiceFactory__new_0()
     return this
     return 0
 end
-def InputAutomationModuleServiceFactory__m_getService_2__pOO(this, p_bundle, p_registration)
+def InputAutomationModuleServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration(this, p_bundle, p_registration)
     l_bundle = 0
     l_registration = 0
     l_bundle = p_bundle
@@ -71,7 +71,7 @@ def InputAutomationModuleServiceFactory__m_getService_2__pOO(this, p_bundle, p_r
     return 0
     return 0
 end
-def InputAutomationModuleServiceFactory__m_ungetService_3__pOOO(this, p_bundle, p_registration, p_service)
+def InputAutomationModuleServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any(this, p_bundle, p_registration, p_service)
     l_bundle = 0
     l_registration = 0
     l_service = 0
@@ -86,7 +86,7 @@ def InputAutomationModuleServiceFactory__m_getInputAutomationModuleInterfaceArra
     return 0
     return 0
 end
-def InputAutomationModuleServiceFactory__m_setInputAutomationModuleInterfaceArray_1__pA(this, p_inputAutomationModuleInterfaceArray)
+def InputAutomationModuleServiceFactory__m_setInputAutomationModuleInterfaceArray_1__pA__xInputAutomationModuleFactoryInterfaceA(this, p_inputAutomationModuleInterfaceArray)
     l_inputAutomationModuleInterfaceArray = 0
     l_inputAutomationModuleInterfaceArray = p_inputAutomationModuleInterfaceArray
         InputAutomationModuleServiceFactory__uset_inputAutomationModuleInterfaceArray(this, l_inputAutomationModuleInterfaceArray)

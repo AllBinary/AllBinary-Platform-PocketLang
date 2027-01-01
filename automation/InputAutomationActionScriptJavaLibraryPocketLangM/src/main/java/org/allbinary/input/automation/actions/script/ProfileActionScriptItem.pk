@@ -290,7 +290,7 @@ def ProfileActionScriptItem__m_init_0(this)
     return 0
     return 0
 end
-def ProfileActionScriptItem__m_process_1__pO(this, p_frame)
+def ProfileActionScriptItem__m_process_1__pO__xLong(this, p_frame)
     l_frame = 0
     l_frame = p_frame
         jthrow(RuntimeException__new_0())
@@ -313,7 +313,7 @@ def ProfileActionScriptItem__m_showDialog_0(this)
     return 0
     return 0
 end
-def ProfileActionScriptItem__m_actionPerformed_1__pO(this, p_actionEvent)
+def ProfileActionScriptItem__m_actionPerformed_1__pO__xActionEvent(this, p_actionEvent)
     l_actionEvent = 0
     l_actionEvent = p_actionEvent
         if (jm_compareTo_1__hS(jm_getActionCommand_0(l_actionEvent), ProfileActionScriptItem__sget_EDIT()) == 0) then
@@ -325,7 +325,7 @@ def ProfileActionScriptItem__m_actionPerformed_1__pO(this, p_actionEvent)
     return 0
     return 0
 end
-def ProfileActionScriptItem__m_setJPopupMenu_1__pO(this, p_jPopupMenu)
+def ProfileActionScriptItem__m_setJPopupMenu_1__pO__xJPopupMenu(this, p_jPopupMenu)
     l_jPopupMenu = 0
     l_jPopupMenu = p_jPopupMenu
         ProfileActionScriptItem__uset_jPopupMenu(this, l_jPopupMenu)

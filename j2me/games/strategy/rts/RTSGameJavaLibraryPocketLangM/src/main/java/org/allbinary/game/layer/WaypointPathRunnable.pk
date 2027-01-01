@@ -60,7 +60,7 @@ def WaypointPathRunnable__m_run_0(this)
     l_e = 0
     l_commonStrings = 0
         while true do
-            jm_start_1__hU(jm_getWaypointRunnableLogHelper_0(WaypointPathRunnable__uget_pathFindingLayer(this)), WaypointPathRunnable__uget_pathFindingLayer(this))
+            jm_start_1__hU__xPathFindingLayerInterface(jm_getWaypointRunnableLogHelper_0(WaypointPathRunnable__uget_pathFindingLayer(this)), WaypointPathRunnable__uget_pathFindingLayer(this))
             if (jexc != 0) then
                 break
             end
@@ -82,11 +82,11 @@ def WaypointPathRunnable__m_run_0(this)
             if (jexc != 0) then
                 break
             end
-            jm_end_1__hU(jm_getWaypointRunnableLogHelper_0(WaypointPathRunnable__uget_pathFindingLayer(this)), WaypointPathRunnable__uget_pathFindingLayer(this))
+            jm_end_1__hU__xPathFindingLayerInterface(jm_getWaypointRunnableLogHelper_0(WaypointPathRunnable__uget_pathFindingLayer(this)), WaypointPathRunnable__uget_pathFindingLayer(this))
             if (jexc != 0) then
                 break
             end
-            Thread__s_sleep_1__hU(jladd(15, (ji(jr_imul(WaypointPathRunnable__uget_priorityP(this), 2)))))
+            Thread__s_sleep_1__hP(jladd(15, (ji(jr_imul(WaypointPathRunnable__uget_priorityP(this), 2)))))
             if (jexc != 0) then
                 break
             end

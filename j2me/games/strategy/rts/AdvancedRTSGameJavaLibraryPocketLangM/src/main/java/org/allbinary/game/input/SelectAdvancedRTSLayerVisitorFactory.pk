@@ -68,7 +68,7 @@ def SelectAdvancedRTSLayerVisitorFactory__new_0()
     return this
     return 0
 end
-def SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO(this, p_selectedRTSLayersPlayerGameInput)
+def SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput(this, p_selectedRTSLayersPlayerGameInput)
     l_selectedRTSLayersPlayerGameInput = 0
     l_selectedRTSLayersPlayerGameInput = p_selectedRTSLayersPlayerGameInput
         return SelectAdvancedRTSLayerVisitor__new_1(l_selectedRTSLayersPlayerGameInput)

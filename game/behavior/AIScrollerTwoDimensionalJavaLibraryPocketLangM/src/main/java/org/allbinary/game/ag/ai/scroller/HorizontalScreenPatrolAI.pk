@@ -107,7 +107,7 @@ def HorizontalScreenPatrolAI__new_3(p_hashtable, p_ownerLayerInterface, p_gameIn
     return this
     return 0
 end
-def HorizontalScreenPatrolAI__m_processAI_1__pO(this, p_allBinaryLayerManager)
+def HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
     l_allBinaryLayerManager = 0
     l_layerInterface = 0
     l_currentOwnerLayerX = 0

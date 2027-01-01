@@ -66,7 +66,7 @@ def InventoryEntity__new_0()
     return this
     return 0
 end
-def InventoryEntity__m_insert_1__pO(this, p_values)
+def InventoryEntity__m_insert_1__pO__xBasicArrayList(this, p_values)
     l_values = 0
     l_e = 0
     l_values = p_values
@@ -75,7 +75,7 @@ def InventoryEntity__m_insert_1__pO(this, p_values)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOU(InventoryEntity__uget_logUtil(this), jgetf_SUCCESS(InventoryEntity__uget_commonStrings(this)), this, InventoryEntity__uget_INSERT(this))
                 if (jexc != 0) then
                     break
@@ -86,7 +86,7 @@ def InventoryEntity__m_insert_1__pO(this, p_values)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOUU(InventoryEntity__uget_logUtil(this), jgetf_FAILURE(InventoryEntity__uget_commonStrings(this)), this, InventoryEntity__uget_INSERT(this), l_e)
                 if (jexc != 0) then
                     return 0
@@ -108,7 +108,7 @@ def InventoryEntity__m_delete_1__pS(this, p_value)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(InventoryEntity__uget_logUtil(this), jgetf_SUCCESS(InventoryEntity__uget_commonStrings(this)), this, jgetf_delete(InventoryEntity__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
@@ -119,7 +119,7 @@ def InventoryEntity__m_delete_1__pS(this, p_value)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(InventoryEntity__uget_logUtil(this), jgetf_FAILURE(InventoryEntity__uget_commonStrings(this)), this, jgetf_delete(InventoryEntity__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -132,18 +132,18 @@ def InventoryEntity__m_delete_1__pS(this, p_value)
     return 0
     return 0
 end
-def InventoryEntity__m_getItems_1__pO(this, p_storeFrontInterface)
+def InventoryEntity__m_getItems_1__pO__xStoreFrontInterface(this, p_storeFrontInterface)
     l_storeFrontInterface = 0
     l_itemVector = 0
     l_keysAndValues = 0
     l_itemHashMapVector = 0
     l_size = 0
     l_i = 0
-    jfirst_N76006 = 0
+    jfirst_N76721 = 0
     l_itemHashMap = 0
     l_category = 0
     l_storeFrontInterface = p_storeFrontInterface
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(InventoryEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_78332abfc81e17c1")), jm_getName_0(l_storeFrontInterface)), this, jr_str(jr_lit("jls_17aed68704acc77d")))
             if (jexc != 0) then
                 return 0
@@ -166,12 +166,12 @@ def InventoryEntity__m_getItems_1__pO(this, p_storeFrontInterface)
             return 0
         end
         l_i = 0
-        jfirst_N76006 = 1
+        jfirst_N76721 = 1
         while true do
-            if (not (jfirst_N76006 != 0)) then
+            if (not (jfirst_N76721 != 0)) then
                 l_i = ji((l_i + 1))
             end
-            jfirst_N76006 = 0
+            jfirst_N76721 = 0
             if (not (l_i < l_size)) then
                 break
             end
@@ -180,7 +180,7 @@ def InventoryEntity__m_getItems_1__pO(this, p_storeFrontInterface)
                 break
             end
             if (l_itemHashMap != 0) then
-                l_category = jm_get_1__hU(l_itemHashMap, jgetf_CATEGORY(InventoryEntity__uget_basicItemData(this)))
+                l_category = jm_get_1__hU__xString(l_itemHashMap, jgetf_CATEGORY(InventoryEntity__uget_basicItemData(this)))
                 if (jexc != 0) then
                     break
                 end
@@ -361,7 +361,7 @@ def InventoryEntity__m_createTableStatement_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hU(l_stringBuffer, jgetf_CATEGORY(InventoryEntity__uget_basicItemData(this)))
+        jm_append_1__hU__xString(l_stringBuffer, jgetf_CATEGORY(InventoryEntity__uget_basicItemData(this)))
         if (jexc != 0) then
             return 0
         end
@@ -502,7 +502,7 @@ def InventoryEntity__m_createTable_0(this)
     return 0
     return 0
 end
-def InventoryEntity__m_update_1__pO(this, p_updatedValues)
+def InventoryEntity__m_update_1__pO__xHashMap(this, p_updatedValues)
     l_updatedValues = 0
     l_updatedValues = p_updatedValues
         AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, jgetf_ID(InventoryEntity__uget_basicItemData(this)), jm_get_1__hS(l_updatedValues, jgetf_ID(InventoryEntity__uget_basicItemData(this))), l_updatedValues)

@@ -74,7 +74,7 @@ def UnitItemArrayFactory__new_1(p_resources)
     return this
     return 0
 end
-def UnitItemArrayFactory__m_createFlagItem_2__pOO(this, p_flagResources, p_layerInterfaceFactoryInterface)
+def UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface(this, p_flagResources, p_layerInterfaceFactoryInterface)
     l_flagResources = 0
     l_layerInterfaceFactoryInterface = 0
     l_name = 0
@@ -96,7 +96,7 @@ def UnitItemArrayFactory__m_createFlagItem_2__pOO(this, p_flagResources, p_layer
     return 0
     return 0
 end
-def UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO(this, p_flagResources, p_name, p_layerInterfaceFactoryInterface)
+def UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface(this, p_flagResources, p_name, p_layerInterfaceFactoryInterface)
     l_flagResources = 0
     l_name = 0
     l_layerInterfaceFactoryInterface = 0
@@ -132,18 +132,18 @@ def UnitItemArrayFactory__m_getResources_0(this)
     return 0
     return 0
 end
-def UnitItemArrayFactory__m_indexOf_1__pO(this, p_basicGameResources)
+def UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources(this, p_basicGameResources)
     l_basicGameResources = 0
     l_index = 0
-    jfirst_N78920 = 0
+    jfirst_N79104 = 0
     l_basicGameResources = p_basicGameResources
         l_index = ji((jr_alen(UnitItemArrayFactory__uget_resources(this)) - 1))
-        jfirst_N78920 = 1
+        jfirst_N79104 = 1
         while true do
-            if (not (jfirst_N78920 != 0)) then
+            if (not (jfirst_N79104 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N78920 = 0
+            jfirst_N79104 = 0
             if (not (l_index >= 0)) then
                 break
             end

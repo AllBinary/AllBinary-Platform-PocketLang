@@ -53,7 +53,7 @@ def TouchButtonsListBuilder__new_0()
     return this
     return 0
 end
-def TouchButtonsListBuilder__m_addList_1__pO(this, p_list)
+def TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList(this, p_list)
     l_list = 0
     l_size = 0
     l_baseTouchInput = 0
@@ -79,7 +79,7 @@ def TouchButtonsListBuilder__m_addList_1__pO(this, p_list)
             if (jexc != 0) then
                 break
             end
-            jm_addAllList_1__hU(l_list, jm_getList_0(l_baseTouchInput))
+            jm_addAllList_1__hU__xBasicArrayList(l_list, jm_getList_0(l_baseTouchInput))
             if (jexc != 0) then
                 break
             end
@@ -90,7 +90,7 @@ def TouchButtonsListBuilder__m_addList_1__pO(this, p_list)
     return 0
     return 0
 end
-def TouchButtonsListBuilder__m_add_1__pO(this, p_baseTouchInput)
+def TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput(this, p_baseTouchInput)
     l_baseTouchInput = 0
     l_baseTouchInput = p_baseTouchInput
         jm_add_1__hO__xBaseTouchInput(TouchButtonsListBuilder__uget_baseTouchInputList(this), l_baseTouchInput)

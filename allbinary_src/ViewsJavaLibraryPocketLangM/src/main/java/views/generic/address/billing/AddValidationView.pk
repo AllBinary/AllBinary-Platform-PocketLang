@@ -52,7 +52,7 @@ def AddValidationView__new_1(p_transformInfoInterface)
     return 0
 end
 def AddValidationView__m_isValid_0(this)
-        AddValidationView__uset_streetAddress(this, StreetAddress__new_1(jm_getRequest_0(this)))
+        AddValidationView__uset_streetAddress(this, StreetAddress__new_c_1(jm_getRequest_0(this)))
         if (jexc != 0) then
             return 0
         end
@@ -73,7 +73,7 @@ def AddValidationView__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def AddValidationView__m_toValidationInfoNode_1__pO(this, p_document)
+def AddValidationView__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0

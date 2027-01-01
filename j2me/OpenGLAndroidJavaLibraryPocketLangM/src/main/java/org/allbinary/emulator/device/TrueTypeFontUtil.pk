@@ -101,7 +101,7 @@ def TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this)
             if (jexc != 0) then
                 break
             end
-            l_path = jr_concat(jr_strOf(jm_getAbsolutePath_0(l_file)), jgetf_FONT_ATLAS(CanvasStrings__s_getInstance_0()))
+            l_path = jr_concat(jm_getAbsolutePath_0(l_file), jgetf_FONT_ATLAS(CanvasStrings__s_getInstance_0()))
             if (jexc != 0) then
                 break
             end
@@ -141,7 +141,7 @@ def TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this)
     return 0
     return 0
 end
-def TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this, p_gl, p_filename, p_cellSize, p_basicColor)
+def TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor(this, p_gl, p_filename, p_cellSize, p_basicColor)
     l_gl = 0
     l_filename = 0
     l_cellSize = 0
@@ -162,7 +162,7 @@ def TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this, p_gl, p_filename, p_cellS
     l_x = 0
     l_y = 0
     l_index = 0
-    jfirst_N84472 = 0
+    jfirst_N85315 = 0
     l_image = 0
     l_gl = p_gl
     l_filename = p_filename
@@ -176,7 +176,7 @@ def TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this, p_gl, p_filename, p_cellS
             l_cellsPerRow6 = ji(jr_imul(TrueTypeFontUtil__uget_CELLS_PER_ROW(this), 6))
             l_cellsPerRow7 = ji(jr_imul(TrueTypeFontUtil__uget_CELLS_PER_ROW(this), 7))
             l_typeface = Typeface__sget_DEFAULT()
-            l_textureSize = jm_getAsTextureSize_1__hU(this, ji(jr_imul(TrueTypeFontUtil__uget_CELLS_PER_ROW(this), l_cellSize)))
+            l_textureSize = jm_getAsTextureSize_1__hP(this, ji(jr_imul(TrueTypeFontUtil__uget_CELLS_PER_ROW(this), l_cellSize)))
             if (jexc != 0) then
                 return 0
             end
@@ -216,12 +216,12 @@ def TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this, p_gl, p_filename, p_cellS
             l_x = 0
             l_y = 0
             l_index = 0
-            jfirst_N84472 = 1
+            jfirst_N85315 = 1
             while true do
-                if (not (jfirst_N84472 != 0)) then
+                if (not (jfirst_N85315 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N84472 = 0
+                jfirst_N85315 = 0
                 if (not (l_index < TrueTypeFontUtil__uget_size(this))) then
                     break
                 end
@@ -229,7 +229,7 @@ def TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this, p_gl, p_filename, p_cellS
                 if (jexc != 0) then
                     break
                 end
-                jm_getTextBounds_4__hUIIO(l_paint, TrueTypeFontUtil__uget_characterArray(this), 0, 1, l_bounds)
+                jm_getTextBounds_4__hUIIO__xcharA_int_int_Rect(l_paint, TrueTypeFontUtil__uget_characterArray(this), 0, 1, l_bounds)
                 if (jexc != 0) then
                     break
                 end
@@ -270,7 +270,7 @@ def TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this, p_gl, p_filename, p_cellS
                 end
                 l_y = ji((l_y + l_cellSize))
                 l_y = ji((l_y - (jishr(l_cellSize, 2))))
-                jm_drawText_6__hUIIDDO(l_canvas, TrueTypeFontUtil__uget_characterArray(this), 0, 1, jr_f32((jr_f32(l_x) - 3.0)), jr_f32((jr_f32(l_y) - 6.0)), l_paint)
+                jm_drawText_6__hUIIDDO__xcharA_int_int_float_float_Paint(l_canvas, TrueTypeFontUtil__uget_characterArray(this), 0, 1, jr_f32((jr_f32(l_x) - 3.0)), jr_f32((jr_f32(l_y) - 6.0)), l_paint)
                 if (jexc != 0) then
                     break
                 end
@@ -304,7 +304,7 @@ def TrueTypeFontUtil__m_getFontWidths_2__pSI(this, p_filename, p_fontSize)
     l_paint = 0
     l_bounds = 0
     l_index = 0
-    jfirst_N86100 = 0
+    jfirst_N86943 = 0
     l_filename = p_filename
     l_fontSize = p_fontSize
         l_typeface = Typeface__sget_DEFAULT()
@@ -329,12 +329,12 @@ def TrueTypeFontUtil__m_getFontWidths_2__pSI(this, p_filename, p_fontSize)
             return 0
         end
         l_index = 0
-        jfirst_N86100 = 1
+        jfirst_N86943 = 1
         while true do
-            if (not (jfirst_N86100 != 0)) then
+            if (not (jfirst_N86943 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N86100 = 0
+            jfirst_N86943 = 0
             if (not (l_index < TrueTypeFontUtil__uget_size(this))) then
                 break
             end
@@ -342,7 +342,7 @@ def TrueTypeFontUtil__m_getFontWidths_2__pSI(this, p_filename, p_fontSize)
             if (jexc != 0) then
                 break
             end
-            jm_getTextBounds_4__hUIIO(l_paint, TrueTypeFontUtil__uget_characterArray(this), 0, 1, l_bounds)
+            jm_getTextBounds_4__hUIIO__xcharA_int_int_Rect(l_paint, TrueTypeFontUtil__uget_characterArray(this), 0, 1, l_bounds)
             if (jexc != 0) then
                 break
             end

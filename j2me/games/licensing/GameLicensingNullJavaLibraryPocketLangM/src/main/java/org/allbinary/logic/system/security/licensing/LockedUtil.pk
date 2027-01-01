@@ -72,7 +72,7 @@ def LockedUtil__m_isLocked_0(this)
     return 0
     return 0
 end
-def LockedUtil__m_isLockedFeature_1__pO(this, p_lockableFeatrue)
+def LockedUtil__m_isLockedFeature_1__pO__xLockableFeature(this, p_lockableFeatrue)
     l_lockableFeatrue = 0
     l_lockableFeatrue = p_lockableFeatrue
         return 1

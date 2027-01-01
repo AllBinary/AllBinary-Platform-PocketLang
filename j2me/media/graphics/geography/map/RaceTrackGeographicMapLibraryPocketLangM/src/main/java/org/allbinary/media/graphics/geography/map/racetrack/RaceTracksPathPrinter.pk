@@ -48,11 +48,11 @@ def RaceTracksPathPrinter__new_0()
     return this
     return 0
 end
-def RaceTracksPathPrinter__m_printPath_1__pO(this, p_list)
+def RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList(this, p_list)
     l_list = 0
     l_size = 0
     l_index = 0
-    jfirst_N67053 = 0
+    jfirst_N67196 = 0
     l_anyType = 0
     l_list = p_list
         l_size = jm_size_0(l_list)
@@ -60,12 +60,12 @@ def RaceTracksPathPrinter__m_printPath_1__pO(this, p_list)
             return 0
         end
         l_index = 0
-        jfirst_N67053 = 1
+        jfirst_N67196 = 1
         while true do
-            if (not (jfirst_N67053 != 0)) then
+            if (not (jfirst_N67196 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N67053 = 0
+            jfirst_N67196 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -84,23 +84,23 @@ def RaceTracksPathPrinter__m_printPath_1__pO(this, p_list)
     return 0
     return 0
 end
-def RaceTracksPathPrinter__m_printPaths_1__pO(this, p_list)
+def RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList(this, p_list)
     l_list = 0
     l_size = 0
     l_index = 0
-    jfirst_N67383 = 0
+    jfirst_N67526 = 0
     l_list = p_list
         l_size = jm_size_0(l_list)
         if (jexc != 0) then
             return 0
         end
         l_index = 0
-        jfirst_N67383 = 1
+        jfirst_N67526 = 1
         while true do
-            if (not (jfirst_N67383 != 0)) then
+            if (not (jfirst_N67526 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N67383 = 0
+            jfirst_N67526 = 0
             if (not (l_index < l_size)) then
                 break
             end

@@ -60,10 +60,10 @@ def GeographicMapCellPositionEventUtil__new_1(p_anyType)
     return this
     return 0
 end
-def GeographicMapCellPositionEventUtil__m_update_1__pO(this, p_geographicMapCellPositionTracking)
+def GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking(this, p_geographicMapCellPositionTracking)
     l_geographicMapCellPositionTracking = 0
     l_geographicMapCellPositionTracking = p_geographicMapCellPositionTracking
-        jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking))
+        jm_setGeographicMapCellPosition_1__hU__xGeographicMapCellPosition(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking))
         if (jexc != 0) then
             return 0
         end
@@ -74,10 +74,10 @@ def GeographicMapCellPositionEventUtil__m_update_1__pO(this, p_geographicMapCell
     return 0
     return 0
 end
-def GeographicMapCellPositionEventUtil__m_remove_1__pO(this, p_geographicMapCellPositionTracking)
+def GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking(this, p_geographicMapCellPositionTracking)
     l_geographicMapCellPositionTracking = 0
     l_geographicMapCellPositionTracking = p_geographicMapCellPositionTracking
-        jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking))
+        jm_setGeographicMapCellPosition_1__hU__xGeographicMapCellPosition(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking))
         if (jexc != 0) then
             return 0
         end

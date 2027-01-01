@@ -62,7 +62,7 @@ def BasicWeightShippingModule__new_0()
     return this
     return 0
 end
-def BasicWeightShippingModule__m_getCost_1__pO(this, p_order)
+def BasicWeightShippingModule__m_getCost_1__pO__xOrderInterface(this, p_order)
     l_order = 0
     l_basket = 0
     l_money = 0

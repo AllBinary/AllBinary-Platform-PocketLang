@@ -146,7 +146,7 @@ def TransformInfo__new_5(p_name, p_objectFileName, p_objectConfigFileName, p_tem
     return this
     return 0
 end
-def TransformInfo__m_override_1__pO(this, p_hashMap)
+def TransformInfo__m_override_1__pO__xHashMap(this, p_hashMap)
     l_hashMap = 0
     l_transformInfoData = 0
     l_stringValidationUtil = 0
@@ -179,7 +179,7 @@ def TransformInfo__m_override_1__pO(this, p_hashMap)
         if (not (jm_isEmpty_1__hS(l_stringValidationUtil, l_aName) != 0)) then
             TransformInfo__uset_name(this, l_aName)
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_stringBuffer = StringMaker__new_0()
             if (jexc != 0) then
                 return 0
@@ -248,7 +248,7 @@ def TransformInfo__m_override_1__pO(this, p_hashMap)
             return 0
         end
         if (not (jm_isEmpty_1__hS(l_stringValidationUtil, l_aObject) != 0)) then
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_6e49b961d2cba66f")), jm_getName_0(this)), this, jr_str(jr_lit("jls_19dd715dd277af4a")))
                 if (jexc != 0) then
                     return 0
@@ -263,7 +263,7 @@ def TransformInfo__m_override_1__pO(this, p_hashMap)
             end
         end
         if (not (jm_isEmpty_1__hO__xString(l_stringValidationUtil, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData))) != 0)) then
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_96ba694f038c572f")), jm_getName_0(this)), this, jr_str(jr_lit("jls_19dd715dd277af4a")))
                 if (jexc != 0) then
                     return 0
@@ -279,7 +279,7 @@ def TransformInfo__m_override_1__pO(this, p_hashMap)
             return 0
         end
         if (not (jm_isEmpty_1__hS(l_stringValidationUtil, l_objectConfigFileName) != 0)) then
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_5cacf41272be4132")), jm_getName_0(this)), this, jr_str(jr_lit("jls_19dd715dd277af4a")))
                 if (jexc != 0) then
                     return 0
@@ -318,7 +318,7 @@ def TransformInfo__m_override_1__pO(this, p_hashMap)
             return 0
         end
         if (not (jm_isEmpty_1__hS(l_stringValidationUtil, l_aTemplate) != 0)) then
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_d156b2168ba9e126")), jm_getName_0(this)), this, jr_str(jr_lit("jls_19dd715dd277af4a")))
                 if (jexc != 0) then
                     return 0
@@ -344,7 +344,7 @@ def TransformInfo__m_override_1__pO(this, p_hashMap)
             return 0
         end
         if (not (jm_isEmpty_1__hS(l_stringValidationUtil, l_aData) != 0)) then
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_9152c62754151f25")), jm_getName_0(this)), this, jr_str(jr_lit("jls_19dd715dd277af4a")))
                 if (jexc != 0) then
                     return 0
@@ -358,7 +358,7 @@ def TransformInfo__m_override_1__pO(this, p_hashMap)
                 TransformInfo__uset_data(this, l_fileDataString)
             end
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_stringBuffer = StringMaker__new_0()
             if (jexc != 0) then
                 return 0
@@ -415,7 +415,7 @@ def TransformInfo__m_override_1__pO(this, p_hashMap)
             if (jexc != 0) then
                 return 0
             end
-            jm_append_1(l_stringBuffer, jr_strOf(jm_getObjectFile_0(this)))
+            jm_append_1__hO(l_stringBuffer, jm_getObjectFile_0(this))
             if (jexc != 0) then
                 return 0
             end
@@ -428,7 +428,7 @@ def TransformInfo__m_override_1__pO(this, p_hashMap)
                 return 0
             end
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hOOS(TransformInfo__uget_logUtil(this), jm_log_0(this), this, jr_str(jr_lit("jls_5543cf82fbb23396")))
             if (jexc != 0) then
                 return 0
@@ -463,7 +463,7 @@ def TransformInfo__m_log_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getObjectConfigFile_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getObjectConfigFile_0(this))
         if (jexc != 0) then
             return 0
         end
@@ -495,7 +495,7 @@ def TransformInfo__m_log_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getObjectFile_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getObjectFile_0(this))
         if (jexc != 0) then
             return 0
         end
@@ -530,7 +530,7 @@ def TransformInfo__m_getStoreName_0(this)
     return 0
     return 0
 end
-def TransformInfo__m_setObject_1__pO(this, p_anyType)
+def TransformInfo__m_setObject_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_anyType = p_anyType
         TransformInfo__uset_anyType(this, l_anyType)
@@ -569,7 +569,7 @@ def TransformInfo__m_setObjectConfigFile_1__pS(this, p_value)
     l_value = 0
     l_value = p_value
         TransformInfo__uset_objectConfigFileName(this, l_value)
-        jm_setObjectConfigInterface_1__hU(this, jm_getInstance_3__hOOO(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), TransformInfo__uget_abeClientInformation(this), this, jm_getObjectConfigFilePath_0(this)))
+        jm_setObjectConfigInterface_1__hU__xTransformInfoObjectConfigInterface(this, jm_getInstance_3__hOOO(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), TransformInfo__uget_abeClientInformation(this), this, jm_getObjectConfigFilePath_0(this)))
         if (jexc != 0) then
             return 0
         end
@@ -584,7 +584,7 @@ def TransformInfo__m_setObjectConfig_1__pS(this, p_value)
         if (jexc != 0) then
             return 0
         end
-        jm_setObjectConfigInterface_1__hU(this, jm_getInstance_3__hOOO(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), TransformInfo__uget_abeClientInformation(this), this, l_document))
+        jm_setObjectConfigInterface_1__hU__xTransformInfoObjectConfigInterface(this, jm_getInstance_3__hOOO(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), TransformInfo__uget_abeClientInformation(this), this, l_document))
         if (jexc != 0) then
             return 0
         end
@@ -671,7 +671,7 @@ def TransformInfo__m_getData_0(this)
                     break
                 end
                 if (not (jm_isEmpty_1__hS(l_stringValidationUtil, TransformInfo__uget_data(this)) != 0)) then
-                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                         jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_11108ad49dea6285")), jr_strOf(jm_getDataFilePath_0(this))), this, jr_str(jr_lit("jls_b1bc752b5c3e5e09")))
                         if (jexc != 0) then
                             break
@@ -684,7 +684,7 @@ def TransformInfo__m_getData_0(this)
             if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
                 l_e = jexc
                 jexc = 0
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_put_4__hSOSU(TransformInfo__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_7e0e62b49a874707")), jr_strOf(jm_getDataFile_0(this))), this, jr_str(jr_lit("jls_b1bc752b5c3e5e09")), l_e)
                     if (jexc != 0) then
                         return 0
@@ -697,14 +697,14 @@ def TransformInfo__m_getData_0(this)
         end
         while true do
             if (not (jm_isEmpty_1__hS(l_stringValidationUtil, TransformInfo__uget_data(this)) != 0)) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                    jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_99b3bafb2b2537fb")), XmlDocumentHelper__s_toString_1__hU(DomDocumentHelper__s_create_1__hS(TransformInfo__uget_data(this)))), this, jr_str(jr_lit("jls_b1bc752b5c3e5e09")))
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_99b3bafb2b2537fb")), XmlDocumentHelper__s_toString_1__hU__xDocument(DomDocumentHelper__s_create_1__hS(TransformInfo__uget_data(this)))), this, jr_str(jr_lit("jls_b1bc752b5c3e5e09")))
                     if (jexc != 0) then
                         break
                     end
                 end
             else
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     l_stringBuffer = StringMaker__new_0()
                     if (jexc != 0) then
                         break
@@ -733,7 +733,7 @@ def TransformInfo__m_getData_0(this)
                     if (jexc != 0) then
                         break
                     end
-                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                         jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit("jls_b1bc752b5c3e5e09")))
                         if (jexc != 0) then
                             break
@@ -746,7 +746,7 @@ def TransformInfo__m_getData_0(this)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(TransformInfo__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_ab610ddd07980fd6")), TransformInfo__uget_data(this)), this, jr_str(jr_lit("jls_b1bc752b5c3e5e09")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -773,7 +773,7 @@ def TransformInfo__m_getDataDocument_0(this)
             return 0
         end
         if (jm_isEmpty_1__hS(l_stringValidationUtil, l_localData) != 0) then
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(TransformInfo__uget_logUtil(this), jr_str(jr_lit("jls_5db6bd5443947cc3")), this, jr_str(jr_lit("jls_6ac2b550d6ad1248")))
                 if (jexc != 0) then
                     return 0
@@ -828,7 +828,7 @@ def TransformInfo__m_toHashMap_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_put_2__hSS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData), Encoder__s_encode_1__hU(jm_getBytes_0(jm_toString_0(jm_getObjectConfigInterface_0(this)))))
+        jm_put_2__hSS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData), Encoder__s_encode_1__hU__xbyteA(jm_getBytes_0(jm_toString_0(jm_getObjectConfigInterface_0(this)))))
         if (jexc != 0) then
             return 0
         end
@@ -844,7 +844,7 @@ def TransformInfo__m_toHashMap_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_put_2__hSS(l_hashMap, jgetf_DATA(l_transformInfoData), Encoder__s_encode_1__hU(jm_getBytes_0(TransformInfo__uget_data(this))))
+        jm_put_2__hSS(l_hashMap, jgetf_DATA(l_transformInfoData), Encoder__s_encode_1__hU__xbyteA(jm_getBytes_0(TransformInfo__uget_data(this))))
         if (jexc != 0) then
             return 0
         end
@@ -892,7 +892,7 @@ def TransformInfo__m_toVector_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_add_1__hS(l_vector, Encoder__s_encode_1__hU(jm_getBytes_0(jm_toString_0(jm_getObjectConfigInterface_0(this)))))
+        jm_add_1__hS(l_vector, Encoder__s_encode_1__hU__xbyteA(jm_getBytes_0(jm_toString_0(jm_getObjectConfigInterface_0(this)))))
         if (jexc != 0) then
             return 0
         end
@@ -908,7 +908,7 @@ def TransformInfo__m_toVector_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_add_1__hS(l_vector, Encoder__s_encode_1__hU(jm_getBytes_0(TransformInfo__uget_data(this))))
+        jm_add_1__hS(l_vector, Encoder__s_encode_1__hU__xbyteA(jm_getBytes_0(TransformInfo__uget_data(this))))
         if (jexc != 0) then
             return 0
         end
@@ -952,7 +952,7 @@ def TransformInfo__m_getObjectConfigInterface_0(this)
     return 0
     return 0
 end
-def TransformInfo__m_setObjectConfigInterface_1__pO(this, p_objectConfigInterface)
+def TransformInfo__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface(this, p_objectConfigInterface)
     l_objectConfigInterface = 0
     l_objectConfigInterface = p_objectConfigInterface
         TransformInfo__uset_objectConfigInterface(this, l_objectConfigInterface)

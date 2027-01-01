@@ -97,23 +97,23 @@ def PlatformFormInputMappingFactory__m_getOrCreate_0(this)
                 if (jexc != 0) then
                     break
                 end
-                jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_UP(l_gameKeyFactory))
+                jm_add_2__hUU__xGameKey_GameKey(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_UP(l_gameKeyFactory))
                 if (jexc != 0) then
                     break
                 end
-                jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DOWN(l_gameKeyFactory))
+                jm_add_2__hUU__xGameKey_GameKey(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DOWN(l_gameKeyFactory))
                 if (jexc != 0) then
                     break
                 end
-                jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_LEFT(l_gameKeyFactory))
+                jm_add_2__hUU__xGameKey_GameKey(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_LEFT(l_gameKeyFactory))
                 if (jexc != 0) then
                     break
                 end
-                jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_RIGHT(l_gameKeyFactory))
+                jm_add_2__hUU__xGameKey_GameKey(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_RIGHT(l_gameKeyFactory))
                 if (jexc != 0) then
                     break
                 end
-                jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_GAME_A(l_gameKeyFactory))
+                jm_add_2__hUU__xGameKey_GameKey(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_GAME_A(l_gameKeyFactory))
                 if (jexc != 0) then
                     break
                 end

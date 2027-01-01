@@ -77,14 +77,14 @@ def OpenGLESImageExclusionUtil__new_0()
     return this
     return 0
 end
-def OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(this, p_image)
+def OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO__xImage(this, p_image)
     l_image = 0
     l_imageName = 0
     l_isNormalScaling = 0
     l_size = 0
     l_name = 0
     l_index = 0
-    jfirst_N70735 = 0
+    jfirst_N70810 = 0
     l_image = p_image
         l_imageName = jm_getName_0(l_image)
         if (jexc != 0) then
@@ -103,12 +103,12 @@ def OpenGLESImageExclusionUtil__m_isCustomScaling_1__pO(this, p_image)
             end
             l_name = 0
             l_index = 0
-            jfirst_N70735 = 1
+            jfirst_N70810 = 1
             while true do
-                if (not (jfirst_N70735 != 0)) then
+                if (not (jfirst_N70810 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N70735 = 0
+                jfirst_N70810 = 0
                 if (not (l_index < l_size)) then
                     break
                 end

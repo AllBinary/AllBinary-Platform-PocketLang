@@ -95,14 +95,14 @@ def MultipartRequestParams__m_setSpecial_0(this)
     return 0
     return 0
 end
-def MultipartRequestParams__m_processMultipartRequest_1__pO(this, p_request)
+def MultipartRequestParams__m_processMultipartRequest_1__pO__xHttpServletRequest(this, p_request)
     l_request = 0
     l_specialRequest = 0
     l_multipartRequestList = 0
     l_fileItemArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N79135 = 0
+    jfirst_N79930 = 0
     l_fileItem = 0
     l_name = 0
     l_e = 0
@@ -117,7 +117,7 @@ def MultipartRequestParams__m_processMultipartRequest_1__pO(this, p_request)
                 break
             end
             if (l_multipartRequestList != 0) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(MultipartRequestParams__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_233c6d5d5e885c7e")), jr_strOfLong(jm_size_0(l_multipartRequestList))), this, jr_str(jr_lit("jls_20f8f4fb70115af7")))
                     if (jexc != 0) then
                         break
@@ -129,12 +129,12 @@ def MultipartRequestParams__m_processMultipartRequest_1__pO(this, p_request)
                 end
                 l_size = jr_alen(l_fileItemArray)
                 l_index = 0
-                jfirst_N79135 = 1
+                jfirst_N79930 = 1
                 while true do
-                    if (not (jfirst_N79135 != 0)) then
+                    if (not (jfirst_N79930 != 0)) then
                         l_index = ji((l_index + 1))
                     end
-                    jfirst_N79135 = 0
+                    jfirst_N79930 = 0
                     if (not (l_index < l_size)) then
                         break
                     end
@@ -161,7 +161,7 @@ def MultipartRequestParams__m_processMultipartRequest_1__pO(this, p_request)
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(MultipartRequestParams__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_d5cb165a09d2ac45")), jm_toString_0(l_specialRequest)), this, jr_str(jr_lit("jls_20f8f4fb70115af7")))
                     if (jexc != 0) then
                         break
@@ -181,7 +181,7 @@ def MultipartRequestParams__m_processMultipartRequest_1__pO(this, p_request)
         if ((jexc != 0) and ((jr_catch(jcid_InvalidContentTypeException)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(MultipartRequestParams__uget_logUtil(this), jr_str(jr_lit("jls_1bc2957c63d5431c")), this, jr_str(jr_lit("jls_20f8f4fb70115af7")))
                 if (jexc != 0) then
                     return 0
@@ -194,7 +194,7 @@ def MultipartRequestParams__m_processMultipartRequest_1__pO(this, p_request)
         elif ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUESTERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUESTERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(MultipartRequestParams__uget_logUtil(this), jr_str(jr_lit("jls_2d9492ed9136b77c")), this, jr_str(jr_lit("jls_20f8f4fb70115af7")))
                 if (jexc != 0) then
                     return 0

@@ -45,7 +45,7 @@ def BasicEmailInfo__init_2(this, p_subject, p_textBody)
         return 0
     end
     BasicEmailInfo__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_commonStrings = CommonStrings__s_getInstance_0()
             if (jexc != 0) then
                 return 0
@@ -86,7 +86,7 @@ def BasicEmailInfo__m_getEmailServerConfigurationInterface_0(this)
     return 0
     return 0
 end
-def BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO(this, p_emailServerConfigurationInterface)
+def BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface(this, p_emailServerConfigurationInterface)
     l_emailServerConfigurationInterface = 0
     l_emailServerConfigurationInterface = p_emailServerConfigurationInterface
         BasicEmailInfo__uset_emailServerConfigurationInterface(this, l_emailServerConfigurationInterface)
@@ -111,7 +111,7 @@ def BasicEmailInfo__m_toString_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getSubject_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getSubject_0(this))
         if (jexc != 0) then
             return 0
         end
@@ -119,7 +119,7 @@ def BasicEmailInfo__m_toString_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getTextBody_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getTextBody_0(this))
         if (jexc != 0) then
             return 0
         end

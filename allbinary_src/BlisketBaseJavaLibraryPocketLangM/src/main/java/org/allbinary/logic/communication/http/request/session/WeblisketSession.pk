@@ -131,7 +131,7 @@ def WeblisketSession__m_setAuthenticated_0(this)
     return 0
     return 0
 end
-def WeblisketSession__m_setRole_1__pO(this, p_aRole)
+def WeblisketSession__m_setRole_1__pO__xUserRole(this, p_aRole)
     l_aRole = 0
     l_aRole = p_aRole
         jm_setAttribute_2__hSO__xString_UserRole(WeblisketSession__uget_session(this), jm_toString_0(UserRoleData__sget_NAME()), l_aRole)
@@ -141,7 +141,7 @@ def WeblisketSession__m_setRole_1__pO(this, p_aRole)
     return 0
     return 0
 end
-def WeblisketSession__m_setAttempts_1__pO(this, p_value)
+def WeblisketSession__m_setAttempts_1__pO__xInteger(this, p_value)
     l_value = 0
     l_value = p_value
         jm_setAttribute_2__hSO__xString_Integer(WeblisketSession__uget_session(this), WeblisketSessionData__sget_ATTEMPTS(), l_value)
@@ -154,7 +154,7 @@ end
 def WeblisketSession__m_setTimeout_1__pS(this, p_value)
     l_value = 0
     l_value = p_value
-        jm_setAttribute_2__hUS(WeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT(), l_value)
+        jm_setAttribute_2__hUS__xString_String(WeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT(), l_value)
         if (jexc != 0) then
             return 0
         end
@@ -202,7 +202,7 @@ def WeblisketSession__m_getAttempts_0(this)
     return 0
 end
 def WeblisketSession__m_getTimeout_0(this)
-        return jm_getAttribute_1__hU(WeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT())
+        return jm_getAttribute_1__hU__xString(WeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT())
     return 0
     return 0
 end
@@ -218,7 +218,7 @@ def WeblisketSession__m_getRole_0(this)
             return 0
         end
         if (l_userRole != 0) then
-            return UserRoleB__s_getRole_1__hU(jm_getRole_0(jm_getBasicUserRole_0(l_userRole)))
+            return UserRoleB__s_getRole_1__hU__xString(jm_getRole_0(jm_getBasicUserRole_0(l_userRole)))
         else
             return 0
         end
@@ -277,7 +277,7 @@ def WeblisketSession__m_clear_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_removeAttribute_1__hU(WeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT())
+        jm_removeAttribute_1__hU__xString(WeblisketSession__uget_session(this), WeblisketSessionData__sget_TIMEOUT())
         if (jexc != 0) then
             return 0
         end

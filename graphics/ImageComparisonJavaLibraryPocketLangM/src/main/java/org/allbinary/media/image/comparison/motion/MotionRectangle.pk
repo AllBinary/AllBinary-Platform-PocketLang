@@ -65,7 +65,7 @@ def MotionRectangle__m_getRectangle_0(this)
     return 0
     return 0
 end
-def MotionRectangle__m_setRectangle_1__pO(this, p_rectangle)
+def MotionRectangle__m_setRectangle_1__pO__xRectangle(this, p_rectangle)
     l_rectangle = 0
     l_rectangle = p_rectangle
         MotionRectangle__uset_rectangle(this, l_rectangle)
@@ -77,7 +77,7 @@ def MotionRectangle__m_getPixelDeltaVector_0(this)
     return 0
     return 0
 end
-def MotionRectangle__m_setPixelDeltaVector_1__pO(this, p_pixelDeltaVector)
+def MotionRectangle__m_setPixelDeltaVector_1__pO__xBasicArrayList(this, p_pixelDeltaVector)
     l_pixelDeltaVector = 0
     l_pixelDeltaVector = p_pixelDeltaVector
         MotionRectangle__uset_pixelDeltaVector(this, l_pixelDeltaVector)

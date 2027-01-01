@@ -49,7 +49,7 @@ def MachineAccessControlAddress__new_0()
     return this
     return 0
 end
-def MachineAccessControlAddress__m_compareTo_1__pO(this, p_componentInterface)
+def MachineAccessControlAddress__m_compareTo_1__pO__xHardwareComponentInterface(this, p_componentInterface)
     l_componentInterface = 0
     l_componentInterface = p_componentInterface
         return 1

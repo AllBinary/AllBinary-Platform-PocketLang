@@ -59,7 +59,7 @@ def ImageComparisonSearch__init_3(this, p_bufferedImage, p_bufferedImage2, p_tol
         if (jexc != 0) then
             return 0
         end
-        jm_setBufferedImages_1__hA(this, jr_newArray(2))
+        jm_setBufferedImages_1__hA__xBufferedImageA(this, jr_newArray(2))
         if (jexc != 0) then
             return 0
         end
@@ -141,7 +141,7 @@ def ImageComparisonSearch__m_getMatchingPercent_0(this)
     return 0
     return 0
 end
-def ImageComparisonSearch__m_add_1__pO(this, p_pixel)
+def ImageComparisonSearch__m_add_1__pO__xPixelDelta(this, p_pixel)
     l_pixel = 0
     l_pixel = p_pixel
         jm_add_1__hO__xPixelDelta(ImageComparisonSearch__uget_nonMatchingPixelVector(this), l_pixel)
@@ -166,7 +166,7 @@ def ImageComparisonSearch__m_getBufferedImages_0(this)
     return 0
     return 0
 end
-def ImageComparisonSearch__m_setBufferedImages_1__pA(this, p_bufferedImages)
+def ImageComparisonSearch__m_setBufferedImages_1__pA__xBufferedImageA(this, p_bufferedImages)
     l_bufferedImages = 0
     l_bufferedImages = p_bufferedImages
         ImageComparisonSearch__uset_bufferedImages(this, l_bufferedImages)

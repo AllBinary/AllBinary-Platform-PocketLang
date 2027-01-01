@@ -91,7 +91,7 @@ def PathFindingInfo__m_getPathFinder_0(this)
     return 0
     return 0
 end
-def PathFindingInfo__m_addStartPathFindingNode_1__pO(this, p_startPathFindingNode)
+def PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode(this, p_startPathFindingNode)
     l_startPathFindingNode = 0
     l_startPathFindingNode = p_startPathFindingNode
         jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode)
@@ -101,7 +101,7 @@ def PathFindingInfo__m_addStartPathFindingNode_1__pO(this, p_startPathFindingNod
     return 0
     return 0
 end
-def PathFindingInfo__m_addEndPathFindingNode_1__pO(this, p_endPathFindingNode)
+def PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode(this, p_endPathFindingNode)
     l_endPathFindingNode = 0
     l_endPathFindingNode = p_endPathFindingNode
         jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode)
@@ -111,7 +111,7 @@ def PathFindingInfo__m_addEndPathFindingNode_1__pO(this, p_endPathFindingNode)
     return 0
     return 0
 end
-def PathFindingInfo__m_setPathFinder_1__pO(this, p_pathFinder)
+def PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase(this, p_pathFinder)
     l_pathFinder = 0
     l_pathFinder = p_pathFinder
         PathFindingInfo__uset_pathFinder(this, l_pathFinder)

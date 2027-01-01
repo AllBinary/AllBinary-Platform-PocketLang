@@ -77,7 +77,7 @@ def VirtualKeyboardAPI1__new_1(p_activity)
     return this
     return 0
 end
-def VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO(this, p_virtualKeyboardEvent)
+def VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent(this, p_virtualKeyboardEvent)
     l_virtualKeyboardEvent = 0
     l_virtualKeyboardEvent = p_virtualKeyboardEvent
         VirtualKeyboard__m_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent(this, l_virtualKeyboardEvent)
@@ -87,7 +87,7 @@ def VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO(this, p_virtualKeyboardE
     return 0
     return 0
 end
-def VirtualKeyboardAPI1__m_onEvent_1__pO(this, p_eventObject)
+def VirtualKeyboardAPI1__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
         VirtualKeyboard__m_onEvent_1__hO__xAllBinaryEventObject(this, l_eventObject)

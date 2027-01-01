@@ -57,7 +57,7 @@ def PropsTileMapPlacementVisitor__new_0()
     return this
     return 0
 end
-def PropsTileMapPlacementVisitor__m_visit_2__pOA(this, p_lastMap, p_mapData)
+def PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA(this, p_lastMap, p_mapData)
     l_lastMap = 0
     l_mapData = 0
     l_layerIndex = 0
@@ -66,9 +66,9 @@ def PropsTileMapPlacementVisitor__m_visit_2__pOA(this, p_lastMap, p_mapData)
     l_size = 0
     l_size2 = 0
     l_index = 0
-    jfirst_N70340 = 0
+    jfirst_N70327 = 0
     l_index2 = 0
-    jfirst_N70348 = 0
+    jfirst_N70335 = 0
     l_randomInt = 0
     l_lastMap = p_lastMap
     l_mapData = p_mapData
@@ -87,28 +87,28 @@ def PropsTileMapPlacementVisitor__m_visit_2__pOA(this, p_lastMap, p_mapData)
             return 0
         end
         l_index = 0
-        jfirst_N70340 = 1
+        jfirst_N70327 = 1
         while true do
-            if (not (jfirst_N70340 != 0)) then
+            if (not (jfirst_N70327 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70340 = 0
+            jfirst_N70327 = 0
             if (not (l_index < l_size)) then
                 break
             end
             l_index2 = 0
-            jfirst_N70348 = 1
+            jfirst_N70335 = 1
             while true do
-                if (not (jfirst_N70348 != 0)) then
+                if (not (jfirst_N70335 != 0)) then
                     l_index2 = ji((l_index2 + 1))
                 end
-                jfirst_N70348 = 0
+                jfirst_N70335 = 0
                 if (not (l_index2 < l_size2)) then
                     break
                 end
                 if (jr_aget(jr_aget(l_mapArray, l_index), l_index2) == 14) then
                 else
-                    jm_visit2_4__hAAII(this, l_mapArray, l_mapData, l_index, l_index2)
+                    jm_visit2_4__hAAII__xintAA_intAA_int_int(this, l_mapArray, l_mapData, l_index, l_index2)
                     if (jexc != 0) then
                         break
                     end
@@ -198,7 +198,7 @@ def PropsTileMapPlacementVisitor__m_visit_2__pOA(this, p_lastMap, p_mapData)
     return 0
     return 0
 end
-def PropsTileMapPlacementVisitor__m_visit2_4__pAAII(this, p_mapArray, p_mapData, p_index, p_index2)
+def PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int(this, p_mapArray, p_mapData, p_index, p_index2)
     l_mapArray = 0
     l_mapData = 0
     l_index = 0
@@ -208,11 +208,11 @@ def PropsTileMapPlacementVisitor__m_visit2_4__pAAII(this, p_mapArray, p_mapData,
     l_countY = 0
     l_index3 = 0
     l_index4 = 0
-    jfirst_N71962 = 0
+    jfirst_N71949 = 0
     l_index5 = 0
-    jfirst_N72182 = 0
+    jfirst_N72169 = 0
     l_index6 = 0
-    jfirst_N72190 = 0
+    jfirst_N72177 = 0
     l_x = 0
     l_y = 0
     l_mapArray = p_mapArray
@@ -227,12 +227,12 @@ def PropsTileMapPlacementVisitor__m_visit2_4__pAAII(this, p_mapArray, p_mapData,
         l_countY = 0
         l_index3 = ji((l_index - 1))
         l_index4 = ji((l_index2 - 1))
-        jfirst_N71962 = 1
+        jfirst_N71949 = 1
         while true do
-            if (not (jfirst_N71962 != 0)) then
+            if (not (jfirst_N71949 != 0)) then
                 l_index4 = ji((l_index4 - 1))
             end
-            jfirst_N71962 = 0
+            jfirst_N71949 = 0
             if (not (l_index4 > 0)) then
                 break
             end
@@ -243,22 +243,22 @@ def PropsTileMapPlacementVisitor__m_visit2_4__pAAII(this, p_mapArray, p_mapData,
             if ((jr_aget(jr_aget(l_mapArray, l_index3), l_index4) != 14) or (jr_aget(jr_aget(l_mapData, l_index3), l_index4) != 0)) then
                 if ((l_countX > 10) and (l_countY > 10)) then
                     l_index5 = ji((l_index3 + 1))
-                    jfirst_N72182 = 1
+                    jfirst_N72169 = 1
                     while true do
-                        if (not (jfirst_N72182 != 0)) then
+                        if (not (jfirst_N72169 != 0)) then
                             l_index5 = ji((l_index5 + 1))
                         end
-                        jfirst_N72182 = 0
+                        jfirst_N72169 = 0
                         if (not (l_index5 < ji((l_index - 1)))) then
                             break
                         end
                         l_index6 = ji((l_index4 + 1))
-                        jfirst_N72190 = 1
+                        jfirst_N72177 = 1
                         while true do
-                            if (not (jfirst_N72190 != 0)) then
+                            if (not (jfirst_N72177 != 0)) then
                                 l_index6 = ji((l_index6 + 1))
                             end
-                            jfirst_N72190 = 0
+                            jfirst_N72177 = 0
                             if (not (l_index6 < ji((l_index2 - 1)))) then
                                 break
                             end

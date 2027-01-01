@@ -90,7 +90,7 @@ def HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterface_Strin
             if (jexc != 0) then
                 break
             end
-            jr_aset(l_classes, 0, jr_classNameOf(l_hashMap))
+            jr_aset(l_classes, 0, Object__m_getClass_0(l_hashMap))
             if (jexc != 0) then
                 break
             end
@@ -106,11 +106,13 @@ def HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterface_Strin
             if (jexc != 0) then
                 break
             end
-            l_anyType = jm_getInstance_4__hOSAA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params)
+            l_anyType = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params)
             if (jexc != 0) then
                 break
             end
-            return l_anyType
+            jreturn_N70520 = l_anyType
+            if jexc != 0 then break end
+            return jreturn_N70520
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
@@ -120,8 +122,8 @@ def HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterface_Strin
             if (jexc != 0) then
                 return 0
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_put_4__hSSSU(l_logUtil, l_error, jr_concat(l_factoryName, jr_str(jr_lit("jls_b2ea5f6b231fd19d"))), jr_str(jr_lit("jls_3d382853bbb81515")), l_e)
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSSSU__xString_String_String_LicensingException(l_logUtil, l_error, jr_concat(l_factoryName, jr_str(jr_lit("jls_b2ea5f6b231fd19d"))), jr_str(jr_lit("jls_3d382853bbb81515")), l_e)
                 if (jexc != 0) then
                     return 0
                 end
@@ -134,8 +136,8 @@ def HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterface_Strin
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_bd12bf20f9f21ceb"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_put_4__hSSSU(l_logUtil, l_error, jr_concat(l_factoryName, jr_str(jr_lit("jls_b2ea5f6b231fd19d"))), jr_str(jr_lit("jls_3d382853bbb81515")), l_e)
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSSSU__xString_String_String_Exception(l_logUtil, l_error, jr_concat(l_factoryName, jr_str(jr_lit("jls_b2ea5f6b231fd19d"))), jr_str(jr_lit("jls_3d382853bbb81515")), l_e)
                 if (jexc != 0) then
                     return 0
                 end
@@ -185,7 +187,7 @@ def HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterface_Strin
             if (jexc != 0) then
                 break
             end
-            jr_aset(l_classes, 0, jr_classNameOf(l_hashMap))
+            jr_aset(l_classes, 0, Object__m_getClass_0(l_hashMap))
             if (jexc != 0) then
                 break
             end
@@ -201,22 +203,24 @@ def HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterface_Strin
             if (jexc != 0) then
                 break
             end
-            l_anyType = jm_getInstance_4__hOSAA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params)
+            l_anyType = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params)
             if (jexc != 0) then
                 break
             end
-            return l_anyType
+            jreturn_N71621 = l_anyType
+            if jexc != 0 then break end
+            return jreturn_N71621
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_error = jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_03d7c7fde54009cb")), jm_toString_0(l_hashMap)), jr_str(jr_lit("jls_e7dbfc456ad47832"))), jr_strOf(l_pageContext))
                 if (jexc != 0) then
                     return 0
                 end
-                jm_put_4__hSSSU(l_logUtil, l_error, jr_concat(l_factoryName, jr_str(jr_lit("jls_b2ea5f6b231fd19d"))), jr_str(jr_lit("jls_3d382853bbb81515")), l_e)
+                jm_put_4__hSSSU__xString_String_String_LicensingException(l_logUtil, l_error, jr_concat(l_factoryName, jr_str(jr_lit("jls_b2ea5f6b231fd19d"))), jr_str(jr_lit("jls_3d382853bbb81515")), l_e)
                 if (jexc != 0) then
                     return 0
                 end
@@ -228,12 +232,12 @@ def HelperFactory__s_getInstance_5__pOSSOO__xAbeClientInformationInterface_Strin
         elif ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_commonStrings = CommonStrings__s_getInstance_0()
                 if (jexc != 0) then
                     return 0
                 end
-                jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_concat(l_factoryName, jr_str(jr_lit("jls_b2ea5f6b231fd19d"))), jr_str(jr_lit("jls_3d382853bbb81515")), l_e)
+                jm_put_4__hSSSU__xString_String_String_Exception(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_concat(l_factoryName, jr_str(jr_lit("jls_b2ea5f6b231fd19d"))), jr_str(jr_lit("jls_3d382853bbb81515")), l_e)
                 if (jexc != 0) then
                     return 0
                 end
@@ -285,11 +289,11 @@ def HelperFactory__s_getInstance_6__pOSSOOO(p_abeClientInformation, p_factoryNam
             if (jexc != 0) then
                 break
             end
-            jr_aset(l_classes, 0, jr_classNameOf(l_hashMap))
+            jr_aset(l_classes, 0, Object__m_getClass_0(l_hashMap))
             if (jexc != 0) then
                 break
             end
-            jr_aset(l_classes, 1, jr_classNameOf(l_specialhashMap))
+            jr_aset(l_classes, 1, Object__m_getClass_0(l_specialhashMap))
             if (jexc != 0) then
                 break
             end
@@ -309,22 +313,24 @@ def HelperFactory__s_getInstance_6__pOSSOOO(p_abeClientInformation, p_factoryNam
             if (jexc != 0) then
                 break
             end
-            l_anyType = jm_getInstance_4__hOSAA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params)
+            l_anyType = jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA(l_abeFactory, l_abeClientInformation, l_className, l_classes, l_params)
             if (jexc != 0) then
                 break
             end
-            return l_anyType
+            jreturn_N72835 = l_anyType
+            if jexc != 0 then break end
+            return jreturn_N72835
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_error = jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_03d7c7fde54009cb")), jm_toString_0(l_hashMap)), jr_str(jr_lit("jls_e7dbfc456ad47832"))), jr_strOf(l_pageContext))
                 if (jexc != 0) then
                     return 0
                 end
-                jm_put_4__hSSSU(l_logUtil, l_error, jr_concat(l_factoryName, jr_str(jr_lit("jls_b2ea5f6b231fd19d"))), jr_str(jr_lit("jls_3d382853bbb81515")), l_e)
+                jm_put_4__hSSSU__xString_String_String_LicensingException(l_logUtil, l_error, jr_concat(l_factoryName, jr_str(jr_lit("jls_b2ea5f6b231fd19d"))), jr_str(jr_lit("jls_3d382853bbb81515")), l_e)
                 if (jexc != 0) then
                     return 0
                 end
@@ -336,12 +342,12 @@ def HelperFactory__s_getInstance_6__pOSSOOO(p_abeClientInformation, p_factoryNam
         elif ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_commonStrings = CommonStrings__s_getInstance_0()
                 if (jexc != 0) then
                     return 0
                 end
-                jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_concat(l_factoryName, jr_str(jr_lit("jls_b2ea5f6b231fd19d"))), jr_str(jr_lit("jls_3d382853bbb81515")), l_e)
+                jm_put_4__hSSSU__xString_String_String_Exception(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_concat(l_factoryName, jr_str(jr_lit("jls_b2ea5f6b231fd19d"))), jr_str(jr_lit("jls_3d382853bbb81515")), l_e)
                 if (jexc != 0) then
                     return 0
                 end
@@ -375,18 +381,20 @@ def HelperFactory__s_getInstance_3__pOSS(p_abeClientInformation, p_factoryName, 
             if (jexc != 0) then
                 break
             end
-            return l_anyType
+            jreturn_N73624 = l_anyType
+            if jexc != 0 then break end
+            return jreturn_N73624
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_commonStrings = CommonStrings__s_getInstance_0()
                 if (jexc != 0) then
                     return 0
                 end
-                jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_concat(l_factoryName, jr_str(jr_lit("jls_b2ea5f6b231fd19d"))), jr_str(jr_lit("jls_3d382853bbb81515")), l_e)
+                jm_put_4__hSSSU__xString_String_String_LicensingException(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_concat(l_factoryName, jr_str(jr_lit("jls_b2ea5f6b231fd19d"))), jr_str(jr_lit("jls_3d382853bbb81515")), l_e)
                 if (jexc != 0) then
                     return 0
                 end
@@ -398,12 +406,12 @@ def HelperFactory__s_getInstance_3__pOSS(p_abeClientInformation, p_factoryName, 
         elif ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_commonStrings = CommonStrings__s_getInstance_0()
                 if (jexc != 0) then
                     return 0
                 end
-                jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_concat(l_factoryName, jr_str(jr_lit("jls_b2ea5f6b231fd19d"))), jr_str(jr_lit("jls_3d382853bbb81515")), l_e)
+                jm_put_4__hSSSU__xString_String_String_Exception(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_concat(l_factoryName, jr_str(jr_lit("jls_b2ea5f6b231fd19d"))), jr_str(jr_lit("jls_3d382853bbb81515")), l_e)
                 if (jexc != 0) then
                     return 0
                 end

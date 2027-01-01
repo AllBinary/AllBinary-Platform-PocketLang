@@ -37,10 +37,10 @@ def ImageHealthGraphic__init_4(this, p_animationInterface, p_healthInterface, p_
     l_direction = 0
     l_imageCacheFactory = 0
     l_numOfHealth = 0
-    jfirst_N71179 = 0
-    jfirst_N71337 = 0
+    jfirst_N71265 = 0
+    jfirst_N71423 = 0
     l_index = 0
-    jfirst_N71345 = 0
+    jfirst_N71431 = 0
     l_animationInterface = p_animationInterface
     l_healthInterface = p_healthInterface
     l_location = p_location
@@ -59,12 +59,12 @@ def ImageHealthGraphic__init_4(this, p_animationInterface, p_healthInterface, p_
             return 0
         end
         l_numOfHealth = 0
-        jfirst_N71179 = 1
+        jfirst_N71265 = 1
         while true do
-            if (not (jfirst_N71179 != 0)) then
+            if (not (jfirst_N71265 != 0)) then
                 l_numOfHealth = ji((l_numOfHealth + 1))
             end
-            jfirst_N71179 = 0
+            jfirst_N71265 = 0
             if (not (l_numOfHealth <= ImageHealthGraphic__uget_max(this))) then
                 break
             end
@@ -77,26 +77,26 @@ def ImageHealthGraphic__init_4(this, p_animationInterface, p_healthInterface, p_
             return 0
         end
         l_numOfHealth = 0
-        jfirst_N71337 = 1
+        jfirst_N71423 = 1
         while true do
-            if (not (jfirst_N71337 != 0)) then
+            if (not (jfirst_N71423 != 0)) then
                 l_numOfHealth = ji((l_numOfHealth + 1))
             end
-            jfirst_N71337 = 0
+            jfirst_N71423 = 0
             if (not (l_numOfHealth <= ImageHealthGraphic__uget_max(this))) then
                 break
             end
             l_index = 0
-            jfirst_N71345 = 1
+            jfirst_N71431 = 1
             while true do
-                if (not (jfirst_N71345 != 0)) then
+                if (not (jfirst_N71431 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N71345 = 0
+                jfirst_N71431 = 0
                 if (not (l_index < l_numOfHealth)) then
                     break
                 end
-                jm_paint_3__hUII(ImageHealthGraphic__uget_animationInterface(this), jm_getGraphics_0(jr_aget(ImageHealthGraphic__uget_image(this), l_numOfHealth)), ji(jr_imul(l_numOfHealth, 10)), 0)
+                jm_paint_3__hUII__xGraphics_int_int(ImageHealthGraphic__uget_animationInterface(this), jm_getGraphics_0(jr_aget(ImageHealthGraphic__uget_image(this), l_numOfHealth)), ji(jr_imul(l_numOfHealth, 10)), 0)
                 if (jexc != 0) then
                     break
                 end
@@ -122,7 +122,7 @@ def ImageHealthGraphic__new_4(p_animationInterface, p_healthInterface, p_locatio
     return this
     return 0
 end
-def ImageHealthGraphic__m_paint_1__pO(this, p_graphics)
+def ImageHealthGraphic__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
         jm_drawImage_4__hOUUI(l_graphics, jr_aget(ImageHealthGraphic__uget_image(this), ImageHealthGraphic__uget_max(this)), ImageHealthGraphic__uget_x(this), ImageHealthGraphic__uget_y(this), Anchor__sget_TOP_LEFT())

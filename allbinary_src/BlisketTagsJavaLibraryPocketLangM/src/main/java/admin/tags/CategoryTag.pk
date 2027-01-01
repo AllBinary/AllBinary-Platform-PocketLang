@@ -81,7 +81,7 @@ def CategoryTag__m_viewCategory_0(this)
             if (jexc != 0) then
                 break
             end
-            l_helperClass = jr_classNameOf(l_anyType)
+            l_helperClass = Object__m_getClass_0(l_anyType)
             if (jexc != 0) then
                 break
             end
@@ -93,7 +93,9 @@ def CategoryTag__m_viewCategory_0(this)
             if (jexc != 0) then
                 break
             end
-            return l_result
+            jreturn_N70927 = l_result
+            if jexc != 0 then break end
+            return jreturn_N70927
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
@@ -107,7 +109,7 @@ def CategoryTag__m_viewCategory_0(this)
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_2ef2c6684e5a468f"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CategoryTag__uget_logUtil(this), jgetf_EXCEPTION(CategoryTag__uget_commonStrings(this)), this, jr_str(jr_lit("jls_a56b6a27edef854c")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -133,7 +135,7 @@ def CategoryTag__m_viewCategories_0(this)
             if (jexc != 0) then
                 break
             end
-            l_helperClass = jr_classNameOf(l_anyType)
+            l_helperClass = Object__m_getClass_0(l_anyType)
             if (jexc != 0) then
                 break
             end
@@ -145,7 +147,9 @@ def CategoryTag__m_viewCategories_0(this)
             if (jexc != 0) then
                 break
             end
-            return l_result
+            jreturn_N71464 = l_result
+            if jexc != 0 then break end
+            return jreturn_N71464
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
@@ -159,7 +163,7 @@ def CategoryTag__m_viewCategories_0(this)
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_953ba4cad48ee195"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CategoryTag__uget_logUtil(this), jgetf_EXCEPTION(CategoryTag__uget_commonStrings(this)), this, jr_str(jr_lit("jls_3751ea8a2d6fad16")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -188,7 +192,7 @@ def CategoryTag__m_doStartTag_0(this)
                         if (jexc != 0) then
                             break
                         end
-                        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                             jm_print_1__hS(jm_getOut_0(CategoryTag__uget_pageContext(this)), l_output)
                             if (jexc != 0) then
                                 break
@@ -199,18 +203,22 @@ def CategoryTag__m_doStartTag_0(this)
                         if (jexc != 0) then
                             break
                         end
-                        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                             jm_print_1__hS(jm_getOut_0(CategoryTag__uget_pageContext(this)), l_output)
                             if (jexc != 0) then
                                 break
                             end
                         end
                     else
-                        return TableTag__m_doStartTag_0(this)
+                        jreturn_N71992 = TableTag__m_doStartTag_0(this)
+                        if jexc != 0 then break end
+                        return jreturn_N71992
                     end
                 end
             end
-            return CategoryTag__uget_SKIP_BODY(this)
+            jreturn_N72309 = CategoryTag__uget_SKIP_BODY(this)
+            if jexc != 0 then break end
+            return jreturn_N72309
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then

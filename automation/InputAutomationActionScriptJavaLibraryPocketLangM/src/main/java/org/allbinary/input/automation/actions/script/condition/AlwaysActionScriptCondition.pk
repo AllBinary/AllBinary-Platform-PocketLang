@@ -52,7 +52,7 @@ def AlwaysActionScriptCondition__init_1(this, p_node)
     l_actionNode = 0
     l_nodeList = 0
     l_index = 0
-    jfirst_N70228 = 0
+    jfirst_N76270 = 0
     l_childNode = 0
     l_booleanString = 0
     l_node = p_node
@@ -71,12 +71,12 @@ def AlwaysActionScriptCondition__init_1(this, p_node)
                 return 0
             end
             l_index = 0
-            jfirst_N70228 = 1
+            jfirst_N76270 = 1
             while true do
-                if (not (jfirst_N70228 != 0)) then
+                if (not (jfirst_N76270 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N70228 = 0
+                jfirst_N76270 = 0
                 if (not (l_index < jm_getLength_0(l_nodeList))) then
                     break
                 end
@@ -197,7 +197,7 @@ def AlwaysActionScriptCondition__m_toHashMap_0(this)
     return 0
     return 0
 end
-def AlwaysActionScriptCondition__m_toXmlNode_1__pO(this, p_document)
+def AlwaysActionScriptCondition__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_document = p_document
@@ -205,7 +205,7 @@ def AlwaysActionScriptCondition__m_toXmlNode_1__pO(this, p_document)
         if (jexc != 0) then
             return 0
         end
-        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, AlwaysActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this)))
+        jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, AlwaysActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this)))
         if (jexc != 0) then
             return 0
         end
@@ -213,7 +213,7 @@ def AlwaysActionScriptCondition__m_toXmlNode_1__pO(this, p_document)
     return 0
     return 0
 end
-def AlwaysActionScriptCondition__m_shouldProcess_1__pO(this, p_frame)
+def AlwaysActionScriptCondition__m_shouldProcess_1__pO__xLong(this, p_frame)
     l_frame = 0
     l_frame = p_frame
         if (jm_isIsOn_0(this) != 0) then

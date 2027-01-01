@@ -37,7 +37,7 @@ def AbeClientLicense__init_1(this, p_hashtable)
     l_vector = 0
     l_size = 0
     l_index = 0
-    jfirst_N69126 = 0
+    jfirst_N69864 = 0
     l_stringUtil = 0
     l_licenseTypeString = 0
     l_hashtable = p_hashtable
@@ -83,16 +83,16 @@ def AbeClientLicense__init_1(this, p_hashtable)
             return 0
         end
         l_index = 0
-        jfirst_N69126 = 1
+        jfirst_N69864 = 1
         while true do
-            if (not (jfirst_N69126 != 0)) then
+            if (not (jfirst_N69864 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69126 = 0
+            jfirst_N69864 = 0
             if (not (l_index < l_size)) then
                 break
             end
-            jm_add_1__hU(AbeClientLicense__uget_servers(this), jm_get_1__hI(l_vector, l_index))
+            jm_add_1__hU__xAny(AbeClientLicense__uget_servers(this), jm_get_1__hI(l_vector, l_index))
             if (jexc != 0) then
                 break
             end
@@ -188,7 +188,7 @@ def AbeClientLicense__m_toString_0(this)
     l_serverVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N70742 = 0
+    jfirst_N71480 = 0
     l_nextServerString = 0
         l_stringBuffer = StringMaker__new_0()
         if (jexc != 0) then
@@ -199,7 +199,7 @@ def AbeClientLicense__m_toString_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getLicenseId_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getLicenseId_0(this))
         if (jexc != 0) then
             return 0
         end
@@ -240,12 +240,12 @@ def AbeClientLicense__m_toString_0(this)
             return 0
         end
         l_index = 0
-        jfirst_N70742 = 1
+        jfirst_N71480 = 1
         while true do
-            if (not (jfirst_N70742 != 0)) then
+            if (not (jfirst_N71480 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70742 = 0
+            jfirst_N71480 = 0
             if (not (l_index < l_size)) then
                 break
             end

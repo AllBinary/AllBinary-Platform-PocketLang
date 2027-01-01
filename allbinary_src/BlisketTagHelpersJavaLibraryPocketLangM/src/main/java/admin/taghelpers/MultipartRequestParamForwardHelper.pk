@@ -109,7 +109,7 @@ def MultipartRequestParamForwardHelper__m_forward_0(this)
             if (jexc != 0) then
                 return 0
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(MultipartRequestParamForwardHelper__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_bc907e4206a2df22")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -131,7 +131,7 @@ def MultipartRequestParamForwardHelper__m_getParams_0(this)
     l_stringBuffer = 0
     l_size = 0
     l_index = 0
-    jfirst_N71143 = 0
+    jfirst_N71795 = 0
     l_key = 0
     l_value = 0
         l_commonSeps = CommonSeps__s_getInstance_0()
@@ -154,12 +154,12 @@ def MultipartRequestParamForwardHelper__m_getParams_0(this)
             return 0
         end
         l_index = 0
-        jfirst_N71143 = 1
+        jfirst_N71795 = 1
         while true do
-            if (not (jfirst_N71143 != 0)) then
+            if (not (jfirst_N71795 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71143 = 0
+            jfirst_N71795 = 0
             if (not (l_index < l_size)) then
                 break
             end

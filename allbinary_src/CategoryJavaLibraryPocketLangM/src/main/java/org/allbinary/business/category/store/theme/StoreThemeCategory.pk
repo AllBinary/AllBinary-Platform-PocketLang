@@ -175,12 +175,12 @@ def StoreThemeCategory__m_getTransformInfoInterface_0(this)
     return 0
     return 0
 end
-def StoreThemeCategory__m_addThemes_1__pO(this, p_node)
+def StoreThemeCategory__m_addThemes_1__pO__xNode(this, p_node)
     l_node = 0
     l_themesNode = 0
     l_nodeList = 0
     l_index = 0
-    jfirst_N71278 = 0
+    jfirst_N73277 = 0
     l_themeNode = 0
     l_node = p_node
         l_themesNode = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(ThemesData__s_getInstance_0()), jm_getChildNodes_0(l_node))
@@ -192,12 +192,12 @@ def StoreThemeCategory__m_addThemes_1__pO(this, p_node)
             return 0
         end
         l_index = 0
-        jfirst_N71278 = 1
+        jfirst_N73277 = 1
         while true do
-            if (not (jfirst_N71278 != 0)) then
+            if (not (jfirst_N73277 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71278 = 0
+            jfirst_N73277 = 0
             if (not (l_index < jm_getLength_0(l_nodeList))) then
                 break
             end
@@ -206,7 +206,7 @@ def StoreThemeCategory__m_addThemes_1__pO(this, p_node)
                 break
             end
             if (jm_compareTo_1__hS(jm_getNodeName_0(l_themeNode), jgetf_NAME(ThemeData__s_getInstance_0())) == 0) then
-                jm_add_1__hO__xThemeValidation(StoreThemeCategory__uget_themeVector(this), ThemeValidation__new_2(this, l_themeNode))
+                jm_add_1__hO__xThemeValidation(StoreThemeCategory__uget_themeVector(this), ThemeValidation__new_b_2(this, l_themeNode))
                 if (jexc != 0) then
                     break
                 end
@@ -218,7 +218,7 @@ def StoreThemeCategory__m_addThemes_1__pO(this, p_node)
     return 0
     return 0
 end
-def StoreThemeCategory__m_addTheme_1__pO(this, p_themeValidation)
+def StoreThemeCategory__m_addTheme_1__pO__xThemeValidation(this, p_themeValidation)
     l_themeValidation = 0
     l_themeValidation = p_themeValidation
         jm_add_1__hO__xThemeValidation(StoreThemeCategory__uget_themeVector(this), l_themeValidation)

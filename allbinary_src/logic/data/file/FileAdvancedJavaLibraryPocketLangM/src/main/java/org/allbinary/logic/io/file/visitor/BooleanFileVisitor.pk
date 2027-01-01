@@ -77,7 +77,7 @@ def BooleanFileVisitor__m_visit_1__pO__xAbFile(this, p_file)
     l_size = 0
     l_nextFileFilterString = 0
     l_index = 0
-    jfirst_N68408 = 0
+    jfirst_N68416 = 0
     l_file = p_file
         l_list = jm_getFilterStringBasicArrayList_0(this)
         if (jexc != 0) then
@@ -89,12 +89,12 @@ def BooleanFileVisitor__m_visit_1__pO__xAbFile(this, p_file)
         end
         l_nextFileFilterString = 0
         l_index = 0
-        jfirst_N68408 = 1
+        jfirst_N68416 = 1
         while true do
-            if (not (jfirst_N68408 != 0)) then
+            if (not (jfirst_N68416 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N68408 = 0
+            jfirst_N68416 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -118,14 +118,14 @@ def BooleanFileVisitor__m_getFilterStringBasicArrayList_0(this)
     return 0
     return 0
 end
-def BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO(this, p_filterStringBasicArrayList)
+def BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO__xBasicArrayList(this, p_filterStringBasicArrayList)
     l_filterStringBasicArrayList = 0
     l_filterStringBasicArrayList = p_filterStringBasicArrayList
         BooleanFileVisitor__uset_filterStringBasicArrayList(this, l_filterStringBasicArrayList)
     return 0
     return 0
 end
-def BooleanFileVisitor__m_visit_2__pOS(this, p_file, p_fileNameString)
+def BooleanFileVisitor__m_visit_2__pOS__xAbFile_String(this, p_file, p_fileNameString)
     l_file = 0
     l_fileNameString = 0
     l_file = p_file

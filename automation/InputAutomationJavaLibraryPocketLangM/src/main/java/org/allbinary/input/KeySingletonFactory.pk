@@ -46,7 +46,7 @@ def KeySingletonFactory__clinit()
     l_commonStrings = 0
     l_STATIC_BLOCK = 0
     l_index = 0
-    jfirst_N72130 = 0
+    jfirst_N72868 = 0
     l_keyAsString = 0
     l_e = 0
     if (KeySingletonFactory__sinit != 0) then
@@ -67,12 +67,12 @@ def KeySingletonFactory__clinit()
         l_STATIC_BLOCK = jr_str(jr_lit("jls_f42c51e765af93c8"))
         while true do
             l_index = 0
-            jfirst_N72130 = 1
+            jfirst_N72868 = 1
             while true do
-                if (not (jfirst_N72130 != 0)) then
+                if (not (jfirst_N72868 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N72130 = 0
+                jfirst_N72868 = 0
                 if (not (l_index < jr_alen(KeySingletonFactory__uget_keyArray(0)))) then
                     break
                 end
@@ -93,7 +93,7 @@ def KeySingletonFactory__clinit()
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit("jls_ed6f3cd2657e548c")), l_STATIC_BLOCK, l_e)
+            jm_put_4__hSSSU__xString_String_String_Exception(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit("jls_ed6f3cd2657e548c")), l_STATIC_BLOCK, l_e)
             if (jexc != 0) then
                 return 0
             end

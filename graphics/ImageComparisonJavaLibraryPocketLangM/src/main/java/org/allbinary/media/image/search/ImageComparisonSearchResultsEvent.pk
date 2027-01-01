@@ -63,7 +63,7 @@ def ImageComparisonSearchResultsEvent__m_getImageComparisonSearch_0(this)
     return 0
     return 0
 end
-def ImageComparisonSearchResultsEvent__m_setImageComparisonSearch_1__pO(this, p_imageComparisonSearch)
+def ImageComparisonSearchResultsEvent__m_setImageComparisonSearch_1__pO__xImageComparisonSearch(this, p_imageComparisonSearch)
     l_imageComparisonSearch = 0
     l_imageComparisonSearch = p_imageComparisonSearch
         ImageComparisonSearchResultsEvent__uset_imageComparisonSearch(this, l_imageComparisonSearch)

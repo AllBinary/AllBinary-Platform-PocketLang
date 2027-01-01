@@ -142,7 +142,7 @@ def CategoryProperties__m_getValue_0(this)
     return 0
     return 0
 end
-def CategoryProperties__m_getPath_1__pO(this, p_categoryHierarchyInterface)
+def CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface(this, p_categoryHierarchyInterface)
     l_categoryHierarchyInterface = 0
     l_abPathData = 0
     l_pathStringBuffer = 0
@@ -151,7 +151,7 @@ def CategoryProperties__m_getPath_1__pO(this, p_categoryHierarchyInterface)
     l_depthIndex = 0
     l_size = 0
     l_index = 0
-    jfirst_N72457 = 0
+    jfirst_N74439 = 0
     l_categoryHierarchyInterface = p_categoryHierarchyInterface
         l_abPathData = AbPathData__s_getInstance_0()
         if (jexc != 0) then
@@ -185,7 +185,7 @@ def CategoryProperties__m_getPath_1__pO(this, p_categoryHierarchyInterface)
                     if (jexc != 0) then
                         break
                     end
-                    jm_addAt_2__hIS(l_list, 0, jm_toString_0(jm_append_1__hU(jm_append_1__hS(l_pathStringBuffer, jgetf_SEPARATOR(l_abPathData)), jm_getValue_0(jm_getProperties_0(l_nextParentCategoryInterface)))))
+                    jm_addAt_2__hIS(l_list, 0, jm_toString_0(jm_append_1__hU__xString(jm_append_1__hS(l_pathStringBuffer, jgetf_SEPARATOR(l_abPathData)), jm_getValue_0(jm_getProperties_0(l_nextParentCategoryInterface)))))
                     if (jexc != 0) then
                         break
                     end
@@ -213,7 +213,7 @@ def CategoryProperties__m_getPath_1__pO(this, p_categoryHierarchyInterface)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1(jm_append_1__hS(l_pathStringBuffer, jgetf_SEPARATOR(l_abPathData)), jr_strOf(jm_getValue_0(this)))
+        jm_append_1__hO(jm_append_1__hS(l_pathStringBuffer, jgetf_SEPARATOR(l_abPathData)), jm_getValue_0(this))
         if (jexc != 0) then
             return 0
         end
@@ -222,16 +222,16 @@ def CategoryProperties__m_getPath_1__pO(this, p_categoryHierarchyInterface)
             return 0
         end
         l_index = 0
-        jfirst_N72457 = 1
+        jfirst_N74439 = 1
         while true do
-            if (not (jfirst_N72457 != 0)) then
+            if (not (jfirst_N74439 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72457 = 0
+            jfirst_N74439 = 0
             if (not (l_index < l_size)) then
                 break
             end
-            jm_append_1(l_pathStringBuffer, jr_strOf(jm_get_1__hI(l_list, l_index)))
+            jm_append_1__hO__xString(l_pathStringBuffer, jm_get_1__hI(l_list, l_index))
             if (jexc != 0) then
                 break
             end
@@ -243,7 +243,7 @@ def CategoryProperties__m_getPath_1__pO(this, p_categoryHierarchyInterface)
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(CategoryProperties__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_60dc505490f73d50")), jm_toString_0(l_pathStringBuffer)), this, jr_str(jr_lit("jls_04a3d78cfe089f9d")))
             if (jexc != 0) then
                 return 0
@@ -316,7 +316,7 @@ def CategoryProperties__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def CategoryProperties__m_toValidationInfoNode_1__pO(this, p_document)
+def CategoryProperties__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0

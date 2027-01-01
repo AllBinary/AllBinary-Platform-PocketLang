@@ -76,7 +76,7 @@ def CanvasTrimUtil__s_getInstance_0()
     return 0
     return 0
 end
-def CanvasTrimUtil__m_process_6__pOIIIIO(this, p_imageProcessorInput, p_cutCanvasFromLeftReduction, p_cutCanvasFromTopReduction, p_cutCanvasFromRightReduction, p_cutCanvasFromBottomReduction, p_visitor)
+def CanvasTrimUtil__m_process_6__pOIIIIO__xImageProcessorInput_int_int_int_int_ImageProcessedVisitor(this, p_imageProcessorInput, p_cutCanvasFromLeftReduction, p_cutCanvasFromTopReduction, p_cutCanvasFromRightReduction, p_cutCanvasFromBottomReduction, p_visitor)
     l_imageProcessorInput = 0
     l_cutCanvasFromLeftReduction = 0
     l_cutCanvasFromTopReduction = 0
@@ -88,7 +88,7 @@ def CanvasTrimUtil__m_process_6__pOIIIIO(this, p_imageProcessorInput, p_cutCanva
     l_size = 0
     l_bufferedImage = 0
     l_index = 0
-    jfirst_N67711 = 0
+    jfirst_N68583 = 0
     l_imageProcessorInput = p_imageProcessorInput
     l_cutCanvasFromLeftReduction = p_cutCanvasFromLeftReduction
     l_cutCanvasFromTopReduction = p_cutCanvasFromTopReduction
@@ -106,12 +106,12 @@ def CanvasTrimUtil__m_process_6__pOIIIIO(this, p_imageProcessorInput, p_cutCanva
         l_size = jr_alen(l_bufferedImageArray)
         l_bufferedImage = 0
         l_index = 0
-        jfirst_N67711 = 1
+        jfirst_N68583 = 1
         while true do
-            if (not (jfirst_N67711 != 0)) then
+            if (not (jfirst_N68583 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N67711 = 0
+            jfirst_N68583 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -119,7 +119,7 @@ def CanvasTrimUtil__m_process_6__pOIIIIO(this, p_imageProcessorInput, p_cutCanva
             if (jexc != 0) then
                 break
             end
-            jr_aset(l_subBufferedImageArray, l_index, jm_getSubimage_4__hIIUU(l_bufferedImage, l_cutCanvasFromLeftReduction, l_cutCanvasFromTopReduction, ji((ji((jm_getWidth_0(l_bufferedImage) - l_cutCanvasFromLeftReduction)) - l_cutCanvasFromRightReduction)), ji((ji((jm_getHeight_0(l_bufferedImage) - l_cutCanvasFromTopReduction)) - l_cutCanvasFromBottomReduction))))
+            jr_aset(l_subBufferedImageArray, l_index, jm_getSubimage_4__hIIII(l_bufferedImage, l_cutCanvasFromLeftReduction, l_cutCanvasFromTopReduction, ji((ji((jm_getWidth_0(l_bufferedImage) - l_cutCanvasFromLeftReduction)) - l_cutCanvasFromRightReduction)), ji((ji((jm_getHeight_0(l_bufferedImage) - l_cutCanvasFromTopReduction)) - l_cutCanvasFromBottomReduction))))
             if (jexc != 0) then
                 break
             end

@@ -82,12 +82,12 @@ def VectorCenterGenerator__new_0()
     return this
     return 0
 end
-def VectorCenterGenerator__m_calculate_1__pO(this, p_hashMap)
+def VectorCenterGenerator__m_calculate_1__pO__xHashMap(this, p_hashMap)
     l_hashMap = 0
     l_graphicItemArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N69946 = 0
+    jfirst_N70705 = 0
     l_item = 0
     l_max = 0
     l_middle = 0
@@ -102,12 +102,12 @@ def VectorCenterGenerator__m_calculate_1__pO(this, p_hashMap)
         end
         l_size = jr_alen(l_graphicItemArray)
         l_index = 0
-        jfirst_N69946 = 1
+        jfirst_N70705 = 1
         while true do
-            if (not (jfirst_N69946 != 0)) then
+            if (not (jfirst_N70705 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69946 = 0
+            jfirst_N70705 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -116,7 +116,7 @@ def VectorCenterGenerator__m_calculate_1__pO(this, p_hashMap)
                 break
             end
             if (jm_getName_0(l_item) == LinesGraphicItem__s_getStaticName_0()) then
-                jm_getInstance_1__hU(this, jm_getPoints_0(jm_getPointsInterface_0(l_item)))
+                jm_getInstance_1__hU__xBasicArrayList(this, jm_getPoints_0(jm_getPointsInterface_0(l_item)))
                 if (jexc != 0) then
                     break
                 end
@@ -173,12 +173,12 @@ def VectorCenterGenerator__m_calculate_1__pO(this, p_hashMap)
     return 0
     return 0
 end
-def VectorCenterGenerator__m_transform_1__pO(this, p_hashMap)
+def VectorCenterGenerator__m_transform_1__pO__xHashMap(this, p_hashMap)
     l_hashMap = 0
     l_graphicItemArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N71412 = 0
+    jfirst_N72171 = 0
     l_item = 0
     l_list = 0
     l_newPoints = 0
@@ -197,12 +197,12 @@ def VectorCenterGenerator__m_transform_1__pO(this, p_hashMap)
         end
         l_size = jr_alen(l_graphicItemArray)
         l_index = 0
-        jfirst_N71412 = 1
+        jfirst_N72171 = 1
         while true do
-            if (not (jfirst_N71412 != 0)) then
+            if (not (jfirst_N72171 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71412 = 0
+            jfirst_N72171 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -210,7 +210,7 @@ def VectorCenterGenerator__m_transform_1__pO(this, p_hashMap)
             if (jexc != 0) then
                 break
             end
-            l_list = VectorCenterGenerator__s_translate_3__hUII(jm_getPoints_0(jm_getPointsInterface_0(l_item)), VectorCenterGenerator__uget_dx(this), VectorCenterGenerator__uget_dy(this))
+            l_list = VectorCenterGenerator__s_translate_3__hUII__xBasicArrayList_int_int(jm_getPoints_0(jm_getPointsInterface_0(l_item)), VectorCenterGenerator__uget_dx(this), VectorCenterGenerator__uget_dy(this))
             if (jexc != 0) then
                 break
             end
@@ -233,11 +233,11 @@ def VectorCenterGenerator__m_transform_1__pO(this, p_hashMap)
     return 0
     return 0
 end
-def VectorCenterGenerator__m_getInstance_1__pO(this, p_pointVector)
+def VectorCenterGenerator__m_getInstance_1__pO__xBasicArrayList(this, p_pointVector)
     l_pointVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N71861 = 0
+    jfirst_N72620 = 0
     l_point = 0
     l_e = 0
     l_pointVector = p_pointVector
@@ -247,12 +247,12 @@ def VectorCenterGenerator__m_getInstance_1__pO(this, p_pointVector)
                 break
             end
             l_index = 0
-            jfirst_N71861 = 1
+            jfirst_N72620 = 1
             while true do
-                if (not (jfirst_N71861 != 0)) then
+                if (not (jfirst_N72620 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N71861 = 0
+                jfirst_N72620 = 0
                 if (not (l_index < l_size)) then
                     break
                 end

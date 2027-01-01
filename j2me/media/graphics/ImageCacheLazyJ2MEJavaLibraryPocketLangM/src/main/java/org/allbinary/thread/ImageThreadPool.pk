@@ -79,23 +79,24 @@ def ImageThreadPool__new_3(p_poolName, p_numThreads, p_priority)
     return this
     return 0
 end
-def ImageThreadPool__m_runTask_1__pO(this, p_task)
+def ImageThreadPool__m_runTask_1__pO__xRunnable(this, p_task)
     l_task = 0
     l_task = p_task
-        ThreadPool__m_runTask_1__hO__xRunnable(this, l_task)
-        if (jexc != 0) then
-            return 0
-        end
+        
+            ThreadPool__m_runTask_1__hO__xRunnable(this, l_task)
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
-def ImageThreadPool__m_startTask_1__pO(this, p_task)
+def ImageThreadPool__m_startTask_1__pO__xRunnable(this, p_task)
     l_task = 0
     l_task = p_task
     return 0
     return 0
 end
-def ImageThreadPool__m_completedTask_1__pO(this, p_task)
+def ImageThreadPool__m_completedTask_1__pO__xRunnable(this, p_task)
     l_task = 0
     l_task = p_task
     return 0

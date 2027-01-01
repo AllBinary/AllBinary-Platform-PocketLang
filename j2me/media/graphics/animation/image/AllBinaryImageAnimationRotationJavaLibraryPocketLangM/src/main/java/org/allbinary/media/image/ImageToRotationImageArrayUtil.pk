@@ -68,7 +68,7 @@ def ImageToRotationImageArrayUtil__new_0()
     return this
     return 0
 end
-def ImageToRotationImageArrayUtil__m_generate_3__pOII(this, p_image, p_angleIncrement, p_totalAngle)
+def ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int(this, p_image, p_angleIncrement, p_totalAngle)
     l_image = 0
     l_angleIncrement = 0
     l_totalAngle = 0
@@ -76,7 +76,7 @@ def ImageToRotationImageArrayUtil__m_generate_3__pOII(this, p_image, p_angleIncr
     l_totalFrames = 0
     l_imageArray = 0
     l_index = 0
-    jfirst_N70815 = 0
+    jfirst_N70890 = 0
     l_image = p_image
     l_angleIncrement = p_angleIncrement
     l_totalAngle = p_totalAngle
@@ -94,12 +94,12 @@ def ImageToRotationImageArrayUtil__m_generate_3__pOII(this, p_image, p_angleIncr
             return 0
         end
         l_index = 1
-        jfirst_N70815 = 1
+        jfirst_N70890 = 1
         while true do
-            if (not (jfirst_N70815 != 0)) then
+            if (not (jfirst_N70890 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70815 = 0
+            jfirst_N70890 = 0
             if (not (l_index < l_totalFrames)) then
                 break
             end

@@ -273,14 +273,14 @@ def RootStoreCategoryProperties__m_getKey_0(this)
     return 0
     return 0
 end
-def RootStoreCategoryProperties__m_setPath_1__pO(this, p_path)
+def RootStoreCategoryProperties__m_setPath_1__pO__xAbPath(this, p_path)
     l_path = 0
     l_path = p_path
         RootStoreCategoryProperties__uset_abPath(this, l_path)
     return 0
     return 0
 end
-def RootStoreCategoryProperties__m_setRootFilePath_1__pO(this, p_value)
+def RootStoreCategoryProperties__m_setRootFilePath_1__pO__xAbPath(this, p_value)
     l_value = 0
     l_value = p_value
         RootStoreCategoryProperties__uset_fileAbPath(this, l_value)
@@ -302,7 +302,7 @@ def RootStoreCategoryProperties__m_getWebAppPath_0(this)
     return 0
     return 0
 end
-def RootStoreCategoryProperties__m_getPath_1__pO(this, p_categoryHierarchyInterface)
+def RootStoreCategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface(this, p_categoryHierarchyInterface)
     l_categoryHierarchyInterface = 0
     l_categoryHierarchyInterface = p_categoryHierarchyInterface
         return RootStoreCategoryProperties__uget_abPath(this)
@@ -359,7 +359,7 @@ def RootStoreCategoryProperties__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def RootStoreCategoryProperties__m_toValidationInfoNode_1__pO(this, p_document)
+def RootStoreCategoryProperties__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0
@@ -372,7 +372,7 @@ def RootStoreCategoryProperties__m_validationInfo_0(this)
     return 0
 end
 def RootStoreCategoryProperties__m_log_0(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(RootStoreCategoryProperties__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_80d18bb5743f7f71"))), jm_toString_0(RootStoreCategoryProperties__uget_fileAbPath(this))), jr_str(jr_lit("jls_d7955523d77a587b"))), jm_toString_0(RootStoreCategoryProperties__uget_abPath(this))), jr_str(jr_lit("jls_4c6f948991c3c020"))), RootStoreCategoryProperties__uget_category(this))), this, jr_str(jr_lit("jls_475e6636f03757e3")))
             if (jexc != 0) then
                 return 0

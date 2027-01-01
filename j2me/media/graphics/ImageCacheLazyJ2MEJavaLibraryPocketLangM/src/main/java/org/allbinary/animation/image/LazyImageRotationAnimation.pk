@@ -105,6 +105,9 @@ def LazyImageRotationAnimation__new_5(p_layoutIndex, p_instanceId, p_scaleProper
 end
 def LazyImageRotationAnimation__m_setRealAnimation_0(this)
     l_animation = 0
+    l_loaded = 0
+    l_frame = 0
+    l_size = 0
     l_e = 0
         while true do
             l_animation = LazyImageRotationAnimation__uget_animation(this)
@@ -112,14 +115,38 @@ def LazyImageRotationAnimation__m_setRealAnimation_0(this)
             if (jexc != 0) then
                 break
             end
-            LazyImageRotationAnimation__uset_animation(this, jm_getInstance_1__hI(LazyImageRotationAnimation__uget_animationInterfaceFactoryInterface(this), LazyImageRotationAnimation__uget_instanceId(this)))
+            l_loaded = jm_getInstance_1__hI(LazyImageRotationAnimation__uget_animationInterfaceFactoryInterface(this), LazyImageRotationAnimation__uget_instanceId(this))
             if (jexc != 0) then
                 break
             end
-            jm_setState_1__hO__xIndexedAnimation(LazyImageRotationAnimation__uget_animation(this), l_animation)
+            l_frame = jm_getFrame_0(l_animation)
             if (jexc != 0) then
                 break
             end
+            l_size = jm_getSize_0(l_loaded)
+            if (jexc != 0) then
+                break
+            end
+            if ((l_size > 0) and (l_frame >= l_size)) then
+                jm_setFrame_1__hI(l_loaded, jirem(l_frame, l_size))
+                if (jexc != 0) then
+                    break
+                end
+                jm_setDx_1__hU__xint(l_loaded, jm_getDx_0(l_animation))
+                if (jexc != 0) then
+                    break
+                end
+                jm_setDy_1__hU__xint(l_loaded, jm_getDy_0(l_animation))
+                if (jexc != 0) then
+                    break
+                end
+            else
+                jm_setState_1__hO__xIndexedAnimation(l_loaded, l_animation)
+                if (jexc != 0) then
+                    break
+                end
+            end
+            LazyImageRotationAnimation__uset_animation(this, l_loaded)
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -153,7 +180,7 @@ def LazyImageRotationAnimation__m_getAnimationBehavior_0(this)
     return 0
     return 0
 end
-def LazyImageRotationAnimation__m_set_1__pO(this, p_gl)
+def LazyImageRotationAnimation__m_set_1__pO__xGL(this, p_gl)
     l_gl = 0
     l_gl = p_gl
         jm_set_1__hO__xGL(LazyImageRotationAnimation__uget_animation(this), l_gl)
@@ -265,7 +292,7 @@ def LazyImageRotationAnimation__m_previousRotationZ_0(this)
     return 0
     return 0
 end
-def LazyImageRotationAnimation__m_changeBasicColor_1__pO(this, p_basicColor)
+def LazyImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor(this, p_basicColor)
     l_basicColor = 0
     l_basicColor = p_basicColor
         jm_changeBasicColor_1__hO__xBasicColor(LazyImageRotationAnimation__uget_animation(this), l_basicColor)
@@ -364,10 +391,10 @@ def LazyImageRotationAnimation__m_isLastFrame_0(this)
     return 0
     return 0
 end
-def LazyImageRotationAnimation__m_setSequence_1__pA(this, p_sequence)
+def LazyImageRotationAnimation__m_setSequence_1__pA__xintA(this, p_sequence)
     l_sequence = 0
     l_sequence = p_sequence
-        jm_setSequence_1__hA(LazyImageRotationAnimation__uget_animation(this), l_sequence)
+        jm_setSequence_1__hA__xintA(LazyImageRotationAnimation__uget_animation(this), l_sequence)
         if (jexc != 0) then
             return 0
         end
@@ -384,7 +411,7 @@ def LazyImageRotationAnimation__m_getWidth_0(this)
     return 0
     return 0
 end
-def LazyImageRotationAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+def LazyImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
     l_graphics = 0
     l_x = 0
     l_y = 0
@@ -413,7 +440,7 @@ def LazyImageRotationAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
     return 0
     return 0
 end
-def LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII(this, p_graphics, p_x, p_y, p_z)
+def LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this, p_graphics, p_x, p_y, p_z)
     l_graphics = 0
     l_x = 0
     l_y = 0
@@ -455,7 +482,7 @@ def LazyImageRotationAnimation__m_toString_0(this)
         if (jexc != 0) then
             return 0
         end
-        return jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hU(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), RotationAnimation__m_toString_0(this)), jgetf_SPACE(l_commonSeps)), jm_getName_0(l_image)), jgetf_SPACE(l_commonSeps)), ji(jm_getWidth_0(l_image))), jgetf_SPACE(l_commonSeps)), jm_getHeight_0(l_image)))
+        return jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), RotationAnimation__m_toString_0(this)), jgetf_SPACE(l_commonSeps)), jm_getName_0(l_image)), jgetf_SPACE(l_commonSeps)), jm_getWidth_0(l_image)), jgetf_SPACE(l_commonSeps)), jm_getHeight_0(l_image)))
     return 0
     return 0
 end
@@ -518,7 +545,7 @@ def ActualRotationAnimation__m_getFrame_0(this)
     return 0
     return 0
 end
-def ActualRotationAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+def ActualRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
     l_graphics = 0
     l_x = 0
     l_y = 0
@@ -553,7 +580,7 @@ def ActualRotationAnimation__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
     return 0
     return 0
 end
-def ActualRotationAnimation__m_paintThreedXYZ_4__pOIII(this, p_graphics, p_x, p_y, p_z)
+def ActualRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this, p_graphics, p_x, p_y, p_z)
     l_graphics = 0
     l_x = 0
     l_y = 0

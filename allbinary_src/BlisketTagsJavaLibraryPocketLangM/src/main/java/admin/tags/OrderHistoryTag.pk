@@ -89,7 +89,7 @@ def OrderHistoryTag__m_setOrderStatus_0(this)
                 break
             end
             if (OrderHistoryTag__uget_status(this) == 0) then
-                l_helperClass = jr_classNameOf(l_anyType)
+                l_helperClass = Object__m_getClass_0(l_anyType)
                 if (jexc != 0) then
                     break
                 end
@@ -101,26 +101,30 @@ def OrderHistoryTag__m_setOrderStatus_0(this)
                 if (jexc != 0) then
                     break
                 end
-                return l_result
+                jreturn_N71344 = l_result
+                if jexc != 0 then break end
+                return jreturn_N71344
             else
-                l_helperClass = jr_classNameOf(l_anyType)
+                l_helperClass = Object__m_getClass_0(l_anyType)
                 if (jexc != 0) then
                     break
                 end
-                l_methodParams = jr_arrayOfL([jr_classNameOf(OrderHistoryTag__uget_status(this))])
+                l_methodParams = jr_arrayOfL([Object__m_getClass_0(OrderHistoryTag__uget_status(this))])
                 if (jexc != 0) then
                     break
                 end
-                l_method = jm_getMethod_2__hSA(l_helperClass, jr_str(jr_lit("jls_29e318a7bcd91fb1")), l_methodParams)
+                l_method = jm_getMethod_2__hSA__xString_ClassA(l_helperClass, jr_str(jr_lit("jls_29e318a7bcd91fb1")), l_methodParams)
                 if (jexc != 0) then
                     break
                 end
                 l_methodArgs = jr_arrayOfL([OrderHistoryTag__uget_status(this)])
-                l_result = jm_invoke_2__hOA(l_method, l_anyType, l_methodArgs)
+                l_result = jm_invoke_2__hOA__xAny_AnyA(l_method, l_anyType, l_methodArgs)
                 if (jexc != 0) then
                     break
                 end
-                return l_result
+                jreturn_N71160 = l_result
+                if jexc != 0 then break end
+                return jreturn_N71160
             end
             break
         end
@@ -135,7 +139,7 @@ def OrderHistoryTag__m_setOrderStatus_0(this)
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_55a98aa43ba2d65c"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(OrderHistoryTag__uget_logUtil(this), jgetf_EXCEPTION(OrderHistoryTag__uget_commonStrings(this)), this, jr_str(jr_lit("jls_7e21d2c19b0a4f96")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -164,11 +168,15 @@ def OrderHistoryTag__m_doStartTag_0(this)
                             break
                         end
                     else
-                        return TableTag__m_doStartTag_0(this)
+                        jreturn_N71801 = TableTag__m_doStartTag_0(this)
+                        if jexc != 0 then break end
+                        return jreturn_N71801
                     end
                 end
             end
-            return OrderHistoryTag__uget_SKIP_BODY(this)
+            jreturn_N71847 = OrderHistoryTag__uget_SKIP_BODY(this)
+            if jexc != 0 then break end
+            return jreturn_N71847
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then

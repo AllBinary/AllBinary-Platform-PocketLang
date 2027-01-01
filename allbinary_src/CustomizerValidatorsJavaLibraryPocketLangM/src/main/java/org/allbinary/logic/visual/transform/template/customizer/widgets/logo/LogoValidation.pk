@@ -115,7 +115,7 @@ def LogoValidation__new_b_1(p_hashMap)
     return this
     return 0
 end
-def LogoValidation__m_getFormData_1__pO(this, p_hashMap)
+def LogoValidation__m_getFormData_1__pO__xHashMap(this, p_hashMap)
     l_hashMap = 0
     l_stringBuffer = 0
     l_hashMap = p_hashMap
@@ -133,7 +133,7 @@ def LogoValidation__m_getFormData_1__pO(this, p_hashMap)
                 return 0
             end
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_stringBuffer = StringMaker__new_0()
             if (jexc != 0) then
                 return 0
@@ -172,57 +172,67 @@ def LogoValidation__m_isValid_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_str(jr_lit("jls_87d0ad889f1f052f")), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
                 end
             end
             if (not (jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), jm_toString_0(LogoValidation__uget_logoAbPath(this)), 0, 512) != 0)) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_98b8d82fd74e4592")), jm_toString_0(LogoValidation__uget_logoAbPath(this))), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)))
                     if (jexc != 0) then
                         break
                     end
                 end
-                return 0
+                jreturn_N74838 = 0
+                if jexc != 0 then break end
+                return jreturn_N74838
             end
             if (not (jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), LogoValidation__uget_logoFile(this), jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)) != 0)) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_e31f66c589799e2c")), LogoValidation__uget_logoFile(this)), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)))
                     if (jexc != 0) then
                         break
                     end
                 end
-                return 0
+                jreturn_N75074 = 0
+                if jexc != 0 then break end
+                return jreturn_N75074
             end
             if (LogoValidation__uget_isFile(this) != 0) then
                 if (LogoValidation__uget_logoFileItem(this) == 0) then
-                    return 0
+                    jreturn_N75143 = 0
+                    if jexc != 0 then break end
+                    return jreturn_N75143
                 end
                 if ((jm_getSize_0(LogoValidation__uget_logoFileItem(this)) > jgetf_MAXIMAGEFILESIZE(l_fileData)) or (jm_getSize_0(LogoValidation__uget_logoFileItem(this)) < jgetf_MINIMAGEFILESIZE(l_fileData))) then
-                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                         jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_8c3822873d58a18b")), jr_strOfLong(jgetf_MINIMAGEFILESIZE(l_fileData))), jr_str(jr_lit("jls_a3eba53512e8d262"))), jr_strOfLong(jgetf_MAXIMAGEFILESIZE(l_fileData))), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)))
                         if (jexc != 0) then
                             break
                         end
                     end
-                    return 0
+                    jreturn_N75424 = 0
+                    if jexc != 0 then break end
+                    return jreturn_N75424
                 end
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_d8e57bd143b5d46f")), jr_strOf(l_valid)), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_valid
+            jreturn_N75581 = l_valid
+            if jexc != 0 then break end
+            return jreturn_N75581
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(LogoValidation__uget_logUtil(this), jr_str(jr_lit("jls_c123a8d84bcd477d")), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -248,13 +258,15 @@ def LogoValidation__m_validationInfo_0(this)
             if (jexc != 0) then
                 break
             end
-            return jm_toString_0(l_stringBuffer)
+            jreturn_N75873 = jm_toString_0(l_stringBuffer)
+            if jexc != 0 then break end
+            return jreturn_N75873
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(LogoValidation__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -273,7 +285,7 @@ def LogoValidation__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def LogoValidation__m_toValidationInfoNode_1__pO(this, p_document)
+def LogoValidation__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0
@@ -318,7 +330,7 @@ def LogoValidation__m_toHashMap_0(this)
     return 0
     return 0
 end
-def LogoValidation__m_toXmlNode_1__pO(this, p_document)
+def LogoValidation__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_hashMap = 0
     l_document = p_document
@@ -332,7 +344,7 @@ def LogoValidation__m_toXmlNode_1__pO(this, p_document)
 end
 def LogoValidation__m_processLogoFile_0(this)
     l_stringBuffer = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_stringBuffer = StringMaker__new_0()
             if (jexc != 0) then
                 return 0

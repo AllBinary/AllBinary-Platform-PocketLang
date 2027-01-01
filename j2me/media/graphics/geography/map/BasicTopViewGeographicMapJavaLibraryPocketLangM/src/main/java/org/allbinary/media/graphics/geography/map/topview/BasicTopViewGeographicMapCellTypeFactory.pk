@@ -51,7 +51,7 @@ def BasicTopViewGeographicMapCellTypeFactory__init_2(this, p_tileTypeToTileIdsMa
     l_key = 0
     l_basicPlatormGeographicMapCellType = 0
     l_index = 0
-    jfirst_N69310 = 0
+    jfirst_N69399 = 0
     l_tileTypeToTileIdsMap = p_tileTypeToTileIdsMap
     l_maxTileId = p_maxTileId
     GeographicMapCellTypeFactory__init_0(this)
@@ -107,12 +107,12 @@ def BasicTopViewGeographicMapCellTypeFactory__init_2(this, p_tileTypeToTileIdsMa
         l_key = 0
         l_basicPlatormGeographicMapCellType = 0
         l_index = 0
-        jfirst_N69310 = 1
+        jfirst_N69399 = 1
         while true do
-            if (not (jfirst_N69310 != 0)) then
+            if (not (jfirst_N69399 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69310 = 0
+            jfirst_N69399 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -223,7 +223,7 @@ def BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0(this)
     return 0
     return 0
 end
-def BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO(this, p_cellType)
+def BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(this, p_cellType)
     l_cellType = 0
     l_cellType = p_cellType
         if (jm_isType_1__hO__xGeographicMapCellType(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType) != 0) then

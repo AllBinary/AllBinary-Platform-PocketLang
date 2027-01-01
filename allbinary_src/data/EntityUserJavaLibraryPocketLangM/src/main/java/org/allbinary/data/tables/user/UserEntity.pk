@@ -90,7 +90,7 @@ def UserEntity__new_0()
     return this
     return 0
 end
-def UserEntity__m_insert_1__pO(this, p_values)
+def UserEntity__m_insert_1__pO__xBasicArrayList(this, p_values)
     l_values = 0
     l_e = 0
     l_values = p_values
@@ -99,7 +99,7 @@ def UserEntity__m_insert_1__pO(this, p_values)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOU(UserEntity__uget_logUtil(this), jgetf_SUCCESS(UserEntity__uget_commonStrings(this)), this, UserEntity__uget_INSERT(this))
                 if (jexc != 0) then
                     break
@@ -110,7 +110,7 @@ def UserEntity__m_insert_1__pO(this, p_values)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOUU(UserEntity__uget_logUtil(this), jgetf_FAILURE(UserEntity__uget_commonStrings(this)), this, UserEntity__uget_INSERT(this), l_e)
                 if (jexc != 0) then
                     return 0
@@ -124,18 +124,18 @@ def UserEntity__m_insert_1__pO(this, p_values)
     return 0
 end
 def UserEntity__m_getAdministrators_0(this)
-        return jm_getUsersWithRole_1__hU(this, jgetf_ADMINISTRATOR(UserRoleFactory__s_getInstance_0()))
+        return jm_getUsersWithRole_1__hU__xUserRole(this, jgetf_ADMINISTRATOR(UserRoleFactory__s_getInstance_0()))
     return 0
     return 0
 end
-def UserEntity__m_getStoreManagers_1__pO(this, p_storeFrontInterface)
+def UserEntity__m_getStoreManagers_1__pO__xStoreFrontInterface(this, p_storeFrontInterface)
     l_storeFrontInterface = 0
     l_keysAndValues = 0
     l_usersVector = 0
     l_usersHashMapVector = 0
     l_size = 0
     l_i = 0
-    jfirst_N79182 = 0
+    jfirst_N79996 = 0
     l_userHashMap = 0
     l_storeFrontInterface = p_storeFrontInterface
         l_keysAndValues = jm_createHashMap_0(StdUtil__s_getInstance_0())
@@ -163,12 +163,12 @@ def UserEntity__m_getStoreManagers_1__pO(this, p_storeFrontInterface)
             return 0
         end
         l_i = 0
-        jfirst_N79182 = 1
+        jfirst_N79996 = 1
         while true do
-            if (not (jfirst_N79182 != 0)) then
+            if (not (jfirst_N79996 != 0)) then
                 l_i = ji((l_i + 1))
             end
-            jfirst_N79182 = 0
+            jfirst_N79996 = 0
             if (not (l_i < l_size)) then
                 break
             end
@@ -177,7 +177,7 @@ def UserEntity__m_getStoreManagers_1__pO(this, p_storeFrontInterface)
                 break
             end
             if (l_userHashMap != 0) then
-                jm_add_1__hO__xUser(l_usersVector, User__new_1(l_userHashMap))
+                jm_add_1__hO__xUser(l_usersVector, User__new_b_1(l_userHashMap))
             if (jexc != 0) then
                 break
             end
@@ -191,18 +191,18 @@ def UserEntity__m_getStoreManagers_1__pO(this, p_storeFrontInterface)
     return 0
 end
 def UserEntity__m_getCustomers_0(this)
-        return jm_getUsersWithRole_1__hU(this, jgetf_CUSTOMER(UserRoleFactory__s_getInstance_0()))
+        return jm_getUsersWithRole_1__hU__xUserRole(this, jgetf_CUSTOMER(UserRoleFactory__s_getInstance_0()))
     return 0
     return 0
 end
-def UserEntity__m_getUsersWithRole_1__pO(this, p_userRole)
+def UserEntity__m_getUsersWithRole_1__pO__xUserRole(this, p_userRole)
     l_userRole = 0
     l_keysAndValues = 0
     l_usersVector = 0
     l_usersHashMapVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N79792 = 0
+    jfirst_N80606 = 0
     l_userHashMap = 0
     l_userRole = p_userRole
         l_keysAndValues = jm_createHashMap_0(StdUtil__s_getInstance_0())
@@ -226,12 +226,12 @@ def UserEntity__m_getUsersWithRole_1__pO(this, p_userRole)
             return 0
         end
         l_index = 0
-        jfirst_N79792 = 1
+        jfirst_N80606 = 1
         while true do
-            if (not (jfirst_N79792 != 0)) then
+            if (not (jfirst_N80606 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N79792 = 0
+            jfirst_N80606 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -240,7 +240,7 @@ def UserEntity__m_getUsersWithRole_1__pO(this, p_userRole)
                 break
             end
             if (l_userHashMap != 0) then
-                jm_add_1__hO__xUser(l_usersVector, User__new_1(l_userHashMap))
+                jm_add_1__hO__xUser(l_usersVector, User__new_b_1(l_userHashMap))
             if (jexc != 0) then
                 break
             end
@@ -253,14 +253,14 @@ def UserEntity__m_getUsersWithRole_1__pO(this, p_userRole)
     return 0
     return 0
 end
-def UserEntity__m_getUsers_1__pO(this, p_storeFrontInterface)
+def UserEntity__m_getUsers_1__pO__xStoreFrontInterface(this, p_storeFrontInterface)
     l_storeFrontInterface = 0
     l_keysAndValues = 0
     l_usersVector = 0
     l_usersHashMapVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N80319 = 0
+    jfirst_N81133 = 0
     l_userHashMap = 0
     l_storeFrontInterface = p_storeFrontInterface
         l_keysAndValues = jm_createHashMap_0(StdUtil__s_getInstance_0())
@@ -284,12 +284,12 @@ def UserEntity__m_getUsers_1__pO(this, p_storeFrontInterface)
             return 0
         end
         l_index = 0
-        jfirst_N80319 = 1
+        jfirst_N81133 = 1
         while true do
-            if (not (jfirst_N80319 != 0)) then
+            if (not (jfirst_N81133 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N80319 = 0
+            jfirst_N81133 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -298,7 +298,7 @@ def UserEntity__m_getUsers_1__pO(this, p_storeFrontInterface)
                 break
             end
             if (l_userHashMap != 0) then
-                jm_add_1__hO__xUser(l_usersVector, User__new_1(l_userHashMap))
+                jm_add_1__hO__xUser(l_usersVector, User__new_b_1(l_userHashMap))
             if (jexc != 0) then
                 break
             end
@@ -347,7 +347,7 @@ def UserEntity__m_deleteWhere_2__pSS(this, p_key, p_value)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(UserEntity__uget_logUtil(this), jgetf_SUCCESS(UserEntity__uget_commonStrings(this)), this, jr_str(jr_lit("jls_f9b11ef48107ad4b")))
                 if (jexc != 0) then
                     break
@@ -358,7 +358,7 @@ def UserEntity__m_deleteWhere_2__pSS(this, p_key, p_value)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(UserEntity__uget_logUtil(this), jgetf_FAILURE(UserEntity__uget_commonStrings(this)), this, jr_str(jr_lit("jls_f9b11ef48107ad4b")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -392,21 +392,23 @@ def UserEntity__m_login_2__pSS(this, p_userName, p_password)
                 break
             end
             if ((l_encryption != 0) and (jm_compareTo_1__hS(l_encryption, jgetf_EMPTY_STRING(UserEntity__uget_stringUtil(this))) != 0)) then
-                l_isUserNameAndPasswordCorrect = jm_compareTo_1__hU(l_result, jm_encrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(l_encryption))), l_password))
+                l_isUserNameAndPasswordCorrect = jm_compareTo_1__hU__xString(l_result, jm_encrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(l_encryption))), l_password))
             if (jexc != 0) then
                 break
             end
             else
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(UserEntity__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit("jls_6a585dd81aaf40e4")), l_userName), jr_str(jr_lit("jls_e966facd014386d2"))), this, jr_str(jr_lit("jls_cc8b24c002d6b980")))
                     if (jexc != 0) then
                         break
                     end
                 end
-                return GLOBALS2__sget_LOGINFAILED()
+                jreturn_N82468 = GLOBALS2__sget_LOGINFAILED()
+                if jexc != 0 then break end
+                return jreturn_N82468
             end
             if (l_isUserNameAndPasswordCorrect == 0) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     l_stringBuffer = StringMaker__new_0()
                     if (jexc != 0) then
                         break
@@ -440,9 +442,11 @@ def UserEntity__m_login_2__pSS(this, p_userName, p_password)
                         break
                     end
                 end
-                return GLOBALS2__sget_LOGINSUCCESS()
+                jreturn_N83425 = GLOBALS2__sget_LOGINSUCCESS()
+                if jexc != 0 then break end
+                return jreturn_N83425
             else
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     l_stringBuffer = StringMaker__new_0()
                     if (jexc != 0) then
                         break
@@ -459,7 +463,7 @@ def UserEntity__m_login_2__pSS(this, p_userName, p_password)
                     if (jexc != 0) then
                         break
                     end
-                    jm_append_1__hU(l_stringBuffer, jm_encrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(l_encryption))), l_password))
+                    jm_append_1__hU__xString(l_stringBuffer, jm_encrypt_1__hS(SuperCrypt__new_1(jm_intValue_0(Integer__new_1(l_encryption))), l_password))
                     if (jexc != 0) then
                         break
                     end
@@ -480,14 +484,16 @@ def UserEntity__m_login_2__pSS(this, p_userName, p_password)
                         break
                     end
                 end
-                return GLOBALS2__sget_LOGINFAILED()
+                jreturn_N83053 = GLOBALS2__sget_LOGINFAILED()
+                if jexc != 0 then break end
+                return jreturn_N83053
             end
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(UserEntity__uget_logUtil(this), jgetf_FAILURE(UserEntity__uget_commonStrings(this)), this, jr_str(jr_lit("jls_cc8b24c002d6b980")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -501,7 +507,7 @@ def UserEntity__m_login_2__pSS(this, p_userName, p_password)
     return 0
     return 0
 end
-def UserEntity__m_update_2__pSO(this, p_userName, p_updatedValues)
+def UserEntity__m_update_2__pSO__xString_HashMap(this, p_userName, p_updatedValues)
     l_userName = 0
     l_updatedValues = 0
     l_userName = p_userName

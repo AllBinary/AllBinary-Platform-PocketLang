@@ -57,7 +57,7 @@ def AnyRandomDropCellPositionGenerator__new_0()
     return this
     return 0
 end
-def AnyRandomDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryGameLayerManager, p_geographicMapInterface)
+def AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(this, p_allBinaryGameLayerManager, p_geographicMapInterface)
     l_allBinaryGameLayerManager = 0
     l_geographicMapInterface = 0
     l_basicGeographicMapCellPositionFactory = 0
@@ -68,7 +68,7 @@ def AnyRandomDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryGameLay
     l_randomRow = 0
     l_geographicMapCellPosition = 0
     l_index = 0
-    jfirst_N71238 = 0
+    jfirst_N71260 = 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
     l_geographicMapInterface = p_geographicMapInterface
         AnyRandomDropCellPositionGenerator__uset_geographicMapInterface(this, l_geographicMapInterface)
@@ -92,9 +92,9 @@ def AnyRandomDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryGameLay
         l_randomRow = 0
         l_geographicMapCellPosition = 0
         l_index = l_total
-        jfirst_N71238 = 1
+        jfirst_N71260 = 1
         while true do
-            jfirst_N71238 = 0
+            jfirst_N71260 = 0
             l_index = ji(l_index - 1)
             if (not (l_index >= 0)) then
                 break
@@ -124,7 +124,7 @@ def AnyRandomDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryGameLay
     return 0
     return 0
 end
-def AnyRandomDropCellPositionGenerator__m_processTick_1__pO(this, p_allBinaryLayerManager)
+def AnyRandomDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
     l_allBinaryLayerManager = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     return 0

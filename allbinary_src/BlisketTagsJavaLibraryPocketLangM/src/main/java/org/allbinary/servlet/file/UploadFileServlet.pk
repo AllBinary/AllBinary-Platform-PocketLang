@@ -57,7 +57,7 @@ def UploadFileServlet__new_0()
     return this
     return 0
 end
-def UploadFileServlet__m_processRequest_2__pOO(this, p_request, p_response)
+def UploadFileServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse(this, p_request, p_response)
     l_request = 0
     l_response = 0
     l_isError = 0
@@ -66,7 +66,7 @@ def UploadFileServlet__m_processRequest_2__pOO(this, p_request, p_response)
     l_hashMap = 0
     l_authenticationHelper = 0
     l_e = 0
-    jsave_N73397 = 0
+    jsave_N74480 = 0
     l_request = p_request
     l_response = p_response
         l_isError = 0
@@ -90,6 +90,18 @@ def UploadFileServlet__m_processRequest_2__pOO(this, p_request, p_response)
                 if (jexc != 0) then
                     break
                 end
+                while true do
+            if (not (l_isError != 0)) then
+                jm_close_1__hU(StreamUtil__s_getInstance_0(), jm_getOutputStream_0(l_response))
+                if (jexc != 0) then
+                    return 0
+                end
+            end
+            if (not (jm_close_1__hO__xInputStream(StreamUtil__s_getInstance_0(), l_inputStream) != 0)) then
+            end
+            break
+        end
+        if jexc != 0 then return 0 end
                 return 0
             end
             l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0())
@@ -110,7 +122,7 @@ def UploadFileServlet__m_processRequest_2__pOO(this, p_request, p_response)
                     if (jexc != 0) then
                         break
                     end
-                    jm_write_1__hU(jm_getOutputStream_0(l_response), jm_getBytes_0(jr_str(jr_lit("jls_55d13caf24fd0cc0"))))
+                    jm_write_1__hU__xbyteA(jm_getOutputStream_0(l_response), jm_getBytes_0(jr_str(jr_lit("jls_55d13caf24fd0cc0"))))
                     if (jexc != 0) then
                         break
                     end
@@ -130,22 +142,25 @@ def UploadFileServlet__m_processRequest_2__pOO(this, p_request, p_response)
             end
             break
         end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(UploadFileServlet__uget_logUtil(this), jgetf_EXCEPTION(UploadFileServlet__uget_commonStrings(this)), this, jr_str(jr_lit("jls_d391f95661861f72")), l_e)
                 if (jexc != 0) then
-                    return 0
+                    break
                 end
             end
             l_isError = 1
             jm_sendError_1__hU(l_response, HttpServletResponse__sget_SC_NOT_FOUND())
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N73397 = jexc
+            break
+        end
+        jsave_N74480 = jexc
         jexc = 0
             if (not (l_isError != 0)) then
                 jm_close_1__hU(StreamUtil__s_getInstance_0(), jm_getOutputStream_0(l_response))
@@ -156,7 +171,7 @@ def UploadFileServlet__m_processRequest_2__pOO(this, p_request, p_response)
             if (not (jm_close_1__hO__xInputStream(StreamUtil__s_getInstance_0(), l_inputStream) != 0)) then
             end
         if (jexc == 0) then
-            jexc = jsave_N73397
+            jexc = jsave_N74480
         end
         if (jexc != 0) then
             return 0
@@ -171,7 +186,7 @@ def UploadFileServlet__m_saveFile_1__pS(this, p_filePath)
     l_file = 0
     l_stringBuffer = 0
     l_byteArray = 0
-    jsave_N74590 = 0
+    jsave_N75673 = 0
     l_filePath = p_filePath
         l_fileOutputStream = 0
         while true do
@@ -191,7 +206,7 @@ def UploadFileServlet__m_saveFile_1__pS(this, p_filePath)
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     l_stringBuffer = StringMaker__new_0()
                     if (jexc != 0) then
                         break
@@ -239,14 +254,14 @@ def UploadFileServlet__m_saveFile_1__pS(this, p_filePath)
                 if (jexc != 0) then
                     break
                 end
-                jm_write_1__hA(l_fileOutputStream, l_byteArray)
+                jm_write_1__hA__xbyteA(l_fileOutputStream, l_byteArray)
                 if (jexc != 0) then
                     break
                 end
             end
             break
         end
-        jsave_N74590 = jexc
+        jsave_N75673 = jexc
         jexc = 0
             if (l_fileOutputStream != 0) then
                 jm_close_0(l_fileOutputStream)
@@ -255,7 +270,7 @@ def UploadFileServlet__m_saveFile_1__pS(this, p_filePath)
                 end
             end
         if (jexc == 0) then
-            jexc = jsave_N74590
+            jexc = jsave_N75673
         end
         if (jexc != 0) then
             return 0
@@ -263,7 +278,7 @@ def UploadFileServlet__m_saveFile_1__pS(this, p_filePath)
     return 0
     return 0
 end
-def UploadFileServlet__m_doGet_2__pOO(this, p_request, p_response)
+def UploadFileServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse(this, p_request, p_response)
     l_request = 0
     l_response = 0
     l_request = p_request
@@ -275,7 +290,7 @@ def UploadFileServlet__m_doGet_2__pOO(this, p_request, p_response)
     return 0
     return 0
 end
-def UploadFileServlet__m_doPost_2__pOO(this, p_request, p_response)
+def UploadFileServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse(this, p_request, p_response)
     l_request = 0
     l_response = 0
     l_request = p_request

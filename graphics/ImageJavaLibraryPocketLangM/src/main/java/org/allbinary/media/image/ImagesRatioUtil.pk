@@ -77,13 +77,13 @@ def ImagesRatioUtil__new_0()
     return this
     return 0
 end
-def ImagesRatioUtil__m_isEqual_2__pAI(this, p_bufferedImageArray, p_totalImages)
+def ImagesRatioUtil__m_isEqual_2__pAI__xBufferedImageA_int(this, p_bufferedImageArray, p_totalImages)
     l_bufferedImageArray = 0
     l_totalImages = 0
     l_end = 0
     l_ratio = 0
     l_index = 0
-    jfirst_N69540 = 0
+    jfirst_N70081 = 0
     l_bufferedImageArray = p_bufferedImageArray
     l_totalImages = p_totalImages
         l_end = l_totalImages
@@ -95,12 +95,12 @@ def ImagesRatioUtil__m_isEqual_2__pAI(this, p_bufferedImageArray, p_totalImages)
             return 0
         end
         l_index = 1
-        jfirst_N69540 = 1
+        jfirst_N70081 = 1
         while true do
-            if (not (jfirst_N69540 != 0)) then
+            if (not (jfirst_N70081 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69540 = 0
+            jfirst_N70081 = 0
             if (not (l_index < l_end)) then
                 break
             end
@@ -115,13 +115,13 @@ def ImagesRatioUtil__m_isEqual_2__pAI(this, p_bufferedImageArray, p_totalImages)
     return 0
     return 0
 end
-def ImagesRatioUtil__m_getAverage_2__pAI(this, p_bufferedImageArray, p_totalImages)
+def ImagesRatioUtil__m_getAverage_2__pAI__xBufferedImageA_int(this, p_bufferedImageArray, p_totalImages)
     l_bufferedImageArray = 0
     l_totalImages = 0
     l_ratio = 0
     l_end = 0
     l_index = 0
-    jfirst_N69929 = 0
+    jfirst_N70470 = 0
     l_bufferedImageArray = p_bufferedImageArray
     l_totalImages = p_totalImages
         l_ratio = 0.0
@@ -130,12 +130,12 @@ def ImagesRatioUtil__m_getAverage_2__pAI(this, p_bufferedImageArray, p_totalImag
             l_end = jr_alen(l_bufferedImageArray)
         end
         l_index = 0
-        jfirst_N69929 = 1
+        jfirst_N70470 = 1
         while true do
-            if (not (jfirst_N69929 != 0)) then
+            if (not (jfirst_N70470 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69929 = 0
+            jfirst_N70470 = 0
             if (not (l_index < l_end)) then
                 break
             end
@@ -151,7 +151,7 @@ def ImagesRatioUtil__m_getAverage_2__pAI(this, p_bufferedImageArray, p_totalImag
     return 0
     return 0
 end
-def ImagesRatioUtil__m_fudge_2__pOD(this, p_bufferedImage, p_ratio)
+def ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double(this, p_bufferedImage, p_ratio)
     l_bufferedImage = 0
     l_ratio = 0
     l_imageRatio = 0
@@ -164,10 +164,10 @@ def ImagesRatioUtil__m_fudge_2__pOD(this, p_bufferedImage, p_ratio)
     l_firstColumnBufferedImage = 0
     l_lastColumnBufferedImage = 0
     l_index = 0
-    jfirst_N71318 = 0
+    jfirst_N71859 = 0
     l_firstRowBufferedImage = 0
     l_lastRowBufferedImage = 0
-    jfirst_N71759 = 0
+    jfirst_N72300 = 0
     l_bufferedImage = p_bufferedImage
     l_ratio = p_ratio
         l_imageRatio = (jr_ddiv(jm_getWidth_0(l_bufferedImage), jm_getHeight_0(l_bufferedImage)))
@@ -235,12 +235,12 @@ def ImagesRatioUtil__m_fudge_2__pOD(this, p_bufferedImage, p_ratio)
                 return 0
             end
             l_index = 0
-            jfirst_N71318 = 1
+            jfirst_N71859 = 1
             while true do
-                if (not (jfirst_N71318 != 0)) then
+                if (not (jfirst_N71859 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N71318 = 0
+                jfirst_N71859 = 0
                 if (not (l_index < jgetf_x(l_point))) then
                     break
                 end
@@ -271,12 +271,12 @@ def ImagesRatioUtil__m_fudge_2__pOD(this, p_bufferedImage, p_ratio)
                 return 0
             end
             l_index = 0
-            jfirst_N71759 = 1
+            jfirst_N72300 = 1
             while true do
-                if (not (jfirst_N71759 != 0)) then
+                if (not (jfirst_N72300 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N71759 = 0
+                jfirst_N72300 = 0
                 if (not (l_index < jgetf_y(l_point))) then
                     break
                 end
@@ -301,14 +301,14 @@ def ImagesRatioUtil__m_fudge_2__pOD(this, p_bufferedImage, p_ratio)
     return 0
     return 0
 end
-def ImagesRatioUtil__m_fudge_3__pAID(this, p_bufferedImageArray, p_totalImages, p_ratio)
+def ImagesRatioUtil__m_fudge_3__pAID__xBufferedImageA_int_double(this, p_bufferedImageArray, p_totalImages, p_ratio)
     l_bufferedImageArray = 0
     l_totalImages = 0
     l_ratio = 0
     l_end = 0
     l_fudgedBufferedImageArray = 0
     l_index = 0
-    jfirst_N72304 = 0
+    jfirst_N72845 = 0
     l_bufferedImageArray = p_bufferedImageArray
     l_totalImages = p_totalImages
     l_ratio = p_ratio
@@ -321,12 +321,12 @@ def ImagesRatioUtil__m_fudge_3__pAID(this, p_bufferedImageArray, p_totalImages, 
             return 0
         end
         l_index = 0
-        jfirst_N72304 = 1
+        jfirst_N72845 = 1
         while true do
-            if (not (jfirst_N72304 != 0)) then
+            if (not (jfirst_N72845 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72304 = 0
+            jfirst_N72845 = 0
             if (not (l_index < l_end)) then
                 break
             end

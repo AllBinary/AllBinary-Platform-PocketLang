@@ -106,7 +106,7 @@ def GenericProfiles__init_1(this, p_fileName)
             if (jexc != 0) then
                 return 0
             end
-            l_length = jm_read_1__hA(l_idFile, l_bytes)
+            l_length = jm_read_1__hA__xbyteA(l_idFile, l_bytes)
             if (jexc != 0) then
                 return 0
             end
@@ -126,12 +126,12 @@ def GenericProfiles__init_1(this, p_fileName)
             if (jexc != 0) then
                 return 0
             end
-            jm_putF_3__hSOS(GenericProfiles__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_c9378410b9b7330b")), jr_strOf(jm_getLength_0(l_nodeList))), this, jr_str(jr_lit("jls_2df6bd72b229b6d4")))
+            jm_putF_3__hSOS(GenericProfiles__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_c9378410b9b7330b")), jr_strOfLong(jm_getLength_0(l_nodeList))), this, jr_str(jr_lit("jls_2df6bd72b229b6d4")))
             if (jexc != 0) then
                 return 0
             end
             if (l_nodeList != 0) then
-                jm_initProfiles_1__hU(this, jm_item_1__hI(l_nodeList, 0))
+                jm_initProfiles_1__hU__xNode(this, jm_item_1__hI(l_nodeList, 0))
                 if (jexc != 0) then
                     return 0
                 end
@@ -169,11 +169,11 @@ def GenericProfiles__new_1(p_fileName)
     return this
     return 0
 end
-def GenericProfiles__m_initProfiles_1__pO(this, p_node)
+def GenericProfiles__m_initProfiles_1__pO__xNode(this, p_node)
     l_node = 0
     l_nodeList = 0
     l_index = 0
-    jfirst_N71762 = 0
+    jfirst_N74893 = 0
     l_profileNameNode = 0
     l_genericProfile = 0
     l_node = p_node
@@ -182,12 +182,12 @@ def GenericProfiles__m_initProfiles_1__pO(this, p_node)
             return 0
         end
         l_index = 0
-        jfirst_N71762 = 1
+        jfirst_N74893 = 1
         while true do
-            if (not (jfirst_N71762 != 0)) then
+            if (not (jfirst_N74893 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71762 = 0
+            jfirst_N74893 = 0
             if (not (l_index < jm_getLength_0(l_nodeList))) then
                 break
             end
@@ -247,7 +247,7 @@ end
 def GenericProfiles__m_add_1__pS(this, p_name)
     l_name = 0
     l_name = p_name
-        jm_put_2__hSO__xString_GenericProfile(GenericProfiles__uget_hashMap(this), l_name, GenericProfile__new_1(l_name))
+        jm_put_2__hSO__xString_GenericProfile(GenericProfiles__uget_hashMap(this), l_name, GenericProfile__new_b_1(l_name))
         if (jexc != 0) then
             return 0
         end
@@ -288,14 +288,14 @@ def GenericProfiles__m_remove_1__pS(this, p_name)
     return 0
     return 0
 end
-def GenericProfiles__m_toXmlNode_1__pO(this, p_document)
+def GenericProfiles__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_set = 0
     l_nameArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N73066 = 0
+    jfirst_N76197 = 0
     l_genericProfile = 0
     l_document = p_document
         l_node = jm_createElement_1__hS(l_document, GenericProfilesData__sget_NAME())
@@ -312,12 +312,12 @@ def GenericProfiles__m_toXmlNode_1__pO(this, p_document)
         end
         l_size = jr_alen(l_nameArray)
         l_index = 0
-        jfirst_N73066 = 1
+        jfirst_N76197 = 1
         while true do
-            if (not (jfirst_N73066 != 0)) then
+            if (not (jfirst_N76197 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N73066 = 0
+            jfirst_N76197 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -325,7 +325,7 @@ def GenericProfiles__m_toXmlNode_1__pO(this, p_document)
             if (jexc != 0) then
                 break
             end
-            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_genericProfile, l_document))
+            jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_genericProfile, l_document))
             if (jexc != 0) then
                 break
             end

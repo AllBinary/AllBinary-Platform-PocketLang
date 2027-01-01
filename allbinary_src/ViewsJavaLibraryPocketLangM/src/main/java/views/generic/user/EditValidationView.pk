@@ -60,43 +60,51 @@ def EditValidationView__m_isValid_0(this)
     l_e = 0
         while true do
             if (jm_isValid_1__hS(UserName__s_getInstance_0(), jm_getUserName_0(jm_getWeblisketSession_0(this))) == 0) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(EditValidationView__uget_logUtil(this), jr_str(jr_lit("jls_7f4d54e76f6c7c0a")), this, jgetf_IS_VALID(EditValidationView__uget_commonStrings(this)))
                     if (jexc != 0) then
                         break
                     end
                 end
-                return 0
+                jreturn_N73467 = 0
+                if jexc != 0 then break end
+                return jreturn_N73467
             end
             EditValidationView__uset_user(this, jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), jm_getUserName_0(jm_getWeblisketSession_0(this))))
             if (jexc != 0) then
                 break
             end
             if (EditValidationView__uget_user(this) == 0) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(EditValidationView__uget_logUtil(this), jr_str(jr_lit("jls_498ccb96253268d8")), this, jgetf_IS_VALID(EditValidationView__uget_commonStrings(this)))
                     if (jexc != 0) then
                         break
                     end
                 end
-                return 0
+                jreturn_N73697 = 0
+                if jexc != 0 then break end
+                return jreturn_N73697
             end
             if (jm_isValid_0(EditValidationView__uget_user(this)) == 0) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(EditValidationView__uget_logUtil(this), jr_str(jr_lit("jls_3c0c079b2330f9b6")), this, jgetf_IS_VALID(EditValidationView__uget_commonStrings(this)))
                     if (jexc != 0) then
                         break
                     end
                 end
-                return 0
+                jreturn_N73882 = 0
+                if jexc != 0 then break end
+                return jreturn_N73882
             end
-            return 1
+            jreturn_N73905 = 1
+            if jexc != 0 then break end
+            return jreturn_N73905
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(EditValidationView__uget_logUtil(this), jr_str(jr_lit("jls_3d7dc30b9b4abc2a")), this, jgetf_IS_VALID(EditValidationView__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -119,7 +127,7 @@ def EditValidationView__m_validationInfo_0(this)
                 break
             end
             if (jm_isValid_1__hS(UserName__s_getInstance_0(), jm_getUserName_0(jm_getWeblisketSession_0(this))) == 0) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(EditValidationView__uget_logUtil(this), jr_str(jr_lit("jls_7f4d54e76f6c7c0a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")))
                     if (jexc != 0) then
                         break
@@ -131,7 +139,7 @@ def EditValidationView__m_validationInfo_0(this)
                 end
             end
             if (EditValidationView__uget_user(this) == 0) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(EditValidationView__uget_logUtil(this), jr_str(jr_lit("jls_498ccb96253268d8")), this, jgetf_IS_VALID(EditValidationView__uget_commonStrings(this)))
                     if (jexc != 0) then
                         break
@@ -143,7 +151,7 @@ def EditValidationView__m_validationInfo_0(this)
                 end
             end
             if (jm_isValid_0(EditValidationView__uget_user(this)) == 0) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(EditValidationView__uget_logUtil(this), jr_str(jr_lit("jls_3c0c079b2330f9b6")), this, jgetf_IS_VALID(EditValidationView__uget_commonStrings(this)))
                     if (jexc != 0) then
                         break
@@ -154,13 +162,15 @@ def EditValidationView__m_validationInfo_0(this)
                     break
                 end
             end
-            return jm_toString_0(l_stringBuffer)
+            jreturn_N74760 = jm_toString_0(l_stringBuffer)
+            if jexc != 0 then break end
+            return jreturn_N74760
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(EditValidationView__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -179,7 +189,7 @@ def EditValidationView__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def EditValidationView__m_toValidationInfoNode_1__pO(this, p_document)
+def EditValidationView__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0

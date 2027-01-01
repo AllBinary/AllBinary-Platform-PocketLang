@@ -89,10 +89,14 @@ def InventoryTag__m_doStartTag_0(this)
                             break
                         end
                     end
-                    return TableTag__m_doStartTag_0(this)
+                    jreturn_N69142 = TableTag__m_doStartTag_0(this)
+                    if jexc != 0 then break end
+                    return jreturn_N69142
                 end
             end
-            return InventoryTag__uget_SKIP_BODY(this)
+            jreturn_N69163 = InventoryTag__uget_SKIP_BODY(this)
+            if jexc != 0 then break end
+            return jreturn_N69163
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

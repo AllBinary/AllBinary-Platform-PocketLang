@@ -48,7 +48,7 @@ def CryptService__init_0(this)
         return 0
     end
     CryptService__initFields(this)
-        jm_init_2__hUS(Globals__s_getInstance_0(), jm_getClassLoader_0(jr_classNameOf(this)), jr_str(jr_lit("jls_75cee90185b1b7ee")))
+        jm_init_2__hUS(Globals__s_getInstance_0(), jm_getClassLoader_0(Object__m_getClass_0(this)), jr_str(jr_lit("jls_75cee90185b1b7ee")))
         if (jexc != 0) then
             return 0
         end
@@ -70,7 +70,7 @@ def CryptService__new_0()
     return this
     return 0
 end
-def CryptService__m_getDecryptedInputStream_3__pOSO(this, p_abeClientInformation, p_name, p_inputStream)
+def CryptService__m_getDecryptedInputStream_3__pOSO__xAbeClientInformationInterface_String_InputStream(this, p_abeClientInformation, p_name, p_inputStream)
     l_abeClientInformation = 0
     l_name = 0
     l_inputStream = 0
@@ -89,13 +89,15 @@ def CryptService__m_getDecryptedInputStream_3__pOSO(this, p_abeClientInformation
             if (jexc != 0) then
                 break
             end
-            return ByteArrayInputStream__new_1(l_decrypted)
+            jreturn_N74487 = ByteArrayInputStream__new_1(l_decrypted)
+            if jexc != 0 then break end
+            return jreturn_N74487
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
             l_e = jexc
             jexc = 0
-            jm_showLicenseDialog_2__hOU__xAbeClientInformationInterface_Exception(this, l_abeClientInformation, l_e)
+            jm_showLicenseDialog_2__hOU__xAbeClientInformationInterface_LicensingException(this, l_abeClientInformation, l_e)
             if (jexc != 0) then
                 return 0
             end
@@ -114,7 +116,7 @@ def CryptService__m_getDecryptedInputStream_3__pOSO(this, p_abeClientInformation
     return 0
     return 0
 end
-def CryptService__m_showLicenseDialog_2__pOO(this, p_abeClientInformation, p_e)
+def CryptService__m_showLicenseDialog_2__pOO__xAbeClientInformationInterface_Exception(this, p_abeClientInformation, p_e)
     l_abeClientInformation = 0
     l_e = 0
     l_basicTextJDialog = 0

@@ -86,11 +86,11 @@ def SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI(this
         if (jexc != 0) then
             return 0
         end
-        return jm_getOrCreate_1__hA(this, l_animationInterfaceArray)
+        return jm_getOrCreate_1__hA__xIndexedAnimationA(this, l_animationInterfaceArray)
     return 0
     return 0
 end
-def SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA(this, p_animationInterfaceArray)
+def SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA(this, p_animationInterfaceArray)
     l_animationInterfaceArray = 0
     l_animationInterfaceArray = p_animationInterfaceArray
         return SimultaneousCompoundIndexAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundIndexAnimationInterfaceFactory__uget_animationBehaviorFactory(this)))
@@ -102,7 +102,7 @@ def SimultaneousCompoundIndexAnimationInterfaceFactory__m_getBasicAnimationInter
     return 0
     return 0
 end
-def SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO(this, p_scaleProperties)
+def SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties(this, p_scaleProperties)
     l_scaleProperties = 0
     l_scaleProperties = p_scaleProperties
     return 0

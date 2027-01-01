@@ -50,7 +50,7 @@ end
 def SetLicenseInitInfo__init_1(this, p_options)
     l_options = 0
     l_index = 0
-    jfirst_N68790 = 0
+    jfirst_N71152 = 0
     l_options = p_options
     Object__init_0(this)
     if (jexc != 0) then
@@ -62,12 +62,12 @@ def SetLicenseInitInfo__init_1(this, p_options)
             return 0
         end
         l_index = 1
-        jfirst_N68790 = 1
+        jfirst_N71152 = 1
         while true do
-            if (not (jfirst_N68790 != 0)) then
+            if (not (jfirst_N71152 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N68790 = 0
+            jfirst_N71152 = 0
             if (not (l_index < jr_alen(l_options))) then
                 break
             end
@@ -107,7 +107,7 @@ def SetLicenseInitInfo__m_getLicenseInitInfo_0(this)
     return 0
     return 0
 end
-def SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO(this, p_licenceServerVector)
+def SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO__xBasicArrayList(this, p_licenceServerVector)
     l_licenceServerVector = 0
     l_licenseInitInfo = 0
     l_file = 0
@@ -147,7 +147,7 @@ def SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO(this, p_licenceServerVe
                 break
             end
             while (jm_ready_0(l_lineNumberReader) != 0) do
-                jm_addServer_1__hU(l_licenseInitInfo, jm_readLine_0(l_lineNumberReader))
+                jm_addServer_1__hS(l_licenseInitInfo, jm_readLine_0(l_lineNumberReader))
                 if (jexc != 0) then
                     break
                 end

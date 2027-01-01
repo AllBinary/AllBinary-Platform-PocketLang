@@ -53,7 +53,7 @@ def ThemePropertiesView__new_1(p_themeInterface)
     return this
     return 0
 end
-def ThemePropertiesView__m_toXmlNode_1__pO(this, p_document)
+def ThemePropertiesView__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_document = p_document

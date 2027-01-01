@@ -53,13 +53,13 @@ def CategoriesView__new_1(p_categoryInterface)
     return this
     return 0
 end
-def CategoriesView__m_toXmlNode_1__pO(this, p_document)
+def CategoriesView__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_childArray = 0
     l_size = 0
     l_i = 0
-    jfirst_N67865 = 0
+    jfirst_N68990 = 0
     l_childCategoryInterface = 0
     l_childCategoryNode = 0
     l_document = p_document
@@ -73,12 +73,12 @@ def CategoriesView__m_toXmlNode_1__pO(this, p_document)
         end
         l_size = jr_alen(l_childArray)
         l_i = 0
-        jfirst_N67865 = 1
+        jfirst_N68990 = 1
         while true do
-            if (not (jfirst_N67865 != 0)) then
+            if (not (jfirst_N68990 != 0)) then
                 l_i = ji((l_i + 1))
             end
-            jfirst_N67865 = 0
+            jfirst_N68990 = 0
             if (not (l_i < l_size)) then
                 break
             end

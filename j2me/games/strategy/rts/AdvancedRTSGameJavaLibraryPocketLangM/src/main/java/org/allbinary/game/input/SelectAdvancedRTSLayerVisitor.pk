@@ -53,7 +53,7 @@ def SelectAdvancedRTSLayerVisitor__new_1(p_selectedRTSLayersPlayerGameInput)
     return this
     return 0
 end
-def SelectAdvancedRTSLayerVisitor__m_visit_1__pO(this, p_anyType)
+def SelectAdvancedRTSLayerVisitor__m_visit_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_selectedLayer = 0
     l_rtsGameLayer = 0
@@ -62,7 +62,7 @@ def SelectAdvancedRTSLayerVisitor__m_visit_1__pO(this, p_anyType)
     l_currentRTSLayer = 0
     l_unitLayer = 0
     l_index = 0
-    jfirst_N78922 = 0
+    jfirst_N78968 = 0
     l_anyType = p_anyType
         l_selectedLayer = l_anyType
         if ((l_selectedLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0()) and (jm_getType_0(l_selectedLayer) == BuildingLayer__s_getStaticType_0())) then
@@ -78,12 +78,12 @@ def SelectAdvancedRTSLayerVisitor__m_visit_1__pO(this, p_anyType)
             l_currentRTSLayer = 0
             l_unitLayer = 0
             l_index = ji((jm_size_0(l_list) - 1))
-            jfirst_N78922 = 1
+            jfirst_N78968 = 1
             while true do
-                if (not (jfirst_N78922 != 0)) then
+                if (not (jfirst_N78968 != 0)) then
                     l_index = ji((l_index - 1))
                 end
-                jfirst_N78922 = 0
+                jfirst_N78968 = 0
                 if (not (l_index >= 0)) then
                     break
                 end

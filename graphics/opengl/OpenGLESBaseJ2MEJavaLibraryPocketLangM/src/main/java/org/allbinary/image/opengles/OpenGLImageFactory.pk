@@ -61,7 +61,7 @@ def OpenGLImageFactory__new_0()
     return this
     return 0
 end
-def OpenGLImageFactory__m_getInstance_3__pOOO(this, p_image, p_bitmapFactory, p_textureFactory)
+def OpenGLImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory(this, p_image, p_bitmapFactory, p_textureFactory)
     l_image = 0
     l_bitmapFactory = 0
     l_textureFactory = 0

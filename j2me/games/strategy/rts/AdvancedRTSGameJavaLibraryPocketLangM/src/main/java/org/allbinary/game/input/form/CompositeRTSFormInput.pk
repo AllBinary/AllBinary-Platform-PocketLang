@@ -70,13 +70,13 @@ def CompositeRTSFormInput__new_3(p_groupInterface, p_isPrimaryWaypointCreator, p
     return this
     return 0
 end
-def CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGameLayerManager)
+def CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this, p_allBinaryGameLayerManager)
     l_allBinaryGameLayerManager = 0
     l_geographicMapCompositeInterface = 0
     l_geographicMapInterface = 0
     l_size = 0
     l_index = 0
-    jfirst_N80912 = 0
+    jfirst_N81711 = 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
         RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
         if (jexc != 0) then
@@ -89,12 +89,12 @@ def CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinar
         end
         l_size = jr_alen(CompositeRTSFormInput__uget_rtsFormInputArray(this))
         l_index = 0
-        jfirst_N80912 = 1
+        jfirst_N81711 = 1
         while true do
-            if (not (jfirst_N80912 != 0)) then
+            if (not (jfirst_N81711 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N80912 = 0
+            jfirst_N81711 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -109,7 +109,7 @@ def CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinar
     return 0
     return 0
 end
-def CompositeRTSFormInput__m_processAtPoint_4__pOOOO(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_point)
+def CompositeRTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_point)
     l_associatedRtsLayer = 0
     l_rtsPlayerLayerInterface = 0
     l_layerManager = 0
@@ -144,7 +144,7 @@ def CompositeRTSFormInput__m_processAtPoint_4__pOOOO(this, p_associatedRtsLayer,
     return 0
     return 0
 end
-def CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_index)
+def CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_index)
     l_associatedRtsLayer = 0
     l_rtsPlayerLayerInterface = 0
     l_layerManager = 0
@@ -180,7 +180,7 @@ def CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI(this, p_associatedRts
     return 0
     return 0
 end
-def CompositeRTSFormInput__m_processSticky_4__pOOOO(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_point)
+def CompositeRTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_point)
     l_associatedRtsLayer = 0
     l_rtsPlayerLayerInterface = 0
     l_layerManager = 0
@@ -193,7 +193,7 @@ def CompositeRTSFormInput__m_processSticky_4__pOOOO(this, p_associatedRtsLayer, 
     return 0
     return 0
 end
-def CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_index)
+def CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_index)
     l_associatedRtsLayer = 0
     l_rtsPlayerLayerInterface = 0
     l_layerManager = 0
@@ -236,7 +236,7 @@ def CompositeRTSFormInput__m_getSelectedStickyItem_0(this)
     return 0
     return 0
 end
-def CompositeRTSFormInput__m_setSelectedStickyItem_1__pO(this, p_selectedStickyItem)
+def CompositeRTSFormInput__m_setSelectedStickyItem_1__pO__xABCustomItem(this, p_selectedStickyItem)
     l_selectedStickyItem = 0
     l_selectedStickyItem = p_selectedStickyItem
         jm_setSelectedStickyItem_1__hO__xABCustomItem(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 0), l_selectedStickyItem)

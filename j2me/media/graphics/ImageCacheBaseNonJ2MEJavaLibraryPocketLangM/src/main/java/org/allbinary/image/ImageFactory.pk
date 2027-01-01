@@ -85,7 +85,7 @@ def ImageFactory__m_createImage_3__pSII(this, p_caller, p_width, p_height)
     return 0
     return 0
 end
-def ImageFactory__m_createImageFromInputStream_2__pOO(this, p_key, p_inputStream)
+def ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream(this, p_key, p_inputStream)
     l_key = 0
     l_inputStream = 0
     l_image = 0
@@ -99,7 +99,7 @@ def ImageFactory__m_createImageFromInputStream_2__pOO(this, p_key, p_inputStream
     return 0
     return 0
 end
-def ImageFactory__m_createImageFromInputStream_1__pO(this, p_inputStream)
+def ImageFactory__m_createImageFromInputStream_1__pO__xInputStream(this, p_inputStream)
     l_inputStream = 0
     l_inputStream = p_inputStream
         return Image__s_createImageFromInputStream_1__hO__xInputStream(l_inputStream)

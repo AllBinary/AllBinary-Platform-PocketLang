@@ -65,7 +65,7 @@ def ImageUnifierProperties__m_getRows_0(this)
     return 0
     return 0
 end
-def ImageUnifierProperties__m_setRows_1__pO(this, p_rows)
+def ImageUnifierProperties__m_setRows_1__pO__xInteger(this, p_rows)
     l_rows = 0
     l_rows = p_rows
         ImageUnifierProperties__uset_rows(this, l_rows)
@@ -77,7 +77,7 @@ def ImageUnifierProperties__m_getColumns_0(this)
     return 0
     return 0
 end
-def ImageUnifierProperties__m_setColumns_1__pO(this, p_columns)
+def ImageUnifierProperties__m_setColumns_1__pO__xInteger(this, p_columns)
     l_columns = 0
     l_columns = p_columns
         ImageUnifierProperties__uset_columns(this, l_columns)
@@ -89,7 +89,7 @@ def ImageUnifierProperties__m_getImageUnifierCell_0(this)
     return 0
     return 0
 end
-def ImageUnifierProperties__m_setImageUnifierCell_1__pO(this, p_imageUnifierCell)
+def ImageUnifierProperties__m_setImageUnifierCell_1__pO__xImageUnifierCell(this, p_imageUnifierCell)
     l_imageUnifierCell = 0
     l_imageUnifierCell = p_imageUnifierCell
         ImageUnifierProperties__uset_imageUnifierCell(this, l_imageUnifierCell)

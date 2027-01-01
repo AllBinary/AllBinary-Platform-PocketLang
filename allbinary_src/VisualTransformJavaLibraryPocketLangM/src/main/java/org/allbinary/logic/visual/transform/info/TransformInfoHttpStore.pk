@@ -44,7 +44,7 @@ def TransformInfoHttpStore__init_2(this, p_propertiesHashMap, p_pageContext)
             return 0
         end
         TransformInfoHttpStore__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(TransformInfoHttpStore__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_5bf511272ab0f252")), jm_toString_0(l_propertiesHashMap)), this, jgetf_CONSTRUCTOR(TransformInfoHttpStore__uget_commonStrings(this)))
             if (jexc != 0) then
                 return 0
@@ -72,12 +72,12 @@ def TransformInfoHttpStore__init_3(this, p_databaseHashMap, p_propertiesHashMap,
     l_databaseHashMap = p_databaseHashMap
     l_propertiesHashMap = p_propertiesHashMap
     l_pageContext = p_pageContext
-        TransformInfoHttp__init_3(this, l_databaseHashMap, l_propertiesHashMap, l_pageContext)
+        TransformInfoHttp__init_c_3(this, l_databaseHashMap, l_propertiesHashMap, l_pageContext)
         if (jexc != 0) then
             return 0
         end
         TransformInfoHttpStore__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_stringBuffer = StringMaker__new_0()
             if (jexc != 0) then
                 return 0
@@ -133,7 +133,7 @@ def TransformInfoHttpStore__init_b_3(this, p_storeFrontInterface, p_propertiesHa
             return 0
         end
         TransformInfoHttpStore__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(TransformInfoHttpStore__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_5bf511272ab0f252")), jm_toString_0(l_propertiesHashMap)), this, jgetf_CONSTRUCTOR(TransformInfoHttpStore__uget_commonStrings(this)))
             if (jexc != 0) then
                 return 0
@@ -171,7 +171,7 @@ def TransformInfoHttpStore__m_getPath_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getStoreName_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getStoreName_0(this))
         if (jexc != 0) then
             return 0
         end

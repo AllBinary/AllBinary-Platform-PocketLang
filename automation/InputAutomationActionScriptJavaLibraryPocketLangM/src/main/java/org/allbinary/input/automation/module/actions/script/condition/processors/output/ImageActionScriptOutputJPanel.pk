@@ -79,9 +79,9 @@ def ImageActionScriptOutputJPanel__m_set_0(this)
     l_selectedArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N69214 = 0
+    jfirst_N77894 = 0
     l_imageType = 0
-    jtmp_N69298 = 0
+    jtmp_N77978 = 0
         jm_setImageTypeJlistModel_0(this)
         if (jexc != 0) then
             return 0
@@ -103,12 +103,12 @@ def ImageActionScriptOutputJPanel__m_set_0(this)
             return 0
         end
         l_index = 0
-        jfirst_N69214 = 1
+        jfirst_N77894 = 1
         while true do
-            if (not (jfirst_N69214 != 0)) then
+            if (not (jfirst_N77894 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69214 = 0
+            jfirst_N77894 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -116,9 +116,9 @@ def ImageActionScriptOutputJPanel__m_set_0(this)
             if (jexc != 0) then
                 break
             end
-            jtmp_N69298 = l_index
+            jtmp_N77978 = l_index
             l_index = ji(l_index + 1)
-            jr_aset(l_selectedArray, jtmp_N69298, jm_getIndex_0(l_imageType))
+            jr_aset(l_selectedArray, jtmp_N77978, jm_getIndex_0(l_imageType))
             if (jexc != 0) then
                 break
             end
@@ -126,7 +126,7 @@ def ImageActionScriptOutputJPanel__m_set_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_setSelectedIndices_1__hA(ImageActionScriptOutputJPanel__uget_itemTypesJList(this), l_selectedArray)
+        jm_setSelectedIndices_1__hA__xintA(ImageActionScriptOutputJPanel__uget_itemTypesJList(this), l_selectedArray)
         if (jexc != 0) then
             return 0
         end
@@ -156,7 +156,7 @@ def ImageActionScriptOutputJPanel__m_update_0(this)
         if (jexc != 0) then
             return 0
         end
-        l_imageTypes = ImageTypes__s_valueOf_1__hA(l_anyType)
+        l_imageTypes = ImageTypes__s_valueOf_1__hA__xAnyA(l_anyType)
         if (jexc != 0) then
             return 0
         end
@@ -198,7 +198,7 @@ def ImageActionScriptOutputJPanel__m_setImageTypeJlistModel_0(this)
     l_vector = 0
     l_size = 0
     l_index = 0
-    jfirst_N70115 = 0
+    jfirst_N78795 = 0
     l_imageType = 0
         l_defaultListModel = DefaultListModel__new_0()
         if (jexc != 0) then
@@ -213,12 +213,12 @@ def ImageActionScriptOutputJPanel__m_setImageTypeJlistModel_0(this)
             return 0
         end
         l_index = 0
-        jfirst_N70115 = 1
+        jfirst_N78795 = 1
         while true do
-            if (not (jfirst_N70115 != 0)) then
+            if (not (jfirst_N78795 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70115 = 0
+            jfirst_N78795 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -246,7 +246,7 @@ def ImageActionScriptOutputJPanel__m_getCapturedImageActionJDialog_0(this)
     return 0
     return 0
 end
-def ImageActionScriptOutputJPanel__m_setCapturedImageActionJDialog_1__pO(this, p_capturedImageActionJDialog)
+def ImageActionScriptOutputJPanel__m_setCapturedImageActionJDialog_1__pO__xJDialog(this, p_capturedImageActionJDialog)
     l_capturedImageActionJDialog = 0
     l_capturedImageActionJDialog = p_capturedImageActionJDialog
         ImageActionScriptOutputJPanel__uset_capturedImageActionJDialog(this, l_capturedImageActionJDialog)
@@ -312,7 +312,7 @@ def ImageActionScriptOutputJPanel__m_initComponents_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_setBorder_1__hU(ImageActionScriptOutputJPanel__uget_saveJCheckBox(this), BorderFactory__s_createEmptyBorder_4__hIIII(0, 0, 0, 0))
+        jm_setBorder_1__hU__xBorder(ImageActionScriptOutputJPanel__uget_saveJCheckBox(this), BorderFactory__s_createEmptyBorder_4__hIIII(0, 0, 0, 0))
         if (jexc != 0) then
             return 0
         end
@@ -324,7 +324,7 @@ def ImageActionScriptOutputJPanel__m_initComponents_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_setBorder_1__hU(ImageActionScriptOutputJPanel__uget_displayJCheckBox(this), BorderFactory__s_createEmptyBorder_4__hIIII(0, 0, 0, 0))
+        jm_setBorder_1__hU__xBorder(ImageActionScriptOutputJPanel__uget_displayJCheckBox(this), BorderFactory__s_createEmptyBorder_4__hIIII(0, 0, 0, 0))
         if (jexc != 0) then
             return 0
         end
@@ -352,11 +352,11 @@ def ImageActionScriptOutputJPanel__m_initComponents_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_setHorizontalGroup_1__hU(l_capturedImageActionJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_capturedImageActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_capturedImageActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJLabel(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout), 61, 61, 61), ImageActionScriptOutputJPanel__uget_titleJLabel(this))), jm_addGroup_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout)), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_capturedImageActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_2__hOU(jm_addComponent_1__hO__xJCheckBox(jm_createParallelGroup_1__hU(l_capturedImageActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), ImageActionScriptOutputJPanel__uget_displayJCheckBox(this)), ImageActionScriptOutputJPanel__uget_saveJCheckBox(this), jgetf_TRAILING(GroupLayout__sget_Alignment()))), jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout), 84, 84, 84), ImageActionScriptOutputJPanel__uget_okJButton(this))))), jm_addComponent_4__hOUII(jm_addContainerGap_0(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout)), ImageActionScriptOutputJPanel__uget_jScrollPane1(this), GroupLayout__sget_DEFAULT_SIZE(), 216, Short__sget_MAX_VALUE()))))))
+        jm_setHorizontalGroup_1__hU(l_capturedImageActionJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hI(l_capturedImageActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hI(l_capturedImageActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJLabel(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout), 61, 61, 61), ImageActionScriptOutputJPanel__uget_titleJLabel(this))), jm_addGroup_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout)), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hI(l_capturedImageActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_2__hOI__xJCheckBox_int(jm_addComponent_1__hO__xJCheckBox(jm_createParallelGroup_1__hI(l_capturedImageActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), ImageActionScriptOutputJPanel__uget_displayJCheckBox(this)), ImageActionScriptOutputJPanel__uget_saveJCheckBox(this), jgetf_TRAILING(GroupLayout__sget_Alignment()))), jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout), 84, 84, 84), ImageActionScriptOutputJPanel__uget_okJButton(this))))), jm_addComponent_4__hOIII__xJScrollPane_int_int_short(jm_addContainerGap_0(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout)), ImageActionScriptOutputJPanel__uget_jScrollPane1(this), GroupLayout__sget_DEFAULT_SIZE(), 216, Short__sget_MAX_VALUE()))))))
         if (jexc != 0) then
             return 0
         end
-        jm_setVerticalGroup_1__hU(l_capturedImageActionJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_capturedImageActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_addComponent_1__hO__xJCheckBox(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJCheckBox(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUII(jm_addGap_3__hIII(jm_addComponent_1__hO__xJLabel(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout), ImageActionScriptOutputJPanel__uget_titleJLabel(this)), 5, 5, 5), ImageActionScriptOutputJPanel__uget_jScrollPane1(this), GroupLayout__sget_DEFAULT_SIZE(), 105, Short__sget_MAX_VALUE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageActionScriptOutputJPanel__uget_saveJCheckBox(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageActionScriptOutputJPanel__uget_displayJCheckBox(this)), 9, 9, 9), ImageActionScriptOutputJPanel__uget_okJButton(this)))))
+        jm_setVerticalGroup_1__hU(l_capturedImageActionJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hI(l_capturedImageActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addComponent_1__hO__xJButton(jm_addGap_3__hIII(jm_addComponent_1__hO__xJCheckBox(jm_addPreferredGap_1__hU(jm_addComponent_1__hO__xJCheckBox(jm_addPreferredGap_1__hU(jm_addComponent_4__hOIII__xJScrollPane_int_int_short(jm_addGap_3__hIII(jm_addComponent_1__hO__xJLabel(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout), ImageActionScriptOutputJPanel__uget_titleJLabel(this)), 5, 5, 5), ImageActionScriptOutputJPanel__uget_jScrollPane1(this), GroupLayout__sget_DEFAULT_SIZE(), 105, Short__sget_MAX_VALUE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageActionScriptOutputJPanel__uget_saveJCheckBox(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageActionScriptOutputJPanel__uget_displayJCheckBox(this)), 9, 9, 9), ImageActionScriptOutputJPanel__uget_okJButton(this)))))
         if (jexc != 0) then
             return 0
         end
@@ -384,24 +384,24 @@ def ImageActionScriptOutputJPanel__m_initComponents_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addPreferredGap_3__hUUI(jm_addComponent_1__hO__xJLabel(jm_createSequentialGroup_0(l_layout), ImageActionScriptOutputJPanel__uget_jLabel1(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), ImageActionScriptOutputJPanel__uget_capturedImageActionJButton(this))))
+        jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hI(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addPreferredGap_3__hUII(jm_addComponent_1__hO__xJLabel(jm_createSequentialGroup_0(l_layout), ImageActionScriptOutputJPanel__uget_jLabel1(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), ImageActionScriptOutputJPanel__uget_capturedImageActionJButton(this))))
         if (jexc != 0) then
             return 0
         end
-        jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ImageActionScriptOutputJPanel__uget_jLabel1(this)), ImageActionScriptOutputJPanel__uget_capturedImageActionJButton(this))))
+        jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hI(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO__xJButton(jm_addComponent_1__hO__xJLabel(jm_createParallelGroup_1__hU(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ImageActionScriptOutputJPanel__uget_jLabel1(this)), ImageActionScriptOutputJPanel__uget_capturedImageActionJButton(this))))
         if (jexc != 0) then
             return 0
         end
     return 0
     return 0
 end
-def ImageActionScriptOutputJPanel__m_displayJCheckBoxActionPerformed_1__pO(this, p_evt)
+def ImageActionScriptOutputJPanel__m_displayJCheckBoxActionPerformed_1__pO__xActionEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
     return 0
     return 0
 end
-def ImageActionScriptOutputJPanel__m_okJButtonActionPerformed_1__pO(this, p_evt)
+def ImageActionScriptOutputJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
         jm_update_0(this)
@@ -415,7 +415,7 @@ def ImageActionScriptOutputJPanel__m_okJButtonActionPerformed_1__pO(this, p_evt)
     return 0
     return 0
 end
-def ImageActionScriptOutputJPanel__m_capturedImageActionJButtonActionPerformed_1__pO(this, p_evt)
+def ImageActionScriptOutputJPanel__m_capturedImageActionJButtonActionPerformed_1__pO__xActionEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
         jm_setVisible_1__hZ(jm_getCapturedImageActionJDialog_0(this), 1)
@@ -451,10 +451,10 @@ def ImageActionScriptOutputJPanel_1__new_1(p_jouter)
     return this
     return 0
 end
-def ImageActionScriptOutputJPanel_1__m_actionPerformed_1__pO(this, p_evt)
+def ImageActionScriptOutputJPanel_1__m_actionPerformed_1__pO__xActionEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-                ImageActionScriptOutputJPanel_1__u_okJButtonActionPerformed_1__hU(this, l_evt)
+                ImageActionScriptOutputJPanel_1__u_okJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if (jexc != 0) then
                     return 0
                 end
@@ -487,10 +487,10 @@ def ImageActionScriptOutputJPanel_2__new_1(p_jouter)
     return this
     return 0
 end
-def ImageActionScriptOutputJPanel_2__m_actionPerformed_1__pO(this, p_evt)
+def ImageActionScriptOutputJPanel_2__m_actionPerformed_1__pO__xActionEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-                ImageActionScriptOutputJPanel_2__u_displayJCheckBoxActionPerformed_1__hU(this, l_evt)
+                ImageActionScriptOutputJPanel_2__u_displayJCheckBoxActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if (jexc != 0) then
                     return 0
                 end
@@ -565,10 +565,10 @@ def ImageActionScriptOutputJPanel_4__new_1(p_jouter)
     return this
     return 0
 end
-def ImageActionScriptOutputJPanel_4__m_actionPerformed_1__pO(this, p_evt)
+def ImageActionScriptOutputJPanel_4__m_actionPerformed_1__pO__xActionEvent(this, p_evt)
     l_evt = 0
     l_evt = p_evt
-                ImageActionScriptOutputJPanel_4__u_capturedImageActionJButtonActionPerformed_1__hU(this, l_evt)
+                ImageActionScriptOutputJPanel_4__u_capturedImageActionJButtonActionPerformed_1__hU__xActionEvent(this, l_evt)
                 if (jexc != 0) then
                     return 0
                 end

@@ -74,11 +74,11 @@ def UserConfigurationView__init_1(this, p_node)
         if (jexc != 0) then
             return 0
         end
-        l_timeCreatedView = TimeCreatedView__new_1(l_timeCreatedNode)
+        l_timeCreatedView = TimeCreatedView__new_b_1(l_timeCreatedNode)
         if (jexc != 0) then
             return 0
         end
-        jm_setTimeCreated_1__hU(UserConfigurationView__uget_userConfigurationInterface(this), jm_getTimeCreated_0(l_timeCreatedView))
+        jm_setTimeCreated_1__hU__xTimeCreated(UserConfigurationView__uget_userConfigurationInterface(this), jm_getTimeCreated_0(l_timeCreatedView))
         if (jexc != 0) then
             return 0
         end
@@ -86,11 +86,11 @@ def UserConfigurationView__init_1(this, p_node)
         if (jexc != 0) then
             return 0
         end
-        l_timeLastModifiedView = TimeLastModifiedView__new_1(l_timeLastModifiedNode)
+        l_timeLastModifiedView = TimeLastModifiedView__new_b_1(l_timeLastModifiedNode)
         if (jexc != 0) then
             return 0
         end
-        jm_setTimeLastModified_1__hU(UserConfigurationView__uget_userConfigurationInterface(this), jm_getTimeLastModified_0(l_timeLastModifiedView))
+        jm_setTimeLastModified_1__hU__xTimeLastModified(UserConfigurationView__uget_userConfigurationInterface(this), jm_getTimeLastModified_0(l_timeLastModifiedView))
         if (jexc != 0) then
             return 0
         end
@@ -136,7 +136,7 @@ def UserConfigurationView__m_getUserConfigurationInterface_0(this)
     return 0
     return 0
 end
-def UserConfigurationView__m_toXmlNode_1__pO(this, p_document)
+def UserConfigurationView__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_userEmailConfigurationView = 0
@@ -147,11 +147,11 @@ def UserConfigurationView__m_toXmlNode_1__pO(this, p_document)
         if (jexc != 0) then
             return 0
         end
-        l_userEmailConfigurationView = UserEmailConfigurationView__new_1(jm_getUserEmailConfigurationInterface_0(UserConfigurationView__uget_userConfigurationInterface(this)))
+        l_userEmailConfigurationView = UserEmailConfigurationView__new_b_1(jm_getUserEmailConfigurationInterface_0(UserConfigurationView__uget_userConfigurationInterface(this)))
         if (jexc != 0) then
             return 0
         end
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_userEmailConfigurationView, l_document))
+        jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_userEmailConfigurationView, l_document))
         if (jexc != 0) then
             return 0
         end
@@ -159,7 +159,7 @@ def UserConfigurationView__m_toXmlNode_1__pO(this, p_document)
         if (jexc != 0) then
             return 0
         end
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_timeCreatedView, l_document))
+        jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_timeCreatedView, l_document))
         if (jexc != 0) then
             return 0
         end
@@ -167,7 +167,7 @@ def UserConfigurationView__m_toXmlNode_1__pO(this, p_document)
         if (jexc != 0) then
             return 0
         end
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_timeLastModifiedView, l_document))
+        jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_timeLastModifiedView, l_document))
         if (jexc != 0) then
             return 0
         end

@@ -67,7 +67,7 @@ def AndroidImageUtil__s_getInstance_0()
     return 0
     return 0
 end
-def AndroidImageUtil__m_paintBitmap_3__pOOO(this, p_bitmap, p_originalBitmap, p_paint)
+def AndroidImageUtil__m_paintBitmap_3__pOOO__xBitmap_Bitmap_Paint(this, p_bitmap, p_originalBitmap, p_paint)
     l_bitmap = 0
     l_originalBitmap = 0
     l_paint = 0
@@ -94,7 +94,7 @@ def AndroidImageUtil__m_paintBitmap_3__pOOO(this, p_bitmap, p_originalBitmap, p_
     return 0
     return 0
 end
-def AndroidImageUtil__m_paint_3__pOOO(this, p_image, p_originalImage, p_paint)
+def AndroidImageUtil__m_paint_3__pOOO__xImage_Image_Paint(this, p_image, p_originalImage, p_paint)
     l_image = 0
     l_originalImage = 0
     l_paint = 0
@@ -114,14 +114,14 @@ def AndroidImageUtil__m_paint_3__pOOO(this, p_image, p_originalImage, p_paint)
             return 0
         end
         l_originalAndroidImage = l_originalImage
-        jm_drawBitmap_4__hUDDO(l_canvas, jm_getBitmap_0(l_originalAndroidImage), 0.0, 0.0, l_paint)
+        jm_drawBitmap_4__hUDDO__xBitmap_float_float_Paint(l_canvas, jm_getBitmap_0(l_originalAndroidImage), 0.0, 0.0, l_paint)
         if (jexc != 0) then
             return 0
         end
     return 0
     return 0
 end
-def AndroidImageUtil__m_rotate_4__pOOOO(this, p_image, p_originalImage, p_matrix, p_paint)
+def AndroidImageUtil__m_rotate_4__pOOOO__xImage_Image_Matrix_Paint(this, p_image, p_originalImage, p_matrix, p_paint)
     l_image = 0
     l_originalImage = 0
     l_matrix = 0
@@ -147,7 +147,7 @@ def AndroidImageUtil__m_rotate_4__pOOOO(this, p_image, p_originalImage, p_matrix
             return 0
         end
         l_originalAndroidImage = l_originalImage
-        jm_drawBitmap_4__hUDDO(l_canvas, jm_getBitmap_0(l_originalAndroidImage), 0.0, 0.0, l_paint)
+        jm_drawBitmap_4__hUDDO__xBitmap_float_float_Paint(l_canvas, jm_getBitmap_0(l_originalAndroidImage), 0.0, 0.0, l_paint)
         if (jexc != 0) then
             return 0
         end

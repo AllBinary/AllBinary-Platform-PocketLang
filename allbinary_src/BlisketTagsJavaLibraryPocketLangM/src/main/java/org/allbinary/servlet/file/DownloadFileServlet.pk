@@ -65,7 +65,7 @@ def DownloadFileServlet__new_0()
     return this
     return 0
 end
-def DownloadFileServlet__m_processRequest_2__pOO(this, p_request, p_response)
+def DownloadFileServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse(this, p_request, p_response)
     l_request = 0
     l_response = 0
     l_inputStream = 0
@@ -78,7 +78,7 @@ def DownloadFileServlet__m_processRequest_2__pOO(this, p_request, p_response)
     l_contentType = 0
     l_stringBuffer = 0
     l_e = 0
-    jsave_N72801 = 0
+    jsave_N73732 = 0
     l_request = p_request
     l_response = p_response
         l_inputStream = 0
@@ -96,6 +96,16 @@ def DownloadFileServlet__m_processRequest_2__pOO(this, p_request, p_response)
                 if (jexc != 0) then
                     break
                 end
+                while true do
+            jm_close_1__hU(StreamUtil__s_getInstance_0(), jm_getOutputStream_0(l_response))
+            if (jexc != 0) then
+                return 0
+            end
+            if (not (jm_close_1__hO__xInputStream(StreamUtil__s_getInstance_0(), l_inputStream) != 0)) then
+            end
+            break
+        end
+        if jexc != 0 then return 0 end
                 return 0
             end
             l_beginIndex = jm_indexOf_1__hS(l_requestPath, DownloadFileServlet__uget_DOWNLOAD(this))
@@ -126,6 +136,16 @@ def DownloadFileServlet__m_processRequest_2__pOO(this, p_request, p_response)
                 if (jexc != 0) then
                     break
                 end
+                while true do
+            jm_close_1__hU(StreamUtil__s_getInstance_0(), jm_getOutputStream_0(l_response))
+            if (jexc != 0) then
+                return 0
+            end
+            if (not (jm_close_1__hO__xInputStream(StreamUtil__s_getInstance_0(), l_inputStream) != 0)) then
+            end
+            break
+        end
+        if jexc != 0 then return 0 end
                 return 0
             end
             l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0())
@@ -203,21 +223,24 @@ def DownloadFileServlet__m_processRequest_2__pOO(this, p_request, p_response)
             end
             break
         end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(DownloadFileServlet__uget_logUtil(this), jgetf_EXCEPTION(DownloadFileServlet__uget_commonStrings(this)), this, jr_str(jr_lit("jls_d391f95661861f72")), l_e)
                 if (jexc != 0) then
-                    return 0
+                    break
                 end
             end
             jm_sendError_1__hU(l_response, HttpServletResponse__sget_SC_NOT_FOUND())
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N72801 = jexc
+            break
+        end
+        jsave_N73732 = jexc
         jexc = 0
             jm_close_1__hU(StreamUtil__s_getInstance_0(), jm_getOutputStream_0(l_response))
             if (jexc != 0) then
@@ -226,7 +249,7 @@ def DownloadFileServlet__m_processRequest_2__pOO(this, p_request, p_response)
             if (not (jm_close_1__hO__xInputStream(StreamUtil__s_getInstance_0(), l_inputStream) != 0)) then
             end
         if (jexc == 0) then
-            jexc = jsave_N72801
+            jexc = jsave_N73732
         end
         if (jexc != 0) then
             return 0
@@ -234,7 +257,7 @@ def DownloadFileServlet__m_processRequest_2__pOO(this, p_request, p_response)
     return 0
     return 0
 end
-def DownloadFileServlet__m_doGet_2__pOO(this, p_request, p_response)
+def DownloadFileServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse(this, p_request, p_response)
     l_request = 0
     l_response = 0
     l_request = p_request
@@ -246,7 +269,7 @@ def DownloadFileServlet__m_doGet_2__pOO(this, p_request, p_response)
     return 0
     return 0
 end
-def DownloadFileServlet__m_doPost_2__pOO(this, p_request, p_response)
+def DownloadFileServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse(this, p_request, p_response)
     l_request = 0
     l_response = 0
     l_request = p_request

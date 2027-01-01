@@ -77,7 +77,7 @@ def OrderedObjectArrayPermutationUtil__new_0()
     return this
     return 0
 end
-def OrderedObjectArrayPermutationUtil__m_getNext_1__pA(this, p_data)
+def OrderedObjectArrayPermutationUtil__m_getNext_1__pA__xAnyA(this, p_data)
     l_data = 0
     l_length = 0
     l_i = 0
@@ -103,14 +103,14 @@ def OrderedObjectArrayPermutationUtil__m_getNext_1__pA(this, p_data)
         if (jexc != 0) then
             return 0
         end
-        jm_swap_3__hAII(this, l_data, ji((l_i - 1)), ji((l_j - 1)))
+        jm_swap_3__hAII__xAnyA_int_int(this, l_data, ji((l_i - 1)), ji((l_j - 1)))
         if (jexc != 0) then
             return 0
         end
         l_i = ji((l_i + 1))
         l_j = l_length
         while (l_i < l_j) do
-            jm_swap_3__hAII(this, l_data, ji((l_i - 1)), ji((l_j - 1)))
+            jm_swap_3__hAII__xAnyA_int_int(this, l_data, ji((l_i - 1)), ji((l_j - 1)))
             if (jexc != 0) then
                 break
             end
@@ -123,7 +123,7 @@ def OrderedObjectArrayPermutationUtil__m_getNext_1__pA(this, p_data)
     return 0
     return 0
 end
-def OrderedObjectArrayPermutationUtil__m_swap_3__pAII(this, p_data, p_a, p_b)
+def OrderedObjectArrayPermutationUtil__m_swap_3__pAII__xAnyA_int_int(this, p_data, p_a, p_b)
     l_data = 0
     l_a = 0
     l_b = 0
@@ -150,17 +150,17 @@ def OrderedObjectArrayPermutationUtil__m_factorial_1__pI(this, p_dataLength)
     l_dataLength = 0
     l_temp = 0
     l_i = 0
-    jfirst_N68028 = 0
+    jfirst_N69692 = 0
     l_dataLength = p_dataLength
         l_temp = 1
         if (l_dataLength > 1) then
             l_i = 1
-            jfirst_N68028 = 1
+            jfirst_N69692 = 1
             while true do
-                if (not (jfirst_N68028 != 0)) then
+                if (not (jfirst_N69692 != 0)) then
                     l_i = ji((l_i + 1))
                 end
-                jfirst_N68028 = 0
+                jfirst_N69692 = 0
                 if (not (l_i <= l_dataLength)) then
                     break
                 end
@@ -171,12 +171,12 @@ def OrderedObjectArrayPermutationUtil__m_factorial_1__pI(this, p_dataLength)
     return 0
     return 0
 end
-def OrderedObjectArrayPermutationUtil__m_generate_2__pAO(this, p_data, p_visitor)
+def OrderedObjectArrayPermutationUtil__m_generate_2__pAO__xAnyA_Visitor(this, p_data, p_visitor)
     l_data = 0
     l_visitor = 0
     l_iterations = 0
     l_count = 0
-    jfirst_N68318 = 0
+    jfirst_N69982 = 0
     l_data = p_data
     l_visitor = p_visitor
         l_iterations = jm_factorial_1__hI(this, jr_alen(l_data))
@@ -192,16 +192,16 @@ def OrderedObjectArrayPermutationUtil__m_generate_2__pAO(this, p_data, p_visitor
             return 0
         end
         l_count = 0
-        jfirst_N68318 = 1
+        jfirst_N69982 = 1
         while true do
-            if (not (jfirst_N68318 != 0)) then
+            if (not (jfirst_N69982 != 0)) then
                 l_count = jladd(l_count, 1)
             end
-            jfirst_N68318 = 0
+            jfirst_N69982 = 0
             if (not (l_count < jlsub(l_iterations, 1))) then
                 break
             end
-            jm_getNext_1__hA(this, l_data)
+            jm_getNext_1__hA__xAnyA(this, l_data)
             if (jexc != 0) then
                 break
             end
@@ -225,7 +225,7 @@ def OrderedObjectArrayPermutationUtil__s_main_1__pA(p_args)
     l_TOTAL = 0
     l_data = 0
     l_i = 0
-    jfirst_N68670 = 0
+    jfirst_N70334 = 0
     l_permutationVisitor = 0
     l_ORIGINAL_DATA_LABEL = 0
     OrderedObjectArrayPermutationUtil__clinit()
@@ -236,12 +236,12 @@ def OrderedObjectArrayPermutationUtil__s_main_1__pA(p_args)
             return 0
         end
         l_i = 0
-        jfirst_N68670 = 1
+        jfirst_N70334 = 1
         while true do
-            if (not (jfirst_N68670 != 0)) then
+            if (not (jfirst_N70334 != 0)) then
                 l_i = ji((l_i + 1))
             end
-            jfirst_N68670 = 0
+            jfirst_N70334 = 0
             if (not (l_i < l_TOTAL)) then
                 break
             end
@@ -266,11 +266,11 @@ def OrderedObjectArrayPermutationUtil__s_main_1__pA(p_args)
         if (jexc != 0) then
             return 0
         end
-        jm_visit_1__hA(l_permutationVisitor, l_data)
+        jm_visit_1__hA__xAnyA(l_permutationVisitor, l_data)
         if (jexc != 0) then
             return 0
         end
-        jm_generate_2__hAO(OrderedObjectArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor)
+        jm_generate_2__hAO__xAnyA_ObjectPermutationVisitor(OrderedObjectArrayPermutationUtil__s_getInstance_0(), l_data, l_permutationVisitor)
         if (jexc != 0) then
             return 0
         end

@@ -67,7 +67,7 @@ def ModifierOpenGLESImageProcessor__s_getInstance_0()
     return 0
     return 0
 end
-def ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD(this, p_gl, p_red, p_green, p_blue, p_alpha)
+def ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float(this, p_gl, p_red, p_green, p_blue, p_alpha)
     l_gl = 0
     l_red = 0
     l_green = 0

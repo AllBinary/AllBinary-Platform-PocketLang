@@ -104,15 +104,19 @@ def SmallDelete__m_deleteAtStart_2__pSS(this, p_start, p_end)
                 if (jexc != 0) then
                     break
                 end
-                return 1
+                jreturn_N69793 = 1
+                if jexc != 0 then break end
+                return jreturn_N69793
             end
-            return 0
+            jreturn_N69808 = 0
+            if jexc != 0 then break end
+            return jreturn_N69808
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(SmallDelete__uget_logUtil(this), jgetf_EXCEPTION(SmallDelete__uget_commonStrings(this)), this, jr_str(jr_lit("jls_deeee552501b4997")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -172,15 +176,19 @@ def SmallDelete__m_deleteBetween_3__pSSS(this, p_start, p_end, p_newText)
                 if (jexc != 0) then
                     break
                 end
-                return 1
+                jreturn_N70633 = 1
+                if jexc != 0 then break end
+                return jreturn_N70633
             end
-            return 0
+            jreturn_N70648 = 0
+            if jexc != 0 then break end
+            return jreturn_N70648
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(SmallDelete__uget_logUtil(this), jgetf_EXCEPTION(SmallDelete__uget_commonStrings(this)), this, jr_str(jr_lit("jls_deeee552501b4997")), l_e)
                 if (jexc != 0) then
                     return 0

@@ -86,7 +86,7 @@ def PixelDelta__m_getPoint_0(this)
     return 0
     return 0
 end
-def PixelDelta__m_setPoint_1__pO(this, p_point)
+def PixelDelta__m_setPoint_1__pO__xGPoint(this, p_point)
     l_point = 0
     l_point = p_point
         PixelDelta__uset_point(this, l_point)
@@ -98,7 +98,7 @@ def PixelDelta__m_getColorDelta_0(this)
     return 0
     return 0
 end
-def PixelDelta__m_setColorDelta_1__pO(this, p_colorDelta)
+def PixelDelta__m_setColorDelta_1__pO__xColorDelta(this, p_colorDelta)
     l_colorDelta = 0
     l_colorDelta = p_colorDelta
         PixelDelta__uset_colorDelta(this, l_colorDelta)

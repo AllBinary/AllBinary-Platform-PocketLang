@@ -152,7 +152,7 @@ def BuildingInfoHudPaintable__new_0()
     return this
     return 0
 end
-def BuildingInfoHudPaintable__m_updateMeasurement_1__pO(this, p_graphics)
+def BuildingInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_font = 0
     l_totalLength = 0
@@ -165,7 +165,7 @@ def BuildingInfoHudPaintable__m_updateMeasurement_1__pO(this, p_graphics)
         if (jexc != 0) then
             return 0
         end
-        jm_setX_1__hU(BuildingInfoHudPaintable__uget_maxHealthHud(this), ji((BuildingInfoHudPaintable__uget_textX(this) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_totalLength))))
+        jm_setX_1__hP(BuildingInfoHudPaintable__uget_maxHealthHud(this), ji((BuildingInfoHudPaintable__uget_textX(this) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_totalLength))))
         if (jexc != 0) then
             return 0
         end
@@ -176,7 +176,7 @@ def BuildingInfoHudPaintable__m_updateMeasurement_1__pO(this, p_graphics)
     return 0
     return 0
 end
-def BuildingInfoHudPaintable__m_setBasicColorP_1__pO(this, p_basicColor)
+def BuildingInfoHudPaintable__m_setBasicColorP_1__pO__xBasicColor(this, p_basicColor)
     l_basicColor = 0
     l_basicColor = p_basicColor
         SelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor)
@@ -202,7 +202,7 @@ def BuildingInfoHudPaintable__m_setBasicColorP_1__pO(this, p_basicColor)
     return 0
     return 0
 end
-def BuildingInfoHudPaintable__m_paint_1__pO(this, p_graphics)
+def BuildingInfoHudPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
         SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
@@ -229,7 +229,7 @@ def BuildingInfoHudPaintable__m_paint_1__pO(this, p_graphics)
         if (jexc != 0) then
             return 0
         end
-        jm_paintXY_3__hOUU(jm_getAnimationInterface_0(this), l_graphics, BuildingInfoHudPaintable__uget_imageX(this), BuildingInfoHudPaintable__uget_y(this))
+        jm_paintXY_3__hOUU__xGraphics_int_int(jm_getAnimationInterface_0(this), l_graphics, BuildingInfoHudPaintable__uget_imageX(this), BuildingInfoHudPaintable__uget_y(this))
         if (jexc != 0) then
             return 0
         end
@@ -243,7 +243,7 @@ def BuildingInfoHudPaintable__m_updateSelectionInfo_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_setAnimationInterface_1__hU(this, jm_getVerticleBuildAnimationInterface_0(l_buildingLayer))
+        jm_setAnimationInterface_1__hU__xAnimation(this, jm_getVerticleBuildAnimationInterface_0(l_buildingLayer))
         if (jexc != 0) then
             return 0
         end
@@ -271,7 +271,7 @@ def BuildingInfoHudPaintable__m_updateSelectionInfo_0(this)
     return 0
     return 0
 end
-def BuildingInfoHudPaintable__m_setRtsLayer_1__pO(this, p_rtsLayer)
+def BuildingInfoHudPaintable__m_setRtsLayer_1__pO__xPathFindingLayerInterface(this, p_rtsLayer)
     l_rtsLayer = 0
     l_rtsLayer = p_rtsLayer
         BuildingInfoHudPaintable__uset_rtsLayer(this, l_rtsLayer)
@@ -338,7 +338,7 @@ def BuildingNumberHud__new_9(p_label, p_maximum, p_basicHudFactory, p_basicColor
     return this
     return 0
 end
-def BuildingNumberHud__m_updateMeasurement_1__pO(this, p_graphics)
+def BuildingNumberHud__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics

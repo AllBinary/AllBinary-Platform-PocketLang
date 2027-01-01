@@ -71,7 +71,7 @@ def CategoryComponent__m_getTransformInfoInterface_0(this)
     return 0
     return 0
 end
-def CategoryComponent__m_setTransformDocumentInterface_1__pO(this, p_viewDocumentInterface)
+def CategoryComponent__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(this, p_viewDocumentInterface)
     l_viewDocumentInterface = 0
     l_viewDocumentInterface = p_viewDocumentInterface
     return 0
@@ -83,7 +83,7 @@ def CategoryComponent__m_toXmlDoc_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO__xDocument(CategoryView__new_1(jm_getCategoryInterface_0(this)), l_document))
+        jm_appendChild_1__hU__xNode(l_document, jm_toXmlNode_1__hO__xDocument(CategoryView__new_1(jm_getCategoryInterface_0(this)), l_document))
         if (jexc != 0) then
             return 0
         end

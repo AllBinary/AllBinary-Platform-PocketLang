@@ -66,7 +66,7 @@ def CategoryAbstractFactory__m_getRootInstance_0(this)
     return 0
     return 0
 end
-def CategoryAbstractFactory__m_getRootInstance_1__pO(this, p_categoryAbPath)
+def CategoryAbstractFactory__m_getRootInstance_1__pO__xAbPath(this, p_categoryAbPath)
     l_categoryAbPath = 0
     l_categoryAbPath = p_categoryAbPath
         jthrow(RuntimeException__new_0())
@@ -76,7 +76,7 @@ def CategoryAbstractFactory__m_getRootInstance_1__pO(this, p_categoryAbPath)
     return 0
     return 0
 end
-def CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO(this, p_node)
+def CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO__xNode(this, p_node)
     l_node = 0
     l_node = p_node
         jthrow(RuntimeException__new_0())
@@ -92,7 +92,7 @@ def CategoryAbstractFactory__m_getInstance_1__pS(this, p_categoryName)
     l_e = 0
     l_categoryName = p_categoryName
         while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_585ce36e6a01d267")))
                 if (jexc != 0) then
                     break
@@ -102,13 +102,15 @@ def CategoryAbstractFactory__m_getInstance_1__pS(this, p_categoryName)
             if (jexc != 0) then
                 break
             end
-            return Category__new_1(l_categoryPropertiesFactoryInterface)
+            jreturn_N72383 = Category__new_1(l_categoryPropertiesFactoryInterface)
+            if jexc != 0 then break end
+            return jreturn_N72383
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CategoryAbstractFactory__uget_logUtil(this), jgetf_EXCEPTION(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_88d3573b647a24f3")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -122,7 +124,7 @@ def CategoryAbstractFactory__m_getInstance_1__pS(this, p_categoryName)
     return 0
     return 0
 end
-def CategoryAbstractFactory__m_getInstance_3__pOOS(this, p_rootCategoryInterface, p_parentCategoryInterface, p_categoryName)
+def CategoryAbstractFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String(this, p_rootCategoryInterface, p_parentCategoryInterface, p_categoryName)
     l_rootCategoryInterface = 0
     l_parentCategoryInterface = 0
     l_categoryName = 0
@@ -132,7 +134,7 @@ def CategoryAbstractFactory__m_getInstance_3__pOOS(this, p_rootCategoryInterface
     l_parentCategoryInterface = p_parentCategoryInterface
     l_categoryName = p_categoryName
         while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_be02dc82fcfbbd62")))
                 if (jexc != 0) then
                     break
@@ -142,13 +144,15 @@ def CategoryAbstractFactory__m_getInstance_3__pOOS(this, p_rootCategoryInterface
             if (jexc != 0) then
                 break
             end
-            return Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface)
+            jreturn_N72823 = Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface)
+            if jexc != 0 then break end
+            return jreturn_N72823
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CategoryAbstractFactory__uget_logUtil(this), jgetf_EXCEPTION(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_9afddf4e586a3b1b")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -162,29 +166,31 @@ def CategoryAbstractFactory__m_getInstance_3__pOOS(this, p_rootCategoryInterface
     return 0
     return 0
 end
-def CategoryAbstractFactory__m_getInstance_1__pO(this, p_node)
+def CategoryAbstractFactory__m_getInstance_1__pO__xNode(this, p_node)
     l_node = 0
     l_categoryPropertiesFactoryInterface = 0
     l_e = 0
     l_node = p_node
         while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_f5ce94ed942e0d60")))
                 if (jexc != 0) then
                     break
                 end
             end
-            l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_1(l_node)
+            l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_b_1(l_node)
             if (jexc != 0) then
                 break
             end
-            return Category__new_1(l_categoryPropertiesFactoryInterface)
+            jreturn_N73313 = Category__new_1(l_categoryPropertiesFactoryInterface)
+            if jexc != 0 then break end
+            return jreturn_N73313
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CategoryAbstractFactory__uget_logUtil(this), jgetf_EXCEPTION(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_4de9d0474640deef")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -208,23 +214,25 @@ def CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryI
     l_parentCategoryInterface = p_parentCategoryInterface
     l_node = p_node
         while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_852671fa2497842a")))
                 if (jexc != 0) then
                     break
                 end
             end
-            l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_1(l_node)
+            l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_b_1(l_node)
             if (jexc != 0) then
                 break
             end
-            return Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface)
+            jreturn_N73749 = Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface)
+            if jexc != 0 then break end
+            return jreturn_N73749
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CategoryAbstractFactory__uget_logUtil(this), jgetf_EXCEPTION(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_d49eb6a03f9c7925")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -248,23 +256,25 @@ def CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryI
     l_parentCategoryInterface = p_parentCategoryInterface
     l_categoryPropertiesHashMap = p_categoryPropertiesHashMap
         while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(CategoryAbstractFactory__uget_logUtil(this), jgetf_START(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_33bda21a06dc4263")))
                 if (jexc != 0) then
                     break
                 end
             end
-            l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_1(l_categoryPropertiesHashMap)
+            l_categoryPropertiesFactoryInterface = CategoryPropertiesFactory__new_c_1(l_categoryPropertiesHashMap)
             if (jexc != 0) then
                 break
             end
-            return Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface)
+            jreturn_N74236 = Category__new_3(l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface)
+            if jexc != 0 then break end
+            return jreturn_N74236
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CategoryAbstractFactory__uget_logUtil(this), jgetf_EXCEPTION(CategoryAbstractFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_33bda21a06dc4263")), l_e)
                 if (jexc != 0) then
                     return 0

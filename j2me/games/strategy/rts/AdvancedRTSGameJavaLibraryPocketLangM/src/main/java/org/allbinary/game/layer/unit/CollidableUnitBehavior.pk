@@ -60,7 +60,7 @@ def CollidableUnitBehavior__new_1(p_collidable)
     return this
     return 0
 end
-def CollidableUnitBehavior__m_collideNone_2__pOO(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
+def CollidableUnitBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
     l_ownerLayer = 0
     l_collidableInterfaceCompositeInterface = 0
     l_rtsLayer = 0
@@ -80,7 +80,7 @@ def CollidableUnitBehavior__m_collideNone_2__pOO(this, p_ownerLayer, p_collidabl
     return 0
     return 0
 end
-def CollidableUnitBehavior__m_steer_2__pOO(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
+def CollidableUnitBehavior__m_steer_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
     l_ownerLayer = 0
     l_collidableInterfaceCompositeInterface = 0
     l_ownerUnitLayer = 0
@@ -107,7 +107,7 @@ def CollidableUnitBehavior__m_steer_2__pOO(this, p_ownerLayer, p_collidableInter
         if ((l_angle < 90) or (l_angle > 270)) then
             return 1
         elif ((l_angle >= 90) or (l_angle <= 270)) then
-            jm_add_1__hU(jm_getGameKeyEventList_0(l_ownerUnitLayer), jm_getInstanceForKey_2__hOU(GameKeyEventFactory__s_getInstance_0(), l_ownerUnitLayer, Canvas__sget_RIGHT()))
+            jm_add_1__hU__xGameKeyEvent(jm_getGameKeyEventList_0(l_ownerUnitLayer), jm_getInstanceForKey_2__hOU__xUnitLayer_int(GameKeyEventFactory__s_getInstance_0(), l_ownerUnitLayer, Canvas__sget_RIGHT()))
             if (jexc != 0) then
                 return 0
             end
@@ -120,7 +120,7 @@ def CollidableUnitBehavior__m_steer_2__pOO(this, p_ownerLayer, p_collidableInter
     return 0
     return 0
 end
-def CollidableUnitBehavior__m_chase_2__pOO(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
+def CollidableUnitBehavior__m_chase_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
     l_ownerLayer = 0
     l_collidableInterfaceCompositeInterface = 0
     l_rtsLayer = 0
@@ -151,7 +151,7 @@ def CollidableUnitBehavior__m_chase_2__pOO(this, p_ownerLayer, p_collidableInter
     return 0
     return 0
 end
-def CollidableUnitBehavior__m_collideUnit_2__pOO(this, p_ownerLayer, p_unitLayer)
+def CollidableUnitBehavior__m_collideUnit_2__pOO__xCollidableCompositeLayer_UnitLayer(this, p_ownerLayer, p_unitLayer)
     l_ownerLayer = 0
     l_unitLayer = 0
     l_ownerUnitLayer = 0
@@ -346,7 +346,7 @@ def SimpleSteeringVisitor__new_1(p_jouter)
     return this
     return 0
 end
-def SimpleSteeringVisitor__m_visit_1__pO(this, p_anyType)
+def SimpleSteeringVisitor__m_visit_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_logUtil = 0
     l_ownerLayer = 0
@@ -375,11 +375,17 @@ def SimpleSteeringVisitor__m_visit_1__pO(this, p_anyType)
                         if (jexc != 0) then
                             break
                         end
-                        return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+                        jreturn_N87327 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+                        if jexc != 0 then break end
+                        return jreturn_N87327
                     end
-                    return jgetf_TRUE(BooleanFactory__s_getInstance_0())
+                    jreturn_N87358 = jgetf_TRUE(BooleanFactory__s_getInstance_0())
+                    if jexc != 0 then break end
+                    return jreturn_N87358
                 end
-                return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+                jreturn_N87389 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+                if jexc != 0 then break end
+                return jreturn_N87389
                 break
             end
             if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

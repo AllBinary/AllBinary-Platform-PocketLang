@@ -110,23 +110,23 @@ def FrameLog__m_addInfo_1__pS(this, p_infoString)
     return 0
     return 0
 end
-def FrameLog__m_addActions_1__pO(this, p_vectorOfStrings)
+def FrameLog__m_addActions_1__pO__xBasicArrayList(this, p_vectorOfStrings)
     l_vectorOfStrings = 0
     l_size = 0
     l_index = 0
-    jfirst_N67990 = 0
+    jfirst_N68436 = 0
     l_vectorOfStrings = p_vectorOfStrings
         l_size = jm_size_0(l_vectorOfStrings)
         if (jexc != 0) then
             return 0
         end
         l_index = 0
-        jfirst_N67990 = 1
+        jfirst_N68436 = 1
         while true do
-            if (not (jfirst_N67990 != 0)) then
+            if (not (jfirst_N68436 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N67990 = 0
+            jfirst_N68436 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -187,7 +187,7 @@ def FrameLog__m_write_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_write_1__hU(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__u_getFrame_0(this))))
+        jm_write_1__hU__xbyteA(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__u_getFrame_0(this))))
         if (jexc != 0) then
             return 0
         end
@@ -199,7 +199,7 @@ def FrameLog__m_write_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_write_1__hU(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_infoStringBuffer(this))))
+        jm_write_1__hU__xbyteA(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_infoStringBuffer(this))))
         if (jexc != 0) then
             return 0
         end
@@ -211,7 +211,7 @@ def FrameLog__m_write_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_write_1__hU(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_actionsStringBuffer(this))))
+        jm_write_1__hU__xbyteA(l_fileOutputStream, jm_getBytes_0(jm_toString_0(FrameLog__uget_actionsStringBuffer(this))))
         if (jexc != 0) then
             return 0
         end

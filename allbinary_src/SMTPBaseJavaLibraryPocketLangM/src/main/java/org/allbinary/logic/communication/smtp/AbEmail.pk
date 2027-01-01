@@ -50,7 +50,7 @@ def AbEmail__init_7(this, p_server, p_from, p_to, p_subject, p_textBody, p_htmlA
         return 0
     end
     AbEmail__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             AbEmail__uset_email(this, Email__new_8(l_from, l_to, l_subject, l_server, l_textBody, l_htmlAttachment, l_contentBase, 1))
             if (jexc != 0) then
                 return 0
@@ -95,7 +95,7 @@ def AbEmail__m_toHashMap_0(this)
     return 0
     return 0
 end
-def AbEmail__m_toXmlNode_1__pO(this, p_document)
+def AbEmail__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return jm_toXmlNode_1__hO__xDocument(AbEmail__uget_email(this), l_document)

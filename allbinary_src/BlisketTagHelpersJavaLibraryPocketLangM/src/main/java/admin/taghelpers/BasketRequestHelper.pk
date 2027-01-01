@@ -118,26 +118,30 @@ def BasketRequestHelper__m_addItemToBasket_0(this)
                     break
                 end
                 if (jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), BasketRequestHelper__uget_id(this)) == 0) then
-                    return 0
+                    jreturn_N73840 = 0
+                    if jexc != 0 then break end
+                    return jreturn_N73840
                 end
                 jm_addItem_2__hSS(l_basket, BasketRequestHelper__uget_id(this), BasketRequestHelper__uget_num(this))
                 if (jexc != 0) then
                     break
                 end
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(BasketRequestHelper__uget_logUtil(this), jr_str(jr_lit("jls_703f397f4a4aeb82")), this, jr_str(jr_lit("jls_3e9d19e0c8159517")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return 1
+            jreturn_N74007 = 1
+            if jexc != 0 then break end
+            return jreturn_N74007
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(BasketRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasketRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_3e9d19e0c8159517")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -165,19 +169,21 @@ def BasketRequestHelper__m_removeItemFromBasket_0(this)
                     break
                 end
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(BasketRequestHelper__uget_logUtil(this), jr_str(jr_lit("jls_5a8bf818d375a274")), this, jr_str(jr_lit("jls_748e145d968db9be")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return 1
+            jreturn_N74458 = 1
+            if jexc != 0 then break end
+            return jreturn_N74458
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(BasketRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasketRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_748e145d968db9be")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -205,19 +211,21 @@ def BasketRequestHelper__m_adjustBasket_0(this)
                 break
             end
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(BasketRequestHelper__uget_logUtil(this), jr_str(jr_lit("jls_d000be39ab420bf7")), this, jr_str(jr_lit("jls_afdc2ea485c0db38")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return 1
+            jreturn_N74945 = 1
+            if jexc != 0 then break end
+            return jreturn_N74945
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(BasketRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(BasketRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_afdc2ea485c0db38")), l_e)
                 if (jexc != 0) then
                     return 0

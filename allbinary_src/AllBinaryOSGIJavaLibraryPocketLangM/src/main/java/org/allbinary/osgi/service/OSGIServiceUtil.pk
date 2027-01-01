@@ -73,13 +73,13 @@ def OSGIServiceUtil__new_0()
     return this
     return 0
 end
-def OSGIServiceUtil__m_getServicesObjectVector_2__pOA(this, p_bundleContext, p_serviceReferences)
+def OSGIServiceUtil__m_getServicesObjectVector_2__pOA__xBundleContext_ServiceReferenceA(this, p_bundleContext, p_serviceReferences)
     l_bundleContext = 0
     l_serviceReferences = 0
     l_vector = 0
     l_size = 0
     l_index = 0
-    jfirst_N68816 = 0
+    jfirst_N69500 = 0
     l_serviceReference = 0
     l_osgiServiceInterface = 0
     l_bundleContext = p_bundleContext
@@ -95,12 +95,12 @@ def OSGIServiceUtil__m_getServicesObjectVector_2__pOA(this, p_bundleContext, p_s
                 return 0
             end
             l_index = 0
-            jfirst_N68816 = 1
+            jfirst_N69500 = 1
             while true do
-                if (not (jfirst_N68816 != 0)) then
+                if (not (jfirst_N69500 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N68816 = 0
+                jfirst_N69500 = 0
                 if (not (l_index < l_size)) then
                     break
                 end

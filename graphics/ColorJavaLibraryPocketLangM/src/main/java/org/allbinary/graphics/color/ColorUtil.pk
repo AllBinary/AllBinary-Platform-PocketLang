@@ -67,7 +67,7 @@ def ColorUtil__s_getInstance_0()
     return 0
     return 0
 end
-def ColorUtil__m_isGreyishOrWhiteLike_1__pO(this, p_color)
+def ColorUtil__m_isGreyishOrWhiteLike_1__pO__xColor(this, p_color)
     l_color = 0
     l_color = p_color
         if (((jr_iabs(ji((jm_getRed_0(l_color) - jm_getGreen_0(l_color)))) > 20) or (jr_iabs(ji((jm_getRed_0(l_color) - jm_getBlue_0(l_color)))) > 20)) or (jr_iabs(ji((jm_getGreen_0(l_color) - jm_getBlue_0(l_color)))) > 20)) then
@@ -77,7 +77,7 @@ def ColorUtil__m_isGreyishOrWhiteLike_1__pO(this, p_color)
     return 0
     return 0
 end
-def ColorUtil__m_isDark_1__pO(this, p_color)
+def ColorUtil__m_isDark_1__pO__xColor(this, p_color)
     l_color = 0
     l_color = p_color
         if (((jm_getRed_0(l_color) < 119) and (jm_getRed_0(l_color) < 119)) and (jm_getRed_0(l_color) < 119)) then

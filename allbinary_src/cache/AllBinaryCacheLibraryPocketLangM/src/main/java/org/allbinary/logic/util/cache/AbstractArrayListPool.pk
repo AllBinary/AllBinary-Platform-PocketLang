@@ -69,7 +69,7 @@ def AbstractArrayListPool__m_clear_0(this)
     return 0
     return 0
 end
-def AbstractArrayListPool__m_remove_1__pO(this, p_key)
+def AbstractArrayListPool__m_remove_1__pO__xAny(this, p_key)
     l_key = 0
     l_key = p_key
         jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AbstractArrayListPool__uget_commonStrings(this))))
@@ -79,7 +79,7 @@ def AbstractArrayListPool__m_remove_1__pO(this, p_key)
     return 0
     return 0
 end
-def AbstractArrayListPool__m_add_1__pO(this, p_cacheableInterface)
+def AbstractArrayListPool__m_add_1__pO__xCacheableInterface(this, p_cacheableInterface)
     l_cacheableInterface = 0
     l_cacheableInterface = p_cacheableInterface
         jm_add_1__hO__xCacheableInterface(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface)
@@ -89,7 +89,7 @@ def AbstractArrayListPool__m_add_1__pO(this, p_cacheableInterface)
     return 0
     return 0
 end
-def AbstractArrayListPool__m_addArray_1__pA(this, p_cacheableInterfaces)
+def AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA(this, p_cacheableInterfaces)
     l_cacheableInterfaces = 0
     l_index = 0
     jfirst_N67341 = 0

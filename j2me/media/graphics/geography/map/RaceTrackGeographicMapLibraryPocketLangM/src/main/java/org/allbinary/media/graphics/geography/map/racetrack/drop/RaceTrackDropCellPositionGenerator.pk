@@ -82,7 +82,7 @@ def RaceTrackDropCellPositionGenerator__m_init_0(this)
     return 0
     return 0
 end
-def RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO(this, p_geographicMapCellPosition)
+def RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition)
     l_geographicMapCellPosition = 0
     l_raceTrackGeographicMapCellType = 0
     l_raceTrackGeographicMapCellTypeFactory = 0
@@ -99,7 +99,7 @@ def RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO(this, p_geograph
     return 0
     return 0
 end
-def RaceTrackDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryGameLayerManager, p_geographicMapInterface)
+def RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(this, p_allBinaryGameLayerManager, p_geographicMapInterface)
     l_allBinaryGameLayerManager = 0
     l_geographicMapInterface = 0
     l_baseRaceTrackGeographicMap = 0
@@ -110,9 +110,9 @@ def RaceTrackDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryGameLay
     l_total = 0
     l_ahead = 0
     l_index = 0
-    jfirst_N72918 = 0
+    jfirst_N72957 = 0
     l_size = 0
-    jfirst_N73353 = 0
+    jfirst_N73392 = 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
     l_geographicMapInterface = p_geographicMapInterface
         jm_init_0(this)
@@ -141,12 +141,12 @@ def RaceTrackDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryGameLay
         l_total = 0
         l_ahead = 0
         l_index = l_lastIndex
-        jfirst_N72918 = 1
+        jfirst_N72957 = 1
         while true do
-            if (not (jfirst_N72918 != 0)) then
+            if (not (jfirst_N72957 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N72918 = 0
+            jfirst_N72957 = 0
             if (not (l_index > 0)) then
                 break
             end
@@ -182,12 +182,12 @@ def RaceTrackDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryGameLay
             return 0
         end
         l_index = ji((l_size - 1))
-        jfirst_N73353 = 1
+        jfirst_N73392 = 1
         while true do
-            if (not (jfirst_N73353 != 0)) then
+            if (not (jfirst_N73392 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N73353 = 0
+            jfirst_N73392 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -202,7 +202,7 @@ def RaceTrackDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryGameLay
     return 0
     return 0
 end
-def RaceTrackDropCellPositionGenerator__m_processTick_1__pO(this, p_allBinaryLayerManager)
+def RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager(this, p_allBinaryLayerManager)
     l_allBinaryLayerManager = 0
     l_index = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
@@ -219,7 +219,7 @@ def RaceTrackDropCellPositionGenerator__m_processTick_1__pO(this, p_allBinaryLay
     return 0
     return 0
 end
-def RaceTrackDropCellPositionGenerator__m_drop_2__pOI(this, p_allBinaryLayerManager, p_index)
+def RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int(this, p_allBinaryLayerManager, p_index)
     l_allBinaryLayerManager = 0
     l_index = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager

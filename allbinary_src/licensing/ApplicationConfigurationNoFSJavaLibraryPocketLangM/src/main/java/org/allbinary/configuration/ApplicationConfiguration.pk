@@ -125,7 +125,7 @@ def ApplicationConfiguration__m_write_0(this)
     return 0
     return 0
 end
-def ApplicationConfiguration__m_update_1__pO(this, p_gameFeature)
+def ApplicationConfiguration__m_update_1__pO__xFeature(this, p_gameFeature)
     l_gameFeature = 0
     l_features = 0
     l_gameFeature = p_gameFeature

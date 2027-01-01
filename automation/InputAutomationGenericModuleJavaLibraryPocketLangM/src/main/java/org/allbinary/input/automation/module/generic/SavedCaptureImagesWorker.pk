@@ -81,21 +81,23 @@ def SavedCaptureImagesWorker__new_1(p_savedCaptureGenericProfileDataWorkerType)
     return this
     return 0
 end
-def SavedCaptureImagesWorker__m_setThread_1__pO(this, p_thread)
+def SavedCaptureImagesWorker__m_setThread_1__pO__xThread(this, p_thread)
     l_thread = 0
     l_thread = p_thread
     return 0
     return 0
 end
 def SavedCaptureImagesWorker__m_isRunning_0(this)
-        return SavedCaptureImagesWorker__uget_running(this)
+        
+            return SavedCaptureImagesWorker__uget_running(this)
     return 0
     return 0
 end
 def SavedCaptureImagesWorker__m_setRunning_1__pZ(this, p_running)
     l_running = 0
     l_running = p_running
-        SavedCaptureImagesWorker__uset_running(this, l_running)
+        
+            SavedCaptureImagesWorker__uset_running(this, l_running)
     return 0
     return 0
 end

@@ -86,7 +86,7 @@ def QuoteHelper__new_2(p_hashMap, p_pageContext)
     return this
     return 0
 end
-def QuoteHelper__m_emailUser_1__pO(this, p_quoteRequest)
+def QuoteHelper__m_emailUser_1__pO__xQuoteRequest(this, p_quoteRequest)
     l_quoteRequest = 0
     l_user = 0
     l_userEmailSubject = 0
@@ -129,18 +129,18 @@ def QuoteHelper__m_emailUser_1__pO(this, p_quoteRequest)
         if (jexc != 0) then
             return 0
         end
-        l_userEmailEventHandler = jm_getInstance_3__hOUO(UserEmailEventHandlerSingletons__s_getInstance_0(), QuoteHelper__uget_abeClientInformation(this), UserEmailEventNameData__sget_QUOTEREQUEST(), l_user)
+        l_userEmailEventHandler = jm_getInstance_3__hOUO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface(UserEmailEventHandlerSingletons__s_getInstance_0(), QuoteHelper__uget_abeClientInformation(this), UserEmailEventNameData__sget_QUOTEREQUEST(), l_user)
         if (jexc != 0) then
             return 0
         end
-        jm_receiveEmailInfo_2__hUO(l_userEmailEventHandler, UserEmailEventNameData__sget_QUOTEREQUEST(), l_emailInfo)
+        jm_receiveEmailInfo_2__hUO__xUserEmailEventNameData_EmailInfo(l_userEmailEventHandler, UserEmailEventNameData__sget_QUOTEREQUEST(), l_emailInfo)
         if (jexc != 0) then
             return 0
         end
     return 0
     return 0
 end
-def QuoteHelper__m_emailAdmins_1__pO(this, p_quoteRequest)
+def QuoteHelper__m_emailAdmins_1__pO__xQuoteRequest(this, p_quoteRequest)
     l_quoteRequest = 0
     l_adminEmailSubject = 0
     l_stringBuffer = 0
@@ -215,19 +215,19 @@ def QuoteHelper__m_emailAdmins_1__pO(this, p_quoteRequest)
         if (jexc != 0) then
             return 0
         end
-        l_storeAdminUserEmailEventHandler = jm_getInstance_2__hOU(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), QuoteHelper__uget_abeClientInformation(this), UserEmailEventNameData__sget_QUOTEREQUEST())
+        l_storeAdminUserEmailEventHandler = jm_getInstance_2__hOU__xAbeClientInformationInterface_UserEmailEventNameData(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), QuoteHelper__uget_abeClientInformation(this), UserEmailEventNameData__sget_QUOTEREQUEST())
         if (jexc != 0) then
             return 0
         end
-        l_adminUserEmailEventHandler = jm_getInstance_3__hUOO(StoreAdminUserEmailEventHandlerSingletons__s_getInstance_0(), UserEmailEventNameData__sget_QUOTEREQUEST(), QuoteHelper__uget_abeClientInformation(this), QuoteHelper__uget_storeFrontInterface(this))
+        l_adminUserEmailEventHandler = jm_getInstance_3__hUOO__xUserEmailEventNameData_AbeClientInformationInterface_StoreFrontInterface(StoreAdminUserEmailEventHandlerSingletons__s_getInstance_0(), UserEmailEventNameData__sget_QUOTEREQUEST(), QuoteHelper__uget_abeClientInformation(this), QuoteHelper__uget_storeFrontInterface(this))
         if (jexc != 0) then
             return 0
         end
-        jm_receiveEmailInfo_2__hUO(l_storeAdminUserEmailEventHandler, UserEmailEventNameData__sget_QUOTEREQUEST(), l_emailInfo)
+        jm_receiveEmailInfo_2__hUO__xUserEmailEventNameData_EmailInfo(l_storeAdminUserEmailEventHandler, UserEmailEventNameData__sget_QUOTEREQUEST(), l_emailInfo)
         if (jexc != 0) then
             return 0
         end
-        jm_receiveEmailInfo_2__hUO(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_QUOTEREQUEST(), l_emailInfo)
+        jm_receiveEmailInfo_2__hUO__xUserEmailEventNameData_EmailInfo(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_QUOTEREQUEST(), l_emailInfo)
         if (jexc != 0) then
             return 0
         end
@@ -241,7 +241,7 @@ def QuoteHelper__m_email_0(this)
     l_id = 0
     l_size = 0
     l_index = 0
-    jfirst_N79497 = 0
+    jfirst_N80458 = 0
     l_nextId = 0
     l_quoteRequest = 0
     l_e = 0
@@ -264,12 +264,12 @@ def QuoteHelper__m_email_0(this)
                 break
             end
             l_index = 0
-            jfirst_N79497 = 1
+            jfirst_N80458 = 1
             while true do
-                if (not (jfirst_N79497 != 0)) then
+                if (not (jfirst_N80458 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N79497 = 0
+                jfirst_N80458 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -297,7 +297,9 @@ def QuoteHelper__m_email_0(this)
                 if (jexc != 0) then
                     break
                 end
-                return jr_str(jr_lit("jls_c27a3b60273ca774"))
+                jreturn_N80831 = jr_str(jr_lit("jls_c27a3b60273ca774"))
+                if jexc != 0 then break end
+                return jreturn_N80831
             else
                 jthrow(Exception__new_1(jr_str(jr_lit("jls_d8d848722da9d313"))))
                 if (jexc != 0) then
@@ -309,7 +311,7 @@ def QuoteHelper__m_email_0(this)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(QuoteHelper__uget_logUtil(this), jgetf_FAILURE(QuoteHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_5588adda2e7f62a4")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -332,20 +334,22 @@ def QuoteHelper__m_drop_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(QuoteHelper__uget_logUtil(this), l_success, this, jgetf_DROP(QuoteHelper__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_success
+            jreturn_N81232 = l_success
+            if jexc != 0 then break end
+            return jreturn_N81232
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_8735c9a1e513db1c"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hUOSU(QuoteHelper__uget_logUtil(this), jgetf_EXCEPTION(QuoteHelper__uget_commonStrings(this)), this, jgetf_DROP(QuoteHelper__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -368,20 +372,22 @@ def QuoteHelper__m_create_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(QuoteHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_6e00c92b5a2a8939")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_success
+            jreturn_N81658 = l_success
+            if jexc != 0 then break end
+            return jreturn_N81658
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_c13758bdec88881e"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hUOSU(QuoteHelper__uget_logUtil(this), jgetf_EXCEPTION(QuoteHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6e00c92b5a2a8939")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -402,24 +408,26 @@ def QuoteHelper__m_restore_0(this)
     l_error = 0
         while true do
             l_success = jr_str(jr_lit("jls_ed952f0208971c4d"))
-            l_result = jm_restoreTable_2__hUO(AbSqlTableUtil__s_getInstance_0(), jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()), QuoteHelper__uget_portion(this))
+            l_result = jm_restoreTable_2__hUO__xQuoteRequestEntity_Portion(AbSqlTableUtil__s_getInstance_0(), jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()), QuoteHelper__uget_portion(this))
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(QuoteHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_aa32c859dda1de03")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_result
+            jreturn_N82141 = l_result
+            if jexc != 0 then break end
+            return jreturn_N82141
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_03e4ac36192734cd"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hUOSU(QuoteHelper__uget_logUtil(this), jgetf_EXCEPTION(QuoteHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_aa32c859dda1de03")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -440,24 +448,26 @@ def QuoteHelper__m_backup_0(this)
     l_error = 0
         while true do
             l_success = jr_str(jr_lit("jls_ed952f0208971c4d"))
-            l_result = jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()))
+            l_result = jm_backupTable_1__hU__xQuoteRequestEntity(AbSqlTableUtil__s_getInstance_0(), jm_getQuoteRequestEntityInstance_0(QuoteRequestEntityFactory__s_getInstance_0()))
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(QuoteHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_7c746476ba822f24")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_result
+            jreturn_N82616 = l_result
+            if jexc != 0 then break end
+            return jreturn_N82616
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_fa89dadc7017dadf"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hUOSU(QuoteHelper__uget_logUtil(this), jgetf_EXCEPTION(QuoteHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_7c746476ba822f24")), l_e)
                 if (jexc != 0) then
                     return 0

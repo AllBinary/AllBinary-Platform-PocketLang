@@ -68,7 +68,7 @@ def ContextConfigurationInterfaceFactory__new_0()
     return this
     return 0
 end
-def ContextConfigurationInterfaceFactory__m_getInstance_1__pO(this, p_document)
+def ContextConfigurationInterfaceFactory__m_getInstance_1__pO__xDocument(this, p_document)
     l_document = 0
     l_contextConfigurationData = 0
     l_contextConfigurationNode = 0

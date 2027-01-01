@@ -160,7 +160,7 @@ def AbPathData__m_getNameFromPath_1__pS(this, p_path)
             return 0
         end
         if (l_endIndex < 0) then
-            l_endIndex = jm_lastIndexOf_1__hU(l_path, jgetf_SEPARATORCHAR(FilePathData__s_getInstance_0()))
+            l_endIndex = String__m_lastIndexOfChar_1(l_path, jgetf_SEPARATORCHAR(FilePathData__s_getInstance_0()))
             if (jexc != 0) then
                 return 0
             end
@@ -194,7 +194,7 @@ def AbPathData__m_removeNameFromPath_1__pS(this, p_path)
             return 0
         end
         if (l_endIndex < 0) then
-            l_endIndex = jm_lastIndexOf_1__hU(l_path, jgetf_SEPARATORCHAR(FilePathData__s_getInstance_0()))
+            l_endIndex = String__m_lastIndexOfChar_1(l_path, jgetf_SEPARATORCHAR(FilePathData__s_getInstance_0()))
             if (jexc != 0) then
                 return 0
             end

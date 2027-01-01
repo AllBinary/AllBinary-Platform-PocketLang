@@ -85,7 +85,7 @@ def LogUtil__new_0()
     return this
     return 0
 end
-def LogUtil__m_putL_1__pO(this, p_log)
+def LogUtil__m_putL_1__pO__xLog(this, p_log)
     l_log = 0
     l_specialMessage = 0
     l_anyType = 0
@@ -118,7 +118,7 @@ def LogUtil__m_putL_1__pO(this, p_log)
     return 0
     return 0
 end
-def LogUtil__m_putF_3__pSOS(this, p_specialMessage, p_anyType, p_functionName)
+def LogUtil__m_putF_3__pSOS__xString_Any_String(this, p_specialMessage, p_anyType, p_functionName)
     l_specialMessage = 0
     l_anyType = 0
     l_functionName = 0
@@ -138,7 +138,7 @@ def LogUtil__m_putFS_3__pSSS(this, p_specialMessage, p_className, p_functionName
     return 0
     return 0
 end
-def LogUtil__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionName, p_exception)
+def LogUtil__m_put_4__pSOSO__xString_Any_String_Any(this, p_specialMessage, p_anyType, p_functionName, p_exception)
     l_specialMessage = 0
     l_anyType = 0
     l_functionName = 0
@@ -152,10 +152,10 @@ def LogUtil__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionName, p
     l_functionName = p_functionName
     l_exception = p_exception
         if (l_exception != 0) then
-            if (jm_compareTo_1__hS(jr_classNameOf(l_exception), jm_getName_0(jr_str(jr_lit("jls_880b8eb30a401ebc")))) == 0) then
+            if (jm_compareTo_1__hS(jm_getName_0(Object__m_getClass_0(l_exception)), jm_getName_0(jr_classObject(jcid_XmlRpcException))) == 0) then
                 return 0
             end
-            if (jm_compareTo_1__hS(jr_classNameOf(l_exception), jm_getName_0(jr_str(jr_lit("jls_32de58b15c3f2264")))) == 0) then
+            if (jm_compareTo_1__hS(jm_getName_0(Object__m_getClass_0(l_exception)), jm_getName_0(jr_classObject(jcid_IOException))) == 0) then
                 return 0
             end
             if ((LogUtil__uget_isFirstException(this) != 0) or (jm_isTimeTNT_0(LogUtil__uget_timeDelayHelper(this)) != 0)) then
@@ -164,8 +164,8 @@ def LogUtil__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionName, p
                     return 0
                 end
                 LogUtil__uset_isFirstException(this, 0)
-                if ((l_anyType != 0) and (jr_classNameOf(l_anyType) != 0)) then
-                    l_className = jr_newString1(jr_classNameOf(l_anyType))
+                if ((l_anyType != 0) and (jm_getName_0(Object__m_getClass_0(l_anyType)) != 0)) then
+                    l_className = jr_newString1(jm_getName_0(Object__m_getClass_0(l_anyType)))
                     if (jexc != 0) then
                         return 0
                     end
@@ -237,8 +237,6 @@ def LogUtil__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionName, p
 end
 # The String literals (UTF-16 code units) of this file
 jlsc["jls_0cf14db6992833a6"] = [109, 101, 115, 115, 97, 103, 101]
-jlsc["jls_880b8eb30a401ebc"] = [88, 109, 108, 82, 112, 99, 69, 120, 99, 101, 112, 116, 105, 111, 110]
-jlsc["jls_32de58b15c3f2264"] = [73, 79, 69, 120, 99, 101, 112, 116, 105, 111, 110]
 jlsc["jls_0631696077d26ae9"] = [69, 101, 101, 101, 107]
 jlsc["jls_82eed2f6a2917b28"] = [69, 120, 99, 101, 112, 116, 105, 111, 110]
 

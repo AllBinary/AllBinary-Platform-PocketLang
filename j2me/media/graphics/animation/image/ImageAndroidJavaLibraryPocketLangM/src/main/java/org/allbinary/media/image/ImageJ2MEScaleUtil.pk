@@ -68,23 +68,23 @@ def ImageJ2MEScaleUtil__new_0()
     return this
     return 0
 end
-def ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this, p_images, p_width, p_height)
+def ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int(this, p_images, p_width, p_height)
     l_images = 0
     l_width = 0
     l_height = 0
     l_index = 0
-    jfirst_N71834 = 0
+    jfirst_N71909 = 0
     l_image = 0
     l_images = p_images
     l_width = p_width
     l_height = p_height
         l_index = 0
-        jfirst_N71834 = 1
+        jfirst_N71909 = 1
         while true do
-            if (not (jfirst_N71834 != 0)) then
+            if (not (jfirst_N71909 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71834 = 0
+            jfirst_N71909 = 0
             if (not (l_index < jr_alen(l_images))) then
                 break
             end
@@ -92,7 +92,7 @@ def ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this, p_images, p_width, p_height)
             if (jexc != 0) then
                 break
             end
-            jr_aset(l_images, l_index, jm_createImage2_7__hUODDDDZ(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), l_image, jr_f32(jr_ddiv(jr_f32(l_width), 2.0)), jr_f32(jm_getWidth_0(l_image)), jr_f32(l_height), jr_f32(jm_getHeight_0(l_image)), 0))
+            jr_aset(l_images, l_index, jm_createImage2_7__hUODDDDZ__xImageCache_Image_float_float_float_float_boolean(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), l_image, jr_f32(jr_ddiv(jr_f32(l_width), 2.0)), jr_f32(jm_getWidth_0(l_image)), jr_f32(l_height), jr_f32(jm_getHeight_0(l_image)), 0))
             if (jexc != 0) then
                 break
             end
@@ -104,14 +104,14 @@ def ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this, p_images, p_width, p_height)
     return 0
     return 0
 end
-def ImageJ2MEScaleUtil__m_scale_3__pOII(this, p_image, p_width, p_height)
+def ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int(this, p_image, p_width, p_height)
     l_image = 0
     l_width = 0
     l_height = 0
     l_image = p_image
     l_width = p_width
     l_height = p_height
-        return jm_createImage2_7__hUODDDDZ(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), l_image, jr_f32(l_width), jr_f32(jm_getWidth_0(l_image)), jr_f32(l_height), jr_f32(jm_getHeight_0(l_image)), 0)
+        return jm_createImage2_7__hUODDDDZ__xImageCache_Image_float_float_float_float_boolean(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), l_image, jr_f32(l_width), jr_f32(jm_getWidth_0(l_image)), jr_f32(l_height), jr_f32(jm_getHeight_0(l_image)), 0)
     return 0
     return 0
 end

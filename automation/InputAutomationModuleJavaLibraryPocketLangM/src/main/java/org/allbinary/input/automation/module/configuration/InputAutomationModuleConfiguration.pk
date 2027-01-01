@@ -136,7 +136,7 @@ def InputAutomationModuleConfiguration__init_1(this, p_inputAutomationModuleInte
         if (jexc != 0) then
             return 0
         end
-        jm_setClassName_1__hS(this, jr_classNameOf(InputAutomationModuleConfiguration__uget_inputAutomationModuleInterface(this)))
+        jm_setClassName_1__hS(this, jm_getName_0(Object__m_getClass_0(InputAutomationModuleConfiguration__uget_inputAutomationModuleInterface(this))))
         if (jexc != 0) then
             return 0
         end
@@ -154,7 +154,7 @@ def InputAutomationModuleConfiguration__new_1(p_inputAutomationModuleInterface)
     return this
     return 0
 end
-def InputAutomationModuleConfiguration__m_init_2__pOO(this, p_abeClientInformation, p_node)
+def InputAutomationModuleConfiguration__m_init_2__pOO__xAbeClientInformationInterface_Node(this, p_abeClientInformation, p_node)
     l_abeClientInformation = 0
     l_node = 0
     l_nodeList = 0
@@ -194,7 +194,7 @@ def InputAutomationModuleConfiguration__m_init_2__pOO(this, p_abeClientInformati
     return 0
     return 0
 end
-def InputAutomationModuleConfiguration__m_init_1__pO(this, p_abeClientInformation)
+def InputAutomationModuleConfiguration__m_init_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_e = 0
     l_abeClientInformation = p_abeClientInformation
@@ -231,7 +231,7 @@ def InputAutomationModuleConfiguration__m_init_1__pO(this, p_abeClientInformatio
     return 0
     return 0
 end
-def InputAutomationModuleConfiguration__m_toDomNode_1__pO(this, p_document)
+def InputAutomationModuleConfiguration__m_toDomNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_classNameNode = 0
@@ -289,7 +289,7 @@ def InputAutomationModuleConfiguration__m_getInputAutomationModuleInterface_0(th
     return 0
     return 0
 end
-def InputAutomationModuleConfiguration__m_setInputAutomationModuleInterface_1__pO(this, p_inputAutomationModuleInterface)
+def InputAutomationModuleConfiguration__m_setInputAutomationModuleInterface_1__pO__xInputAutomationModuleFactoryInterface(this, p_inputAutomationModuleInterface)
     l_inputAutomationModuleInterface = 0
     l_inputAutomationModuleInterface = p_inputAutomationModuleInterface
         jm_putF_3__hSOS(InputAutomationModuleConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_332da6b54de7f64c")), jr_strOf(l_inputAutomationModuleInterface)), this, jr_str(jr_lit("jls_477161e3ec34e045")))

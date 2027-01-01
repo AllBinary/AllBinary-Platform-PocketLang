@@ -56,7 +56,7 @@ def GatewayView__new_1(p_transformInfoInterface)
     return this
     return 0
 end
-def GatewayView__m_getFormData_1__pO(this, p_request)
+def GatewayView__m_getFormData_1__pO__xHttpServletRequest(this, p_request)
     l_request = 0
     l_request = p_request
         PaymentGatewayViewAbstract__m_getFormData_1__hO__xHttpServletRequest(this, l_request)
@@ -76,17 +76,19 @@ def GatewayView__m_view_0(this)
     l_paymentGatewayInterface = 0
     l_e = 0
         while true do
-            l_paymentGatewayInterface = jm_getPaymentGatewayInterface_2__hSU(PaymentGatewayEntityFactory__s_getInstance_0(), jm_getStoreName_0(jm_getPaymentGatewayPrimaryKey_0(this)), jm_get_1__hS(BasicPaymentTypeUtil__s_getInstance_0(), jm_getName_0(jm_getPaymentGatewayPrimaryKey_0(this))))
+            l_paymentGatewayInterface = jm_getPaymentGatewayInterface_2__hSU__xString_BasicPaymentType(PaymentGatewayEntityFactory__s_getInstance_0(), jm_getStoreName_0(jm_getPaymentGatewayPrimaryKey_0(this)), jm_get_1__hS(BasicPaymentTypeUtil__s_getInstance_0(), jm_getName_0(jm_getPaymentGatewayPrimaryKey_0(this))))
             if (jexc != 0) then
                 break
             end
-            return jm_view_0(PaymentGatewayComponent__new_2(jm_getTransformInfoInterface_0(this), l_paymentGatewayInterface))
+            jreturn_N71701 = jm_view_0(PaymentGatewayComponent__new_2(jm_getTransformInfoInterface_0(this), l_paymentGatewayInterface))
+            if jexc != 0 then break end
+            return jreturn_N71701
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(GatewayView__uget_logUtil(this), jgetf_EXCEPTION(GatewayView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_e652157a9b24d3e7")), l_e)
                 if (jexc != 0) then
                     return 0

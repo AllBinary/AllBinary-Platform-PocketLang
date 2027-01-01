@@ -81,25 +81,27 @@ def CssElementValidation__m_isValid_0(this)
     l_e = 0
         while true do
             l_valid = 1
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(CssElementValidation__uget_logUtil(this), jr_str(jr_lit("jls_4573d137026051aa")), this, jgetf_IS_VALID(CssElementValidation__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
                 end
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(CssElementValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_b9ca75b6a168c8bb")), jr_strOf(l_valid)), this, jgetf_IS_VALID(CssElementValidation__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_valid
+            jreturn_N70629 = l_valid
+            if jexc != 0 then break end
+            return jreturn_N70629
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CssElementValidation__uget_logUtil(this), jr_str(jr_lit("jls_4c332151e1c4e178")), this, jgetf_IS_VALID(CssElementValidation__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -121,7 +123,7 @@ def CssElementValidation__m_validationInfo_0(this)
             if (jexc != 0) then
                 break
             end
-            jm_append_1__hU(l_stringBuffer, jm_getValue_0(this))
+            jm_append_1__hU__xString(l_stringBuffer, jm_getValue_0(this))
             if (jexc != 0) then
                 break
             end
@@ -129,13 +131,15 @@ def CssElementValidation__m_validationInfo_0(this)
             if (jexc != 0) then
                 break
             end
-            return jm_toString_0(l_stringBuffer)
+            jreturn_N70959 = jm_toString_0(l_stringBuffer)
+            if jexc != 0 then break end
+            return jreturn_N70959
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CssElementValidation__uget_logUtil(this), jr_str(jr_lit("jls_199b05cf1afe0de7")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -154,7 +158,7 @@ def CssElementValidation__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def CssElementValidation__m_toValidationInfoNode_1__pO(this, p_document)
+def CssElementValidation__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0

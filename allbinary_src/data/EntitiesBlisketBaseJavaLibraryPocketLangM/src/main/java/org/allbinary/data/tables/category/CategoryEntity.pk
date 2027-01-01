@@ -103,11 +103,11 @@ def CategoryEntity__m_insert_1__pO__xCategory(this, p_category)
             if (jexc != 0) then
                 break
             end
-            jm_add_1__hU(l_values, jm_get_1__hI(l_categoryVector, 0))
+            jm_add_1__hU__xAny(l_values, jm_get_1__hI(l_categoryVector, 0))
             if (jexc != 0) then
                 break
             end
-            jm_add_1__hU(l_values, jm_get_1__hI(l_categoryVector, 1))
+            jm_add_1__hU__xAny(l_values, jm_get_1__hI(l_categoryVector, 1))
             if (jexc != 0) then
                 break
             end
@@ -115,7 +115,7 @@ def CategoryEntity__m_insert_1__pO__xCategory(this, p_category)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOU(CategoryEntity__uget_logUtil(this), jgetf_SUCCESS(CategoryEntity__uget_commonStrings(this)), this, CategoryEntity__uget_INSERT(this))
                 if (jexc != 0) then
                     break
@@ -126,7 +126,7 @@ def CategoryEntity__m_insert_1__pO__xCategory(this, p_category)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOUU(CategoryEntity__uget_logUtil(this), jgetf_FAILURE(CategoryEntity__uget_commonStrings(this)), this, CategoryEntity__uget_INSERT(this), l_e)
                 if (jexc != 0) then
                     return 0
@@ -148,7 +148,7 @@ def CategoryEntity__m_delete_1__pS(this, p_value)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(CategoryEntity__uget_logUtil(this), jgetf_SUCCESS(CategoryEntity__uget_commonStrings(this)), this, jgetf_delete(CategoryEntity__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
@@ -159,7 +159,7 @@ def CategoryEntity__m_delete_1__pS(this, p_value)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CategoryEntity__uget_logUtil(this), jgetf_FAILURE(CategoryEntity__uget_commonStrings(this)), this, jgetf_delete(CategoryEntity__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -227,7 +227,7 @@ def CategoryEntity__m_createTable_0(this)
     return 0
     return 0
 end
-def CategoryEntity__m_update_1__pO(this, p_updatedValues)
+def CategoryEntity__m_update_1__pO__xHashMap(this, p_updatedValues)
     l_updatedValues = 0
     l_updatedValues = p_updatedValues
         AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, jgetf_NAME(CategoryData__s_getInstance_0()), jm_get_1__hS(l_updatedValues, jgetf_NAME(CategoryData__s_getInstance_0())), l_updatedValues)

@@ -55,7 +55,7 @@ def RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_GPoint(p_rectangle,
     RectangleCollisionUtil__clinit()
     l_rectangle = p_rectangle
     l_point = p_point
-        if ((((jm_getX_0(l_point) > (ji((jgetf_x(l_rectangle) + jm_getWidth_0(l_rectangle))))) or (jm_getY_0(l_point) > (ji((jgetf_y(l_rectangle) + jm_getHeight_0(l_rectangle)))))) or (jm_getX_0(l_point) < jgetf_x(l_rectangle))) or (jm_getY_0(l_point) < jgetf_y(l_rectangle))) then
+        if ((((jm_getX_0(l_point) > ((jgetf_x(l_rectangle) + jm_getWidth_0(l_rectangle)))) or (jm_getY_0(l_point) > ((jgetf_y(l_rectangle) + jm_getHeight_0(l_rectangle))))) or (jm_getX_0(l_point) < jgetf_x(l_rectangle))) or (jm_getY_0(l_point) < jgetf_y(l_rectangle))) then
             return 0
         else
             return 1

@@ -62,7 +62,7 @@ def BasePathFinderGraphVisitor__new_4(p_geographicMapInterface, p_edgeMinimum, p
     return this
     return 0
 end
-def BasePathFinderGraphVisitor__m_visit_3__pOOO(this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList)
+def BasePathFinderGraphVisitor__m_visit_3__pOOO__xSimpleWeightedGraph_BasicArrayList_BasicArrayList(this, p_graph, p_startPathFindingNodeList, p_endPathFindingNodeList)
     l_graph = 0
     l_startPathFindingNodeList = 0
     l_endPathFindingNodeList = 0
@@ -72,23 +72,23 @@ def BasePathFinderGraphVisitor__m_visit_3__pOOO(this, p_graph, p_startPathFindin
     return 0
     return 0
 end
-def BasePathFinderGraphVisitor__m_fixPath_3__pOOO(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList)
+def BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList(this, p_startPathFindingNodeList, p_endPathFindingNodeList, p_pathList)
     l_startPathFindingNodeList = 0
     l_endPathFindingNodeList = 0
     l_pathList = 0
     l_index = 0
-    jfirst_N69098 = 0
+    jfirst_N70316 = 0
     l_startPathFindingNode = 0
     l_startPathFindingNodeList = p_startPathFindingNodeList
     l_endPathFindingNodeList = p_endPathFindingNodeList
     l_pathList = p_pathList
         l_index = ji((jm_size_0(l_startPathFindingNodeList) - 1))
-        jfirst_N69098 = 1
+        jfirst_N70316 = 1
         while true do
-            if (not (jfirst_N69098 != 0)) then
+            if (not (jfirst_N70316 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N69098 = 0
+            jfirst_N70316 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -96,11 +96,11 @@ def BasePathFinderGraphVisitor__m_fixPath_3__pOOO(this, p_startPathFindingNodeLi
             if (jexc != 0) then
                 break
             end
-            jm_remove_1__hU(l_pathList, jgetf_geographicMapCellPosition(l_startPathFindingNode))
+            jm_remove_1__hU__xGeographicMapCellPosition(l_pathList, jgetf_geographicMapCellPosition(l_startPathFindingNode))
             if (jexc != 0) then
                 break
             end
-            jm_addAt_2__hIU(l_pathList, 0, jgetf_geographicMapCellPosition(l_startPathFindingNode))
+            jm_addAt_2__hIU__xint_GeographicMapCellPosition(l_pathList, 0, jgetf_geographicMapCellPosition(l_startPathFindingNode))
             if (jexc != 0) then
                 break
             end
@@ -111,7 +111,7 @@ def BasePathFinderGraphVisitor__m_fixPath_3__pOOO(this, p_startPathFindingNodeLi
     return 0
     return 0
 end
-def BasePathFinderGraphVisitor__m_isValid_1__pO(this, p_graphPath)
+def BasePathFinderGraphVisitor__m_isValid_1__pO__xGraphPath(this, p_graphPath)
     l_graphPath = 0
     l_graphPath = p_graphPath
         if (((jm_size_0(jm_getEdgeList_0(l_graphPath)) > BasePathFinderGraphVisitor__uget_edgeMinimum(this)) and (jm_getWeight_0(l_graphPath) < BasePathFinderGraphVisitor__uget_maxPathWeight(this))) and (jm_getWeight_0(l_graphPath) > BasePathFinderGraphVisitor__uget_minPathWeight(this))) then
@@ -122,7 +122,7 @@ def BasePathFinderGraphVisitor__m_isValid_1__pO(this, p_graphPath)
     return 0
     return 0
 end
-def BasePathFinderGraphVisitor__m_getInvalidReason_1__pO(this, p_graphPath)
+def BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xGraphPath(this, p_graphPath)
     l_graphPath = 0
     l_stringBuffer = 0
     l_graphPath = p_graphPath

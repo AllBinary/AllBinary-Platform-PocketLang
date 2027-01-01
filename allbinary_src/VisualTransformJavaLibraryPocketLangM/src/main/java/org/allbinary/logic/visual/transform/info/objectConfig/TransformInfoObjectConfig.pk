@@ -52,7 +52,7 @@ def TransformInfoObjectConfig__init_1(this, p_transformInfoInterface)
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_stringBuffer = StringMaker__new_0()
             if (jexc != 0) then
                 return 0
@@ -123,7 +123,7 @@ def TransformInfoObjectConfig__init_2(this, p_transformInfoInterface, p_document
                 return 0
             end
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_stringBuffer = StringMaker__new_0()
             if (jexc != 0) then
                 return 0
@@ -206,7 +206,7 @@ def TransformInfoObjectConfig__init_3(this, p_transformInfoInterface, p_name, p_
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_stringBuffer = StringMaker__new_0()
             if (jexc != 0) then
                 return 0
@@ -280,20 +280,20 @@ def TransformInfoObjectConfig__m_toXmlDoc_0(this)
     return 0
     return 0
 end
-def TransformInfoObjectConfig__m_setDocument_1__pO(this, p_document)
+def TransformInfoObjectConfig__m_setDocument_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         TransformInfoObjectConfig__uset_document(this, l_document)
     return 0
     return 0
 end
-def TransformInfoObjectConfig__m_containsView_1__pO(this, p_transformInfoInterface)
+def TransformInfoObjectConfig__m_containsView_1__pO__xTransformInfoInterface(this, p_transformInfoInterface)
     l_transformInfoInterface = 0
     l_objectConfigNode = 0
     l_viewNodeList = 0
     l_numberOfViews = 0
     l_index = 0
-    jfirst_N73165 = 0
+    jfirst_N74386 = 0
     l_viewNode = 0
     l_viewAttributes = 0
     l_attrNode = 0
@@ -311,12 +311,12 @@ def TransformInfoObjectConfig__m_containsView_1__pO(this, p_transformInfoInterfa
             return 0
         end
         l_index = 0
-        jfirst_N73165 = 1
+        jfirst_N74386 = 1
         while true do
-            if (not (jfirst_N73165 != 0)) then
+            if (not (jfirst_N74386 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N73165 = 0
+            jfirst_N74386 = 0
             if (not (l_index < l_numberOfViews)) then
                 break
             end
@@ -398,7 +398,7 @@ def TransformInfoObjectConfig__m_getNodeVector_1__pS(this, p_nodeName)
             if (jexc != 0) then
                 return 0
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
                     return 0
@@ -436,7 +436,7 @@ def TransformInfoObjectConfig__m_getTransformDomNodes_1__pS(this, p_nodeName)
     l_viewNodeVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N74757 = 0
+    jfirst_N75978 = 0
     l_viewNode = 0
     l_nodeName = p_nodeName
         l_viewVector = BasicArrayListD__new_0()
@@ -452,12 +452,12 @@ def TransformInfoObjectConfig__m_getTransformDomNodes_1__pS(this, p_nodeName)
             return 0
         end
         l_index = 0
-        jfirst_N74757 = 1
+        jfirst_N75978 = 1
         while true do
-            if (not (jfirst_N74757 != 0)) then
+            if (not (jfirst_N75978 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N74757 = 0
+            jfirst_N75978 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -483,7 +483,7 @@ def TransformInfoObjectConfig__m_getTransforms_1__pS(this, p_nodeName)
     l_viewNodeVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N75154 = 0
+    jfirst_N76375 = 0
     l_viewNode = 0
     l_nodeName = p_nodeName
         l_viewVector = BasicArrayListD__new_0()
@@ -499,12 +499,12 @@ def TransformInfoObjectConfig__m_getTransforms_1__pS(this, p_nodeName)
             return 0
         end
         l_index = 0
-        jfirst_N75154 = 1
+        jfirst_N76375 = 1
         while true do
-            if (not (jfirst_N75154 != 0)) then
+            if (not (jfirst_N76375 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75154 = 0
+            jfirst_N76375 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -512,7 +512,7 @@ def TransformInfoObjectConfig__m_getTransforms_1__pS(this, p_nodeName)
             if (jexc != 0) then
                 break
             end
-            jm_add_1__hU(l_viewVector, jm_getTransformInfoInterface_0(TransformInfoDomNode__new_1(l_viewNode)))
+            jm_add_1__hU__xTransformInfoInterface(l_viewVector, jm_getTransformInfoInterface_0(TransformInfoDomNode__new_1(l_viewNode)))
             if (jexc != 0) then
                 break
             end
@@ -532,7 +532,7 @@ def TransformInfoObjectConfig__m_getTransformsGroup_1__pS(this, p_group)
     l_componentsNode = 0
     l_length = 0
     l_index = 0
-    jfirst_N76007 = 0
+    jfirst_N77228 = 0
     l_node = 0
     l_attributes = 0
     l_attrNode = 0
@@ -540,10 +540,10 @@ def TransformInfoObjectConfig__m_getTransformsGroup_1__pS(this, p_group)
     l_viewNodeVector = 0
     l_numberOfViews = 0
     l_size = 0
-    jfirst_N76645 = 0
+    jfirst_N77866 = 0
     l_viewNode = 0
     l_group = p_group
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(TransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_13c66f4c79515cee")), l_group), this, jr_str(jr_lit("jls_39a626f2f67230c7")))
             if (jexc != 0) then
                 return 0
@@ -571,12 +571,12 @@ def TransformInfoObjectConfig__m_getTransformsGroup_1__pS(this, p_group)
                 return 0
             end
             l_index = 0
-            jfirst_N76007 = 1
+            jfirst_N77228 = 1
             while true do
-                if (not (jfirst_N76007 != 0)) then
+                if (not (jfirst_N77228 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N76007 = 0
+                jfirst_N77228 = 0
                 if (not (l_index < l_length)) then
                     break
                 end
@@ -612,7 +612,7 @@ def TransformInfoObjectConfig__m_getTransformsGroup_1__pS(this, p_group)
             if (jexc != 0) then
                 return 0
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(TransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_deb47706bd22c28c")), jr_strOfLong(l_numberOfViews)), this, jr_str(jr_lit("jls_39a626f2f67230c7")))
                 if (jexc != 0) then
                     return 0
@@ -623,12 +623,12 @@ def TransformInfoObjectConfig__m_getTransformsGroup_1__pS(this, p_group)
                 return 0
             end
             l_index = 0
-            jfirst_N76645 = 1
+            jfirst_N77866 = 1
             while true do
-                if (not (jfirst_N76645 != 0)) then
+                if (not (jfirst_N77866 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N76645 = 0
+                jfirst_N77866 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -645,7 +645,7 @@ def TransformInfoObjectConfig__m_getTransformsGroup_1__pS(this, p_group)
                 return 0
             end
         else
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 if (l_componentsNodeList == 0) then
                     jm_putF_3__hSOS(TransformInfoObjectConfig__uget_logUtil(this), jr_str(jr_lit("jls_6d18f19d24a8ecba")), this, jr_str(jr_lit("jls_39a626f2f67230c7")))
                     if (jexc != 0) then
@@ -734,16 +734,20 @@ def TransformInfoObjectConfig__m_toString_0(this)
     l_e = 0
         while true do
             if (TransformInfoObjectConfig__uget_document(this) != 0) then
-                return XmlDocumentHelper__s_toString_1__hO(TransformInfoObjectConfig__uget_document(this))
+                jreturn_N79216 = XmlDocumentHelper__s_toString_1__hO(TransformInfoObjectConfig__uget_document(this))
+                if jexc != 0 then break end
+                return jreturn_N79216
             else
-                return 0
+                jreturn_N79202 = 0
+                if jexc != 0 then break end
+                return jreturn_N79202
             end
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(TransformInfoObjectConfig__uget_logUtil(this), jr_str(jr_lit("jls_34ba7050af0e8ceb")), this, jgetf_TOSTRING(TransformInfoObjectConfig__uget_commonStrings(this)))
                 if (jexc != 0) then
                     return 0

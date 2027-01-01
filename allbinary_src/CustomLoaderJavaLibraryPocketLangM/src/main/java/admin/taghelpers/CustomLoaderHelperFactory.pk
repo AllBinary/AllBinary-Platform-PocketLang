@@ -75,7 +75,7 @@ def CustomLoaderHelperFactory__new_0()
     return this
     return 0
 end
-def CustomLoaderHelperFactory__m_getInstance_2__pOO(this, p_hashMap, p_pageContext)
+def CustomLoaderHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext(this, p_hashMap, p_pageContext)
     l_hashMap = 0
     l_pageContext = 0
     l_abeClientInformation = 0
@@ -89,7 +89,7 @@ def CustomLoaderHelperFactory__m_getInstance_2__pOO(this, p_hashMap, p_pageConte
     return 0
     return 0
 end
-def CustomLoaderHelperFactory__m_getInstance_1__pO(this, p_abeClientInformation)
+def CustomLoaderHelperFactory__m_getInstance_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_abeClientInformation = p_abeClientInformation
         return HelperFactory__s_getInstance_3__hOSS__xAbeClientInformationInterface_String_String(l_abeClientInformation, CustomLoaderHelperFactory__uget_FACTORYNAME(this), CustomLoaderHelperFactory__sget_CLASSNAME())

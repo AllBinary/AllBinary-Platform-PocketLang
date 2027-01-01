@@ -67,7 +67,7 @@ def AlphaProcessor__s_getInstance_0()
     return 0
     return 0
 end
-def AlphaProcessor__m_updateAlpha_5__pOOOII(this, p_imageModifierUtil, p_originalImage, p_imageToShow, p_index, p_alpha)
+def AlphaProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int(this, p_imageModifierUtil, p_originalImage, p_imageToShow, p_index, p_alpha)
     l_imageModifierUtil = 0
     l_originalImage = 0
     l_imageToShow = 0

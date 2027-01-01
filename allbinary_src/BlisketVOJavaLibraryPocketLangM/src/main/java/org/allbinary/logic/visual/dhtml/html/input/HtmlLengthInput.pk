@@ -68,7 +68,7 @@ def HtmlLengthInput__new_5(p_before, p_type, p_name, p_value, p_after)
     return this
     return 0
 end
-def HtmlLengthInput__m_setMaxLength_1__pO(this, p_length)
+def HtmlLengthInput__m_setMaxLength_1__pO__xInteger(this, p_length)
     l_length = 0
     l_length = p_length
         HtmlLengthInput__uset_length(this, jr_newString1(jm_toString_0(l_length)))
@@ -82,7 +82,7 @@ def HtmlLengthInput__m_setMaxLength_1__pO(this, p_length)
     return 0
     return 0
 end
-def HtmlLengthInput__m_setSize_1__pO(this, p_size)
+def HtmlLengthInput__m_setSize_1__pO__xInteger(this, p_size)
     l_size = 0
     l_size = p_size
         HtmlLengthInput__uset_size(this, jr_newString1(jm_toString_0(l_size)))

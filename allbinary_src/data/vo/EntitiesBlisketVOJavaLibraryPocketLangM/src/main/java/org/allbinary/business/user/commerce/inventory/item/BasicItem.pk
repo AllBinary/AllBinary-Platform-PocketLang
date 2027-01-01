@@ -50,7 +50,7 @@ def BasicItem__init_1(this, p_itemHashMap)
         return 0
     end
     BasicItem__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jr_str(jr_lit("jls_74178ac7034ba3f7")))
             if (jexc != 0) then
                 return 0
@@ -112,7 +112,7 @@ def BasicItem__init_1(this, p_itemHashMap)
         if (jexc != 0) then
             return 0
         end
-        BasicItem__uset_category(this, jm_get_1__hU(l_itemHashMap, jgetf_CATEGORY(BasicItem__uget_basicItemData(this))))
+        BasicItem__uset_category(this, jm_get_1__hU__xString(l_itemHashMap, jgetf_CATEGORY(BasicItem__uget_basicItemData(this))))
         if (jexc != 0) then
             return 0
         end
@@ -140,7 +140,7 @@ def BasicItem__init_1(this, p_itemHashMap)
         if (jexc != 0) then
             return 0
         end
-        BasicItem__uset_price(this, Money__new_1(jm_get_1__hS(l_itemHashMap, jgetf_PRICE(BasicItem__uget_basicItemData(this)))))
+        BasicItem__uset_price(this, Money__new_b_1(jm_get_1__hS(l_itemHashMap, jgetf_PRICE(BasicItem__uget_basicItemData(this)))))
         if (jexc != 0) then
             return 0
         end
@@ -193,7 +193,7 @@ def BasicItem__init_0(this)
         return 0
     end
     BasicItem__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(BasicItem__uget_commonStrings(this)))
             if (jexc != 0) then
                 return 0
@@ -398,7 +398,7 @@ def BasicItem__m_setLastModified_1__pS(this, p_value)
     return 0
     return 0
 end
-def BasicItem__m_setPrice_1__pO(this, p_value)
+def BasicItem__m_setPrice_1__pO__xMoney(this, p_value)
     l_value = 0
     l_value = p_value
         BasicItem__uset_price(this, l_value)
@@ -649,7 +649,7 @@ def BasicItem__m_toHashMap_0(this)
     l_hashMap = 0
     l_calendar = 0
     l_time = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jr_str(jr_lit("jls_510e21a280cb92c4")))
             if (jexc != 0) then
                 return 0
@@ -715,7 +715,7 @@ def BasicItem__m_toHashMap_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_put_2__hUS(l_hashMap, jgetf_CATEGORY(BasicItem__uget_basicItemData(this)), BasicItem__uget_category(this))
+        jm_put_2__hUS__xString_String(l_hashMap, jgetf_CATEGORY(BasicItem__uget_basicItemData(this)), BasicItem__uget_category(this))
         if (jexc != 0) then
             return 0
         end
@@ -787,7 +787,7 @@ def BasicItem__m_toVector_0(this)
     l_values = 0
     l_calendar = 0
     l_time = 0
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(BasicItem__uget_logUtil(this), jgetf_START(BasicItem__uget_commonStrings(this)), this, jr_str(jr_lit("jls_1961768a6124a510")))
             if (jexc != 0) then
                 return 0

@@ -79,7 +79,7 @@ end
 def TitleNotRequiredValidation__init_b_1(this, p_hashMap)
     l_hashMap = 0
     l_hashMap = p_hashMap
-        TitleView__init_1(this, l_hashMap)
+        TitleView__init_b_1(this, l_hashMap)
         if (jexc != 0) then
             return 0
         end
@@ -103,17 +103,17 @@ def TitleNotRequiredValidation__m_isValid_0(this)
     l_stringBuffer = 0
     l_e = 0
         while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(TitleNotRequiredValidation__uget_logUtil(this), jgetf_START(TitleNotRequiredValidation__uget_commonStrings(this)), this, jgetf_IS_VALID(TitleNotRequiredValidation__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
                 end
             end
             l_valid = 1
-            if (not (jm_isValidNotRequired_3__hUII(StringValidationUtil__s_getInstance_0(), jm_getTitle_0(this), 0, jgetf_MAXLEN(TitleData__s_getInstance_0())) != 0)) then
+            if (not (jm_isValidNotRequired_3__hUII__xString_int_int(StringValidationUtil__s_getInstance_0(), jm_getTitle_0(this), 0, jgetf_MAXLEN(TitleData__s_getInstance_0())) != 0)) then
                 l_valid = 0
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
                     break
@@ -122,7 +122,7 @@ def TitleNotRequiredValidation__m_isValid_0(this)
                 if (jexc != 0) then
                     break
                 end
-                jm_append_1__hU(l_stringBuffer, jm_getTitle_0(this))
+                jm_append_1__hU__xString(l_stringBuffer, jm_getTitle_0(this))
                 if (jexc != 0) then
                     break
                 end
@@ -139,13 +139,15 @@ def TitleNotRequiredValidation__m_isValid_0(this)
                     break
                 end
             end
-            return l_valid
+            jreturn_N71977 = l_valid
+            if jexc != 0 then break end
+            return jreturn_N71977
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(TitleNotRequiredValidation__uget_logUtil(this), jr_str(jr_lit("jls_c123a8d84bcd477d")), this, jgetf_IS_VALID(TitleNotRequiredValidation__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -171,13 +173,15 @@ def TitleNotRequiredValidation__m_validationInfo_0(this)
             if (jexc != 0) then
                 break
             end
-            return jm_toString_0(l_stringBuffer)
+            jreturn_N72269 = jm_toString_0(l_stringBuffer)
+            if jexc != 0 then break end
+            return jreturn_N72269
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(TitleNotRequiredValidation__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -196,7 +200,7 @@ def TitleNotRequiredValidation__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def TitleNotRequiredValidation__m_toValidationInfoNode_1__pO(this, p_document)
+def TitleNotRequiredValidation__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0

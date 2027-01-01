@@ -67,14 +67,14 @@ def ViewSwapper__new_2(p_activity, p_rootViewId)
     return this
     return 0
 end
-def ViewSwapper__m_setMainViews_1__pA(this, p_viewArray)
+def ViewSwapper__m_setMainViews_1__pA__xViewA(this, p_viewArray)
     l_viewArray = 0
     l_viewArray = p_viewArray
         ViewSwapper__uset_mainViewArray(this, l_viewArray)
     return 0
     return 0
 end
-def ViewSwapper__m_setTopViewArray_1__pA(this, p_topViewArray)
+def ViewSwapper__m_setTopViewArray_1__pA__xViewA(this, p_topViewArray)
     l_topViewArray = 0
     l_topViewArray = p_topViewArray
         ViewSwapper__uset_topViewArray(this, l_topViewArray)

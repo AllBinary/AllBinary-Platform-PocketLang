@@ -154,7 +154,9 @@ def AbDatabaseManagement__m_getHostName_0(this)
             if (jexc != 0) then
                 break
             end
-            return jm_getHostName_0(l_addr)
+            jreturn_N71685 = jm_getHostName_0(l_addr)
+            if jexc != 0 then break end
+            return jreturn_N71685
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -267,7 +269,9 @@ def AbDatabaseManagement__m_addDbUser_3__pSSS(this, p_db, p_userName, p_password
                     break
                 end
             end
-            return 1
+            jreturn_N72612 = 1
+            if jexc != 0 then break end
+            return jreturn_N72612
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -304,7 +308,9 @@ def AbDatabaseManagement__m_addDb_1__pS(this, p_db)
             if (jexc != 0) then
                 break
             end
-            return 1
+            jreturn_N72986 = 1
+            if jexc != 0 then break end
+            return jreturn_N72986
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

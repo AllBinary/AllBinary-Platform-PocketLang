@@ -72,7 +72,7 @@ def AbstractInputAutomationFactory__init_2(this, p_name, p_jPanel)
     AbstractInputAutomationFactory__initFields(this)
         AbstractInputAutomationFactory__uset_name(this, l_name)
         AbstractInputAutomationFactory__uset_jPanel(this, l_jPanel)
-        l_url = jm_getResource_1__hS(jr_classNameOf(this), jr_str(jr_lit("jls_0ae6e144978bf67b")))
+        l_url = jm_getResource_1__hS(Object__m_getClass_0(this), jr_str(jr_lit("jls_0ae6e144978bf67b")))
         if (jexc != 0) then
             return 0
         end

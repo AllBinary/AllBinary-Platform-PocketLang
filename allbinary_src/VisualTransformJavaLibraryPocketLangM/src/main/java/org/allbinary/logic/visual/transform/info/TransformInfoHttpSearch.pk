@@ -85,7 +85,7 @@ def TransformInfoHttpSearch__m_getPath_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hU(l_stringBuffer, jm_getStoreName_0(this))
+        jm_append_1__hU__xString(l_stringBuffer, jm_getStoreName_0(this))
         if (jexc != 0) then
             return 0
         end

@@ -128,7 +128,7 @@ def ColorRange__m_setMaxBlue_1__pI(this, p_maxBlue)
     return 0
     return 0
 end
-def ColorRange__m_isInRange_1__pO(this, p_color)
+def ColorRange__m_isInRange_1__pO__xColor(this, p_color)
     l_color = 0
     l_color = p_color
         if ((((((jm_getRed_0(l_color) >= jm_getMinRed_0(this)) and (jm_getRed_0(l_color) <= jm_getMaxRed_0(this))) and (jm_getGreen_0(l_color) >= jm_getMinGreen_0(this))) and (jm_getGreen_0(l_color) <= jm_getMaxGreen_0(this))) and (jm_getBlue_0(l_color) >= jm_getMinBlue_0(this))) and (jm_getBlue_0(l_color) <= jm_getMaxBlue_0(this))) then

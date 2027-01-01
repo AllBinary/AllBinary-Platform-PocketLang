@@ -68,7 +68,7 @@ def UnitRTSFormInput__init_1(this, p_groupInterface)
         if (jexc != 0) then
             return 0
         end
-        jm_put_2__hUU(jm_getHashtable_0(this), WorkWaypoint__sget_ID(), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 50))
+        jm_put_2__hUU__xInteger_Integer(jm_getHashtable_0(this), WorkWaypoint__sget_ID(), jm_getAt_1__hI(l_smallIntegerSingletonFactory, 50))
         if (jexc != 0) then
             return 0
         end
@@ -86,7 +86,7 @@ def UnitRTSFormInput__new_1(p_groupInterface)
     return this
     return 0
 end
-def UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGameLayerManager)
+def UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this, p_allBinaryGameLayerManager)
     l_allBinaryGameLayerManager = 0
     l_geographicMapCompositeInterface = 0
     l_geographicMapInterface = 0
@@ -100,18 +100,18 @@ def UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGame
         if (jexc != 0) then
             return 0
         end
-        jm_setBasicColorP_1__hU(UnitRTSFormInput__uget_noMoneyGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface))
+        jm_setBasicColorP_1__hU__xBasicColor(UnitRTSFormInput__uget_noMoneyGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface))
         if (jexc != 0) then
             return 0
         end
-        jm_setBasicColorP_1__hU(UnitRTSFormInput__uget_newUnitGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface))
+        jm_setBasicColorP_1__hU__xBasicColor(UnitRTSFormInput__uget_newUnitGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface))
         if (jexc != 0) then
             return 0
         end
     return 0
     return 0
 end
-def UnitRTSFormInput__m_processGameSpecific_5__pOOOOI(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_itemIndex)
+def UnitRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_itemIndex)
     l_associatedRtsLayer = 0
     l_rtsPlayerLayerInterface = 0
     l_layerManager = 0
@@ -141,11 +141,11 @@ def UnitRTSFormInput__m_processGameSpecific_5__pOOOOI(this, p_associatedRtsLayer
         if (jexc != 0) then
             return 0
         end
-        jm_put_2__hUO(jm_getHashtable_0(this), Layer__sget_ID(), l_associatedRtsLayer)
+        jm_put_2__hUO__xInteger_CollidableDestroyableDamageableLayer(jm_getHashtable_0(this), Layer__sget_ID(), l_associatedRtsLayer)
         if (jexc != 0) then
             return 0
         end
-        jm_put_2__hOU(jm_getHashtable_0(this), UnitRTSFormInput__sget_DECAL_ID(), jm_getDecalBasicColor_0((l_rtsPlayerLayerInterface)))
+        jm_put_2__hOU__xInteger_BasicColor(jm_getHashtable_0(this), UnitRTSFormInput__sget_DECAL_ID(), jm_getDecalBasicColor_0((l_rtsPlayerLayerInterface)))
         if (jexc != 0) then
             return 0
         end
@@ -196,7 +196,7 @@ def UnitRTSFormInput__m_processGameSpecific_5__pOOOOI(this, p_associatedRtsLayer
     return 0
     return 0
 end
-def UnitRTSFormInput__m_attemptBuild_5__pOOOOI(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_layerInterface, p_itemIndex)
+def UnitRTSFormInput__m_attemptBuild_5__pOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_layerInterface, p_itemIndex)
     l_associatedRtsLayer = 0
     l_rtsPlayerLayerInterface = 0
     l_layerManager = 0
@@ -261,7 +261,7 @@ def UnitRTSFormInput__m_attemptBuild_5__pOOOOI(this, p_associatedRtsLayer, p_rts
             if (jexc != 0) then
                 return 0
             end
-            jm_add_1__hU(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0())
+            jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0())
             if (jexc != 0) then
                 return 0
             end
@@ -293,7 +293,7 @@ def UnitRTSFormInput__m_attemptBuild_5__pOOOOI(this, p_associatedRtsLayer, p_rts
                 end
             end
         else
-            jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+            jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
             if (jexc != 0) then
                 return 0
             end

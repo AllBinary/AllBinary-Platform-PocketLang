@@ -85,7 +85,7 @@ def InputAutomationServiceConsumer__m_process_0(this)
     l_size = 0
     l_osgiServiceInterface = 0
     l_index = 0
-    jfirst_N68744 = 0
+    jfirst_N68759 = 0
         jm_putF_3__hSOS(InputAutomationServiceConsumer__uget_logUtil(this), jgetf_START(InputAutomationServiceConsumer__uget_commonStrings(this)), this, jgetf_PROCESS(InputAutomationServiceConsumer__uget_commonStrings(this)))
         if (jexc != 0) then
             return 0
@@ -104,12 +104,12 @@ def InputAutomationServiceConsumer__m_process_0(this)
         end
         l_osgiServiceInterface = 0
         l_index = 0
-        jfirst_N68744 = 1
+        jfirst_N68759 = 1
         while true do
-            if (not (jfirst_N68744 != 0)) then
+            if (not (jfirst_N68759 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N68744 = 0
+            jfirst_N68759 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -140,7 +140,7 @@ def InputAutomationServiceConsumer__m_getBundleContext_0(this)
     return 0
     return 0
 end
-def InputAutomationServiceConsumer__m_setBundleContext_1__pO(this, p_aBundleContext)
+def InputAutomationServiceConsumer__m_setBundleContext_1__pO__xBundleContext(this, p_aBundleContext)
     l_aBundleContext = 0
     l_aBundleContext = p_aBundleContext
         InputAutomationServiceConsumer__uset_bundleContext(this, l_aBundleContext)
@@ -164,7 +164,7 @@ def InputAutomationServiceConsumer__m_getOsgiServiceVisitorInterface_0(this)
     return 0
     return 0
 end
-def InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO(this, p_osgiServiceVisitorInterface)
+def InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO__xOSGIServiceVisitorInterface(this, p_osgiServiceVisitorInterface)
     l_osgiServiceVisitorInterface = 0
     l_osgiServiceVisitorInterface = p_osgiServiceVisitorInterface
         InputAutomationServiceConsumer__uset_osgiServiceVisitorInterface(this, l_osgiServiceVisitorInterface)

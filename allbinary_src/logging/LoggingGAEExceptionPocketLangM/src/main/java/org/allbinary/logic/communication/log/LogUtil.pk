@@ -40,7 +40,7 @@ def LogUtil__clinit()
     return 0
 end
 def LogUtil__initFields(this)
-    LogUtil__uset_logger(this, Logger__s_getLogger_1__hS(jm_getName_0(jr_str(jr_lit("jls_ac92a2f7dce787e0")))))
+    LogUtil__uset_logger(this, Logger__s_getLogger_1__hS(jm_getName_0(jr_classObject(jcid_LogUtil))))
     if (jexc != 0) then
         return 0
     end
@@ -85,7 +85,7 @@ def LogUtil__m_init_0(this)
     return 0
     return 0
 end
-def LogUtil__m_putL_1__pO(this, p_log)
+def LogUtil__m_putL_1__pO__xLog(this, p_log)
     l_log = 0
     l_exception = 0
     l_specialMessage = 0
@@ -118,7 +118,7 @@ def LogUtil__m_putL_1__pO(this, p_log)
                 if (jexc != 0) then
                     break
                 end
-                l_clazz = jr_classNameOf(l_anyType)
+                l_clazz = Object__m_getClass_0(l_anyType)
                 if (jexc != 0) then
                     break
                 end
@@ -132,7 +132,7 @@ def LogUtil__m_putL_1__pO(this, p_log)
                 if (jexc != 0) then
                     break
                 end
-                jm_log_2__hUS(LogUtil__uget_logger(this), Level__sget_INFO(), l_message)
+                jm_log_2__hUS__xLevel_String(LogUtil__uget_logger(this), Level__sget_INFO(), l_message)
                 if (jexc != 0) then
                     break
                 end
@@ -149,7 +149,7 @@ def LogUtil__m_putL_1__pO(this, p_log)
     return 0
     return 0
 end
-def LogUtil__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionName, p_exception)
+def LogUtil__m_put_4__pSOSO__xString_Any_String_Any(this, p_specialMessage, p_anyType, p_functionName, p_exception)
     l_specialMessage = 0
     l_anyType = 0
     l_functionName = 0
@@ -167,7 +167,7 @@ def LogUtil__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionName, p
             if (jexc != 0) then
                 break
             end
-            l_clazz = jr_classNameOf(l_anyType)
+            l_clazz = Object__m_getClass_0(l_anyType)
             if (jexc != 0) then
                 break
             end
@@ -182,12 +182,12 @@ def LogUtil__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionName, p
                 break
             end
             if (l_exception != 0) then
-                jm_log_3__hUSO(LogUtil__uget_logger(this), Level__sget_SEVERE(), l_message, l_exception)
+                jm_log_3__hUSO__xLevel_String_Any(LogUtil__uget_logger(this), Level__sget_SEVERE(), l_message, l_exception)
                 if (jexc != 0) then
                     break
                 end
             else
-                jm_log_2__hUS(LogUtil__uget_logger(this), Level__sget_INFO(), l_message)
+                jm_log_2__hUS__xLevel_String(LogUtil__uget_logger(this), Level__sget_INFO(), l_message)
                 if (jexc != 0) then
                     break
                 end
@@ -205,7 +205,6 @@ def LogUtil__m_put_4__pSOSO(this, p_specialMessage, p_anyType, p_functionName, p
     return 0
 end
 # The String literals (UTF-16 code units) of this file
-jlsc["jls_ac92a2f7dce787e0"] = [76, 111, 103, 85, 116, 105, 108]
 jlsc["jls_36b8e535286dd6bc"] = [76, 111, 103, 103, 105, 110, 32, 73, 110, 105, 116, 105, 97, 108, 105, 122, 101, 100]
 jlsc["jls_a089df1990628c84"] = [105, 110, 105, 116, 40, 41]
 

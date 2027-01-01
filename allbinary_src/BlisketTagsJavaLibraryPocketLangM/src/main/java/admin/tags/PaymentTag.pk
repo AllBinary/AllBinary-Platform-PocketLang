@@ -81,7 +81,7 @@ def PaymentTag__m_select_0(this)
             if (jexc != 0) then
                 break
             end
-            l_addressHelperClass = jr_classNameOf(l_anyType)
+            l_addressHelperClass = Object__m_getClass_0(l_anyType)
             if (jexc != 0) then
                 break
             end
@@ -93,7 +93,9 @@ def PaymentTag__m_select_0(this)
             if (jexc != 0) then
                 break
             end
-            return l_result
+            jreturn_N72697 = l_result
+            if jexc != 0 then break end
+            return jreturn_N72697
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
@@ -107,7 +109,7 @@ def PaymentTag__m_select_0(this)
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_b407907bd87aab68"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(PaymentTag__uget_logUtil(this), jgetf_EXCEPTION(PaymentTag__uget_commonStrings(this)), this, jr_str(jr_lit("jls_ecfeb4b88fd1fd86")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -140,19 +142,25 @@ def PaymentTag__m_doStartTag_0(this)
                         if (jexc != 0) then
                             break
                         end
-                        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                             jm_print_1__hS(jm_getOut_0(PaymentTag__uget_pageContext(this)), jr_concat(l_output, jr_str(jr_lit("jls_2fba14d112dde5de"))))
                             if (jexc != 0) then
                                 break
                             end
                         end
-                        return PaymentTag__uget_EVAL_BODY_INCLUDE(this)
+                        jreturn_N73376 = PaymentTag__uget_EVAL_BODY_INCLUDE(this)
+                        if jexc != 0 then break end
+                        return jreturn_N73376
                     else
-                        return TableTag__m_doStartTag_0(this)
+                        jreturn_N73203 = TableTag__m_doStartTag_0(this)
+                        if jexc != 0 then break end
+                        return jreturn_N73203
                     end
                 end
             end
-            return PaymentTag__uget_SKIP_BODY(this)
+            jreturn_N73400 = PaymentTag__uget_SKIP_BODY(this)
+            if jexc != 0 then break end
+            return jreturn_N73400
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then

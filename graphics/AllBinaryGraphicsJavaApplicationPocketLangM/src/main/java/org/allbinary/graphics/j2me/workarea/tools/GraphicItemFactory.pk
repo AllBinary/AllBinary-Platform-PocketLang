@@ -96,12 +96,12 @@ def GraphicItemFactory__m_getInstance_1__pS(this, p_itemName)
     return 0
     return 0
 end
-def GraphicItemFactory__m_getInstance_1__pO(this, p_graphicItemNodeList)
+def GraphicItemFactory__m_getInstance_1__pO__xBasicArrayList(this, p_graphicItemNodeList)
     l_graphicItemNodeList = 0
     l_numberOfItems = 0
     l_graphicItemHashMap = 0
     l_index = 0
-    jfirst_N69971 = 0
+    jfirst_N71945 = 0
     l_graphicItem = 0
     l_graphicItemNodeList = p_graphicItemNodeList
         l_numberOfItems = jm_size_0(l_graphicItemNodeList)
@@ -112,15 +112,15 @@ def GraphicItemFactory__m_getInstance_1__pO(this, p_graphicItemNodeList)
         if (jexc != 0) then
             return 0
         end
-        if (LOGGING__s_contains_1__hU(LOGGING__sget_MENUEVENT()) != 0) then
+        if (LOGGING__s_contains_1__hU__xLOGGING(LOGGING__sget_MENUEVENT()) != 0) then
         end
         l_index = 0
-        jfirst_N69971 = 1
+        jfirst_N71945 = 1
         while true do
-            if (not (jfirst_N69971 != 0)) then
+            if (not (jfirst_N71945 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69971 = 0
+            jfirst_N71945 = 0
             if (not (l_index < l_numberOfItems)) then
                 break
             end
@@ -128,7 +128,7 @@ def GraphicItemFactory__m_getInstance_1__pO(this, p_graphicItemNodeList)
             if (jexc != 0) then
                 break
             end
-            jm_put_2__hUO(l_graphicItemHashMap, jm_getTreeNode_0(l_graphicItem), l_graphicItem)
+            jm_put_2__hUO__xMutableTreeNode_GraphicItemInterface(l_graphicItemHashMap, jm_getTreeNode_0(l_graphicItem), l_graphicItem)
             if (jexc != 0) then
                 break
             end

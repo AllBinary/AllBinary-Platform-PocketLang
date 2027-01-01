@@ -92,7 +92,7 @@ def AbSqlBean__m_getField_3__pSSS(this, p_key, p_value, p_requestedField)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+        jm_append_1__hU__xString(l_stringBuffer, jm_getTableName_0(this))
         if (jexc != 0) then
             return 0
         end
@@ -131,7 +131,7 @@ def AbSqlBean__m_getField_3__pSSS(this, p_key, p_value, p_requestedField)
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
                     if (jexc != 0) then
                         break
@@ -157,24 +157,28 @@ def AbSqlBean__m_getField_3__pSSS(this, p_key, p_value, p_requestedField)
                         break
                     end
                 end
-                return l_field
+                jreturn_N74982 = l_field
+                if jexc != 0 then break end
+                return jreturn_N74982
             end
             if (jexc != 0) then
                 break
             end
-            return 0
+            jreturn_N75013 = 0
+            if jexc != 0 then break end
+            return jreturn_N75013
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_put_4__hSOSU(AbSqlBean__uget_logUtil(this), jr_concat(jr_strOf(AbSqlBean__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlBean__uget_METHOD_GET_FIELD(this), l_e)
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(AbSqlBean__uget_logUtil(this), jr_concat(AbSqlBean__uget_FAILED_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlBean__uget_METHOD_GET_FIELD(this), l_e)
                 if (jexc != 0) then
                     return 0
                 end
             end
-            return jr_concat(jr_strOf(AbSqlBean__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement)
+            return jr_concat(AbSqlBean__uget_FAILED_SQL_STATEMENT(this), l_sqlStatement)
         end
         if (jexc != 0) then
             return 0
@@ -182,7 +186,7 @@ def AbSqlBean__m_getField_3__pSSS(this, p_key, p_value, p_requestedField)
     return 0
     return 0
 end
-def AbSqlBean__m_getField_2__pOS(this, p_keysAndValues, p_requestedField)
+def AbSqlBean__m_getField_2__pOS__xHashMap_String(this, p_keysAndValues, p_requestedField)
     l_keysAndValues = 0
     l_requestedField = 0
     l_stringBuffer = 0
@@ -193,7 +197,7 @@ def AbSqlBean__m_getField_2__pOS(this, p_keysAndValues, p_requestedField)
     l_key = 0
     l_value = 0
     l_i = 0
-    jfirst_N73321 = 0
+    jfirst_N75814 = 0
     l_sqlStatement = 0
     l_rset = 0
     l_e = 0
@@ -215,7 +219,7 @@ def AbSqlBean__m_getField_2__pOS(this, p_keysAndValues, p_requestedField)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+        jm_append_1__hU__xString(l_stringBuffer, jm_getTableName_0(this))
         if (jexc != 0) then
             return 0
         end
@@ -237,12 +241,12 @@ def AbSqlBean__m_getField_2__pOS(this, p_keysAndValues, p_requestedField)
             l_key = 0
             l_value = 0
             l_i = 0
-            jfirst_N73321 = 1
+            jfirst_N75814 = 1
             while true do
-                if (not (jfirst_N73321 != 0)) then
+                if (not (jfirst_N75814 != 0)) then
                     l_i = ji((l_i + 1))
                 end
-                jfirst_N73321 = 0
+                jfirst_N75814 = 0
                 if (not (l_i < l_size)) then
                     break
                 end
@@ -293,7 +297,7 @@ def AbSqlBean__m_getField_2__pOS(this, p_keysAndValues, p_requestedField)
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
                     if (jexc != 0) then
                         break
@@ -319,12 +323,16 @@ def AbSqlBean__m_getField_2__pOS(this, p_keysAndValues, p_requestedField)
                         break
                     end
                 end
-                return l_field
+                jreturn_N76699 = l_field
+                if jexc != 0 then break end
+                return jreturn_N76699
             end
             if (jexc != 0) then
                 break
             end
-            return 0
+            jreturn_N76730 = 0
+            if jexc != 0 then break end
+            return jreturn_N76730
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -334,13 +342,13 @@ def AbSqlBean__m_getField_2__pOS(this, p_keysAndValues, p_requestedField)
             if (jexc != 0) then
                 return 0
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_put_4__hSOSU(AbSqlBean__uget_logUtil(this), jr_concat(jr_strOf(AbSqlBean__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlBean__uget_METHOD_GET_FIELD(this), l_e)
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(AbSqlBean__uget_logUtil(this), jr_concat(AbSqlBean__uget_FAILED_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlBean__uget_METHOD_GET_FIELD(this), l_e)
                 if (jexc != 0) then
                     return 0
                 end
             end
-            return jr_concat(jr_strOf(AbSqlBean__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement)
+            return jr_concat(AbSqlBean__uget_FAILED_SQL_STATEMENT(this), l_sqlStatement)
         end
         if (jexc != 0) then
             return 0
@@ -348,7 +356,7 @@ def AbSqlBean__m_getField_2__pOS(this, p_keysAndValues, p_requestedField)
     return 0
     return 0
 end
-def AbSqlBean__m_isSubsetOfEntry_3__pSSO(this, p_key, p_value, p_columnsAndValues)
+def AbSqlBean__m_isSubsetOfEntry_3__pSSO__xString_String_HashMap(this, p_key, p_value, p_columnsAndValues)
     l_key = 0
     l_value = 0
     l_columnsAndValues = 0
@@ -356,14 +364,14 @@ def AbSqlBean__m_isSubsetOfEntry_3__pSSO(this, p_key, p_value, p_columnsAndValue
     l_keyArray = 0
     l_size = 0
     l_i = 0
-    jfirst_N74846 = 0
+    jfirst_N77339 = 0
     l_sqlStatement = 0
     l_rset = 0
     l_columnName = 0
     l_field = 0
     l_keyArray2 = 0
     l_size2 = 0
-    jfirst_N75537 = 0
+    jfirst_N78030 = 0
     l_e = 0
     l_key = p_key
     l_value = p_value
@@ -391,12 +399,12 @@ def AbSqlBean__m_isSubsetOfEntry_3__pSSO(this, p_key, p_value, p_columnsAndValue
                 break
             end
             l_i = 0
-            jfirst_N74846 = 1
+            jfirst_N77339 = 1
             while true do
-                if (not (jfirst_N74846 != 0)) then
+                if (not (jfirst_N77339 != 0)) then
                     l_i = ji((l_i + 1))
                 end
-                jfirst_N74846 = 0
+                jfirst_N77339 = 0
                 if (not (l_i < l_size)) then
                     break
                 end
@@ -416,7 +424,7 @@ def AbSqlBean__m_isSubsetOfEntry_3__pSSO(this, p_key, p_value, p_columnsAndValue
             if (jexc != 0) then
                 break
             end
-            jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+            jm_append_1__hU__xString(l_stringBuffer, jm_getTableName_0(this))
             if (jexc != 0) then
                 break
             end
@@ -457,12 +465,12 @@ def AbSqlBean__m_isSubsetOfEntry_3__pSSO(this, p_key, p_value, p_columnsAndValue
                 end
                 l_size2 = jr_alen(l_keyArray2)
                 l_i = 0
-                jfirst_N75537 = 1
+                jfirst_N78030 = 1
                 while true do
-                    if (not (jfirst_N75537 != 0)) then
+                    if (not (jfirst_N78030 != 0)) then
                         l_i = ji((l_i + 1))
                     end
-                    jfirst_N75537 = 0
+                    jfirst_N78030 = 0
                     if (not (l_i < l_size2)) then
                         break
                     end
@@ -475,7 +483,9 @@ def AbSqlBean__m_isSubsetOfEntry_3__pSSO(this, p_key, p_value, p_columnsAndValue
                         break
                     end
                     if (jm_compareTo_1__hO__xString(l_field, jm_get_1__hS(l_columnsAndValues, l_columnName)) != 0) then
-                        return GLOBALS2__sget_NOTASUBSET()
+                        jreturn_N78210 = GLOBALS2__sget_NOTASUBSET()
+                        if jexc != 0 then break end
+                        return jreturn_N78210
                     end
                 end
                 if (jexc != 0) then
@@ -486,9 +496,13 @@ def AbSqlBean__m_isSubsetOfEntry_3__pSSO(this, p_key, p_value, p_columnsAndValue
                 break
             end
             if (jm_getRow_0(l_rset) != 1) then
-                return GLOBALS2__sget_NOTASUBSET()
+                jreturn_N78378 = GLOBALS2__sget_NOTASUBSET()
+                if jexc != 0 then break end
+                return jreturn_N78378
             else
-                return GLOBALS2__sget_ISASUBSET()
+                jreturn_N78351 = GLOBALS2__sget_ISASUBSET()
+                if jexc != 0 then break end
+                return jreturn_N78351
             end
             break
         end
@@ -499,13 +513,13 @@ def AbSqlBean__m_isSubsetOfEntry_3__pSSO(this, p_key, p_value, p_columnsAndValue
             if (jexc != 0) then
                 return 0
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_put_4__hSOSU(AbSqlBean__uget_logUtil(this), jr_concat(jr_strOf(AbSqlBean__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlBean__uget_METHOD_IS_SUBSET_OF_ENTRY(this), l_e)
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(AbSqlBean__uget_logUtil(this), jr_concat(AbSqlBean__uget_FAILED_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlBean__uget_METHOD_IS_SUBSET_OF_ENTRY(this), l_e)
                 if (jexc != 0) then
                     return 0
                 end
             end
-            return jr_concat(jr_strOf(AbSqlBean__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement)
+            return jr_concat(AbSqlBean__uget_FAILED_SQL_STATEMENT(this), l_sqlStatement)
         end
         if (jexc != 0) then
             return 0

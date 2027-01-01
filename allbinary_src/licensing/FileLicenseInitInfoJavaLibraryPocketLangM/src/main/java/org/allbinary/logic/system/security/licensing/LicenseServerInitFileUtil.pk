@@ -109,7 +109,7 @@ def LicenseServerInitFileUtil__m_write_0(this)
     l_b = 0
     l_index = 0
     l_e = 0
-    jsave_N71670 = 0
+    jsave_N72717 = 0
         l_fileOutputStream = LicenseServerInitFileUtil__uget_NULL_OUTPUT_STREAM(this)
         while true do
             l_resourceUtil = ResourceUtil__s_getInstance_0()
@@ -165,22 +165,25 @@ def LicenseServerInitFileUtil__m_write_0(this)
             end
             break
         end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             jm_put_4__hSOSU(LicenseServerInitFileUtil__uget_logUtil(this), jgetf_EXCEPTION(LicenseServerInitFileUtil__uget_commonStrings(this)), this, jgetf_INIT(LicenseServerInitFileUtil__uget_commonStrings(this)), l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N71670 = jexc
+            break
+        end
+        jsave_N72717 = jexc
         jexc = 0
             jm_close_1__hO__xOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream)
             if (jexc != 0) then
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N71670
+            jexc = jsave_N72717
         end
         if (jexc != 0) then
             return 0

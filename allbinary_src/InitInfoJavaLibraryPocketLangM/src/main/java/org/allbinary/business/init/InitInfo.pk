@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.business.init
 # jclass InitInfo extends Object
-# jfield InitInfo TESTING MAINPATH TESTHTMLPATH testing mainPath testHtmlPath hasRead
+# jfield InitInfo lockObject TESTING MAINPATH TESTHTMLPATH testing mainPath testHtmlPath hasRead
 InitInfo__sinit = 0
 InitInfo__sv_instance = 0
 def InitInfo__sget_instance()
@@ -40,6 +40,10 @@ def InitInfo__clinit()
     return 0
 end
 def InitInfo__initFields(this)
+    InitInfo__uset_lockObject(this, Object__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     InitInfo__uset_TESTING(this, jr_str(jr_lit("jls_b37768784e412e58")))
     if (jexc != 0) then
         return 0
@@ -100,161 +104,166 @@ end
 def InitInfo__m_set_0(this)
     l_initInfoEntity = 0
     l_e = 0
-        while true do
-            l_initInfoEntity = InitInfoEntity__new_0()
-            if (jexc != 0) then
+        
+            while true do
+                l_initInfoEntity = InitInfoEntity__new_0()
+                if (jexc != 0) then
+                    break
+                end
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    PreLogUtil__s_put_3__hSSS(jr_str(jr_lit("jls_01e542fdac3c6bc6")), jr_str(jr_lit("jls_1e89ab9d09916f47")), jr_str(jr_lit("jls_dd973e016f0a8067")))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+                if (not (jm_is_0(l_initInfoEntity) != 0)) then
+                    if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                        PreLogUtil__s_put_3__hSSS(jr_str(jr_lit("jls_0c7af7078d2e2782")), jr_str(jr_lit("jls_1e89ab9d09916f47")), jr_str(jr_lit("jls_dd973e016f0a8067")))
+                        if (jexc != 0) then
+                            break
+                        end
+                    end
+                    jm_add_0(l_initInfoEntity)
+                    if (jexc != 0) then
+                        break
+                    end
+                else
+                    if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                        PreLogUtil__s_put_3__hSSS(jr_str(jr_lit("jls_59d9346e5db0e70c")), jr_str(jr_lit("jls_1e89ab9d09916f47")), jr_str(jr_lit("jls_dd973e016f0a8067")))
+                        if (jexc != 0) then
+                            break
+                        end
+                    end
+                    jm_update_0(l_initInfoEntity)
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+                InitInfo__uset_hasRead(this, 0)
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                PreLogUtil__s_put_3__hSSS(jr_str(jr_lit("jls_01e542fdac3c6bc6")), jr_str(jr_lit("jls_1e89ab9d09916f47")), jr_str(jr_lit("jls_dd973e016f0a8067")))
-                if (jexc != 0) then
-                    break
-                end
-            end
-            if (not (jm_is_0(l_initInfoEntity) != 0)) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                    PreLogUtil__s_put_3__hSSS(jr_str(jr_lit("jls_0c7af7078d2e2782")), jr_str(jr_lit("jls_1e89ab9d09916f47")), jr_str(jr_lit("jls_dd973e016f0a8067")))
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    PreLogUtil__s_putOE_4__hSSSU__xString_String_String_Exception(jr_str(jr_lit("jls_81dda427909d1792")), jr_str(jr_lit("jls_1e89ab9d09916f47")), jr_str(jr_lit("jls_dd973e016f0a8067")), l_e)
                     if (jexc != 0) then
-                        break
+                        return 0
                     end
                 end
-                jm_add_0(l_initInfoEntity)
-                if (jexc != 0) then
-                    break
-                end
-            else
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                    PreLogUtil__s_put_3__hSSS(jr_str(jr_lit("jls_59d9346e5db0e70c")), jr_str(jr_lit("jls_1e89ab9d09916f47")), jr_str(jr_lit("jls_dd973e016f0a8067")))
-                    if (jexc != 0) then
-                        break
-                    end
-                end
-                jm_update_0(l_initInfoEntity)
-                if (jexc != 0) then
-                    break
-                end
             end
-            InitInfo__uset_hasRead(this, 0)
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                PreLogUtil__s_putOE_4__hSSSU(jr_str(jr_lit("jls_81dda427909d1792")), jr_str(jr_lit("jls_1e89ab9d09916f47")), jr_str(jr_lit("jls_dd973e016f0a8067")), l_e)
-                if (jexc != 0) then
-                    return 0
-                end
+            if (jexc != 0) then
+                return 0
             end
-        end
-        if (jexc != 0) then
-            return 0
-        end
     return 0
     return 0
 end
-def InitInfo__m_set_1__pO(this, p_hashMap)
+def InitInfo__m_set_1__pO__xHashMap(this, p_hashMap)
     l_hashMap = 0
     l_e = 0
     l_hashMap = p_hashMap
-        while true do
-            InitInfo__uset_testing(this, jm_get_1__hS(l_hashMap, InitInfo__uget_TESTING(this)))
-            if (jexc != 0) then
-                break
-            end
-            InitInfo__uset_mainPath(this, AbPath__new_2(jm_get_1__hS(l_hashMap, InitInfo__uget_MAINPATH(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
-            if (jexc != 0) then
-                break
-            end
-            InitInfo__uset_testHtmlPath(this, AbPath__new_2(jm_get_1__hS(l_hashMap, InitInfo__uget_TESTHTMLPATH(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
-            if (jexc != 0) then
-                break
-            end
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                PreLogUtil__s_putOE_4__hSSSU(jr_str(jr_lit("jls_81dda427909d1792")), jr_str(jr_lit("jls_1e89ab9d09916f47")), jr_str(jr_lit("jls_dd973e016f0a8067")), l_e)
+        
+            while true do
+                InitInfo__uset_testing(this, jm_get_1__hS(l_hashMap, InitInfo__uget_TESTING(this)))
                 if (jexc != 0) then
-                    return 0
+                    break
+                end
+                InitInfo__uset_mainPath(this, AbPath__new_2(jm_get_1__hS(l_hashMap, InitInfo__uget_MAINPATH(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
+                if (jexc != 0) then
+                    break
+                end
+                InitInfo__uset_testHtmlPath(this, AbPath__new_2(jm_get_1__hS(l_hashMap, InitInfo__uget_TESTHTMLPATH(this)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))
+                if (jexc != 0) then
+                    break
+                end
+                break
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    PreLogUtil__s_putOE_4__hSSSU__xString_String_String_Exception(jr_str(jr_lit("jls_81dda427909d1792")), jr_str(jr_lit("jls_1e89ab9d09916f47")), jr_str(jr_lit("jls_dd973e016f0a8067")), l_e)
+                    if (jexc != 0) then
+                        return 0
+                    end
                 end
             end
-        end
-        if (jexc != 0) then
-            return 0
-        end
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
 def InitInfo__m_get_0(this)
     l_initInfoEntity = 0
     l_e = 0
-        while true do
-            InitInfo__uset_testing(this, 0)
-            InitInfo__uset_mainPath(this, 0)
-            InitInfo__uset_testHtmlPath(this, 0)
-            l_initInfoEntity = InitInfoEntity__new_0()
-            if (jexc != 0) then
-                break
-            end
-            jm_get_0(l_initInfoEntity)
-            if (jexc != 0) then
-                break
-            end
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                PreLogUtil__s_putOE_4__hSSSU(jr_str(jr_lit("jls_81dda427909d1792")), jr_str(jr_lit("jls_1e89ab9d09916f47")), jr_str(jr_lit("jls_dd973e016f0a8067")), l_e)
+        
+            while true do
+                InitInfo__uset_testing(this, 0)
+                InitInfo__uset_mainPath(this, 0)
+                InitInfo__uset_testHtmlPath(this, 0)
+                l_initInfoEntity = InitInfoEntity__new_0()
                 if (jexc != 0) then
-                    return 0
+                    break
                 end
+                jm_get_0(l_initInfoEntity)
+                if (jexc != 0) then
+                    break
+                end
+                break
             end
-            return 0
-        end
-        if (jexc != 0) then
-            return 0
-        end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    PreLogUtil__s_putOE_4__hSSSU__xString_String_String_Exception(jr_str(jr_lit("jls_81dda427909d1792")), jr_str(jr_lit("jls_1e89ab9d09916f47")), jr_str(jr_lit("jls_dd973e016f0a8067")), l_e)
+                    if (jexc != 0) then
+                        return 0
+                    end
+                end
+                return 0
+            end
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
 def InitInfo__m_setHasRead_1__pZ(this, p_value)
     l_value = 0
     l_value = p_value
-        InitInfo__uset_hasRead(this, l_value)
+        
+            InitInfo__uset_hasRead(this, l_value)
     return 0
     return 0
 end
 def InitInfo__m_updateIfNeeded_0(this)
     l_e = 0
-        while true do
-            if (not (InitInfo__uget_hasRead(this) != 0)) then
-                InitInfo__uset_hasRead(this, 1)
-                jm_get_0(this)
-                if (jexc != 0) then
-                    break
+        
+            while true do
+                if (not (InitInfo__uget_hasRead(this) != 0)) then
+                    InitInfo__uset_hasRead(this, 1)
+                    jm_get_0(this)
+                    if (jexc != 0) then
+                        break
+                    end
                 end
+                break
             end
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                PreLogUtil__s_putOE_4__hSSSU(jr_str(jr_lit("jls_81dda427909d1792")), jr_str(jr_lit("jls_1e89ab9d09916f47")), jr_str(jr_lit("jls_bb423ea020dd4bd5")), l_e)
-                if (jexc != 0) then
-                    return 0
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    PreLogUtil__s_putOE_4__hSSSU__xString_String_String_Exception(jr_str(jr_lit("jls_81dda427909d1792")), jr_str(jr_lit("jls_1e89ab9d09916f47")), jr_str(jr_lit("jls_bb423ea020dd4bd5")), l_e)
+                    if (jexc != 0) then
+                        return 0
+                    end
                 end
+                return 0
             end
-            return 0
-        end
-        if (jexc != 0) then
-            return 0
-        end
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
@@ -265,14 +274,16 @@ def InitInfo__m_isTesting_0(this)
             if (jexc != 0) then
                 break
             end
-            return jm_getFromString_1__hS(BooleanUtil__s_getInstance_0(), InitInfo__uget_testing(this))
+            jreturn_N74551 = jm_getFromString_1__hS(BooleanUtil__s_getInstance_0(), InitInfo__uget_testing(this))
+            if jexc != 0 then break end
+            return jreturn_N74551
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                PreLogUtil__s_putOE_4__hSSSU(jr_str(jr_lit("jls_81dda427909d1792")), jr_str(jr_lit("jls_1e89ab9d09916f47")), jr_str(jr_lit("jls_bb423ea020dd4bd5")), l_e)
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                PreLogUtil__s_putOE_4__hSSSU__xString_String_String_Exception(jr_str(jr_lit("jls_81dda427909d1792")), jr_str(jr_lit("jls_1e89ab9d09916f47")), jr_str(jr_lit("jls_bb423ea020dd4bd5")), l_e)
                 if (jexc != 0) then
                     return 0
                 end
@@ -327,28 +338,28 @@ def InitInfo__m_setTesting_1__pS(this, p_value)
     return 0
     return 0
 end
-def InitInfo__m_setTestHtmlPath_1__pO(this, p_value)
+def InitInfo__m_setTestHtmlPath_1__pO__xAbPath(this, p_value)
     l_value = 0
     l_value = p_value
         InitInfo__uset_testHtmlPath(this, l_value)
     return 0
     return 0
 end
-def InitInfo__m_setMainPath_1__pO(this, p_value)
+def InitInfo__m_setMainPath_1__pO__xAbPath(this, p_value)
     l_value = 0
     l_value = p_value
         InitInfo__uset_mainPath(this, l_value)
     return 0
     return 0
 end
-def InitInfo__m_isMainPathValid_1__pO(this, p_abPath)
+def InitInfo__m_isMainPathValid_1__pO__xAbPath(this, p_abPath)
     l_abPath = 0
     l_abPath = p_abPath
         return 1
     return 0
     return 0
 end
-def InitInfo__m_isTestHtmlPathValid_1__pO(this, p_abPath)
+def InitInfo__m_isTestHtmlPathValid_1__pO__xAbPath(this, p_abPath)
     l_abPath = 0
     l_abPath = p_abPath
         return 1

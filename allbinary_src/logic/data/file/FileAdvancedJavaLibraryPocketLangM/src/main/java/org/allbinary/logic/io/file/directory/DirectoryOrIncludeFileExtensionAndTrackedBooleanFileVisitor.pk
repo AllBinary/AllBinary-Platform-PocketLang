@@ -86,7 +86,7 @@ def DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_2(p_filterS
     return this
     return 0
 end
-def DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO(this, p_file)
+def DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO__xAbFile(this, p_file)
     l_file = 0
     l_file = p_file
         if (jm_isDirectory_0(l_file) != 0) then
@@ -100,7 +100,7 @@ def DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO(t
     return 0
     return 0
 end
-def DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS(this, p_file, p_fileNameString)
+def DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS__xAbFile_String(this, p_file, p_fileNameString)
     l_file = 0
     l_fileNameString = 0
     l_filePath = 0
@@ -147,7 +147,7 @@ def DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__s_main_1__pA(p_
             return 0
         end
         l_filePath = jr_str(jr_lit("jls_c9f0a812021ef562"))
-        l_result = jm_visit_1__hU(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1(l_list), AbFile__s_createAbFileFromRawPath_1__hS(l_filePath))
+        l_result = jm_visit_1__hU__xAbFile(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1(l_list), AbFile__s_createAbFileFromRawPath_1__hS(l_filePath))
         if (jexc != 0) then
             return 0
         end

@@ -42,12 +42,12 @@ def TransformInfoHttpContext__init_3(this, p_databaseHashMap, p_propertiesHashMa
     l_databaseHashMap = p_databaseHashMap
     l_propertiesHashMap = p_propertiesHashMap
     l_pageContext = p_pageContext
-        TransformInfoHttp__init_3(this, l_databaseHashMap, l_propertiesHashMap, l_pageContext)
+        TransformInfoHttp__init_c_3(this, l_databaseHashMap, l_propertiesHashMap, l_pageContext)
         if (jexc != 0) then
             return 0
         end
         TransformInfoHttpContext__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_stringBuffer = StringMaker__new_0()
             if (jexc != 0) then
                 return 0
@@ -101,7 +101,7 @@ def TransformInfoHttpContext__init_2(this, p_propertiesHashMap, p_pageContext)
             return 0
         end
         TransformInfoHttpContext__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(TransformInfoHttpContext__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_5bf511272ab0f252")), jm_toString_0(l_propertiesHashMap)), this, jgetf_CONSTRUCTOR(TransformInfoHttpContext__uget_commonStrings(this)))
             if (jexc != 0) then
                 return 0
@@ -143,7 +143,7 @@ def TransformInfoHttpContext__m_getPath_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hU(l_stringBuffer, jm_getStoreName_0(this))
+        jm_append_1__hU__xString(l_stringBuffer, jm_getStoreName_0(this))
         if (jexc != 0) then
             return 0
         end

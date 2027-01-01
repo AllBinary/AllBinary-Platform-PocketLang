@@ -150,7 +150,7 @@ def UniqueTokens__new_0()
     return this
     return 0
 end
-def UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO(this, p_stringVector)
+def UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList(this, p_stringVector)
     l_stringVector = 0
     l_hashSet = 0
     l_index = 0
@@ -159,12 +159,12 @@ def UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO(this, p_strin
     l_tokenizer = 0
     l_keywordVector = 0
     l_forIndex = 0
-    jfirst_N68815 = 0
+    jfirst_N70631 = 0
     l_cleanString = 0
     l_spaceTokenizer = 0
     l_subKeywordVector = 0
     l_spaceIndex = 0
-    jfirst_N69234 = 0
+    jfirst_N71050 = 0
     l_subCleanString = 0
     l_e = 0
     l_stringVector = p_stringVector
@@ -192,12 +192,12 @@ def UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO(this, p_strin
                     break
                 end
                 l_forIndex = 0
-                jfirst_N68815 = 1
+                jfirst_N70631 = 1
                 while true do
-                    if (not (jfirst_N68815 != 0)) then
+                    if (not (jfirst_N70631 != 0)) then
                         l_forIndex = ji((l_forIndex + 1))
                     end
-                    jfirst_N68815 = 0
+                    jfirst_N70631 = 0
                     if (not (l_forIndex < jm_size_0(l_keywordVector))) then
                         break
                     end
@@ -229,12 +229,12 @@ def UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO(this, p_strin
                             break
                         end
                         l_spaceIndex = 0
-                        jfirst_N69234 = 1
+                        jfirst_N71050 = 1
                         while true do
-                            if (not (jfirst_N69234 != 0)) then
+                            if (not (jfirst_N71050 != 0)) then
                                 l_spaceIndex = ji((l_spaceIndex + 1))
                             end
-                            jfirst_N69234 = 0
+                            jfirst_N71050 = 0
                             if (not (l_spaceIndex < jm_size_0(l_subKeywordVector))) then
                                 break
                             end
@@ -262,7 +262,9 @@ def UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO(this, p_strin
             if (jexc != 0) then
                 break
             end
-            return l_hashSet
+            jreturn_N71419 = l_hashSet
+            if jexc != 0 then break end
+            return jreturn_N71419
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -288,7 +290,9 @@ def UniqueTokens__m_numberOnly_1__pS(this, p_subCleaningString)
             if (jexc != 0) then
                 break
             end
-            return 1
+            jreturn_N71577 = 1
+            if jexc != 0 then break end
+            return jreturn_N71577
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_NumberFormatException)) != 0)) then
@@ -305,15 +309,15 @@ end
 def UniqueTokens__m_isSpecialCharacter_1__pS(this, p_subCleaningString)
     l_subCleaningString = 0
     l_index = 0
-    jfirst_N69864 = 0
+    jfirst_N71680 = 0
     l_subCleaningString = p_subCleaningString
         l_index = 0
-        jfirst_N69864 = 1
+        jfirst_N71680 = 1
         while true do
-            if (not (jfirst_N69864 != 0)) then
+            if (not (jfirst_N71680 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69864 = 0
+            jfirst_N71680 = 0
             if (not (l_index < jm_size_0(UniqueTokens__uget_specialCharacters(this)))) then
                 break
             end

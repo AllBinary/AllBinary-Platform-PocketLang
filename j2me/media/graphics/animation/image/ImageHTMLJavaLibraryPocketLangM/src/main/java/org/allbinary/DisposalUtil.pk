@@ -67,7 +67,7 @@ def DisposalUtil__s_getInstance_0()
     return 0
     return 0
 end
-def DisposalUtil__m_dispose_1__pO(this, p_resource)
+def DisposalUtil__m_dispose_1__pO__xResource(this, p_resource)
     l_resource = 0
     l_resource = p_resource
         if (not (jm_isDisposed_0(l_resource) != 0)) then

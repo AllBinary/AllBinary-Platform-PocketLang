@@ -58,7 +58,7 @@ def TerrainPatrolAI__init_3(this, p_hashtable, p_ownerLayerInterface, p_gameInpu
         if (jexc != 0) then
             return 0
         end
-        jm_onTerrainEvent_1__hU(TerrainPatrolAI__uget_terrainEventListener(this), jm_getNext_1__hO(TerrainEventCircularStaticPool__s_getInstance_0(), TerrainPatrolAI__uget_CLIFF(this)))
+        jm_onTerrainEvent_1__hU__xTerrainEvent(TerrainPatrolAI__uget_terrainEventListener(this), jm_getNext_1__hO(TerrainEventCircularStaticPool__s_getInstance_0(), TerrainPatrolAI__uget_CLIFF(this)))
         if (jexc != 0) then
             return 0
         end
@@ -92,7 +92,7 @@ def TerrainPatrolAI__m_changeDirectionIfCliffReached_0(this)
     l_list = 0
     l_size = 0
     l_index = 0
-    jfirst_N71593 = 0
+    jfirst_N71716 = 0
     l_terrainEvent = 0
     l_basicTerrainInfo = 0
     l_angle = 0
@@ -105,12 +105,12 @@ def TerrainPatrolAI__m_changeDirectionIfCliffReached_0(this)
             return 0
         end
         l_index = 0
-        jfirst_N71593 = 1
+        jfirst_N71716 = 1
         while true do
-            if (not (jfirst_N71593 != 0)) then
+            if (not (jfirst_N71716 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71593 = 0
+            jfirst_N71716 = 0
             if (not (l_index < l_size)) then
                 break
             end

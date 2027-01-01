@@ -144,7 +144,7 @@ def MediaPlayerOnBufferingUpdateListener__new_1(p_jouter)
     return this
     return 0
 end
-def MediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI(this, p_mediaPlayer, p_i)
+def MediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaPlayer_int(this, p_mediaPlayer, p_i)
     l_mediaPlayer = 0
     l_i = 0
     l_mediaPlayer = p_mediaPlayer
@@ -189,7 +189,7 @@ def MediaPlayerOnPreparedListener__new_1(p_jouter)
     return this
     return 0
 end
-def MediaPlayerOnPreparedListener__m_onPrepared_1__pO(this, p_mp)
+def MediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer(this, p_mp)
     l_mp = 0
     l_mp = p_mp
     return 0
@@ -232,7 +232,7 @@ def MediaPlayerOnErrorListener__new_1(p_jouter)
     return this
     return 0
 end
-def MediaPlayerOnErrorListener__m_onError_3__pOII(this, p_mp, p_what, p_extra)
+def MediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int(this, p_mp, p_what, p_extra)
     l_mp = 0
     l_what = 0
     l_extra = 0
@@ -280,7 +280,7 @@ def MediaPlayerOnCompletionListener__new_1(p_jouter)
     return this
     return 0
 end
-def MediaPlayerOnCompletionListener__m_onCompletion_1__pO(this, p_mp)
+def MediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer(this, p_mp)
     l_mp = 0
     l_mp = p_mp
     return 0
@@ -331,7 +331,7 @@ def AndroidMediaPlayerOnBufferingUpdateListener__new_2(p_jouter, p_androidMediaP
     return this
     return 0
 end
-def AndroidMediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI(this, p_mediaPlayer, p_i)
+def AndroidMediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaPlayer_int(this, p_mediaPlayer, p_i)
     l_mediaPlayer = 0
     l_i = 0
     l_logUtil = 0
@@ -397,7 +397,7 @@ def AndroidMediaPlayerOnPreparedListener__new_2(p_jouter, p_androidMediaPlayerWr
     return this
     return 0
 end
-def AndroidMediaPlayerOnPreparedListener__m_onPrepared_1__pO(this, p_mp)
+def AndroidMediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer(this, p_mp)
     l_mp = 0
     l_logUtil = 0
     l_commonStrings = 0
@@ -466,7 +466,7 @@ def AndroidMediaPlayerOnErrorListener__new_2(p_jouter, p_androidMediaPlayerWrapp
     return this
     return 0
 end
-def AndroidMediaPlayerOnErrorListener__m_onError_3__pOII(this, p_mp, p_what, p_extra)
+def AndroidMediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int(this, p_mp, p_what, p_extra)
     l_mp = 0
     l_what = 0
     l_extra = 0
@@ -535,7 +535,7 @@ def AndroidMediaPlayerOnCompletionListener__new_2(p_jouter, p_androidMediaPlayer
     return this
     return 0
 end
-def AndroidMediaPlayerOnCompletionListener__m_onCompletion_1__pO(this, p_mp)
+def AndroidMediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer(this, p_mp)
     l_mp = 0
     l_logUtil = 0
     l_commonStrings = 0

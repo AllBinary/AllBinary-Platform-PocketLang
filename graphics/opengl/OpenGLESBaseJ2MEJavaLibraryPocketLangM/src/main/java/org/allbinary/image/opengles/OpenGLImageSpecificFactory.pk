@@ -76,7 +76,7 @@ def OpenGLImageSpecificFactory__s_getInstance_0()
     return 0
     return 0
 end
-def OpenGLImageSpecificFactory__m_setImageFactory_1__pO(this, p_imageFactory)
+def OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory(this, p_imageFactory)
     l_imageFactory = 0
     l_imageFactory = p_imageFactory
         OpenGLImageSpecificFactory__uset_imageFactory(this, l_imageFactory)

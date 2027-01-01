@@ -60,7 +60,7 @@ def LogoImageFileUtil__new_2(p_imageAbPath, p_imageFile)
     return this
     return 0
 end
-def LogoImageFileUtil__m_saveFiles_1__pO(this, p_fileItem)
+def LogoImageFileUtil__m_saveFiles_1__pO__xFileItem(this, p_fileItem)
     l_fileItem = 0
     l_originalImageFile = 0
     l_fileItem = p_fileItem

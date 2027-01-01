@@ -40,7 +40,7 @@ def StoreWorkFlowTag__init_0(this)
             return 0
         end
         StoreWorkFlowTag__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(StoreWorkFlowTag__uget_logUtil(this), jgetf_START(StoreWorkFlowTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(StoreWorkFlowTag__uget_commonStrings(this)))
             if (jexc != 0) then
                 return 0
@@ -77,13 +77,13 @@ def StoreWorkFlowTag__m_process_0(this)
     l_result = 0
     l_e = 0
         while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(StoreWorkFlowTag__uget_logUtil(this), jgetf_START(StoreWorkFlowTag__uget_commonStrings(this)), this, jgetf_PROCESS(StoreWorkFlowTag__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
                 end
             end
-            l_helperClass = jr_classNameOf(jm_getHelper_0(this))
+            l_helperClass = Object__m_getClass_0(jm_getHelper_0(this))
             if (jexc != 0) then
                 break
             end
@@ -95,13 +95,15 @@ def StoreWorkFlowTag__m_process_0(this)
             if (jexc != 0) then
                 break
             end
-            return jm_intValue_0(l_result)
+            jreturn_N70911 = jm_intValue_0(l_result)
+            if jexc != 0 then break end
+            return jreturn_N70911
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(StoreWorkFlowTag__uget_logUtil(this), jgetf_EXCEPTION(StoreWorkFlowTag__uget_commonStrings(this)), this, jgetf_PROCESS(StoreWorkFlowTag__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -121,7 +123,7 @@ end
 def StoreWorkFlowTag__m_doStartTag_0(this)
     l_e = 0
         while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(StoreWorkFlowTag__uget_logUtil(this), jgetf_START(StoreWorkFlowTag__uget_commonStrings(this)), this, jgetf_DO_START_TAG(StoreWorkFlowTag__uget_tagStrings(this)))
                 if (jexc != 0) then
                     break
@@ -131,7 +133,9 @@ def StoreWorkFlowTag__m_doStartTag_0(this)
             if (jexc != 0) then
                 break
             end
-            return jm_process_0(this)
+            jreturn_N71304 = jm_process_0(this)
+            if jexc != 0 then break end
+            return jreturn_N71304
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then

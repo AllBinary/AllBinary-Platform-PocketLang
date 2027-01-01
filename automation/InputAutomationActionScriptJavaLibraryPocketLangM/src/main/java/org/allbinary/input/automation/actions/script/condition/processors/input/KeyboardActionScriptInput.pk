@@ -57,7 +57,7 @@ def KeyboardActionScriptInput__init_1(this, p_node)
     l_nodeList = 0
     l_vector = 0
     l_index = 0
-    jfirst_N71479 = 0
+    jfirst_N77521 = 0
     l_childNode = 0
     l_keyString = 0
     l_time = 0
@@ -86,12 +86,12 @@ def KeyboardActionScriptInput__init_1(this, p_node)
                 return 0
             end
             l_index = 0
-            jfirst_N71479 = 1
+            jfirst_N77521 = 1
             while true do
-                if (not (jfirst_N71479 != 0)) then
+                if (not (jfirst_N77521 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N71479 = 0
+                jfirst_N77521 = 0
                 if (not (l_index < jm_getLength_0(l_nodeList))) then
                     break
                 end
@@ -104,7 +104,7 @@ def KeyboardActionScriptInput__init_1(this, p_node)
                     if (jexc != 0) then
                         break
                     end
-                    jm_add_1__hU(l_vector, Integer__s_valueOfString_1(l_keyString))
+                    jm_add_1__hU__xInteger(l_vector, Integer__s_valueOfString_1(l_keyString))
                     if (jexc != 0) then
                         break
                     end
@@ -145,7 +145,7 @@ def KeyboardActionScriptInput__init_1(this, p_node)
             if (jexc != 0) then
                 return 0
             end
-            jm_setKeyArray_1__hA(this, jm_toArrayType_1__hA(l_vector, jr_newArray(jm_size_0(l_vector))))
+            jm_setKeyArray_1__hA(this, jm_toArrayType_1__hA__xIntegerA(l_vector, jr_newArray(jm_size_0(l_vector))))
             if (jexc != 0) then
                 return 0
             end
@@ -279,7 +279,7 @@ def KeyboardActionScriptInput__m_getKeyArray_0(this)
     return 0
     return 0
 end
-def KeyboardActionScriptInput__m_setKeyArray_1__pA(this, p_keyArray)
+def KeyboardActionScriptInput__m_setKeyArray_1__pA__xIntegerA(this, p_keyArray)
     l_keyArray = 0
     l_keyArray = p_keyArray
         if (l_keyArray != 0) then
@@ -317,7 +317,7 @@ def KeyboardActionScriptInput__m_setText_1__pS(this, p_text)
         if (jexc != 0) then
             return 0
         end
-        jm_setKeyArray_1__hA(this, l_integerArray)
+        jm_setKeyArray_1__hA__xIntegerA(this, l_integerArray)
         if (jexc != 0) then
             return 0
         end
@@ -399,7 +399,7 @@ def KeyboardActionScriptInput__m_integerArrayValue_1__pS(this, p_text)
                         if (jexc != 0) then
                             break
                         end
-                        jm_add_1__hU(l_vector, Integer__s_valueOfString_1(jm_substring_2__hII(l_nextCharString, l_index, jm_length_0(l_nextCharString))))
+                        jm_add_1__hU__xInteger(l_vector, Integer__s_valueOfString_1(jm_substring_2__hII(l_nextCharString, l_index, jm_length_0(l_nextCharString))))
                         if (jexc != 0) then
                             break
                         end
@@ -411,7 +411,7 @@ def KeyboardActionScriptInput__m_integerArrayValue_1__pS(this, p_text)
                     end
                 end
             end
-            jm_add_1__hU(l_vector, jm_get_1__hS(KeySingletonFactory__s_getHashtable_0(), jr_strOfChar(l_aChar)))
+            jm_add_1__hU__xV(l_vector, jm_get_1__hS(KeySingletonFactory__s_getHashtable_0(), jr_strOfChar(l_aChar)))
             if (jexc != 0) then
                 break
             end
@@ -420,7 +420,7 @@ def KeyboardActionScriptInput__m_integerArrayValue_1__pS(this, p_text)
         if (jexc != 0) then
             return 0
         end
-        l_integerArray = jm_toArrayType_1__hA(l_vector, jr_newArray(jm_size_0(l_vector)))
+        l_integerArray = jm_toArrayType_1__hA__xIntegerA(l_vector, jr_newArray(jm_size_0(l_vector)))
         if (jexc != 0) then
             return 0
         end
@@ -431,18 +431,18 @@ end
 def KeyboardActionScriptInput__m_toHashMap_0(this)
     l_hashMap = 0
     l_index = 0
-    jfirst_N75165 = 0
+    jfirst_N81207 = 0
         l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0())
         if (jexc != 0) then
             return 0
         end
         l_index = 0
-        jfirst_N75165 = 1
+        jfirst_N81207 = 1
         while true do
-            if (not (jfirst_N75165 != 0)) then
+            if (not (jfirst_N81207 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N75165 = 0
+            jfirst_N81207 = 0
             if (not (l_index < jr_alen(jm_getKeyArray_0(this)))) then
                 break
             end
@@ -474,7 +474,7 @@ def KeyboardActionScriptInput__m_toHashMap_0(this)
     return 0
     return 0
 end
-def KeyboardActionScriptInput__m_toXmlNode_1__pO(this, p_document)
+def KeyboardActionScriptInput__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_document = p_document
@@ -482,7 +482,7 @@ def KeyboardActionScriptInput__m_toXmlNode_1__pO(this, p_document)
         if (jexc != 0) then
             return 0
         end
-        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, KeyboardActionScriptInputData__sget_NAME(), jm_toHashMap_0(this)))
+        jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, KeyboardActionScriptInputData__sget_NAME(), jm_toHashMap_0(this)))
         if (jexc != 0) then
             return 0
         end
@@ -490,7 +490,7 @@ def KeyboardActionScriptInput__m_toXmlNode_1__pO(this, p_document)
     return 0
     return 0
 end
-def KeyboardActionScriptInput__m_process_1__pO(this, p_frame)
+def KeyboardActionScriptInput__m_process_1__pO__xLong(this, p_frame)
     l_frame = 0
     l_frame = p_frame
         KeyboardInputAutomationProcessor__s_process_1__hO(this)
@@ -522,7 +522,7 @@ def KeyboardActionScriptInput__m_toString_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1(l_stringBuffer, jr_strOf(jm_getText_0(this)))
+        jm_append_1__hO(l_stringBuffer, jm_getText_0(this))
         if (jexc != 0) then
             return 0
         end

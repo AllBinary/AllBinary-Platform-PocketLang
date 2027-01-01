@@ -76,7 +76,7 @@ def ImageCompleteUtil__s_getInstance_0()
     return 0
     return 0
 end
-def ImageCompleteUtil__m_waitForImage_2__pOS(this, p_image, p_name)
+def ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String(this, p_image, p_name)
     l_image = 0
     l_name = 0
     l_image = p_image
@@ -92,7 +92,7 @@ def ImageCompleteUtil__m_waitForImage_2__pOS(this, p_image, p_name)
     return 0
     return 0
 end
-def ImageCompleteUtil__m_isReady_3__pOSO(this, p_image, p_name, p_timeDelayHelper)
+def ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper(this, p_image, p_name, p_timeDelayHelper)
     l_image = 0
     l_name = 0
     l_timeDelayHelper = 0
@@ -114,7 +114,7 @@ def ImageCompleteUtil__m_isReady_3__pOSO(this, p_image, p_name, p_timeDelayHelpe
     return 0
     return 0
 end
-def ImageCompleteUtil__m_waitForATime_3__pOSO(this, p_image, p_name, p_timeDelayHelper)
+def ImageCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper(this, p_image, p_name, p_timeDelayHelper)
     l_image = 0
     l_name = 0
     l_timeDelayHelper = 0
@@ -142,7 +142,7 @@ def ImageCompleteUtil__m_waitForAll_0(this)
     l_objectArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N72891 = 0
+    jfirst_N73035 = 0
         jm_setStartTime_0(ImageCompleteUtil__uget_allTimeDelayHelper(this))
         if (jexc != 0) then
             return 0
@@ -161,12 +161,12 @@ def ImageCompleteUtil__m_waitForAll_0(this)
             return 0
         end
         l_index = 0
-        jfirst_N72891 = 1
+        jfirst_N73035 = 1
         while true do
-            if (not (jfirst_N72891 != 0)) then
+            if (not (jfirst_N73035 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72891 = 0
+            jfirst_N73035 = 0
             if (not (l_index < l_size)) then
                 break
             end

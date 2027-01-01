@@ -60,7 +60,7 @@ def JTreeInterfaceFactory__s_getInstance_0()
     return 0
     return 0
 end
-def JTreeInterfaceFactory__m_set_1__pO(this, p_jTreeInterface)
+def JTreeInterfaceFactory__m_set_1__pO__xJTreeInterface(this, p_jTreeInterface)
     l_jTreeInterface = 0
     l_jTreeInterface = p_jTreeInterface
         JTreeInterfaceFactory__uset_jTreeInterface(this, l_jTreeInterface)

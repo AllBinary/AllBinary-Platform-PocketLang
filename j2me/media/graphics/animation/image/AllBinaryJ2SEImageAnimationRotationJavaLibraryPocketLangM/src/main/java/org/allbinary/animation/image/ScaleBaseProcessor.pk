@@ -67,7 +67,7 @@ def ScaleBaseProcessor__s_getInstance_0()
     return 0
     return 0
 end
-def ScaleBaseProcessor__m_update_8__pOAAIDDDD(this, p_originalImage, p_originalImageArray, p_imageToShowArray, p_index, p_scaleX, p_scaleY, p_maxScaleX, p_maxScaleY)
+def ScaleBaseProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float(this, p_originalImage, p_originalImageArray, p_imageToShowArray, p_index, p_scaleX, p_scaleY, p_maxScaleX, p_maxScaleY)
     l_originalImage = 0
     l_originalImageArray = 0
     l_imageToShowArray = 0

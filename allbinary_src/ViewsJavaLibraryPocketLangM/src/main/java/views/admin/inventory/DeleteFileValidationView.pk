@@ -79,16 +79,22 @@ def DeleteFileValidationView__m_isValid_0(this)
     l_e = 0
         while true do
             if ((DeleteFileValidationView__uget_id(this) == 0) or (not (jm_isNumber_1__hS(StringValidationUtil__s_getInstance_0(), DeleteFileValidationView__uget_id(this)) != 0))) then
-                return 0
+                jreturn_N72898 = 0
+                if jexc != 0 then break end
+                return jreturn_N72898
             end
             DeleteFileValidationView__uset_itemInterface(this, jm_getItem_1__hS(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), DeleteFileValidationView__uget_id(this)))
             if (jexc != 0) then
                 break
             end
             if (DeleteFileValidationView__uget_itemInterface(this) == 0) then
-                return 0
+                jreturn_N73009 = 0
+            if jexc != 0 then break end
+            return jreturn_N73009
             end
-            return 1
+            jreturn_N73030 = 1
+            if jexc != 0 then break end
+            return jreturn_N73030
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -107,7 +113,7 @@ def DeleteFileValidationView__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def DeleteFileValidationView__m_toValidationInfoNode_1__pO(this, p_document)
+def DeleteFileValidationView__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0
@@ -134,7 +140,9 @@ def DeleteFileValidationView__m_validationInfo_0(this)
                     break
                 end
             end
-            return jm_toString_0(l_stringBuffer)
+            jreturn_N73472 = jm_toString_0(l_stringBuffer)
+            if jexc != 0 then break end
+            return jreturn_N73472
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

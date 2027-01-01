@@ -79,7 +79,7 @@ def StoreFrontTag__m_getCurrentLocation_0(this)
             if (jexc != 0) then
                 break
             end
-            l_method = jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str(jr_lit("jls_2c3fb71d930980a0")), 0)
+            l_method = jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str(jr_lit("jls_2c3fb71d930980a0")), 0)
             if (jexc != 0) then
                 break
             end
@@ -87,7 +87,9 @@ def StoreFrontTag__m_getCurrentLocation_0(this)
             if (jexc != 0) then
                 break
             end
-            return l_result
+            jreturn_N72282 = l_result
+            if jexc != 0 then break end
+            return jreturn_N72282
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
@@ -101,7 +103,7 @@ def StoreFrontTag__m_getCurrentLocation_0(this)
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_ade8d34243729137"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(StoreFrontTag__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontTag__uget_commonStrings(this)), this, jr_str(jr_lit("jls_382af20dedfc84d7")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -126,7 +128,7 @@ def StoreFrontTag__m_getCurrentHomeLocation_0(this)
             if (jexc != 0) then
                 break
             end
-            l_method = jm_getMethod_2__hSN(jr_classNameOf(l_anyType), jr_str(jr_lit("jls_d73063afd9a7ec0a")), 0)
+            l_method = jm_getMethod_2__hSN(Object__m_getClass_0(l_anyType), jr_str(jr_lit("jls_d73063afd9a7ec0a")), 0)
             if (jexc != 0) then
                 break
             end
@@ -134,7 +136,9 @@ def StoreFrontTag__m_getCurrentHomeLocation_0(this)
             if (jexc != 0) then
                 break
             end
-            return l_result
+            jreturn_N72784 = l_result
+            if jexc != 0 then break end
+            return jreturn_N72784
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
@@ -148,7 +152,7 @@ def StoreFrontTag__m_getCurrentHomeLocation_0(this)
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_d567d4d7a00d17e2"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(StoreFrontTag__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontTag__uget_commonStrings(this)), this, jr_str(jr_lit("jls_96221c6f79a43fda")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -175,18 +179,20 @@ def StoreFrontTag__m_doStartTag_0(this)
                     break
                 end
                 if (jm_compareTo_1__hS(StoreFrontTag__uget_command(this), GLOBALS2__sget_GETCURRENTLOCATION()) == 0) then
-                    jm_print_1(jm_getOut_0(StoreFrontTag__uget_pageContext(this)), jr_strOf(jm_getCurrentLocation_0(this)))
+                    jm_print_1__hO(jm_getOut_0(StoreFrontTag__uget_pageContext(this)), jm_getCurrentLocation_0(this))
                     if (jexc != 0) then
                         break
                     end
                 elif (jm_compareTo_1__hS(StoreFrontTag__uget_command(this), GLOBALS2__sget_GETCURRENTHOMELOCATION()) == 0) then
-                    jm_print_1(jm_getOut_0(StoreFrontTag__uget_pageContext(this)), jr_strOf(jm_getCurrentHomeLocation_0(this)))
+                    jm_print_1__hO(jm_getOut_0(StoreFrontTag__uget_pageContext(this)), jm_getCurrentHomeLocation_0(this))
                     if (jexc != 0) then
                         break
                     end
                 end
             end
-            return StoreFrontTag__uget_SKIP_BODY(this)
+            jreturn_N73419 = StoreFrontTag__uget_SKIP_BODY(this)
+            if jexc != 0 then break end
+            return jreturn_N73419
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then

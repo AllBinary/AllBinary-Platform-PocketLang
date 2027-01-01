@@ -98,7 +98,7 @@ def RootStoreCategoryPropertiesFactory__init_b_2(this, p_transformInfoInterface,
         return 0
     end
     RootStoreCategoryPropertiesFactory__initFields(this)
-        RootStoreCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreCategoryProperties__new_2(l_transformInfoInterface, l_node))
+        RootStoreCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreCategoryProperties__new_b_2(l_transformInfoInterface, l_node))
         if (jexc != 0) then
             return 0
         end
@@ -126,7 +126,7 @@ def RootStoreCategoryPropertiesFactory__init_c_2(this, p_transformInfoInterface,
         return 0
     end
     RootStoreCategoryPropertiesFactory__initFields(this)
-        RootStoreCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreCategoryProperties__new_2(l_transformInfoInterface, l_categoryPropertiesHashMap))
+        RootStoreCategoryPropertiesFactory__uset_categoryPropertiesInterface(this, RootStoreCategoryProperties__new_c_2(l_transformInfoInterface, l_categoryPropertiesHashMap))
         if (jexc != 0) then
             return 0
         end
@@ -148,7 +148,9 @@ def RootStoreCategoryPropertiesFactory__m_getInstance_0(this)
     l_e = 0
     l_commonStrings = 0
         while true do
-            return RootStoreCategoryPropertiesFactory__uget_categoryPropertiesInterface(this)
+            jreturn_N72249 = RootStoreCategoryPropertiesFactory__uget_categoryPropertiesInterface(this)
+            if jexc != 0 then break end
+            return jreturn_N72249
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -158,7 +160,7 @@ def RootStoreCategoryPropertiesFactory__m_getInstance_0(this)
             if (jexc != 0) then
                 return 0
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(RootStoreCategoryPropertiesFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
                 if (jexc != 0) then
                     return 0

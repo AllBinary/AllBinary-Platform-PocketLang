@@ -80,13 +80,15 @@ def AddValidationStoreFrontView__m_isValid_0(this)
             if (jm_isFile_0(AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(AbPath__new_2(jm_getStoreViewsPath_0(this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())))) != 0) then
                 l_valid = 0
             end
-            return l_valid
+            jreturn_N74827 = l_valid
+            if jexc != 0 then break end
+            return jreturn_N74827
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(AddValidationStoreFrontView__uget_logUtil(this), jr_str(jr_lit("jls_c123a8d84bcd477d")), this, jgetf_IS_VALID(AddValidationStoreFrontView__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -131,7 +133,7 @@ def AddValidationStoreFrontView__m_validationInfo_0(this)
                 break
             end
             if (jm_isValid_0(AddValidationStoreFrontView__uget_newStoreFrontInterface(this)) == 0) then
-                jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(AddValidationStoreFrontView__uget_newStoreFrontInterface(this)))
+                jm_append_1__hU__xString(l_stringBuffer, jm_validationInfo_0(AddValidationStoreFrontView__uget_newStoreFrontInterface(this)))
                 if (jexc != 0) then
                     break
                 end
@@ -148,13 +150,15 @@ def AddValidationStoreFrontView__m_validationInfo_0(this)
                     break
                 end
             end
-            return jm_toString_0(l_stringBuffer)
+            jreturn_N75612 = jm_toString_0(l_stringBuffer)
+            if jexc != 0 then break end
+            return jreturn_N75612
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(AddValidationStoreFrontView__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -173,7 +177,7 @@ def AddValidationStoreFrontView__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def AddValidationStoreFrontView__m_toValidationInfoNode_1__pO(this, p_document)
+def AddValidationStoreFrontView__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0

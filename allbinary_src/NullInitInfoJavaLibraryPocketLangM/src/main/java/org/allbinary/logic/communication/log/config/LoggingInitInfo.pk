@@ -16,6 +16,18 @@
 # jpackage org.allbinary.logic.communication.log.config
 # jclass LoggingInitInfo extends Object
 LoggingInitInfo__sinit = 0
+LoggingInitInfo__sv_CLASS_LOCK_OBJECT = 0
+def LoggingInitInfo__sget_CLASS_LOCK_OBJECT()
+    LoggingInitInfo__clinit()
+    return LoggingInitInfo__sv_CLASS_LOCK_OBJECT
+    return 0
+end
+def LoggingInitInfo__sset_CLASS_LOCK_OBJECT(v)
+    LoggingInitInfo__clinit()
+    LoggingInitInfo__sv_CLASS_LOCK_OBJECT = v
+    return v
+    return 0
+end
 LoggingInitInfo__sv_logConfigInfoList = 0
 def LoggingInitInfo__sget_logConfigInfoList()
     LoggingInitInfo__clinit()
@@ -46,6 +58,7 @@ def LoggingInitInfo__clinit()
     end
     LoggingInitInfo__sinit = 1
     Object__clinit()
+    LoggingInitInfo__sv_CLASS_LOCK_OBJECT = Object__new_0()
     LoggingInitInfo__sv_logConfigInfoList = 0
     LoggingInitInfo__sv_hasRead = 0
     return 0
@@ -78,41 +91,43 @@ end
 def LoggingInitInfo__s_write_0()
     l_e = 0
     LoggingInitInfo__clinit()
-        while true do
-            LoggingInitInfo__sset_hasRead(0)
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            jthrow(l_e)
+        
+            while true do
+                LoggingInitInfo__sset_hasRead(0)
+                break
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                jthrow(l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
             if (jexc != 0) then
                 return 0
             end
-        end
-        if (jexc != 0) then
-            return 0
-        end
     return 0
     return 0
 end
 def LoggingInitInfo__s_read_0()
     l_e = 0
     LoggingInitInfo__clinit()
-        while true do
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            jthrow(l_e)
+        
+            while true do
+                break
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                jthrow(l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
             if (jexc != 0) then
                 return 0
             end
-        end
-        if (jexc != 0) then
-            return 0
-        end
     return 0
     return 0
 end
@@ -120,32 +135,36 @@ def LoggingInitInfo__s_setHasRead_1__pZ(p_value)
     l_value = 0
     LoggingInitInfo__clinit()
     l_value = p_value
-        LoggingInitInfo__sset_hasRead(l_value)
+        
+            LoggingInitInfo__sset_hasRead(l_value)
     return 0
     return 0
 end
 def LoggingInitInfo__s_updateIfNeeded_0()
     LoggingInitInfo__clinit()
-        if (not (LoggingInitInfo__sget_hasRead() != 0)) then
-            LoggingInitInfo__s_read_0()
-            if (jexc != 0) then
-                return 0
-            end
-            LoggingInitInfo__sset_hasRead(1)
-            if (LoggingInitInfo__sget_logConfigInfoList() == 0) then
-                jthrow(Exception__new_1(jr_str(jr_lit("jls_e9bbe760bb86b50c"))))
+        
+            if (not (LoggingInitInfo__sget_hasRead() != 0)) then
+                LoggingInitInfo__s_read_0()
                 if (jexc != 0) then
                     return 0
                 end
+                LoggingInitInfo__sset_hasRead(1)
+                if (LoggingInitInfo__sget_logConfigInfoList() == 0) then
+                    jthrow(Exception__new_1(jr_str(jr_lit("jls_e9bbe760bb86b50c"))))
+                    if (jexc != 0) then
+                        return 0
+                    end
+                end
             end
-        end
     return 0
     return 0
 end
 def LoggingInitInfo__m_isValid_0(this)
     l_e = 0
         while true do
-            return 1
+            jreturn_N67654 = 1
+            if jexc != 0 then break end
+            return jreturn_N67654
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -160,7 +179,8 @@ def LoggingInitInfo__s_set_1__pO(p_logConfigInfoList)
     l_logConfigInfoList = 0
     LoggingInitInfo__clinit()
     l_logConfigInfoList = p_logConfigInfoList
-        LoggingInitInfo__sset_logConfigInfoList(l_logConfigInfoList)
+        
+            LoggingInitInfo__sset_logConfigInfoList(l_logConfigInfoList)
     return 0
     return 0
 end
@@ -178,7 +198,7 @@ def LoggingInitInfo__s_getTypeList_0()
     l_allLogTypeVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N67701 = 0
+    jfirst_N68044 = 0
     l_logConfigInfo = 0
     l_logTypeVector = 0
     LoggingInitInfo__clinit()
@@ -195,12 +215,12 @@ def LoggingInitInfo__s_getTypeList_0()
             return 0
         end
         l_index = 0
-        jfirst_N67701 = 1
+        jfirst_N68044 = 1
         while true do
-            if (not (jfirst_N67701 != 0)) then
+            if (not (jfirst_N68044 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N67701 = 0
+            jfirst_N68044 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -234,7 +254,9 @@ end
 def LoggingInitInfo__m_toString_0(this)
     l_e = 0
         while true do
-            return 0
+            jreturn_N68442 = 0
+            if jexc != 0 then break end
+            return jreturn_N68442
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

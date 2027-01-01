@@ -67,7 +67,7 @@ def ChangeColorProcessor__s_getInstance_0()
     return 0
     return 0
 end
-def ChangeColorProcessor__m_updateColor_5__pOOOIO(this, p_imageModifierUtil, p_originalImage, p_imageToShow, p_index, p_basicColor)
+def ChangeColorProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor(this, p_imageModifierUtil, p_originalImage, p_imageToShow, p_index, p_basicColor)
     l_imageModifierUtil = 0
     l_originalImage = 0
     l_imageToShow = 0

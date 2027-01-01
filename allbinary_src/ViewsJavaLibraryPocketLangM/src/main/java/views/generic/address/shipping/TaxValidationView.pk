@@ -56,7 +56,7 @@ def TaxValidationView__m_isValid_0(this)
     l_streetAddressList = 0
     l_size = 0
     l_index = 0
-    jfirst_N72579 = 0
+    jfirst_N73740 = 0
     l_aStreetAddress = 0
         l_billingAddressesEntity = ShippingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this)))
         if (jexc != 0) then
@@ -74,12 +74,12 @@ def TaxValidationView__m_isValid_0(this)
             return 0
         end
         l_index = 0
-        jfirst_N72579 = 1
+        jfirst_N73740 = 1
         while true do
-            if (not (jfirst_N72579 != 0)) then
+            if (not (jfirst_N73740 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N72579 = 0
+            jfirst_N73740 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -109,7 +109,7 @@ def TaxValidationView__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def TaxValidationView__m_toValidationInfoNode_1__pO(this, p_document)
+def TaxValidationView__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0

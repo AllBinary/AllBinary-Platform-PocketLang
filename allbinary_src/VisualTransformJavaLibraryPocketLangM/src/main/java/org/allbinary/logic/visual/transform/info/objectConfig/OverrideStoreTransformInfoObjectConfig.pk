@@ -65,7 +65,7 @@ def OverrideStoreTransformInfoObjectConfig__init_3(this, p_abeClientInformation,
             return 0
         end
         OverrideStoreTransformInfoObjectConfig__initFields(this)
-        jm_setDocument_1__hO(this, jm_generate_1__hU(this, jm_toXmlDoc_0(this)))
+        jm_setDocument_1__hO(this, jm_generate_1__hU__xDocument(this, jm_toXmlDoc_0(this)))
         if (jexc != 0) then
             return 0
         end
@@ -97,7 +97,7 @@ def OverrideStoreTransformInfoObjectConfig__init_4(this, p_abeClientInformation,
             return 0
         end
         OverrideStoreTransformInfoObjectConfig__initFields(this)
-        jm_setDocument_1__hO(this, jm_generate_1__hU(this, jm_toXmlDoc_0(this)))
+        jm_setDocument_1__hO(this, jm_generate_1__hU__xDocument(this, jm_toXmlDoc_0(this)))
         if (jexc != 0) then
             return 0
         end
@@ -115,7 +115,7 @@ def OverrideStoreTransformInfoObjectConfig__new_4(p_abeClientInformation, p_tran
     return this
     return 0
 end
-def OverrideStoreTransformInfoObjectConfig__m_generate_1__pO(this, p_objectConfigDocument)
+def OverrideStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument(this, p_objectConfigDocument)
     l_objectConfigDocument = 0
     l_newObjectConfigDocument = 0
     l_objectConfigDocument = p_objectConfigDocument

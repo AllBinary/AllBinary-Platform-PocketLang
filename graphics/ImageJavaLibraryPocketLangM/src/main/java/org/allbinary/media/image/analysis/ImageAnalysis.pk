@@ -73,13 +73,13 @@ def ImageAnalysis__new_0()
     return this
     return 0
 end
-def ImageAnalysis__m_process_2__pAO(this, p_bufferedImageArray, p_colorRangeInterface)
+def ImageAnalysis__m_process_2__pAO__xBufferedImageA_ColorRangeInterface(this, p_bufferedImageArray, p_colorRangeInterface)
     l_bufferedImageArray = 0
     l_colorRangeInterface = 0
     l_commonStrings = 0
     l_imageAnalysisResultsArray = 0
     l_index = 0
-    jfirst_N69377 = 0
+    jfirst_N70371 = 0
     l_bufferedImageArray = p_bufferedImageArray
     l_colorRangeInterface = p_colorRangeInterface
         l_commonStrings = CommonStrings__s_getInstance_0()
@@ -95,12 +95,12 @@ def ImageAnalysis__m_process_2__pAO(this, p_bufferedImageArray, p_colorRangeInte
             return 0
         end
         l_index = 0
-        jfirst_N69377 = 1
+        jfirst_N70371 = 1
         while true do
-            if (not (jfirst_N69377 != 0)) then
+            if (not (jfirst_N70371 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69377 = 0
+            jfirst_N70371 = 0
             if (not (l_index < jr_alen(l_bufferedImageArray))) then
                 break
             end
@@ -124,9 +124,9 @@ def ImageAnalysis__s_process_2__pOO(p_bufferedImage, p_colorRangeInterface)
     l_greenTotal = 0
     l_blueTotal = 0
     l_indexY = 0
-    jfirst_N69755 = 0
+    jfirst_N70749 = 0
     l_indexX = 0
-    jfirst_N69763 = 0
+    jfirst_N70757 = 0
     l_keyInteger = 0
     l_colorCacheable = 0
     l_color = 0
@@ -143,26 +143,26 @@ def ImageAnalysis__s_process_2__pOO(p_bufferedImage, p_colorRangeInterface)
         l_greenTotal = 0
         l_blueTotal = 0
         l_indexY = 0
-        jfirst_N69755 = 1
+        jfirst_N70749 = 1
         while true do
-            if (not (jfirst_N69755 != 0)) then
+            if (not (jfirst_N70749 != 0)) then
                 l_indexY = ji((l_indexY + 1))
             end
-            jfirst_N69755 = 0
+            jfirst_N70749 = 0
             if (not (l_indexY < jm_getHeight_0(l_bufferedImage))) then
                 break
             end
             l_indexX = 0
-            jfirst_N69763 = 1
+            jfirst_N70757 = 1
             while true do
-                if (not (jfirst_N69763 != 0)) then
+                if (not (jfirst_N70757 != 0)) then
                     l_indexX = ji((l_indexX + 1))
                 end
-                jfirst_N69763 = 0
+                jfirst_N70757 = 0
                 if (not (l_indexX < jm_getWidth_0(l_bufferedImage))) then
                     break
                 end
-                l_keyInteger = Integer__s_valueOf_1__hU(jm_getRGB_2__hII(l_bufferedImage, l_indexX, l_indexY))
+                l_keyInteger = Integer__s_valueOf_1__hI(jm_getRGB_2__hII(l_bufferedImage, l_indexX, l_indexY))
                 if (jexc != 0) then
                     break
                 end
@@ -178,7 +178,7 @@ def ImageAnalysis__s_process_2__pOO(p_bufferedImage, p_colorRangeInterface)
                 if (jexc != 0) then
                     break
                 end
-                ImageAnalysis__s_processImageColorResults_3__hUOO(jm_getImageColorResults_0(l_imageAnalysisResults), l_colorRangeInterface, l_color)
+                ImageAnalysis__s_processImageColorResults_3__hUOO__xImageColorResults_ColorRangeInterface_Color(jm_getImageColorResults_0(l_imageAnalysisResults), l_colorRangeInterface, l_color)
                 if (jexc != 0) then
                     break
                 end

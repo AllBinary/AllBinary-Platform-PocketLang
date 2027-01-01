@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.system.security
 # jclass AbKeys extends Object
-# jfield AbKeys logUtil
+# jfield AbKeys lockObject logUtil
 AbKeys__sinit = 0
 AbKeys__sv_instance = 0
 def AbKeys__sget_instance()
@@ -40,6 +40,10 @@ def AbKeys__clinit()
     return 0
 end
 def AbKeys__initFields(this)
+    AbKeys__uset_lockObject(this, SynchObject__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     AbKeys__uset_logUtil(this, LogUtil__s_getInstance_0())
     if (jexc != 0) then
         return 0
@@ -73,45 +77,50 @@ def AbKeys__new_0()
     return this
     return 0
 end
-def AbKeys__m_getKey_2__pOS(this, p_abeClientInformation, p_keyName)
+def AbKeys__m_getKey_2__pOS__xAbeClientInformationInterface_String(this, p_abeClientInformation, p_keyName)
     l_abeClientInformation = 0
     l_keyName = 0
     l_e = 0
     l_abeClientInformation = p_abeClientInformation
     l_keyName = p_keyName
-        while true do
-            jm_putF_3__hSOS(AbKeys__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_c8510090e47d761a")), l_keyName), this, jr_str(jr_lit("jls_22c95e1dbe3c4274")))
-            if (jexc != 0) then
+        
+            while true do
+                jm_putF_3__hSOS(AbKeys__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_c8510090e47d761a")), l_keyName), this, jr_str(jr_lit("jls_22c95e1dbe3c4274")))
+                if (jexc != 0) then
+                    break
+                end
+                if ((((jm_compareTo_1__hS(l_keyName, jr_str(jr_lit("jls_a404d7356eec8c9b"))) == 0) or (jm_compareTo_1__hS(l_keyName, jr_str(jr_lit("jls_5dacd3db68402318"))) == 0)) or (jm_compareTo_1__hS(l_keyName, jr_str(jr_lit("jls_3d0979f1b942dfa0"))) == 0)) or (jm_compareTo_1__hS(l_keyName, jr_str(jr_lit("jls_fb3fc766ae3f89f2"))) == 0)) then
+                    jreturn_N68705 = jr_str(jr_lit("jls_9bf0386ba0bcc269"))
+                    if jexc != 0 then break end
+                    return jreturn_N68705
+                end
+                jreturn_N68720 = jm_getKey_1__hS(jm_getLicenseInstance_1__hO__xAbeClientInformationInterface(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation), l_keyName)
+                if jexc != 0 then break end
+                return jreturn_N68720
                 break
             end
-            if ((((jm_compareTo_1__hS(l_keyName, jr_str(jr_lit("jls_a404d7356eec8c9b"))) == 0) or (jm_compareTo_1__hS(l_keyName, jr_str(jr_lit("jls_5dacd3db68402318"))) == 0)) or (jm_compareTo_1__hS(l_keyName, jr_str(jr_lit("jls_3d0979f1b942dfa0"))) == 0)) or (jm_compareTo_1__hS(l_keyName, jr_str(jr_lit("jls_fb3fc766ae3f89f2"))) == 0)) then
-                return jr_str(jr_lit("jls_9bf0386ba0bcc269"))
+            if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                jthrow(l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+            elif ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                jm_put_4__hSOSU(AbKeys__uget_logUtil(this), jr_str(jr_lit("jls_ee605c086e144a60")), this, jr_str(jr_lit("jls_b97f07d0f90c6f0b")), l_e)
+                if (jexc != 0) then
+                    return 0
+                end
+                jthrow(LicensingException__new_1(jr_str(jr_lit("jls_342c0dbc84443f94"))))
+                if (jexc != 0) then
+                    return 0
+                end
             end
-            return jm_getKey_1__hS(jm_getLicenseInstance_1__hO__xAbeClientInformationInterface(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation), l_keyName)
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            jthrow(l_e)
             if (jexc != 0) then
                 return 0
             end
-        elif ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            jm_put_4__hSOSU(AbKeys__uget_logUtil(this), jr_str(jr_lit("jls_ee605c086e144a60")), this, jr_str(jr_lit("jls_b97f07d0f90c6f0b")), l_e)
-            if (jexc != 0) then
-                return 0
-            end
-            jthrow(LicensingException__new_1(jr_str(jr_lit("jls_342c0dbc84443f94"))))
-            if (jexc != 0) then
-                return 0
-            end
-        end
-        if (jexc != 0) then
-            return 0
-        end
     return 0
     return 0
 end

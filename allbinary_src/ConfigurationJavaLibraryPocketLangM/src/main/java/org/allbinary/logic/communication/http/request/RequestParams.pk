@@ -130,7 +130,7 @@ def RequestParams__new_b_1(p_pageContext)
     return this
     return 0
 end
-def RequestParams__m_setMap_1__pO(this, p_map)
+def RequestParams__m_setMap_1__pO__xMap(this, p_map)
     l_map = 0
     l_map = p_map
         RequestParams__uset_map(this, l_map)
@@ -142,7 +142,7 @@ def RequestParams__m_getMap_0(this)
     return 0
     return 0
 end
-def RequestParams__m_toXmlNode_1__pO(this, p_document)
+def RequestParams__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_stringBuffer = 0
@@ -150,7 +150,7 @@ def RequestParams__m_toXmlNode_1__pO(this, p_document)
     l_keyArray = 0
     l_size = 0
     l_i = 0
-    jfirst_N70374 = 0
+    jfirst_N72634 = 0
     l_key = 0
     l_values = 0
     l_e = 0
@@ -174,12 +174,12 @@ def RequestParams__m_toXmlNode_1__pO(this, p_document)
             end
             l_size = jr_alen(l_keyArray)
             l_i = 0
-            jfirst_N70374 = 1
+            jfirst_N72634 = 1
             while true do
-                if (not (jfirst_N70374 != 0)) then
+                if (not (jfirst_N72634 != 0)) then
                     l_i = ji((l_i + 1))
                 end
-                jfirst_N70374 = 0
+                jfirst_N72634 = 0
                 if (not (l_i < l_size)) then
                     break
                 end
@@ -215,7 +215,7 @@ def RequestParams__m_toXmlNode_1__pO(this, p_document)
                 if (jexc != 0) then
                     break
                 end
-                jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_4__hOSOO__xDocument_String_String_String(l_document, RequestData__sget_PARAMETER(), jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0))))
+                jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_4__hOSOO__xDocument_String_String_String(l_document, RequestData__sget_PARAMETER(), jr_newString1(l_key), jr_newString1(jr_aget(l_values, 0))))
                 if (jexc != 0) then
                     break
                 end
@@ -223,7 +223,9 @@ def RequestParams__m_toXmlNode_1__pO(this, p_document)
             if (jexc != 0) then
                 break
             end
-            return l_node
+            jreturn_N73196 = l_node
+            if jexc != 0 then break end
+            return jreturn_N73196
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -248,7 +250,7 @@ def RequestParams__m_toHashMap_0(this)
     l_size = 0
     l_stringBuffer = 0
     l_i = 0
-    jfirst_N71326 = 0
+    jfirst_N73586 = 0
     l_key = 0
     l_values = 0
         l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0())
@@ -269,12 +271,12 @@ def RequestParams__m_toHashMap_0(this)
             return 0
         end
         l_i = 0
-        jfirst_N71326 = 1
+        jfirst_N73586 = 1
         while true do
-            if (not (jfirst_N71326 != 0)) then
+            if (not (jfirst_N73586 != 0)) then
                 l_i = ji((l_i + 1))
             end
-            jfirst_N71326 = 0
+            jfirst_N73586 = 0
             if (not (l_i < l_size)) then
                 break
             end

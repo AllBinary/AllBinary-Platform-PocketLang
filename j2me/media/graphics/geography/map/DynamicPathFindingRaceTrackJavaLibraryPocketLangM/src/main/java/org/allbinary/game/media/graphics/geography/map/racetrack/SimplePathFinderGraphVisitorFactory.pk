@@ -59,7 +59,7 @@ def SimplePathFinderGraphVisitorFactory__new_3(p_edgeMinimum, p_minPathWeight, p
     return this
     return 0
 end
-def SimplePathFinderGraphVisitorFactory__m_getInstance_1__pO(this, p_geographicMapInterface)
+def SimplePathFinderGraphVisitorFactory__m_getInstance_1__pO__xBasicGeographicMap(this, p_geographicMapInterface)
     l_geographicMapInterface = 0
     l_geographicMapInterface = p_geographicMapInterface
         return BasePathFinderGraphVisitor__new_4(l_geographicMapInterface, SimplePathFinderGraphVisitorFactory__uget_edgeMinimum(this), SimplePathFinderGraphVisitorFactory__uget_minPathWeight(this), SimplePathFinderGraphVisitorFactory__uget_maxPathWeight(this))

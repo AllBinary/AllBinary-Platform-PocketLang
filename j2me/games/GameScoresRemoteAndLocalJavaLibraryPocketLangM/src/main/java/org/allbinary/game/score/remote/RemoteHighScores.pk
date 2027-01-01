@@ -17,6 +17,18 @@
 # jclass RemoteHighScores extends HighScores
 # jfield RemoteHighScores logUtil enumerationUtil abeClientInformation softwareInformation ascending ASCENDING
 RemoteHighScores__sinit = 0
+RemoteHighScores__sv_CLASS_LOCK_OBJECT = 0
+def RemoteHighScores__sget_CLASS_LOCK_OBJECT()
+    RemoteHighScores__clinit()
+    return RemoteHighScores__sv_CLASS_LOCK_OBJECT
+    return 0
+end
+def RemoteHighScores__sset_CLASS_LOCK_OBJECT(v)
+    RemoteHighScores__clinit()
+    RemoteHighScores__sv_CLASS_LOCK_OBJECT = v
+    return v
+    return 0
+end
 RemoteHighScores__sv_hashTable = 0
 def RemoteHighScores__sget_hashTable()
     RemoteHighScores__clinit()
@@ -35,6 +47,7 @@ def RemoteHighScores__clinit()
     end
     RemoteHighScores__sinit = 1
     HighScores__clinit()
+    RemoteHighScores__sv_CLASS_LOCK_OBJECT = SynchObject__new_0()
     RemoteHighScores__sv_hashTable = jm_createHashtable_0(StdUtil__s_getInstance_0())
     return 0
     return 0
@@ -115,7 +128,8 @@ def RemoteHighScores__s_getInstance_6__pOOOSSO(p_abeClientInformation, p_softwar
     l_heading = p_heading
     l_columnTwoHeading = p_columnTwoHeading
     l_isAscending = p_isAscending
-        return RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ__xAbeClientInformationInterface_SoftwareInformation_GameInfo_String_String_Boolean_boolean(l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, 1)
+        
+            return RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ__xAbeClientInformationInterface_SoftwareInformation_GameInfo_String_String_Boolean_boolean(l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, 1)
     return 0
     return 0
 end
@@ -139,48 +153,51 @@ def RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ(p_abeClientInformation, p
     l_columnTwoHeading = p_columnTwoHeading
     l_isAscending = p_isAscending
     l_preload = p_preload
-        l_logUtil = LogUtil__s_getInstance_0()
-        if (jexc != 0) then
-            return 0
-        end
-        while true do
-            l_highScores = jm_get_1__hO__xGameInfo(RemoteHighScores__sget_hashTable(), l_gameInfo)
+        
+            l_logUtil = LogUtil__s_getInstance_0()
             if (jexc != 0) then
+                return 0
+            end
+            while true do
+                l_highScores = jm_get_1__hO__xGameInfo(RemoteHighScores__sget_hashTable(), l_gameInfo)
+                if (jexc != 0) then
+                    break
+                end
+                if (l_highScores == 0) then
+                    l_highScores = RemoteHighScores__new_7(l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, l_preload)
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_put_2__hOO__xGameInfo_HighScores(RemoteHighScores__sget_hashTable(), l_gameInfo, l_highScores)
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+                jreturn_N72588 = l_highScores
+                if jexc != 0 then break end
+                return jreturn_N72588
                 break
             end
-            if (l_highScores == 0) then
-                l_highScores = RemoteHighScores__new_7(l_abeClientInformation, l_softwareInformation, l_gameInfo, l_heading, l_columnTwoHeading, l_isAscending, l_preload)
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                l_commonStrings = CommonStrings__s_getInstance_0()
                 if (jexc != 0) then
-                    break
+                    return 0
                 end
-                jm_put_2__hOO__xGameInfo_HighScores(RemoteHighScores__sget_hashTable(), l_gameInfo, l_highScores)
+                jm_put_4__hSUSU__xString_HighScores_String_Exception(l_logUtil, jgetf_EXCEPTION(l_commonStrings), RemoteErrorHighScoresSingletonFactory__s_getInstance_0(), jgetf_GET_INSTANCE(l_commonStrings), l_e)
                 if (jexc != 0) then
-                    break
+                    return 0
                 end
+                return RemoteErrorHighScoresSingletonFactory__s_getInstance_0()
             end
-            return l_highScores
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            l_commonStrings = CommonStrings__s_getInstance_0()
             if (jexc != 0) then
                 return 0
             end
-            jm_put_4__hSUSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), RemoteErrorHighScoresSingletonFactory__s_getInstance_0(), jgetf_GET_INSTANCE(l_commonStrings), l_e)
-            if (jexc != 0) then
-                return 0
-            end
-            return RemoteErrorHighScoresSingletonFactory__s_getInstance_0()
-        end
-        if (jexc != 0) then
-            return 0
-        end
     return 0
     return 0
 end
-def RemoteHighScores__m_addHighScore_1__pO(this, p_newHighScore)
+def RemoteHighScores__m_addHighScore_1__pO__xHighScore(this, p_newHighScore)
     l_newHighScore = 0
     l_newHighScore = p_newHighScore
         jm_process_3__hOOO(RemoteHighScoresSubmissionProcessorFactory__s_getInstance_0(), this, RemoteHighScores__uget_abeClientInformation(this), l_newHighScore)
@@ -190,12 +207,12 @@ def RemoteHighScores__m_addHighScore_1__pO(this, p_newHighScore)
     return 0
     return 0
 end
-def RemoteHighScores__m_update_1__pO(this, p_hashtable)
+def RemoteHighScores__m_update_1__pO__xABHashtable(this, p_hashtable)
     l_hashtable = 0
     l_vector = 0
     l_size = 0
     l_index = 0
-    jfirst_N72817 = 0
+    jfirst_N73698 = 0
     l_highScoreVector = 0
     l_displayName = 0
     l_score = 0
@@ -220,12 +237,12 @@ def RemoteHighScores__m_update_1__pO(this, p_hashtable)
                 return 0
             end
             l_index = 0
-            jfirst_N72817 = 1
+            jfirst_N73698 = 1
             while true do
-                if (not (jfirst_N72817 != 0)) then
+                if (not (jfirst_N73698 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N72817 = 0
+                jfirst_N73698 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -288,7 +305,7 @@ def RemoteHighScores__m_update_1__pO(this, p_hashtable)
     return 0
     return 0
 end
-def RemoteHighScores__m_setAscending_1__pO(this, p_ascending)
+def RemoteHighScores__m_setAscending_1__pO__xBoolean(this, p_ascending)
     l_ascending = 0
     l_ascending = p_ascending
         RemoteHighScores__uset_ascending(this, l_ascending)

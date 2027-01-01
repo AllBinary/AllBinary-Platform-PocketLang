@@ -82,7 +82,7 @@ def BasicAIProcessor__new_6(p_name, p_geographicMapCellHistory, p_geographicMapC
     return this
     return 0
 end
-def BasicAIProcessor__m_setNewPath_2__pOO(this, p_geographicMapCellHistory, p_chosenPathList)
+def BasicAIProcessor__m_setNewPath_2__pOO__xGeographicMapCellHistory_BasicArrayList(this, p_geographicMapCellHistory, p_chosenPathList)
     l_geographicMapCellHistory = 0
     l_chosenPathList = 0
     l_geographicMapCellHistory = p_geographicMapCellHistory
@@ -119,7 +119,7 @@ def BasicAIProcessor__m_init_0(this)
     return 0
     return 0
 end
-def BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO(this, p_currentGeographicMapCellPosition)
+def BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO__xGeographicMapCellPosition(this, p_currentGeographicMapCellPosition)
     l_currentGeographicMapCellPosition = 0
     l_keyDirection = 0
     l_goToGeographicMapCellPosition = 0
@@ -149,18 +149,18 @@ def BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO(this, p_currentGe
     return 0
 end
 def BasicAIProcessor__m_update_0(this)
-        jm_setNextUnvisitedOnPathGeographicMapCellPosition_1__hU(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this), jm_getFirstUnvisited_0(jm_getGeographicMapCellHistory_0(this)))
+        jm_setNextUnvisitedOnPathGeographicMapCellPosition_1__hU__xGeographicMapCellPosition(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this), jm_getFirstUnvisited_0(jm_getGeographicMapCellHistory_0(this)))
         if (jexc != 0) then
             return 0
         end
-        jm_setNextChosenOnPathGeographicMapCellPosition_1__hU(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this), jm_getNextUnvisitedOnPathGeographicMapCellPosition_0(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this)))
+        jm_setNextChosenOnPathGeographicMapCellPosition_1__hU__xGeographicMapCellPosition(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this), jm_getNextUnvisitedOnPathGeographicMapCellPosition_0(BasicAIProcessor__uget_geographicMapCellPathHistoryInfo(this)))
         if (jexc != 0) then
             return 0
         end
     return 0
     return 0
 end
-def BasicAIProcessor__m_processAI_2__pOO(this, p_myManager, p_currentGeographicMapCellPosition)
+def BasicAIProcessor__m_processAI_2__pOO__xAllBinaryLayerManager_GeographicMapCellPosition(this, p_myManager, p_currentGeographicMapCellPosition)
     l_myManager = 0
     l_currentGeographicMapCellPosition = 0
     l_keyDirection = 0
@@ -207,7 +207,7 @@ def BasicAIProcessor__m_getGeographicMapCellPathHistoryInfo_0(this)
     return 0
     return 0
 end
-def BasicAIProcessor__m_setGeographicMapCellPathHistoryInfo_1__pO(this, p_geographicMapCellPathHistoryInfo)
+def BasicAIProcessor__m_setGeographicMapCellPathHistoryInfo_1__pO__xGeographicMapCellPathHistoryInfo(this, p_geographicMapCellPathHistoryInfo)
     l_geographicMapCellPathHistoryInfo = 0
     l_geographicMapCellPathHistoryInfo = p_geographicMapCellPathHistoryInfo
         BasicAIProcessor__uset_geographicMapCellPathHistoryInfo(this, l_geographicMapCellPathHistoryInfo)
@@ -219,7 +219,7 @@ def BasicAIProcessor__m_getGeographicMapCellHistory_0(this)
     return 0
     return 0
 end
-def BasicAIProcessor__m_setGeographicMapCellHistory_1__pO(this, p_geographicMapCellHistory)
+def BasicAIProcessor__m_setGeographicMapCellHistory_1__pO__xGeographicMapCellHistory(this, p_geographicMapCellHistory)
     l_geographicMapCellHistory = 0
     l_geographicMapCellHistory = p_geographicMapCellHistory
         BasicAIProcessor__uset_geographicMapCellHistory(this, l_geographicMapCellHistory)

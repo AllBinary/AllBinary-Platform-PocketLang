@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.communication.smtp.event.handler
 # jclass UserEmailEventHandler extends Object
-# jfield UserEmailEventHandler emailVector emailInfo userEmailEventNameData
+# jfield UserEmailEventHandler lockObject emailVector emailInfo userEmailEventNameData
 UserEmailEventHandler__sinit = 0
 def UserEmailEventHandler__clinit()
     if (UserEmailEventHandler__sinit != 0) then
@@ -27,6 +27,10 @@ def UserEmailEventHandler__clinit()
     return 0
 end
 def UserEmailEventHandler__initFields(this)
+    UserEmailEventHandler__uset_lockObject(this, SynchObject__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     return 0
     return 0
 end
@@ -54,17 +58,18 @@ def UserEmailEventHandler__new_0()
     return this
     return 0
 end
-def UserEmailEventHandler__m_receiveEmailInfo_2__pOO(this, p_userEmailEventNameData, p_emailInfo)
+def UserEmailEventHandler__m_receiveEmailInfo_2__pOO__xUserEmailEventNameData_EmailInfo(this, p_userEmailEventNameData, p_emailInfo)
     l_userEmailEventNameData = 0
     l_emailInfo = 0
     l_userEmailEventNameData = p_userEmailEventNameData
     l_emailInfo = p_emailInfo
-        UserEmailEventHandler__uset_userEmailEventNameData(this, l_userEmailEventNameData)
-        UserEmailEventHandler__uset_emailInfo(this, l_emailInfo)
-        jm_fireEmailEvent_0(this)
-        if (jexc != 0) then
-            return 0
-        end
+        
+            UserEmailEventHandler__uset_userEmailEventNameData(this, l_userEmailEventNameData)
+            UserEmailEventHandler__uset_emailInfo(this, l_emailInfo)
+            jm_fireEmailEvent_0(this)
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
@@ -72,55 +77,58 @@ def UserEmailEventHandler__m_addListener_1__pO__xBasicArrayList(this, p_vector)
     l_vector = 0
     l_size = 0
     l_index = 0
-    jfirst_N68325 = 0
+    jfirst_N69149 = 0
     l_userEmailEventListenerInterface = 0
     l_vector = p_vector
-        l_size = jm_size_0(l_vector)
-        if (jexc != 0) then
-            return 0
-        end
-        l_index = 0
-        jfirst_N68325 = 1
-        while true do
-            if (not (jfirst_N68325 != 0)) then
-                l_index = ji((l_index + 1))
-            end
-            jfirst_N68325 = 0
-            if (not (l_index < l_size)) then
-                break
-            end
-            l_userEmailEventListenerInterface = jm_get_1__hI(l_vector, l_index)
+        
+            l_size = jm_size_0(l_vector)
             if (jexc != 0) then
-                break
+                return 0
             end
-            jm_addListener_1__hO__xUserEmailEventListenerInterface(this, l_userEmailEventListenerInterface)
+            l_index = 0
+            jfirst_N69149 = 1
+            while true do
+                if (not (jfirst_N69149 != 0)) then
+                    l_index = ji((l_index + 1))
+                end
+                jfirst_N69149 = 0
+                if (not (l_index < l_size)) then
+                    break
+                end
+                l_userEmailEventListenerInterface = jm_get_1__hI(l_vector, l_index)
+                if (jexc != 0) then
+                    break
+                end
+                jm_addListener_1__hO__xUserEmailEventListenerInterface(this, l_userEmailEventListenerInterface)
+                if (jexc != 0) then
+                    break
+                end
+            end
             if (jexc != 0) then
-                break
+                return 0
             end
-        end
-        if (jexc != 0) then
-            return 0
-        end
     return 0
     return 0
 end
 def UserEmailEventHandler__m_addListener_1__pO__xUserEmailEventListenerInterface(this, p_emailEventListenerInterface)
     l_emailEventListenerInterface = 0
     l_emailEventListenerInterface = p_emailEventListenerInterface
-        jm_add_1__hO__xUserEmailEventListenerInterface(UserEmailEventHandler__uget_emailVector(this), l_emailEventListenerInterface)
-        if (jexc != 0) then
-            return 0
-        end
+        
+            jm_add_1__hO__xUserEmailEventListenerInterface(UserEmailEventHandler__uget_emailVector(this), l_emailEventListenerInterface)
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
-def UserEmailEventHandler__m_removeListener_1__pO(this, p_emailEventListenerInterface)
+def UserEmailEventHandler__m_removeListener_1__pO__xUserEmailEventListenerInterface(this, p_emailEventListenerInterface)
     l_emailEventListenerInterface = 0
     l_emailEventListenerInterface = p_emailEventListenerInterface
-        jm_remove_1__hO__xUserEmailEventListenerInterface(UserEmailEventHandler__uget_emailVector(this), l_emailEventListenerInterface)
-        if (jexc != 0) then
-            return 0
-        end
+        
+            jm_remove_1__hO__xUserEmailEventListenerInterface(UserEmailEventHandler__uget_emailVector(this), l_emailEventListenerInterface)
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
@@ -128,38 +136,39 @@ def UserEmailEventHandler__m_fireEmailEvent_0(this)
     l_emailEvent = 0
     l_size = 0
     l_index = 0
-    jfirst_N68826 = 0
+    jfirst_N69704 = 0
     l_emailEventListenerInterface = 0
-        l_emailEvent = EmailEvent__new_4(this, UserEmailEventHandler__uget_userEmailEventNameData(this), UserEmailEventHandler__uget_emailInfo(this), 0)
-        if (jexc != 0) then
-            return 0
-        end
-        l_size = jm_size_0(UserEmailEventHandler__uget_emailVector(this))
-        if (jexc != 0) then
-            return 0
-        end
-        l_index = 0
-        jfirst_N68826 = 1
-        while true do
-            if (not (jfirst_N68826 != 0)) then
-                l_index = ji((l_index + 1))
-            end
-            jfirst_N68826 = 0
-            if (not (l_index < l_size)) then
-                break
-            end
-            l_emailEventListenerInterface = jm_get_1__hI(UserEmailEventHandler__uget_emailVector(this), l_index)
+        
+            l_emailEvent = EmailEvent__new_4(this, UserEmailEventHandler__uget_userEmailEventNameData(this), UserEmailEventHandler__uget_emailInfo(this), 0)
             if (jexc != 0) then
-                break
+                return 0
             end
-            jm_onEmailSendRequest_1__hO__xEmailEvent(l_emailEventListenerInterface, l_emailEvent)
+            l_size = jm_size_0(UserEmailEventHandler__uget_emailVector(this))
             if (jexc != 0) then
-                break
+                return 0
             end
-        end
-        if (jexc != 0) then
-            return 0
-        end
+            l_index = 0
+            jfirst_N69704 = 1
+            while true do
+                if (not (jfirst_N69704 != 0)) then
+                    l_index = ji((l_index + 1))
+                end
+                jfirst_N69704 = 0
+                if (not (l_index < l_size)) then
+                    break
+                end
+                l_emailEventListenerInterface = jm_get_1__hI(UserEmailEventHandler__uget_emailVector(this), l_index)
+                if (jexc != 0) then
+                    break
+                end
+                jm_onEmailSendRequest_1__hO__xEmailEvent(l_emailEventListenerInterface, l_emailEvent)
+                if (jexc != 0) then
+                    break
+                end
+            end
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end

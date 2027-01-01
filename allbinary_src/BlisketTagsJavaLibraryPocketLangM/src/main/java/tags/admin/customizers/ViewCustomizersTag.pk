@@ -60,7 +60,9 @@ def ViewCustomizersTag__m_doStartTag_0(this)
             if (jexc != 0) then
                 break
             end
-            return StoreValidationTransformTag__m_doStartTag_0(this)
+            jreturn_N67071 = StoreValidationTransformTag__m_doStartTag_0(this)
+            if jexc != 0 then break end
+            return jreturn_N67071
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

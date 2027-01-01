@@ -66,7 +66,7 @@ def OrderItemsEntity__new_0()
     return this
     return 0
 end
-def OrderItemsEntity__m_insert_2__pSO(this, p_userName, p_order)
+def OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface(this, p_userName, p_order)
     l_userName = 0
     l_order = 0
     l_vector = 0
@@ -78,7 +78,7 @@ def OrderItemsEntity__m_insert_2__pSO(this, p_userName, p_order)
     l_itemsArray = 0
     l_itemsSize = 0
     l_i = 0
-    jfirst_N79454 = 0
+    jfirst_N80650 = 0
     l_item = 0
     l_itemInterface = 0
     l_e = 0
@@ -115,12 +115,12 @@ def OrderItemsEntity__m_insert_2__pSO(this, p_userName, p_order)
             end
             l_itemsSize = jr_alen(l_itemsArray)
             l_i = 0
-            jfirst_N79454 = 1
+            jfirst_N80650 = 1
             while true do
-                if (not (jfirst_N79454 != 0)) then
+                if (not (jfirst_N80650 != 0)) then
                     l_i = ji((l_i + 1))
                 end
-                jfirst_N79454 = 0
+                jfirst_N80650 = 0
                 if (not (l_i < l_itemsSize)) then
                     break
                 end
@@ -204,7 +204,7 @@ def OrderItemsEntity__m_insert_2__pSO(this, p_userName, p_order)
                 if (jexc != 0) then
                     break
                 end
-                jm_add_1__hU(l_vector, jm_getType_0(l_itemInterface))
+                jm_add_1__hU__xString(l_vector, jm_getType_0(l_itemInterface))
                 if (jexc != 0) then
                     break
                 end
@@ -316,7 +316,7 @@ def OrderItemsEntity__m_insert_2__pSO(this, p_userName, p_order)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOU(OrderItemsEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_c60624e2f2627e77")), jr_strOfLong(jm_size_0(l_items))), this, OrderItemsEntity__uget_INSERT(this))
                 if (jexc != 0) then
                     break
@@ -327,7 +327,7 @@ def OrderItemsEntity__m_insert_2__pSO(this, p_userName, p_order)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOUU(OrderItemsEntity__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_3c5a15524b0c048b")), jm_toString_0(l_vector)), this, OrderItemsEntity__uget_INSERT(this), l_e)
                 if (jexc != 0) then
                     return 0
@@ -380,7 +380,7 @@ def OrderItemsEntity__m_setStatus_3__pSSS(this, p_orderId, p_groupId, p_status)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(OrderItemsEntity__uget_logUtil(this), jgetf_FAILURE(OrderItemsEntity__uget_commonStrings(this)), this, jr_str(jr_lit("jls_b8dea85dbbee0f66")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -398,7 +398,7 @@ def OrderItemsEntity__m_isEverythingShipped_1__pS(this, p_orderId)
     l_itemStatusVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N82294 = 0
+    jfirst_N83490 = 0
     l_status = 0
     l_e = 0
     l_orderId = p_orderId
@@ -412,12 +412,12 @@ def OrderItemsEntity__m_isEverythingShipped_1__pS(this, p_orderId)
                 break
             end
             l_index = 0
-            jfirst_N82294 = 1
+            jfirst_N83490 = 1
             while true do
-                if (not (jfirst_N82294 != 0)) then
+                if (not (jfirst_N83490 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N82294 = 0
+                jfirst_N83490 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -426,19 +426,23 @@ def OrderItemsEntity__m_isEverythingShipped_1__pS(this, p_orderId)
                     break
                 end
                 if (jm_compareTo_1__hS(l_status, OrderHistoryData__sget_SHIPPED()) != 0) then
-                    return 0
+                    jreturn_N83616 = 0
+                    if jexc != 0 then break end
+                    return jreturn_N83616
                 end
             end
             if (jexc != 0) then
                 break
             end
-            return 1
+            jreturn_N83693 = 1
+            if jexc != 0 then break end
+            return jreturn_N83693
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(OrderItemsEntity__uget_logUtil(this), jgetf_FAILURE(OrderItemsEntity__uget_commonStrings(this)), this, jr_str(jr_lit("jls_051936dc2793d0aa")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -462,7 +466,7 @@ def OrderItemsEntity__m_getBasketReview_1__pS(this, p_orderId)
     l_itemsArray = 0
     l_itemsSize = 0
     l_i = 0
-    jfirst_N83165 = 0
+    jfirst_N84361 = 0
     l_itemHashMap = 0
     l_item = 0
     l_e = 0
@@ -499,12 +503,12 @@ def OrderItemsEntity__m_getBasketReview_1__pS(this, p_orderId)
                 end
                 l_itemsSize = jr_alen(l_itemsArray)
                 l_i = 0
-                jfirst_N83165 = 1
+                jfirst_N84361 = 1
                 while true do
-                    if (not (jfirst_N83165 != 0)) then
+                    if (not (jfirst_N84361 != 0)) then
                         l_i = ji((l_i + 1))
                     end
-                    jfirst_N83165 = 0
+                    jfirst_N84361 = 0
                     if (not (l_i < l_itemsSize)) then
                         break
                     end
@@ -556,16 +560,20 @@ def OrderItemsEntity__m_getBasketReview_1__pS(this, p_orderId)
                 if (jexc != 0) then
                     break
                 end
-                return l_basketReview
+                jreturn_N84955 = l_basketReview
+                if jexc != 0 then break end
+                return jreturn_N84955
             else
-                return 0
+                jreturn_N84202 = 0
+                if jexc != 0 then break end
+                return jreturn_N84202
             end
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(OrderItemsEntity__uget_logUtil(this), jgetf_FAILURE(OrderItemsEntity__uget_commonStrings(this)), this, jr_str(jr_lit("jls_2fa2b4cdc501204e")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -730,7 +738,7 @@ def OrderItemsEntity__m_createTableStatement_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hU(l_stringBuffer, jgetf_CATEGORY(OrderItemsEntity__uget_basicItemData(this)))
+        jm_append_1__hU__xString(l_stringBuffer, jgetf_CATEGORY(OrderItemsEntity__uget_basicItemData(this)))
         if (jexc != 0) then
             return 0
         end
@@ -738,7 +746,7 @@ def OrderItemsEntity__m_createTableStatement_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hU(l_stringBuffer, jgetf_TYPE(OrderItemsEntity__uget_basicItemData(this)))
+        jm_append_1__hU__xString(l_stringBuffer, jgetf_TYPE(OrderItemsEntity__uget_basicItemData(this)))
         if (jexc != 0) then
             return 0
         end
@@ -818,7 +826,7 @@ def OrderItemsEntity__m_createTableStatement_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hU(l_stringBuffer, OrderHistoryData__sget_TAX())
+        jm_append_1__hU__xString(l_stringBuffer, OrderHistoryData__sget_TAX())
         if (jexc != 0) then
             return 0
         end
@@ -972,7 +980,7 @@ def OrderItemsEntity__m_dropTable_0(this)
     return 0
     return 0
 end
-def OrderItemsEntity__m_insert_1__pO(this, p_values)
+def OrderItemsEntity__m_insert_1__pO__xBasicArrayList(this, p_values)
     l_values = 0
     l_values = p_values
         AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)

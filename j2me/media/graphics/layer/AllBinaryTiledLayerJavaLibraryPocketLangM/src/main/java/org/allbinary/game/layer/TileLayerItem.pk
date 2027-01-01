@@ -63,7 +63,7 @@ def TileLayerItem__new_6(p_label, p_tiledLayer, p_layout, p_altText, p_backgroun
     return this
     return 0
 end
-def TileLayerItem__m_setOwner_1__pO(this, p_owner)
+def TileLayerItem__m_setOwner_1__pO__xScreen(this, p_owner)
     l_owner = 0
     l_owner = p_owner
     return 0
@@ -103,7 +103,7 @@ def TileLayerItem__m_getPrefContentWidth_1__pI(this, p_height)
     return 0
     return 0
 end
-def TileLayerItem__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+def TileLayerItem__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
     l_graphics = 0
     l_x = 0
     l_y = 0
@@ -121,7 +121,7 @@ def TileLayerItem__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
     return 0
     return 0
 end
-def TileLayerItem__m_paintUnselected_3__pOII(this, p_graphics, p_x, p_y)
+def TileLayerItem__m_paintUnselected_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
     l_graphics = 0
     l_x = 0
     l_y = 0

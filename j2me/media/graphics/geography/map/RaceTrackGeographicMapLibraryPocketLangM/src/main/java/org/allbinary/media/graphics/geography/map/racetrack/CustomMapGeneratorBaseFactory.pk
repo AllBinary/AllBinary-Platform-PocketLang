@@ -68,7 +68,7 @@ def CustomMapGeneratorBaseFactory__new_0()
     return this
     return 0
 end
-def CustomMapGeneratorBaseFactory__m_create_1__pO(this, p_raceTrackGeographicMap)
+def CustomMapGeneratorBaseFactory__m_create_1__pO__xRaceTrackGeographicMap(this, p_raceTrackGeographicMap)
     l_raceTrackGeographicMap = 0
     l_raceTrackGeographicMap = p_raceTrackGeographicMap
         return CustomMapGeneratorBase__new_0()

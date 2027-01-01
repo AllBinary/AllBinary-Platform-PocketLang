@@ -56,12 +56,12 @@ def UsersView__new_1(p_transformInfoInterface)
     return this
     return 0
 end
-def UsersView__m_toXmlNode_1__pO(this, p_document)
+def UsersView__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_usersNode = 0
     l_size = 0
     l_index = 0
-    jfirst_N73523 = 0
+    jfirst_N73470 = 0
     l_userInterface = 0
     l_node = 0
     l_e = 0
@@ -76,12 +76,12 @@ def UsersView__m_toXmlNode_1__pO(this, p_document)
                 break
             end
             l_index = 0
-            jfirst_N73523 = 1
+            jfirst_N73470 = 1
             while true do
-                if (not (jfirst_N73523 != 0)) then
+                if (not (jfirst_N73470 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N73523 = 0
+                jfirst_N73470 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -108,13 +108,15 @@ def UsersView__m_toXmlNode_1__pO(this, p_document)
             if (jexc != 0) then
                 break
             end
-            return l_usersNode
+            jreturn_N73788 = l_usersNode
+            if jexc != 0 then break end
+            return jreturn_N73788
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(UsersView__uget_logUtil(this), jgetf_FAILURE(UsersView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_54c2c814e0bd60a8")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -143,13 +145,15 @@ def UsersView__m_view_0(this)
             if (jexc != 0) then
                 break
             end
-            return HttpStoreComponentView__m_view_0(this)
+            jreturn_N74094 = HttpStoreComponentView__m_view_0(this)
+            if jexc != 0 then break end
+            return jreturn_N74094
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(UsersView__uget_logUtil(this), jgetf_EXCEPTION(UsersView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
                 if (jexc != 0) then
                     return 0

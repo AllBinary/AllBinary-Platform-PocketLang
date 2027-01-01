@@ -97,7 +97,7 @@ def TitleView__init_1(this, p_node)
         if (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), TitleView__uget_title(this)) != 0) then
             TitleView__uset_title(this, TitleView__sget_NAME())
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(TitleView__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_a648a70317aa806e")), jr_strOf(jm_getTitle_0(this))), this, jr_str(jr_lit("jls_3aa79dc29a743811")))
             if (jexc != 0) then
                 return 0
@@ -125,7 +125,7 @@ def TitleView__init_b_1(this, p_hashMap)
         return 0
     end
     TitleView__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(TitleView__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_b46d3375aab62504")), jm_toString_0(l_hashMap)), this, jgetf_CONSTRUCTOR(TitleView__uget_commonStrings(this)))
             if (jexc != 0) then
                 return 0
@@ -154,7 +154,7 @@ def TitleView__m_getTitle_0(this)
     return 0
     return 0
 end
-def TitleView__m_getFormData_1__pO(this, p_hashMap)
+def TitleView__m_getFormData_1__pO__xHashMap(this, p_hashMap)
     l_hashMap = 0
     l_hashMap = p_hashMap
         TitleView__uset_title(this, jm_get_1__hS(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0())))
@@ -181,7 +181,7 @@ def TitleView__m_toHashMap_0(this)
     return 0
     return 0
 end
-def TitleView__m_toXmlNode_1__pO(this, p_document)
+def TitleView__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_hashMap = 0
     l_document = p_document
@@ -189,7 +189,7 @@ def TitleView__m_toXmlNode_1__pO(this, p_document)
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(TitleView__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_ae1de9a7781dfb49")), jm_toString_0(l_hashMap)), this, jr_str(jr_lit("jls_dd783253a05324a0")))
             if (jexc != 0) then
                 return 0

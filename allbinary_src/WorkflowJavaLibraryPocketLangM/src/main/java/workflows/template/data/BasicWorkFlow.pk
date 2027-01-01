@@ -52,7 +52,7 @@ def BasicWorkFlow__init_2(this, p_propertiesHashMap, p_pageContext)
         return 0
     end
     BasicWorkFlow__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_WORKFLOW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_WORKFLOW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(BasicWorkFlow__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_92fc3bd93cfe52f7")), jm_toString_0(l_propertiesHashMap)), this, jr_str(jr_lit("jls_3c183235393cdff9")))
             if (jexc != 0) then
                 return 0
@@ -94,7 +94,7 @@ def BasicWorkFlow__m_getPageContext_0(this)
     return 0
 end
 def BasicWorkFlow__m_process_0(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_WORKFLOW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_WORKFLOW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(BasicWorkFlow__uget_logUtil(this), jgetf_START(BasicWorkFlow__uget_commonStrings(this)), this, jgetf_PROCESS(BasicWorkFlow__uget_commonStrings(this)))
             if (jexc != 0) then
                 return 0

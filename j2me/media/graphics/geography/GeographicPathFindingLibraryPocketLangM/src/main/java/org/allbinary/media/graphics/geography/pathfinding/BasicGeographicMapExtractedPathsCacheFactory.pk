@@ -96,7 +96,7 @@ def BasicGeographicMapExtractedPathsCacheFactory__m_getPaths_0(this)
     return 0
     return 0
 end
-def BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO(this, p_list)
+def BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList(this, p_list)
     l_list = 0
     l_index = 0
     jfirst_N67035 = 0

@@ -15,8 +15,20 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.communication.smtp.event
 # jclass UserEmailEventNameData extends Object
-# jfield UserEmailEventNameData eventNameId eventHandlerName
+# jfield UserEmailEventNameData lockObject eventNameId eventHandlerName
 UserEmailEventNameData__sinit = 0
+UserEmailEventNameData__sv_CLASS_LOCK_OBJECT = 0
+def UserEmailEventNameData__sget_CLASS_LOCK_OBJECT()
+    UserEmailEventNameData__clinit()
+    return UserEmailEventNameData__sv_CLASS_LOCK_OBJECT
+    return 0
+end
+def UserEmailEventNameData__sset_CLASS_LOCK_OBJECT(v)
+    UserEmailEventNameData__clinit()
+    UserEmailEventNameData__sv_CLASS_LOCK_OBJECT = v
+    return v
+    return 0
+end
 UserEmailEventNameData__sv_userNameEvenNameHashMap = 0
 def UserEmailEventNameData__sget_userNameEvenNameHashMap()
     UserEmailEventNameData__clinit()
@@ -335,6 +347,7 @@ def UserEmailEventNameData__clinit()
     end
     UserEmailEventNameData__sinit = 1
     Object__clinit()
+    UserEmailEventNameData__sv_CLASS_LOCK_OBJECT = Object__new_0()
     UserEmailEventNameData__sv_userNameEvenNameHashMap = jm_createHashMap_0(StdUtil__s_getInstance_0())
     UserEmailEventNameData__sv_nextId = 0
     UserEmailEventNameData__sv_INSTALLER = UserEmailEventNameData__new_1(jr_str(jr_lit("jls_c51979f6ab20d5ec")))
@@ -365,6 +378,10 @@ def UserEmailEventNameData__clinit()
     return 0
 end
 def UserEmailEventNameData__initFields(this)
+    UserEmailEventNameData__uset_lockObject(this, Object__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     return 0
     return 0
 end
@@ -400,8 +417,9 @@ def UserEmailEventNameData__new_1(p_eventHandlerName)
     return 0
 end
 def UserEmailEventNameData__m_initNextId_0(this)
-        UserEmailEventNameData__uset_eventNameId(this, UserEmailEventNameData__sget_nextId())
-        UserEmailEventNameData__sset_nextId(ji((UserEmailEventNameData__sget_nextId() + 1)))
+        
+            UserEmailEventNameData__uset_eventNameId(this, UserEmailEventNameData__sget_nextId())
+            UserEmailEventNameData__sset_nextId(ji((UserEmailEventNameData__sget_nextId() + 1)))
     return 0
     return 0
 end
@@ -417,18 +435,19 @@ def UserEmailEventNameData__s_getInstance_1__pS(p_userEmailEventNameString)
     l_userEmailEventNameData = 0
     UserEmailEventNameData__clinit()
     l_userEmailEventNameString = p_userEmailEventNameString
-        l_userEmailEventNameData = jm_get_1__hS(UserEmailEventNameData__sget_userNameEvenNameHashMap(), l_userEmailEventNameString)
-        if (jexc != 0) then
-            return 0
-        end
-        if (l_userEmailEventNameData == 0) then
-            jthrow(Exception__new_0())
+        
+            l_userEmailEventNameData = jm_get_1__hS(UserEmailEventNameData__sget_userNameEvenNameHashMap(), l_userEmailEventNameString)
             if (jexc != 0) then
                 return 0
             end
-        else
-            return l_userEmailEventNameData
-        end
+            if (l_userEmailEventNameData == 0) then
+                jthrow(Exception__new_0())
+                if (jexc != 0) then
+                    return 0
+                end
+            else
+                return l_userEmailEventNameData
+            end
     return 0
     return 0
 end

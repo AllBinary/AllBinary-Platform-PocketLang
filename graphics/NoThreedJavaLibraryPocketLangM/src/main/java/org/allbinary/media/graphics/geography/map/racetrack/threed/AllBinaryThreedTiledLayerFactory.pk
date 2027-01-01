@@ -67,7 +67,7 @@ def AllBinaryThreedTiledLayerFactory__s_getInstance_0()
     return 0
     return 0
 end
-def AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO(this, p_raceTrackInfo, p_raceTrackData)
+def AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData(this, p_raceTrackInfo, p_raceTrackData)
     l_raceTrackInfo = 0
     l_raceTrackData = 0
     l_raceTrackInfo = p_raceTrackInfo

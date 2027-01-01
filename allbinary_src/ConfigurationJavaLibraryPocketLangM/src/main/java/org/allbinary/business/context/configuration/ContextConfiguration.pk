@@ -101,7 +101,7 @@ def ContextConfiguration__m_getEmailServerConfigurationInterface_0(this)
     return 0
     return 0
 end
-def ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO(this, p_emailServerConfigurationInterface)
+def ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface(this, p_emailServerConfigurationInterface)
     l_emailServerConfigurationInterface = 0
     l_emailServerConfigurationInterface = p_emailServerConfigurationInterface
         ContextConfiguration__uset_emailServerConfigurationInterface(this, l_emailServerConfigurationInterface)

@@ -77,7 +77,9 @@ def CustomItemsEntityFactory__m_getCustomItemsEntityInstance_0(this)
     l_e = 0
     l_commonStrings = 0
         while true do
-            return CustomItemsEntity__new_0()
+            jreturn_N71413 = CustomItemsEntity__new_0()
+            if jexc != 0 then break end
+            return jreturn_N71413
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -87,7 +89,7 @@ def CustomItemsEntityFactory__m_getCustomItemsEntityInstance_0(this)
             if (jexc != 0) then
                 return 0
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CustomItemsEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e)
                 if (jexc != 0) then
                     return 0

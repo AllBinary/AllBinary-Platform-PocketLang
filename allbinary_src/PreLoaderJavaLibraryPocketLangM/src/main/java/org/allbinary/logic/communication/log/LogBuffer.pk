@@ -58,7 +58,7 @@ def LogBuffer__new_0()
     return this
     return 0
 end
-def LogBuffer__m_add_1__pO(this, p_log)
+def LogBuffer__m_add_1__pO__xLog(this, p_log)
     l_log = 0
     l_log = p_log
         jm_add_1__hO__xLog(LogBuffer__uget_logEntryVector(this), l_log)
@@ -71,19 +71,19 @@ end
 def LogBuffer__m_logAll_0(this)
     l_size = 0
     l_index = 0
-    jfirst_N68526 = 0
+    jfirst_N69195 = 0
     l_log = 0
         l_size = jm_size_0(LogBuffer__uget_logEntryVector(this))
         if (jexc != 0) then
             return 0
         end
         l_index = 0
-        jfirst_N68526 = 1
+        jfirst_N69195 = 1
         while true do
-            if (not (jfirst_N68526 != 0)) then
+            if (not (jfirst_N69195 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N68526 = 0
+            jfirst_N69195 = 0
             if (not (l_index < l_size)) then
                 break
             end

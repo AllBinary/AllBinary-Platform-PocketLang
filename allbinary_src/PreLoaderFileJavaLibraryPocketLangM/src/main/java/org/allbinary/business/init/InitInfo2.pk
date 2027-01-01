@@ -72,14 +72,14 @@ def InitInfo2__s_getInstance_0()
     return 0
     return 0
 end
-def InitInfo2__m_isTestHtmlPathValid_1__pO(this, p_value)
+def InitInfo2__m_isTestHtmlPathValid_1__pO__xAbPath(this, p_value)
     l_value = 0
     l_value = p_value
         return jm_create_1__hO__xAbPath(InitInfo2__uget_directory(this), l_value)
     return 0
     return 0
 end
-def InitInfo2__m_isMainPathValid_1__pO(this, p_value)
+def InitInfo2__m_isMainPathValid_1__pO__xAbPath(this, p_value)
     l_value = 0
     l_value = p_value
         return jm_create_1__hO__xAbPath(InitInfo2__uget_directory(this), l_value)

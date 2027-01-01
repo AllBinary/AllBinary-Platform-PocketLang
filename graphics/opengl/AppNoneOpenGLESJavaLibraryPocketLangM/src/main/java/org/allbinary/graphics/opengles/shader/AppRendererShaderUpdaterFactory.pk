@@ -85,7 +85,7 @@ def AppRendererShaderUpdaterFactory__m_getTestShaders_0(this)
     return 0
     return 0
 end
-def AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO(this, p_object3d)
+def AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO__xAny(this, p_object3d)
     l_object3d = 0
     l_object3d = p_object3d
     return 0

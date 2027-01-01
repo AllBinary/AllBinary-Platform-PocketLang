@@ -65,7 +65,7 @@ def MotionRectanglesWorker__new_1(p_motionRectangleConstraintsInterface)
     return this
     return 0
 end
-def MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO(this, p_imageComparisonResultsEvent)
+def MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent(this, p_imageComparisonResultsEvent)
     l_imageComparisonResultsEvent = 0
     l_imageComparisonResultsEvent = p_imageComparisonResultsEvent
         jm_add_1__hO__xImageComparisonResultsEvent(MotionRectanglesWorker__uget_imageComparisonInfoVector(this), l_imageComparisonResultsEvent)
@@ -79,7 +79,7 @@ def MotionRectanglesWorker__m_onImageComparisonResultsEvent_1__pO(this, p_imageC
     return 0
     return 0
 end
-def MotionRectanglesWorker__m_onEvent_1__pO(this, p_allBinaryEventObject)
+def MotionRectanglesWorker__m_onEvent_1__pO__xAllBinaryEventObject(this, p_allBinaryEventObject)
     l_allBinaryEventObject = 0
     l_allBinaryEventObject = p_allBinaryEventObject
         jm_onImageComparisonResultsEvent_1__hO__xImageComparisonResultsEvent(this, l_allBinaryEventObject)
@@ -90,14 +90,16 @@ def MotionRectanglesWorker__m_onEvent_1__pO(this, p_allBinaryEventObject)
     return 0
 end
 def MotionRectanglesWorker__m_isRunning_0(this)
-        return MotionRectanglesWorker__uget_running(this)
+        
+            return MotionRectanglesWorker__uget_running(this)
     return 0
     return 0
 end
 def MotionRectanglesWorker__m_setRunning_1__pZ(this, p_running)
     l_running = 0
     l_running = p_running
-        MotionRectanglesWorker__uset_running(this, l_running)
+        
+            MotionRectanglesWorker__uset_running(this, l_running)
     return 0
     return 0
 end

@@ -67,13 +67,13 @@ def ActivityFractureUtilAPI1__s_getInstance_0()
     return 0
     return 0
 end
-def ActivityFractureUtilAPI1__m_process_1__pO(this, p_activity)
+def ActivityFractureUtilAPI1__m_process_1__pO__xActivity(this, p_activity)
     l_activity = 0
     l_activity = p_activity
     return 0
     return 0
 end
-def ActivityFractureUtilAPI1__m_setFullScreen_1__pO(this, p_activity)
+def ActivityFractureUtilAPI1__m_setFullScreen_1__pO__xActivity(this, p_activity)
     l_activity = 0
     l_activity = p_activity
         jm_setFlags_2__hUU(jm_getWindow_0(l_activity), jgetf_FLAG_FULLSCREEN(WindowManager__sget_LayoutParams()), jgetf_FLAG_FULLSCREEN(WindowManager__sget_LayoutParams()))

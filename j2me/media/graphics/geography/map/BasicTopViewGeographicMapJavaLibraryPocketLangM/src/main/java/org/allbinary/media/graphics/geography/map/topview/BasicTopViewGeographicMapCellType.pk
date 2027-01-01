@@ -64,7 +64,7 @@ def BasicTopViewGeographicMapCellType__init_3(this, p_name, p_types, p_cost)
     l_typeAsInteger = 0
     l_type = 0
     l_index = 0
-    jfirst_N68323 = 0
+    jfirst_N68335 = 0
     l_name = p_name
     l_types = p_types
     l_cost = p_cost
@@ -84,12 +84,12 @@ def BasicTopViewGeographicMapCellType__init_3(this, p_name, p_types, p_cost)
         l_typeAsInteger = 0
         l_type = 0
         l_index = 0
-        jfirst_N68323 = 1
+        jfirst_N68335 = 1
         while true do
-            if (not (jfirst_N68323 != 0)) then
+            if (not (jfirst_N68335 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N68323 = 0
+            jfirst_N68335 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -133,7 +133,7 @@ def BasicTopViewGeographicMapCellType__new_3(p_name, p_types, p_cost)
     return this
     return 0
 end
-def BasicTopViewGeographicMapCellType__m_isType_1__pO(this, p_type)
+def BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType(this, p_type)
     l_type = 0
     l_type = p_type
         return jm_hasType_1__hI(this, jm_getType_0(l_type))
@@ -144,16 +144,16 @@ def BasicTopViewGeographicMapCellType__m_hasType_1__pI(this, p_type)
     l_type = 0
     l_size = 0
     l_index = 0
-    jfirst_N68949 = 0
+    jfirst_N68961 = 0
     l_type = p_type
         l_size = jr_alen(BasicTopViewGeographicMapCellType__uget_types(this))
         l_index = 0
-        jfirst_N68949 = 1
+        jfirst_N68961 = 1
         while true do
-            if (not (jfirst_N68949 != 0)) then
+            if (not (jfirst_N68961 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N68949 = 0
+            jfirst_N68961 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -177,19 +177,19 @@ def BasicTopViewGeographicMapCellType__m_toString_0(this)
     l_stringMaker = 0
     l_size = 0
     l_index = 0
-    jfirst_N69276 = 0
+    jfirst_N69288 = 0
         l_stringMaker = StringMaker__new_0()
         if (jexc != 0) then
             return 0
         end
         l_size = jr_alen(BasicTopViewGeographicMapCellType__uget_types(this))
         l_index = 0
-        jfirst_N69276 = 1
+        jfirst_N69288 = 1
         while true do
-            if (not (jfirst_N69276 != 0)) then
+            if (not (jfirst_N69288 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69276 = 0
+            jfirst_N69288 = 0
             if (not (l_index < l_size)) then
                 break
             end

@@ -89,7 +89,7 @@ def AllBinaryPreloaderActivator__s_getBundleContext_0()
     return 0
     return 0
 end
-def AllBinaryPreloaderActivator__m_start_1__pO(this, p_context)
+def AllBinaryPreloaderActivator__m_start_1__pO__xBundleContext(this, p_context)
     l_context = 0
     l_e = 0
     l_context = p_context
@@ -152,7 +152,7 @@ def AllBinaryPreloaderActivator__m_registerAsService_0(this)
     return 0
     return 0
 end
-def AllBinaryPreloaderActivator__m_stop_1__pO(this, p_context)
+def AllBinaryPreloaderActivator__m_stop_1__pO__xBundleContext(this, p_context)
     l_context = 0
     l_context = p_context
         jm_putF_3__hSOS(AllBinaryPreloaderActivator__uget_logUtil(this), jgetf_START(AllBinaryPreloaderActivator__uget_commonStrings(this)), this, jr_str(jr_lit("jls_b907083bd5ad1fd2")))

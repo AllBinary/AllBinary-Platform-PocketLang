@@ -62,7 +62,7 @@ def LineReader__init_1(this, p_fileName)
             if (jexc != 0) then
                 break
             end
-            jm_read_1__hA(LineReader__uget_idFile(this), l_bytes)
+            jm_read_1__hA__xbyteA(LineReader__uget_idFile(this), l_bytes)
             if (jexc != 0) then
                 break
             end
@@ -107,9 +107,13 @@ def LineReader__m_hasNext_0(this)
                 break
             end
             if (l_nextIndex == ((-1))) then
-                return 0
+                jreturn_N70161 = 0
+                if jexc != 0 then break end
+                return jreturn_N70161
             end
-            return 1
+            jreturn_N70172 = 1
+            if jexc != 0 then break end
+            return jreturn_N70172
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
@@ -148,7 +152,9 @@ def LineReader__m_next_0(this)
                 break
             end
             LineReader__uset_index(this, ji((l_nextIndex + 1)))
-            return l_temp
+            jreturn_N70567 = l_temp
+            if jexc != 0 then break end
+            return jreturn_N70567
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then

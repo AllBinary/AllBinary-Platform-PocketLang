@@ -65,7 +65,7 @@ def TechRTSFormInput__new_1(p_groupInterface)
     return this
     return 0
 end
-def TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGameLayerManager)
+def TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this, p_allBinaryGameLayerManager)
     l_allBinaryGameLayerManager = 0
     l_geographicMapCompositeInterface = 0
     l_geographicMapInterface = 0
@@ -79,14 +79,14 @@ def TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGame
         if (jexc != 0) then
             return 0
         end
-        jm_setBasicColorP_1__hU(TechRTSFormInput__uget_noMoneyGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface))
+        jm_setBasicColorP_1__hU__xBasicColor(TechRTSFormInput__uget_noMoneyGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface))
         if (jexc != 0) then
             return 0
         end
     return 0
     return 0
 end
-def TechRTSFormInput__m_processGameSpecific_5__pOOOOI(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_itemIndex)
+def TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this, p_associatedRtsLayer, p_rtsPlayerLayerInterface, p_layerManager, p_item, p_itemIndex)
     l_associatedRtsLayer = 0
     l_rtsPlayerLayerInterface = 0
     l_layerManager = 0
@@ -142,7 +142,7 @@ def TechRTSFormInput__m_processGameSpecific_5__pOOOOI(this, p_associatedRtsLayer
                 return 0
             end
             if (l_cost <= jm_getTotalMoney_0(l_capital)) then
-                jm_add_1__hU(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0())
+                jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0())
                 if (jexc != 0) then
                     return 0
                 end
@@ -163,7 +163,7 @@ def TechRTSFormInput__m_processGameSpecific_5__pOOOOI(this, p_associatedRtsLayer
                     return 0
                 end
             else
-                jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
+                jm_add_1__hU__xSound(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0())
                 if (jexc != 0) then
                     return 0
                 end

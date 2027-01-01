@@ -110,7 +110,7 @@ def UserEmailEventConfigurationView__new_b_1(p_userEmailEventConfigurationInterf
     return this
     return 0
 end
-def UserEmailEventConfigurationView__m_toXmlNode_1__pO(this, p_document)
+def UserEmailEventConfigurationView__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_userEmailEventConfigurationMapping = 0
     l_hashMap = 0
@@ -137,7 +137,7 @@ def UserEmailEventConfigurationView__m_getUserEmailEventConfigurationInterface_0
     return 0
     return 0
 end
-def UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO(this, p_userEmailEventConfigurationInterface)
+def UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO__xUserEmailEventConfigurationInterface(this, p_userEmailEventConfigurationInterface)
     l_userEmailEventConfigurationInterface = 0
     l_userEmailEventConfigurationInterface = p_userEmailEventConfigurationInterface
         UserEmailEventConfigurationView__uset_userEmailEventConfigurationInterface(this, l_userEmailEventConfigurationInterface)

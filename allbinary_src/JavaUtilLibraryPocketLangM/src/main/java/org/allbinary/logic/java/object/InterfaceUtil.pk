@@ -55,7 +55,7 @@ def InterfaceUtil__s_viewAll_2__pOS(p_myClass, p_lineBreak)
     l_stringBuffer = 0
     l_interfaces = 0
     l_index = 0
-    jfirst_N66867 = 0
+    jfirst_N66864 = 0
     InterfaceUtil__clinit()
     l_myClass = p_myClass
     l_lineBreak = p_lineBreak
@@ -80,12 +80,12 @@ def InterfaceUtil__s_viewAll_2__pOS(p_myClass, p_lineBreak)
             return 0
         end
         l_index = 0
-        jfirst_N66867 = 1
+        jfirst_N66864 = 1
         while true do
-            if (not (jfirst_N66867 != 0)) then
+            if (not (jfirst_N66864 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N66867 = 0
+            jfirst_N66864 = 0
             if (not (l_index < jr_alen(l_interfaces))) then
                 break
             end
@@ -113,18 +113,18 @@ def InterfaceUtil__s_getClass_2__pSA(p_interfaceName, p_interfaces)
     l_interfaceName = 0
     l_interfaces = 0
     l_index = 0
-    jfirst_N67238 = 0
+    jfirst_N67235 = 0
     InterfaceUtil__clinit()
     l_interfaceName = p_interfaceName
     l_interfaces = p_interfaces
         if (((l_interfaceName != 0) and (l_interfaces != 0)) and (jr_alen(l_interfaces) > 0)) then
             l_index = 0
-            jfirst_N67238 = 1
+            jfirst_N67235 = 1
             while true do
-                if (not (jfirst_N67238 != 0)) then
+                if (not (jfirst_N67235 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N67238 = 0
+                jfirst_N67235 = 0
                 if (not (l_index < jr_alen(l_interfaces))) then
                     break
                 end
@@ -145,21 +145,21 @@ def InterfaceUtil__s_isImplemented_2__pOO(p_clazz, p_anyType)
     l_anyType = 0
     l_classes = 0
     l_index = 0
-    jfirst_N67567 = 0
+    jfirst_N67564 = 0
     InterfaceUtil__clinit()
     l_clazz = p_clazz
     l_anyType = p_anyType
-        l_classes = jm_getInterfaces_0(jr_classNameOf(l_anyType))
+        l_classes = jm_getInterfaces_0(Object__m_getClass_0(l_anyType))
         if (jexc != 0) then
             return 0
         end
         l_index = 0
-        jfirst_N67567 = 1
+        jfirst_N67564 = 1
         while true do
-            if (not (jfirst_N67567 != 0)) then
+            if (not (jfirst_N67564 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N67567 = 0
+            jfirst_N67564 = 0
             if (not (l_index < jr_alen(l_classes))) then
                 break
             end
@@ -179,21 +179,21 @@ def InterfaceUtil__s_isImplemented_2__pSO(p_className, p_anyType)
     l_anyType = 0
     l_classes = 0
     l_index = 0
-    jfirst_N67856 = 0
+    jfirst_N67853 = 0
     InterfaceUtil__clinit()
     l_className = p_className
     l_anyType = p_anyType
-        l_classes = jm_getInterfaces_0(jr_classNameOf(l_anyType))
+        l_classes = jm_getInterfaces_0(Object__m_getClass_0(l_anyType))
         if (jexc != 0) then
             return 0
         end
         l_index = 0
-        jfirst_N67856 = 1
+        jfirst_N67853 = 1
         while true do
-            if (not (jfirst_N67856 != 0)) then
+            if (not (jfirst_N67853 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N67856 = 0
+            jfirst_N67853 = 0
             if (not (l_index < jr_alen(l_classes))) then
                 break
             end
@@ -214,7 +214,7 @@ def InterfaceUtil__s_isImplementedView_2__pOO(p_clazz, p_anyType)
     l_stringBuffer = 0
     l_classes = 0
     l_index = 0
-    jfirst_N68210 = 0
+    jfirst_N68207 = 0
     InterfaceUtil__clinit()
     l_clazz = p_clazz
     l_anyType = p_anyType
@@ -222,7 +222,7 @@ def InterfaceUtil__s_isImplementedView_2__pOO(p_clazz, p_anyType)
         if (jexc != 0) then
             return 0
         end
-        l_classes = jm_getInterfaces_0(jr_classNameOf(l_anyType))
+        l_classes = jm_getInterfaces_0(Object__m_getClass_0(l_anyType))
         if (jexc != 0) then
             return 0
         end
@@ -231,12 +231,12 @@ def InterfaceUtil__s_isImplementedView_2__pOO(p_clazz, p_anyType)
             return 0
         end
         l_index = 0
-        jfirst_N68210 = 1
+        jfirst_N68207 = 1
         while true do
-            if (not (jfirst_N68210 != 0)) then
+            if (not (jfirst_N68207 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N68210 = 0
+            jfirst_N68207 = 0
             if (not (l_index < jr_alen(l_classes))) then
                 break
             end

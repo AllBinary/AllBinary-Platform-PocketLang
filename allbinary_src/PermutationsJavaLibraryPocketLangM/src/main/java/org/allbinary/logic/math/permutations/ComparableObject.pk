@@ -48,7 +48,7 @@ def ComparableObject__new_0()
     return this
     return 0
 end
-def ComparableObject__m_compareTo_1__pO(this, p_anyType)
+def ComparableObject__m_compareTo_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_anyType = p_anyType
         if (jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)) then

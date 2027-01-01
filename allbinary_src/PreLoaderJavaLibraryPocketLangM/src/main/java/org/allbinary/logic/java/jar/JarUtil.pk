@@ -86,7 +86,7 @@ def JarUtil__m_show_0(this)
                         l_offset = 0
                         l_i = 0
                         while true do
-                            l_i = jm_read_3__hAII(l_jis, l_cache, l_offset, ji((jr_alen(l_cache) - l_offset)))
+                            l_i = jm_read_3__hAII__xbyteA_int_int(l_jis, l_cache, l_offset, ji((jr_alen(l_cache) - l_offset)))
                             if not ((l_i) != ((-1))) then break end
                             l_offset = ji((l_offset + l_i))
                             if (l_offset >= jr_alen(l_cache)) then

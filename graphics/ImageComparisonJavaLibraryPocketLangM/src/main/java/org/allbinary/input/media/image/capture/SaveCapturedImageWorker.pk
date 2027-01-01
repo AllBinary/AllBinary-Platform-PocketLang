@@ -63,18 +63,20 @@ def SaveCapturedImageWorker__new_0()
     return 0
 end
 def SaveCapturedImageWorker__m_isRunning_0(this)
-        return SaveCapturedImageWorker__uget_running(this)
+        
+            return SaveCapturedImageWorker__uget_running(this)
     return 0
     return 0
 end
 def SaveCapturedImageWorker__m_setRunning_1__pZ(this, p_running)
     l_running = 0
     l_running = p_running
-        SaveCapturedImageWorker__uset_running(this, l_running)
+        
+            SaveCapturedImageWorker__uset_running(this, l_running)
     return 0
     return 0
 end
-def SaveCapturedImageWorker__m_onCaptureEvent_1__pO(this, p_capturedImageEvent)
+def SaveCapturedImageWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent(this, p_capturedImageEvent)
     l_capturedImageEvent = 0
     l_capturedImageEvent = p_capturedImageEvent
         jm_add_1__hO__xCapturedImageWorkerResultsEvent(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), l_capturedImageEvent)
@@ -88,7 +90,7 @@ def SaveCapturedImageWorker__m_onCaptureEvent_1__pO(this, p_capturedImageEvent)
     return 0
     return 0
 end
-def SaveCapturedImageWorker__m_onEvent_1__pO(this, p_allBinaryEventObject)
+def SaveCapturedImageWorker__m_onEvent_1__pO__xAllBinaryEventObject(this, p_allBinaryEventObject)
     l_allBinaryEventObject = 0
     l_allBinaryEventObject = p_allBinaryEventObject
         jm_onCaptureEvent_1__hO__xCapturedImageWorkerResultsEvent(this, l_allBinaryEventObject)
@@ -128,7 +130,7 @@ def SaveCapturedImageWorker__m_run_0(this)
             if (jexc != 0) then
                 break
             end
-            jm_save_2__hOU(CapturedImageInputOutput__new_0(), l_screenBufferedImage, jm_getFrame_0(l_capturedImageWorkerResultsEvent))
+            jm_save_2__hOU__xBufferedImage_Long(CapturedImageInputOutput__new_0(), l_screenBufferedImage, jm_getFrame_0(l_capturedImageWorkerResultsEvent))
             if (jexc != 0) then
                 break
             end

@@ -76,7 +76,7 @@ def ColorFromEventUtil__s_getInstance_0()
     return 0
     return 0
 end
-def ColorFromEventUtil__m_getForegroundColor_1__pO(this, p_gameCanvasInterface)
+def ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas(this, p_gameCanvasInterface)
     l_gameCanvasInterface = 0
     l_color = 0
     l_geographicMapCompositeInterface = 0

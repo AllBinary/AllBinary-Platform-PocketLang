@@ -67,33 +67,25 @@ def RTSLayer2LogHelper__s_getInstance_0()
     return 0
     return 0
 end
-def RTSLayer2LogHelper__m_steeringUp_1__pO(this, p_pathFindingLayerInterface)
+def RTSLayer2LogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface(this, p_pathFindingLayerInterface)
     l_pathFindingLayerInterface = 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     return 0
     return 0
 end
-def RTSLayer2LogHelper__m_steeringFireOrStop_1__pO(this, p_pathFindingLayerInterface)
+def RTSLayer2LogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface(this, p_pathFindingLayerInterface)
     l_pathFindingLayerInterface = 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     return 0
     return 0
 end
-def RTSLayer2LogHelper__m_buildingAbove_1__pO(this, p_pathFindingLayerInterface)
+def RTSLayer2LogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface(this, p_pathFindingLayerInterface)
     l_pathFindingLayerInterface = 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
     return 0
     return 0
 end
-def RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI(this, p_pathFindingLayerInterface, p_angle)
-    l_pathFindingLayerInterface = 0
-    l_angle = 0
-    l_pathFindingLayerInterface = p_pathFindingLayerInterface
-    l_angle = p_angle
-    return 0
-    return 0
-end
-def RTSLayer2LogHelper__m_buildingChaseRight_2__pOI(this, p_pathFindingLayerInterface, p_angle)
+def RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int(this, p_pathFindingLayerInterface, p_angle)
     l_pathFindingLayerInterface = 0
     l_angle = 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
@@ -101,13 +93,7 @@ def RTSLayer2LogHelper__m_buildingChaseRight_2__pOI(this, p_pathFindingLayerInte
     return 0
     return 0
 end
-def RTSLayer2LogHelper__m_buildingDown_1__pO(this, p_pathFindingLayerInterface)
-    l_pathFindingLayerInterface = 0
-    l_pathFindingLayerInterface = p_pathFindingLayerInterface
-    return 0
-    return 0
-end
-def RTSLayer2LogHelper__m_buildingChaseDown_2__pOI(this, p_pathFindingLayerInterface, p_angle)
+def RTSLayer2LogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int(this, p_pathFindingLayerInterface, p_angle)
     l_pathFindingLayerInterface = 0
     l_angle = 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface
@@ -115,7 +101,21 @@ def RTSLayer2LogHelper__m_buildingChaseDown_2__pOI(this, p_pathFindingLayerInter
     return 0
     return 0
 end
-def RTSLayer2LogHelper__m_buildingChaseUp_2__pOI(this, p_pathFindingLayerInterface, p_angle)
+def RTSLayer2LogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface(this, p_pathFindingLayerInterface)
+    l_pathFindingLayerInterface = 0
+    l_pathFindingLayerInterface = p_pathFindingLayerInterface
+    return 0
+    return 0
+end
+def RTSLayer2LogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int(this, p_pathFindingLayerInterface, p_angle)
+    l_pathFindingLayerInterface = 0
+    l_angle = 0
+    l_pathFindingLayerInterface = p_pathFindingLayerInterface
+    l_angle = p_angle
+    return 0
+    return 0
+end
+def RTSLayer2LogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int(this, p_pathFindingLayerInterface, p_angle)
     l_pathFindingLayerInterface = 0
     l_angle = 0
     l_pathFindingLayerInterface = p_pathFindingLayerInterface

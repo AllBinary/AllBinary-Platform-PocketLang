@@ -128,7 +128,7 @@ def AdvertisementArea__m_setDescription_1__pS(this, p_description)
     return 0
     return 0
 end
-def AdvertisementArea__m_setConstraints_1__pO(this, p_advertisementConstraintsInterface)
+def AdvertisementArea__m_setConstraints_1__pO__xAdvertisementAreaConstraintsInterface(this, p_advertisementConstraintsInterface)
     l_advertisementConstraintsInterface = 0
     l_advertisementConstraintsInterface = p_advertisementConstraintsInterface
         AdvertisementArea__uset_advertisementAreaConstraintsInterface(this, AdvertisementArea__uget_advertisementAreaConstraintsInterface(this))

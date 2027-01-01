@@ -68,7 +68,7 @@ def PathFindingInfoFactory__new_0()
     return this
     return 0
 end
-def PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(this, p_geographicMapInterface, p_graphArray)
+def PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA(this, p_geographicMapInterface, p_graphArray)
     l_geographicMapInterface = 0
     l_graphArray = 0
     l_commonStrings = 0
@@ -91,7 +91,7 @@ def PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(this, p_geograph
         if (jexc != 0) then
             return 0
         end
-        jm_init_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_graphArray)
+        jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA(this, l_geographicMapInterface, l_pathFindingInfo, l_graphArray)
         if (jexc != 0) then
             return 0
         end

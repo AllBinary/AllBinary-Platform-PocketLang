@@ -95,7 +95,7 @@ def NullInputRobot__m_getMousePoint_0(this)
     return 0
     return 0
 end
-def NullInputRobot__m_keyPress_1__pO(this, p_keycode)
+def NullInputRobot__m_keyPress_1__pO__xInteger(this, p_keycode)
     l_keycode = 0
     l_keycode = p_keycode
         jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_84c084595a2c1fe7")), jr_strOf(l_keycode)), this, jr_str(jr_lit("jls_9bfb95cc01051286")))
@@ -105,7 +105,7 @@ def NullInputRobot__m_keyPress_1__pO(this, p_keycode)
     return 0
     return 0
 end
-def NullInputRobot__m_keyRelease_1__pO(this, p_keycode)
+def NullInputRobot__m_keyRelease_1__pO__xInteger(this, p_keycode)
     l_keycode = 0
     l_keycode = p_keycode
         jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_84c084595a2c1fe7")), jr_strOf(l_keycode)), this, jr_str(jr_lit("jls_821e452561101cf0")))
@@ -115,7 +115,7 @@ def NullInputRobot__m_keyRelease_1__pO(this, p_keycode)
     return 0
     return 0
 end
-def NullInputRobot__m_mouseMove_2__pOO(this, p_x, p_y)
+def NullInputRobot__m_mouseMove_2__pOO__xInteger_Integer(this, p_x, p_y)
     l_x = 0
     l_y = 0
     l_x = p_x
@@ -127,7 +127,7 @@ def NullInputRobot__m_mouseMove_2__pOO(this, p_x, p_y)
     return 0
     return 0
 end
-def NullInputRobot__m_mousePress_1__pO(this, p_buttons)
+def NullInputRobot__m_mousePress_1__pO__xInteger(this, p_buttons)
     l_buttons = 0
     l_buttons = p_buttons
         jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_102154f3dfb27544")), jr_strOf(l_buttons)), this, jr_str(jr_lit("jls_7f50a01efea05e33")))
@@ -137,7 +137,7 @@ def NullInputRobot__m_mousePress_1__pO(this, p_buttons)
     return 0
     return 0
 end
-def NullInputRobot__m_mouseRelease_1__pO(this, p_buttons)
+def NullInputRobot__m_mouseRelease_1__pO__xInteger(this, p_buttons)
     l_buttons = 0
     l_buttons = p_buttons
         jm_putF_3__hSOS(NullInputRobot__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_102154f3dfb27544")), jr_strOf(l_buttons)), this, jr_str(jr_lit("jls_b86a1444ae04c5cc")))
@@ -147,14 +147,14 @@ def NullInputRobot__m_mouseRelease_1__pO(this, p_buttons)
     return 0
     return 0
 end
-def NullInputRobot__m_createScreenCapture_1__pO(this, p_screenRect)
+def NullInputRobot__m_createScreenCapture_1__pO__xRectangle(this, p_screenRect)
     l_screenRect = 0
     l_screenRect = p_screenRect
         return 0
     return 0
     return 0
 end
-def NullInputRobot__m_delay_1__pO(this, p_ms)
+def NullInputRobot__m_delay_1__pO__xInteger(this, p_ms)
     l_ms = 0
     l_ms = p_ms
     return 0
@@ -165,7 +165,7 @@ def NullInputRobot__m_getAutoDelay_0(this)
     return 0
     return 0
 end
-def NullInputRobot__m_getPixelColor_2__pOO(this, p_x, p_y)
+def NullInputRobot__m_getPixelColor_2__pOO__xInteger_Integer(this, p_x, p_y)
     l_x = 0
     l_y = 0
     l_x = p_x
@@ -179,13 +179,13 @@ def NullInputRobot__m_isAutoWaitForIdle_0(this)
     return 0
     return 0
 end
-def NullInputRobot__m_mouseWheel_1__pO(this, p_wheelAmt)
+def NullInputRobot__m_mouseWheel_1__pO__xInteger(this, p_wheelAmt)
     l_wheelAmt = 0
     l_wheelAmt = p_wheelAmt
     return 0
     return 0
 end
-def NullInputRobot__m_setAutoDelay_1__pO(this, p_ms)
+def NullInputRobot__m_setAutoDelay_1__pO__xInteger(this, p_ms)
     l_ms = 0
     l_ms = p_ms
     return 0
@@ -206,7 +206,7 @@ def NullInputRobot__m_waitForIdle_0(this)
     return 0
     return 0
 end
-def NullInputRobot__m_mouseMove_1__pO(this, p_point)
+def NullInputRobot__m_mouseMove_1__pO__xPoint(this, p_point)
     l_point = 0
     l_point = p_point
         AbstractInputRobot__m_mouseMove_1__hO__xPoint(this, l_point)
@@ -216,7 +216,7 @@ def NullInputRobot__m_mouseMove_1__pO(this, p_point)
     return 0
     return 0
 end
-def NullInputRobot__m_mouseMoveToTarget_1__pO(this, p_rectangle)
+def NullInputRobot__m_mouseMoveToTarget_1__pO__xRectangle(this, p_rectangle)
     l_rectangle = 0
     l_rectangle = p_rectangle
         AbstractInputRobot__m_mouseMoveToTarget_1__hO__xRectangle(this, l_rectangle)
@@ -226,7 +226,7 @@ def NullInputRobot__m_mouseMoveToTarget_1__pO(this, p_rectangle)
     return 0
     return 0
 end
-def NullInputRobot__m_mouseMoveToTarget_3__pOOO(this, p_rectangle, p_x, p_y)
+def NullInputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer(this, p_rectangle, p_x, p_y)
     l_rectangle = 0
     l_x = 0
     l_y = 0

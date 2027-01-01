@@ -61,7 +61,7 @@ def CompoundComponentView__m_view_0(this)
     l_result = 0
     l_e = 0
         while true do
-            l_success = XmlDocumentHelper__s_toString_1__hU(jm_getDoc_0(this))
+            l_success = XmlDocumentHelper__s_toString_1__hU__xDocument(jm_getDoc_0(this))
             if (jexc != 0) then
                 break
             end
@@ -69,13 +69,15 @@ def CompoundComponentView__m_view_0(this)
             if (jexc != 0) then
                 break
             end
-            return l_result
+            jreturn_N70281 = l_result
+            if jexc != 0 then break end
+            return jreturn_N70281
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(CompoundComponentView__uget_logUtil(this), jgetf_EXCEPTION(CompoundComponentView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
                 if (jexc != 0) then
                     return 0

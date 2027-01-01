@@ -73,19 +73,19 @@ def StoreCustomizerComponentUtil__new_0()
     return this
     return 0
 end
-def StoreCustomizerComponentUtil__m_generate_2__pOO(this, p_abeClientInformation, p_transformInfoInterface)
+def StoreCustomizerComponentUtil__m_generate_2__pOO__xAbeClientInformationInterface_TransformInfoInterface(this, p_abeClientInformation, p_transformInfoInterface)
     l_abeClientInformation = 0
     l_transformInfoInterface = 0
     l_customizerUtil = 0
     l_allCustomizedViews = 0
     l_size = 0
     l_index = 0
-    jfirst_N70557 = 0
+    jfirst_N70672 = 0
     l_nextTransformInfoInterface = 0
     l_allViewsToBeModified = 0
     l_abeClientInformation = p_abeClientInformation
     l_transformInfoInterface = p_transformInfoInterface
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_10fdcf08011e0425")), jm_getName_0(l_transformInfoInterface)), this, jr_str(jr_lit("jls_c9897aae90b01a92")))
             if (jexc != 0) then
                 return 0
@@ -104,12 +104,12 @@ def StoreCustomizerComponentUtil__m_generate_2__pOO(this, p_abeClientInformation
             return 0
         end
         l_index = 0
-        jfirst_N70557 = 1
+        jfirst_N70672 = 1
         while true do
-            if (not (jfirst_N70557 != 0)) then
+            if (not (jfirst_N70672 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70557 = 0
+            jfirst_N70672 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -121,7 +121,7 @@ def StoreCustomizerComponentUtil__m_generate_2__pOO(this, p_abeClientInformation
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_ce1c894d587bb54c")), jm_getName_0(l_nextTransformInfoInterface)), this, jr_str(jr_lit("jls_c9897aae90b01a92")))
                 if (jexc != 0) then
                     break
@@ -139,14 +139,14 @@ def StoreCustomizerComponentUtil__m_generate_2__pOO(this, p_abeClientInformation
     return 0
     return 0
 end
-def StoreCustomizerComponentUtil__m_generate_3__pOOO(this, p_abeClientInformation, p_transformInfoInterface, p_allViewsToBeModifiedVector)
+def StoreCustomizerComponentUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_BasicArrayList(this, p_abeClientInformation, p_transformInfoInterface, p_allViewsToBeModifiedVector)
     l_abeClientInformation = 0
     l_transformInfoInterface = 0
     l_allViewsToBeModifiedVector = 0
     l_customizerUtil = 0
     l_size = 0
     l_index = 0
-    jfirst_N71134 = 0
+    jfirst_N71249 = 0
     l_nextTransformInfoInterface = 0
     l_specifiedTransformInfoInterface = 0
     l_abeClientInformation = p_abeClientInformation
@@ -161,12 +161,12 @@ def StoreCustomizerComponentUtil__m_generate_3__pOOO(this, p_abeClientInformatio
             return 0
         end
         l_index = 0
-        jfirst_N71134 = 1
+        jfirst_N71249 = 1
         while true do
-            if (not (jfirst_N71134 != 0)) then
+            if (not (jfirst_N71249 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71134 = 0
+            jfirst_N71249 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -178,7 +178,7 @@ def StoreCustomizerComponentUtil__m_generate_3__pOOO(this, p_abeClientInformatio
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(StoreCustomizerComponentUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_767702c7d2af2b39")), jm_getName_0(l_specifiedTransformInfoInterface)), this, jr_str(jr_lit("jls_c9897aae90b01a92")))
                 if (jexc != 0) then
                     break

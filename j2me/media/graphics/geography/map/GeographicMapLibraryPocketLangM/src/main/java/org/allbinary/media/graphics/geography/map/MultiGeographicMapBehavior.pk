@@ -48,23 +48,23 @@ def MultiGeographicMapBehavior__new_0()
     return this
     return 0
 end
-def MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition)
+def MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition(this, p_geographicMapInterfaceArray, p_geographicMapCellTypeArray, p_geographicMapCellPosition)
     l_geographicMapInterfaceArray = 0
     l_geographicMapCellTypeArray = 0
     l_geographicMapCellPosition = 0
     l_size = 0
     l_cellType = 0
     l_index = 0
-    jfirst_N68073 = 0
+    jfirst_N68085 = 0
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray
     l_geographicMapCellTypeArray = p_geographicMapCellTypeArray
     l_geographicMapCellPosition = p_geographicMapCellPosition
         l_size = jr_alen(l_geographicMapInterfaceArray)
         l_cellType = GeographicMapCellType__sget_NULL_GEOGRAPHIC_MAP_CELL_TYPE()
         l_index = l_size
-        jfirst_N68073 = 1
+        jfirst_N68085 = 1
         while true do
-            jfirst_N68073 = 0
+            jfirst_N68085 = 0
             l_index = ji(l_index - 1)
             if (not (l_index >= 0)) then
                 break

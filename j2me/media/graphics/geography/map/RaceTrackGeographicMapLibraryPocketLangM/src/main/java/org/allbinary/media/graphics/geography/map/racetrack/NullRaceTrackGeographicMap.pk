@@ -93,7 +93,7 @@ def NullRaceTrackGeographicMap__m_getAllBinaryTiledLayer_0(this)
     return 0
     return 0
 end
-def NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA(this, p_layer, p_currentCellPositionArray, p_cellPositionArray)
+def NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA(this, p_layer, p_currentCellPositionArray, p_cellPositionArray)
     l_layer = 0
     l_currentCellPositionArray = 0
     l_cellPositionArray = 0
@@ -153,7 +153,7 @@ def NullRaceTrackGeographicMap__m_getCellTypeAtXY_2__pII(this, p_x, p_y)
     return 0
     return 0
 end
-def NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO(this, p_geographicMapCellPosition)
+def NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition)
     l_geographicMapCellPosition = 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
         jthrow(RuntimeException__new_0())
@@ -203,7 +203,7 @@ def NullRaceTrackGeographicMap__m_getRaceTrackInfo_0(this)
     return 0
     return 0
 end
-def NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO(this, p_aRaceTrackInfo)
+def NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo(this, p_aRaceTrackInfo)
     l_aRaceTrackInfo = 0
     l_aRaceTrackInfo = p_aRaceTrackInfo
         jthrow(RuntimeException__new_0())
@@ -221,7 +221,7 @@ def NullRaceTrackGeographicMap__m_getRaceTrackData_0(this)
     return 0
     return 0
 end
-def NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO(this, p_raceTrackData)
+def NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData(this, p_raceTrackData)
     l_raceTrackData = 0
     l_raceTrackData = p_raceTrackData
         jthrow(RuntimeException__new_0())

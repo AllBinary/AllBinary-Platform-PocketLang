@@ -115,7 +115,7 @@ def DownloadableInventoryItemView__m_getTypeId_0(this)
     return 0
 end
 def DownloadableInventoryItemView__m_getFormData_0(this)
-        jm_setRequestHashMap_1__hU(this, jm_toHashMap_0(MultipartRequestParams__new_1(DownloadableInventoryItemView__uget_request(this))))
+        jm_setRequestHashMap_1__hU__xHashMap(this, jm_toHashMap_0(MultipartRequestParams__new_1(DownloadableInventoryItemView__uget_request(this))))
         if (jexc != 0) then
             return 0
         end
@@ -152,13 +152,15 @@ def DownloadableInventoryItemView__m_view_0(this)
             if (jexc != 0) then
                 break
             end
-            return HttpStoreComponentView__m_view_0(this)
+            jreturn_N78121 = HttpStoreComponentView__m_view_0(this)
+            if jexc != 0 then break end
+            return jreturn_N78121
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(DownloadableInventoryItemView__uget_logUtil(this), jgetf_EXCEPTION(DownloadableInventoryItemView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -175,7 +177,7 @@ def DownloadableInventoryItemView__m_view_0(this)
     return 0
     return 0
 end
-def DownloadableInventoryItemView__m_processFile_1__pO(this, p_fileItem)
+def DownloadableInventoryItemView__m_processFile_1__pO__xFileItem(this, p_fileItem)
     l_fileItem = 0
     l_fileName = 0
     l_fullPath = 0
@@ -239,7 +241,7 @@ def DownloadableInventoryItemView__m_processFile_1__pO(this, p_fileItem)
     return 0
     return 0
 end
-def DownloadableInventoryItemView__m_unzip_1__pO(this, p_fileItem)
+def DownloadableInventoryItemView__m_unzip_1__pO__xFileItem(this, p_fileItem)
     l_fileItem = 0
     l_fileName = 0
     l_fullPath = 0
@@ -337,7 +339,7 @@ def DownloadableInventoryItemView__m_getItemFilePath_0(this)
     return 0
     return 0
 end
-def DownloadableInventoryItemView__m_setRequestHashMap_1__pO(this, p_requestHashMap)
+def DownloadableInventoryItemView__m_setRequestHashMap_1__pO__xHashMap(this, p_requestHashMap)
     l_requestHashMap = 0
     l_requestHashMap = p_requestHashMap
         DownloadableInventoryItemView__uset_requestHashMap(this, l_requestHashMap)

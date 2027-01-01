@@ -115,10 +115,10 @@ def PageValidation__new_b_1(p_hashMap)
     return this
     return 0
 end
-def PageValidation__m_getFormData_1__pO(this, p_hashMap)
+def PageValidation__m_getFormData_1__pO__xHashMap(this, p_hashMap)
     l_hashMap = 0
     l_hashMap = p_hashMap
-        PageValidation__uset_title(this, TitleValidation__new_1(l_hashMap))
+        PageValidation__uset_title(this, TitleValidation__new_b_1(l_hashMap))
         if (jexc != 0) then
             return 0
         end
@@ -130,7 +130,7 @@ def PageValidation__m_isValid_0(this)
     l_e = 0
         while true do
             l_valid = 1
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(PageValidation__uget_logUtil(this), jr_str(jr_lit("jls_b17837235ce4ef1d")), this, jgetf_IS_VALID(PageValidation__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
@@ -139,19 +139,21 @@ def PageValidation__m_isValid_0(this)
             if (not (jm_booleanValue_0(jm_isValid_0(PageValidation__uget_title(this))) != 0)) then
                 l_valid = 0
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(PageValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_9ed1d82da7251975")), jr_strOf(l_valid)), this, jgetf_IS_VALID(PageValidation__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_valid
+            jreturn_N72134 = l_valid
+            if jexc != 0 then break end
+            return jreturn_N72134
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(PageValidation__uget_logUtil(this), jr_str(jr_lit("jls_c123a8d84bcd477d")), this, jgetf_IS_VALID(PageValidation__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -174,18 +176,20 @@ def PageValidation__m_validationInfo_0(this)
                 break
             end
             if (not (jm_booleanValue_0(jm_isValid_0(PageValidation__uget_title(this))) != 0)) then
-                jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(PageValidation__uget_title(this)))
+                jm_append_1__hU__xString(l_stringBuffer, jm_validationInfo_0(PageValidation__uget_title(this)))
                 if (jexc != 0) then
                     break
                 end
             end
-            return jm_toString_0(l_stringBuffer)
+            jreturn_N72484 = jm_toString_0(l_stringBuffer)
+            if jexc != 0 then break end
+            return jreturn_N72484
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(PageValidation__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -204,14 +208,14 @@ def PageValidation__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def PageValidation__m_toValidationInfoNode_1__pO(this, p_document)
+def PageValidation__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0
     return 0
     return 0
 end
-def PageValidation__m_toXmlNode_1__pO(this, p_document)
+def PageValidation__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_document = p_document
@@ -219,7 +223,7 @@ def PageValidation__m_toXmlNode_1__pO(this, p_document)
         if (jexc != 0) then
             return 0
         end
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(PageValidation__uget_title(this), l_document))
+        jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(PageValidation__uget_title(this), l_document))
         if (jexc != 0) then
             return 0
         end

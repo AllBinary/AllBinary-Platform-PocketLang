@@ -77,7 +77,7 @@ def InputAutomationConfigurationFactory__new_0()
     return this
     return 0
 end
-def InputAutomationConfigurationFactory__m_init_1__pO(this, p_abeClientInformation)
+def InputAutomationConfigurationFactory__m_init_1__pO__xAbeClientInformationInterface(this, p_abeClientInformation)
     l_abeClientInformation = 0
     l_logUtil = 0
     l_commonStrings = 0
@@ -90,7 +90,7 @@ def InputAutomationConfigurationFactory__m_init_1__pO(this, p_abeClientInformati
     l_size = 0
     l_inputAutomationModuleConfiguration = 0
     l_index = 0
-    jfirst_N78304 = 0
+    jfirst_N79051 = 0
     l_abeClientInformation = p_abeClientInformation
         l_logUtil = LogUtil__s_getInstance_0()
         if (jexc != 0) then
@@ -110,7 +110,7 @@ def InputAutomationConfigurationFactory__m_init_1__pO(this, p_abeClientInformati
             if (jexc != 0) then
                 return 0
             end
-            l_jaxbContext = JAXBContext__s_newInstance_1__hU(jr_str(jr_lit("jls_3974a5d0c2d02b73")))
+            l_jaxbContext = JAXBContext__s_newInstance_1__hU__xClass(jr_classObject(jcid_InputAutomationConfiguration))
             if (jexc != 0) then
                 return 0
             end
@@ -118,7 +118,7 @@ def InputAutomationConfigurationFactory__m_init_1__pO(this, p_abeClientInformati
             if (jexc != 0) then
                 return 0
             end
-            l_root = jm_unmarshal_2__hOU__xStreamSource_Class(l_unmarshaller, StreamSource__new_1(FileInputStream__new_1(l_file)), jr_str(jr_lit("jls_3974a5d0c2d02b73")))
+            l_root = jm_unmarshal_2__hOU__xStreamSource_Class(l_unmarshaller, StreamSource__new_1(FileInputStream__new_1(l_file)), jr_classObject(jcid_InputAutomationConfiguration))
             if (jexc != 0) then
                 return 0
             end
@@ -141,12 +141,12 @@ def InputAutomationConfigurationFactory__m_init_1__pO(this, p_abeClientInformati
                 end
                 l_inputAutomationModuleConfiguration = 0
                 l_index = 0
-                jfirst_N78304 = 1
+                jfirst_N79051 = 1
                 while true do
-                    if (not (jfirst_N78304 != 0)) then
+                    if (not (jfirst_N79051 != 0)) then
                         l_index = ji((l_index + 1))
                     end
-                    jfirst_N78304 = 0
+                    jfirst_N79051 = 0
                     if (not (l_index < l_size)) then
                         break
                     end

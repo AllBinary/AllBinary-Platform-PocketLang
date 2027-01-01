@@ -71,7 +71,7 @@ def BaseMusicService__new_0()
     return this
     return 0
 end
-def BaseMusicService__m_onBind_1__pO(this, p_intent)
+def BaseMusicService__m_onBind_1__pO__xIntent(this, p_intent)
     l_intent = 0
     l_intent = p_intent
         jm_putF_3__hSOS(BaseMusicService__uget_logUtil(this), jgetf_START(BaseMusicService__uget_commonStrings(this)), this, jgetf_BIND(BaseMusicService__uget_commonStateStrings(this)))
@@ -164,7 +164,7 @@ def BaseMusicService__m_start_0(this)
     return 0
     return 0
 end
-def BaseMusicService__m_onStart_2__pOI(this, p_intent, p_startid)
+def BaseMusicService__m_onStart_2__pOI__xIntent_int(this, p_intent, p_startid)
     l_intent = 0
     l_startid = 0
     l_intent = p_intent
@@ -180,7 +180,7 @@ def BaseMusicService__m_onStart_2__pOI(this, p_intent, p_startid)
     return 0
     return 0
 end
-def BaseMusicService__m_onStartCommand_3__pOII(this, p_intent, p_flags, p_startId)
+def BaseMusicService__m_onStartCommand_3__pOII__xIntent_int_int(this, p_intent, p_flags, p_startId)
     l_intent = 0
     l_flags = 0
     l_startId = 0
@@ -195,7 +195,7 @@ def BaseMusicService__m_onStartCommand_3__pOII(this, p_intent, p_flags, p_startI
     return 0
     return 0
 end
-def BaseMusicService__m_onStartCommandIntent_1__pO(this, p_intent)
+def BaseMusicService__m_onStartCommandIntent_1__pO__xIntent(this, p_intent)
     l_intent = 0
     l_musicStrings = 0
     l_command = 0

@@ -59,7 +59,7 @@ def MediaUtil__new_0()
     return this
     return 0
 end
-def MediaUtil__m_saveImageFile_6__pOSSOII(this, p_originalImageFile, p_newImageFileName, p_category, p_mediaData, p_newWidth, p_newHeight)
+def MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int(this, p_originalImageFile, p_newImageFileName, p_category, p_mediaData, p_newWidth, p_newHeight)
     l_originalImageFile = 0
     l_newImageFileName = 0
     l_category = 0
@@ -96,7 +96,7 @@ def MediaUtil__m_saveImageFile_6__pOSSOII(this, p_originalImageFile, p_newImageF
                 return 0
             end
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_hashMap = jm_getImageBufferPropertyHashMap_1__hO__xBufferedImage(this, l_bufferedImage)
             if (jexc != 0) then
                 return 0
@@ -132,7 +132,7 @@ def MediaUtil__m_saveImageFile_6__pOSSOII(this, p_originalImageFile, p_newImageF
                 return 0
             end
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_commonLabels = CommonLabels__s_getInstance_0()
             if (jexc != 0) then
                 return 0
@@ -193,7 +193,7 @@ def MediaUtil__m_saveImageFile_6__pOSSOII(this, p_originalImageFile, p_newImageF
             if (jexc != 0) then
                 return 0
             end
-            jm_appendlong_1__hI(l_stringBuffer, jm_length_0(l_originalImageFile))
+            jm_appendlong_1__hL(l_stringBuffer, jm_length_0(l_originalImageFile))
             if (jexc != 0) then
                 return 0
             end
@@ -201,7 +201,7 @@ def MediaUtil__m_saveImageFile_6__pOSSOII(this, p_originalImageFile, p_newImageF
             if (jexc != 0) then
                 return 0
             end
-            jm_appendlong_1__hI(l_stringBuffer, jm_length_0(l_imageFile))
+            jm_appendlong_1__hL(l_stringBuffer, jm_length_0(l_imageFile))
             if (jexc != 0) then
                 return 0
             end
@@ -218,7 +218,7 @@ def MediaUtil__s_getImageBufferPropertyHashMap_1__pO(p_bufferedImage)
     l_hashMap = 0
     l_propertyStringArray = 0
     l_index = 0
-    jfirst_N73765 = 0
+    jfirst_N75213 = 0
     l_propertyObject = 0
     MediaUtil__clinit()
     l_bufferedImage = p_bufferedImage
@@ -232,12 +232,12 @@ def MediaUtil__s_getImageBufferPropertyHashMap_1__pO(p_bufferedImage)
         end
         if (l_propertyStringArray != 0) then
             l_index = 0
-            jfirst_N73765 = 1
+            jfirst_N75213 = 1
             while true do
-                if (not (jfirst_N73765 != 0)) then
+                if (not (jfirst_N75213 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N73765 = 0
+                jfirst_N75213 = 0
                 if (not (l_index < jr_alen(l_propertyStringArray))) then
                     break
                 end

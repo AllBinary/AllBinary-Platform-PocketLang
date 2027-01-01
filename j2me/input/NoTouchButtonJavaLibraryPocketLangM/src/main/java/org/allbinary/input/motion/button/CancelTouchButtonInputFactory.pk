@@ -62,7 +62,7 @@ end
 def CancelTouchButtonInputFactory__init_0(this)
     l_basicTouchInputFactory = 0
     l_index = 0
-    jfirst_N67580 = 0
+    jfirst_N67593 = 0
     Object__init_0(this)
     if (jexc != 0) then
         return 0
@@ -73,12 +73,12 @@ def CancelTouchButtonInputFactory__init_0(this)
             return 0
         end
         l_index = ji((jr_alen(CancelTouchButtonInputFactory__uget_cancelInputArray(this)) - 1))
-        jfirst_N67580 = 1
+        jfirst_N67593 = 1
         while true do
-            if (not (jfirst_N67580 != 0)) then
+            if (not (jfirst_N67593 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N67580 = 0
+            jfirst_N67593 = 0
             if (not (l_index >= 0)) then
                 break
             end
@@ -120,7 +120,7 @@ def CancelTouchButtonInputFactory__new_0()
     return this
     return 0
 end
-def CancelTouchButtonInputFactory__m_getCancel_1__pO(this, p_touchButtonInput)
+def CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput(this, p_touchButtonInput)
     l_touchButtonInput = 0
     l_touchButtonInput = p_touchButtonInput
         return jr_aget(CancelTouchButtonInputFactory__uget_cancelInputArray(this), jm_getId_0(l_touchButtonInput))

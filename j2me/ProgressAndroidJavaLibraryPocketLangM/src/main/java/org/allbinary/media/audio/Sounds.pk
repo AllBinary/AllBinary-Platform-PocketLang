@@ -74,7 +74,7 @@ def Sounds__m_init_0(this)
     l_indexString = 0
     l_stringBuffer = 0
     l_i = 0
-    jfirst_N82500 = 0
+    jfirst_N82648 = 0
     l_soundInterfaceCanBeNull = 0
         jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_INIT(Sounds__uget_commonStrings(this)))
         if (jexc != 0) then
@@ -107,12 +107,12 @@ def Sounds__m_init_0(this)
             return 0
         end
         l_i = 0
-        jfirst_N82500 = 1
+        jfirst_N82648 = 1
         while true do
-            if (not (jfirst_N82500 != 0)) then
+            if (not (jfirst_N82648 != 0)) then
                 l_i = ji((l_i + 1))
             end
-            jfirst_N82500 = 0
+            jfirst_N82648 = 0
             if (not (l_i < jr_alen(l_soundInterfaceArray))) then
                 break
             end
@@ -145,7 +145,7 @@ def Sounds__m_init_0(this)
                 if (jexc != 0) then
                     break
                 end
-                jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_soundInterfaceCanBeNull))
+                jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(l_soundInterfaceCanBeNull)))
                 if (jexc != 0) then
                     break
                 end
@@ -182,7 +182,7 @@ def Sounds__m_stopAll_0(this)
     l_progressCanvas = 0
     l_player = 0
     l_index = 0
-    jfirst_N83450 = 0
+    jfirst_N83598 = 0
         jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_STOP_ALL(Sounds__uget_soundStrings(this)))
         if (jexc != 0) then
             return 0
@@ -197,12 +197,12 @@ def Sounds__m_stopAll_0(this)
         end
         l_player = 0
         l_index = 0
-        jfirst_N83450 = 1
+        jfirst_N83598 = 1
         while true do
-            if (not (jfirst_N83450 != 0)) then
+            if (not (jfirst_N83598 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N83450 = 0
+            jfirst_N83598 = 0
             if (not (l_index < jr_alen(l_soundInterfaceArray))) then
                 break
             end
@@ -234,7 +234,7 @@ def Sounds__m_closeAll_0(this)
     l_progressCanvas = 0
     l_player = 0
     l_index = 0
-    jfirst_N83955 = 0
+    jfirst_N84103 = 0
         jm_putF_3__hSOS(Sounds__uget_logUtil(this), jgetf_START(Sounds__uget_commonStrings(this)), this, jgetf_CLOSE_ALL(Sounds__uget_soundStrings(this)))
         if (jexc != 0) then
             return 0
@@ -249,12 +249,12 @@ def Sounds__m_closeAll_0(this)
         end
         l_player = 0
         l_index = 0
-        jfirst_N83955 = 1
+        jfirst_N84103 = 1
         while true do
-            if (not (jfirst_N83955 != 0)) then
+            if (not (jfirst_N84103 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N83955 = 0
+            jfirst_N84103 = 0
             if (not (l_index < jr_alen(l_soundInterfaceArray))) then
                 break
             end

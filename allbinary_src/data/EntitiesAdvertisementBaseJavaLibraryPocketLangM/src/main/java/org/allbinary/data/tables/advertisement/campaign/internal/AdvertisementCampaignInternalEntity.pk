@@ -71,7 +71,7 @@ def AdvertisementCampaignInternalEntity__m_delete_1__pS(this, p_value)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(AdvertisementCampaignInternalEntity__uget_logUtil(this), jgetf_SUCCESS(AdvertisementCampaignInternalEntity__uget_commonStrings(this)), this, jgetf_delete(AdvertisementCampaignInternalEntity__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
@@ -82,7 +82,7 @@ def AdvertisementCampaignInternalEntity__m_delete_1__pS(this, p_value)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(AdvertisementCampaignInternalEntity__uget_logUtil(this), jgetf_FAILURE(AdvertisementCampaignInternalEntity__uget_commonStrings(this)), this, jgetf_delete(AdvertisementCampaignInternalEntity__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -102,7 +102,7 @@ def AdvertisementCampaignInternalEntity__m_getCampaignsInStore_1__pS(this, p_sto
     l_vector = 0
     l_size = 0
     l_index = 0
-    jfirst_N74279 = 0
+    jfirst_N74994 = 0
     l_hashMap = 0
     l_storeName = p_storeName
         l_keysAndValues = jm_createHashMap_0(StdUtil__s_getInstance_0())
@@ -126,12 +126,12 @@ def AdvertisementCampaignInternalEntity__m_getCampaignsInStore_1__pS(this, p_sto
             return 0
         end
         l_index = 0
-        jfirst_N74279 = 1
+        jfirst_N74994 = 1
         while true do
-            if (not (jfirst_N74279 != 0)) then
+            if (not (jfirst_N74994 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N74279 = 0
+            jfirst_N74994 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -184,7 +184,7 @@ def AdvertisementCampaignInternalEntity__m_get_2__pSS(this, p_storeName, p_name)
     return 0
     return 0
 end
-def AdvertisementCampaignInternalEntity__m_update_1__pO(this, p_updatedValues)
+def AdvertisementCampaignInternalEntity__m_update_1__pO__xHashMap(this, p_updatedValues)
     l_updatedValues = 0
     l_updatedValues = p_updatedValues
         AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap(this, jgetf_ID(jm_getInstance_0(EntryData__s_getInstance_0())), jm_get_1__hS(l_updatedValues, jgetf_ID(jm_getInstance_0(EntryData__s_getInstance_0()))), l_updatedValues)
@@ -214,7 +214,7 @@ def AdvertisementCampaignInternalEntity__m_createTableStatement_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+        jm_append_1__hU__xString(l_stringBuffer, jm_getTableName_0(this))
         if (jexc != 0) then
             return 0
         end
@@ -245,7 +245,7 @@ def AdvertisementCampaignInternalEntity__m_dropTable_0(this)
     return 0
     return 0
 end
-def AdvertisementCampaignInternalEntity__m_insert_1__pO(this, p_values)
+def AdvertisementCampaignInternalEntity__m_insert_1__pO__xBasicArrayList(this, p_values)
     l_values = 0
     l_values = p_values
         AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)

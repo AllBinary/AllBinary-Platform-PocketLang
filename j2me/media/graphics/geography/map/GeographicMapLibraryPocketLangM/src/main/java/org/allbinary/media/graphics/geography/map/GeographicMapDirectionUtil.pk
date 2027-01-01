@@ -81,7 +81,7 @@ def GeographicMapDirectionUtil__new_0()
     return this
     return 0
 end
-def GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition)
+def GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition)
     l_fromGeographicMapCellPosition = 0
     l_toGeographicMapCellPosition = 0
     l_fromColumn = 0
@@ -131,7 +131,7 @@ def GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosi
     return 0
     return 0
 end
-def GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition)
+def GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition)
     l_fromGeographicMapCellPosition = 0
     l_toGeographicMapCellPosition = 0
     l_fromColumn = 0
@@ -197,7 +197,7 @@ def GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCel
     return 0
     return 0
 end
-def GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition)
+def GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition)
     l_fromGeographicMapCellPosition = 0
     l_toGeographicMapCellPosition = 0
     l_fromColumn = 0
@@ -257,7 +257,7 @@ def GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__
     return 0
     return 0
 end
-def GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition)
+def GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, p_fromGeographicMapCellPosition, p_toGeographicMapCellPosition)
     l_fromGeographicMapCellPosition = 0
     l_toGeographicMapCellPosition = 0
     l_fromColumn = 0

@@ -42,7 +42,7 @@ def StoreCategoryFactory__init_1(this, p_transformInfoInterface)
         return 0
     end
     StoreCategoryFactory__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(StoreCategoryFactory__uget_logUtil(this), jgetf_START(StoreCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_eb3fb5d6b5477731")))
             if (jexc != 0) then
                 return 0
@@ -71,13 +71,15 @@ def StoreCategoryFactory__m_getRootInstance_0(this)
             if (jexc != 0) then
                 break
             end
-            return Category__new_1(l_categoryPropertiesFactoryInterface)
+            jreturn_N72172 = Category__new_1(l_categoryPropertiesFactoryInterface)
+            if jexc != 0 then break end
+            return jreturn_N72172
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(StoreCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_88d3573b647a24f3")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -91,7 +93,7 @@ def StoreCategoryFactory__m_getRootInstance_0(this)
     return 0
     return 0
 end
-def StoreCategoryFactory__m_getRootInstance_1__pO(this, p_categoryPath)
+def StoreCategoryFactory__m_getRootInstance_1__pO__xAbPath(this, p_categoryPath)
     l_categoryPath = 0
     l_level = 0
     l_categoryPropertiesFactoryInterface = 0
@@ -106,13 +108,15 @@ def StoreCategoryFactory__m_getRootInstance_1__pO(this, p_categoryPath)
             if (jexc != 0) then
                 break
             end
-            return Category__new_2(l_categoryPropertiesFactoryInterface, l_level)
+            jreturn_N72539 = Category__new_2(l_categoryPropertiesFactoryInterface, l_level)
+            if jexc != 0 then break end
+            return jreturn_N72539
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(StoreCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_88d3573b647a24f3")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -126,7 +130,7 @@ def StoreCategoryFactory__m_getRootInstance_1__pO(this, p_categoryPath)
     return 0
     return 0
 end
-def StoreCategoryFactory__m_getRootInstanceFromNode_1__pO(this, p_node)
+def StoreCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode(this, p_node)
     l_node = 0
     l_categoryPropertiesFactoryInterface = 0
     l_categoryPath = 0
@@ -134,7 +138,7 @@ def StoreCategoryFactory__m_getRootInstanceFromNode_1__pO(this, p_node)
     l_e = 0
     l_node = p_node
         while true do
-            l_categoryPropertiesFactoryInterface = RootStoreCategoryPropertiesFactory__new_2(StoreCategoryFactory__uget_transformInfoInterface(this), l_node)
+            l_categoryPropertiesFactoryInterface = RootStoreCategoryPropertiesFactory__new_b_2(StoreCategoryFactory__uget_transformInfoInterface(this), l_node)
             if (jexc != 0) then
                 break
             end
@@ -146,13 +150,15 @@ def StoreCategoryFactory__m_getRootInstanceFromNode_1__pO(this, p_node)
             if (jexc != 0) then
                 break
             end
-            return Category__new_2(l_categoryPropertiesFactoryInterface, l_level)
+            jreturn_N73024 = Category__new_2(l_categoryPropertiesFactoryInterface, l_level)
+            if jexc != 0 then break end
+            return jreturn_N73024
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(StoreCategoryFactory__uget_logUtil(this), jgetf_EXCEPTION(StoreCategoryFactory__uget_commonStrings(this)), this, jr_str(jr_lit("jls_88d3573b647a24f3")), l_e)
                 if (jexc != 0) then
                     return 0

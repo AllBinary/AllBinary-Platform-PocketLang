@@ -67,14 +67,14 @@ def SearchRequest__new_6(p_storeFront, p_searchParams, p_xslFile, p_contentType,
     return this
     return 0
 end
-def SearchRequest__m_setStoreFront_1__pO(this, p_storeFront)
+def SearchRequest__m_setStoreFront_1__pO__xStoreFrontInterface(this, p_storeFront)
     l_storeFront = 0
     l_storeFront = p_storeFront
         SearchRequest__uset_storeFront(this, l_storeFront)
     return 0
     return 0
 end
-def SearchRequest__m_setParams_1__pO(this, p_searchParams)
+def SearchRequest__m_setParams_1__pO__xSearchParams(this, p_searchParams)
     l_searchParams = 0
     l_searchParams = p_searchParams
         SearchRequest__uset_searchParams(this, l_searchParams)
@@ -127,7 +127,7 @@ def SearchRequest__m_getContentType_0(this)
     return 0
     return 0
 end
-def SearchRequest__m_getFileBaseNameNode_1__pO(this, p_document)
+def SearchRequest__m_getFileBaseNameNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, SearchData__sget_FILENAME(), jm_getFileBaseName_0(this))

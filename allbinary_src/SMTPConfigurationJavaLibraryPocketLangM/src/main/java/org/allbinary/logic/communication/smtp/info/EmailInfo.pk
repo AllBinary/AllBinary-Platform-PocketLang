@@ -43,7 +43,7 @@ def EmailInfo__init_1(this, p_basicEmailInfo)
         return 0
     end
     EmailInfo__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_commonStrings = CommonStrings__s_getInstance_0()
             if (jexc != 0) then
                 return 0
@@ -84,7 +84,7 @@ def EmailInfo__init_3(this, p_basicEmailInfo, p_htmlAttachment, p_contentBase)
         return 0
     end
     EmailInfo__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_commonStrings = CommonStrings__s_getInstance_0()
             if (jexc != 0) then
                 return 0
@@ -112,7 +112,7 @@ def EmailInfo__new_3(p_basicEmailInfo, p_htmlAttachment, p_contentBase)
     return this
     return 0
 end
-def EmailInfo__m_init_3__pOSS(this, p_basicEmailInfo, p_htmlAttachment, p_contentBase)
+def EmailInfo__m_init_3__pOSS__xBasicEmailInfo_String_String(this, p_basicEmailInfo, p_htmlAttachment, p_contentBase)
     l_basicEmailInfo = 0
     l_htmlAttachment = 0
     l_contentBase = 0

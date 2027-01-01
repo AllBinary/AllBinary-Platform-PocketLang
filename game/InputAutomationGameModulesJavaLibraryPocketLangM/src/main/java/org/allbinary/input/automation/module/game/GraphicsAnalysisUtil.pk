@@ -68,7 +68,7 @@ def GraphicsAnalysisUtil__s_getNominator_4__pOOOO(p_bufferedImage, p_min_x, p_ma
     l_max_x = 0
     l_y = 0
     l_index = 0
-    jfirst_N67176 = 0
+    jfirst_N68170 = 0
     l_colorInteger = 0
     l_automaticCacheInterface = 0
     l_colorCacheable = 0
@@ -79,16 +79,16 @@ def GraphicsAnalysisUtil__s_getNominator_4__pOOOO(p_bufferedImage, p_min_x, p_ma
     l_max_x = p_max_x
     l_y = p_y
         l_index = jm_intValue_0(l_max_x)
-        jfirst_N67176 = 1
+        jfirst_N68170 = 1
         while true do
-            if (not (jfirst_N67176 != 0)) then
+            if (not (jfirst_N68170 != 0)) then
                 l_index = ji((l_index - 1))
             end
-            jfirst_N67176 = 0
+            jfirst_N68170 = 0
             if (not (l_index > jm_intValue_0(l_min_x))) then
                 break
             end
-            l_colorInteger = Integer__s_valueOf_1__hU(jm_getRGB_2__hII(l_bufferedImage, l_index, jm_intValue_0(l_y)))
+            l_colorInteger = Integer__s_valueOf_1__hI(jm_getRGB_2__hII(l_bufferedImage, l_index, jm_intValue_0(l_y)))
             if (jexc != 0) then
                 break
             end

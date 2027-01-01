@@ -115,15 +115,16 @@ end
 def AbSqlRow__m_getValue_1__pS(this, p_value)
     l_value = 0
     l_value = p_value
-        if (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_value) != 0) then
-            return jgetf_EMPTY_STRING(AbSqlRow__uget_stringUtil(this))
-        else
-            return l_value
-        end
+        
+            if (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_value) != 0) then
+                return jgetf_EMPTY_STRING(AbSqlRow__uget_stringUtil(this))
+            else
+                return l_value
+            end
     return 0
     return 0
 end
-def AbSqlRow__m_updateWhere_3__pSSO(this, p_key, p_value, p_updatedKeyValuePairs)
+def AbSqlRow__m_updateWhere_3__pSSO__xString_String_HashMap(this, p_key, p_value, p_updatedKeyValuePairs)
     l_key = 0
     l_value = 0
     l_updatedKeyValuePairs = 0
@@ -131,7 +132,7 @@ def AbSqlRow__m_updateWhere_3__pSSO(this, p_key, p_value, p_updatedKeyValuePairs
     l_keyArray = 0
     l_size = 0
     l_i = 0
-    jfirst_N72687 = 0
+    jfirst_N75376 = 0
     l_columnName = 0
     l_columnValue = 0
     l_sqlStatement = 0
@@ -139,281 +140,68 @@ def AbSqlRow__m_updateWhere_3__pSSO(this, p_key, p_value, p_updatedKeyValuePairs
     l_key = p_key
     l_value = p_value
     l_updatedKeyValuePairs = p_updatedKeyValuePairs
-        l_stringBuffer = StringMaker__new_0()
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hS(l_stringBuffer, jgetf_UPDATE(AbSqlRow__uget_sqlStrings(this)))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hS(l_stringBuffer, jgetf_SET(AbSqlRow__uget_sqlStrings(this)))
-        if (jexc != 0) then
-            return 0
-        end
-        while true do
-            l_keyArray = jm_toArray_0(jm_keySet_0(l_updatedKeyValuePairs))
+        
+            l_stringBuffer = StringMaker__new_0()
             if (jexc != 0) then
-                break
+                return 0
             end
-            l_size = jr_alen(l_keyArray)
-            l_i = 0
-            jfirst_N72687 = 1
+            jm_append_1__hS(l_stringBuffer, jgetf_UPDATE(AbSqlRow__uget_sqlStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hU__xString(l_stringBuffer, jm_getTableName_0(this))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hS(l_stringBuffer, jgetf_SET(AbSqlRow__uget_sqlStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
             while true do
-                if (not (jfirst_N72687 != 0)) then
-                    l_i = ji((l_i + 1))
-                end
-                jfirst_N72687 = 0
-                if (not (l_i < l_size)) then
-                    break
-                end
-                l_columnName = jm_toString_0(jr_aget(l_keyArray, l_i))
+                l_keyArray = jm_toArray_0(jm_keySet_0(l_updatedKeyValuePairs))
                 if (jexc != 0) then
                     break
                 end
-                jm_append_1__hS(l_stringBuffer, jgetf_SPACE(AbSqlRow__uget_commonSeps(this)))
-                if (jexc != 0) then
-                    break
-                end
-                jm_append_1__hS(l_stringBuffer, l_columnName)
-                if (jexc != 0) then
-                    break
-                end
-                jm_append_1__hS(l_stringBuffer, AbSqlRow__uget_EQUAL_QUOTE(this))
-                if (jexc != 0) then
-                    break
-                end
-                l_columnValue = jm_get_1__hS(l_updatedKeyValuePairs, l_columnName)
-                if (jexc != 0) then
-                    break
-                end
-                if (l_columnValue == 0) then
-                    l_columnValue = jgetf_EMPTY_STRING(AbSqlRow__uget_stringUtil(this))
-                else
-                    l_columnValue = jm_all_1__hS(Replace__new_2(jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)), AbSqlRow__uget_ESCAPE_QUOTES(this)), l_columnValue)
+                l_size = jr_alen(l_keyArray)
+                l_i = 0
+                jfirst_N75376 = 1
+                while true do
+                    if (not (jfirst_N75376 != 0)) then
+                        l_i = ji((l_i + 1))
+                    end
+                    jfirst_N75376 = 0
+                    if (not (l_i < l_size)) then
+                        break
+                    end
+                    l_columnName = jm_toString_0(jr_aget(l_keyArray, l_i))
                     if (jexc != 0) then
                         break
                     end
-                end
-                jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_columnValue)))
-                if (jexc != 0) then
-                    break
-                end
-                jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
-                if (jexc != 0) then
-                    break
-                end
-                if (l_i < ji((l_size - 1))) then
-                    jm_append_1__hS(l_stringBuffer, jgetf_COMMA(AbSqlRow__uget_commonSeps(this)))
+                    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(AbSqlRow__uget_commonSeps(this)))
                     if (jexc != 0) then
                         break
                     end
-                end
-            end
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlRow__uget_sqlStrings(this)))
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, l_key)
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jgetf_EQUAL_QUOTE(AbSqlRow__uget_sqlStrings(this)))
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value)))
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
-            if (jexc != 0) then
-                break
-            end
-            l_sqlStatement = jm_toString_0(l_stringBuffer)
-            if (jexc != 0) then
-                break
-            end
-            jm_executeSQLStatement_1__hS(this, l_sqlStatement)
-            if (jexc != 0) then
-                break
-            end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this))
-                if (jexc != 0) then
-                    break
-                end
-            end
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this), l_e)
-                if (jexc != 0) then
-                    return 0
-                end
-            end
-        end
-        if (jexc != 0) then
-            return 0
-        end
-    return 0
-    return 0
-end
-def AbSqlRow__m_updateWhere_2__pOO(this, p_whereKeyValuePairs, p_updatedKeyValuePairs)
-    l_whereKeyValuePairs = 0
-    l_updatedKeyValuePairs = 0
-    l_stringBuffer = 0
-    l_keyArray = 0
-    l_size = 0
-    l_i = 0
-    jfirst_N74271 = 0
-    l_columnName = 0
-    l_columnValue = 0
-    l_set = 0
-    l_keyArray2 = 0
-    l_size2 = 0
-    jfirst_N75220 = 0
-    l_key = 0
-    l_value = 0
-    l_sqlStatement = 0
-    l_e = 0
-    l_whereKeyValuePairs = p_whereKeyValuePairs
-    l_updatedKeyValuePairs = p_updatedKeyValuePairs
-        l_stringBuffer = StringMaker__new_0()
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hS(l_stringBuffer, jgetf_UPDATE(AbSqlRow__uget_sqlStrings(this)))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hS(l_stringBuffer, jgetf_SET(AbSqlRow__uget_sqlStrings(this)))
-        if (jexc != 0) then
-            return 0
-        end
-        while true do
-            l_keyArray = jm_toArray_0(jm_keySet_0(l_updatedKeyValuePairs))
-            if (jexc != 0) then
-                break
-            end
-            l_size = jr_alen(l_keyArray)
-            l_i = 0
-            jfirst_N74271 = 1
-            while true do
-                if (not (jfirst_N74271 != 0)) then
-                    l_i = ji((l_i + 1))
-                end
-                jfirst_N74271 = 0
-                if (not (l_i < l_size)) then
-                    break
-                end
-                l_columnName = jm_toString_0(jr_aget(l_keyArray, l_i))
-                if (jexc != 0) then
-                    break
-                end
-                jm_append_1__hS(l_stringBuffer, jgetf_SPACE(AbSqlRow__uget_commonSeps(this)))
-                if (jexc != 0) then
-                    break
-                end
-                jm_append_1__hS(l_stringBuffer, l_columnName)
-                if (jexc != 0) then
-                    break
-                end
-                jm_append_1__hS(l_stringBuffer, AbSqlRow__uget_EQUAL_QUOTE(this))
-                if (jexc != 0) then
-                    break
-                end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                    jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_COLUMN_NAME_LABEL(this), l_columnName), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this))
+                    jm_append_1__hS(l_stringBuffer, l_columnName)
                     if (jexc != 0) then
                         break
                     end
-                end
-                l_columnValue = jm_get_1__hS(l_updatedKeyValuePairs, l_columnName)
-                if (jexc != 0) then
-                    break
-                end
-                if (l_columnValue == 0) then
-                    l_columnValue = jgetf_EMPTY_STRING(AbSqlRow__uget_stringUtil(this))
-                else
-                    l_columnValue = jm_all_1__hS(Replace__new_2(jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)), AbSqlRow__uget_ESCAPE_QUOTES(this)), l_columnValue)
+                    jm_append_1__hS(l_stringBuffer, AbSqlRow__uget_EQUAL_QUOTE(this))
                     if (jexc != 0) then
                         break
                     end
-                end
-                jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_columnValue)))
-                if (jexc != 0) then
-                    break
-                end
-                jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
-                if (jexc != 0) then
-                    break
-                end
-                if (l_i < ji((l_size - 1))) then
-                    jm_append_1__hS(l_stringBuffer, jgetf_COMMA(AbSqlRow__uget_commonSeps(this)))
+                    l_columnValue = jm_get_1__hS(l_updatedKeyValuePairs, l_columnName)
                     if (jexc != 0) then
                         break
                     end
-                end
-            end
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlRow__uget_sqlStrings(this)))
-            if (jexc != 0) then
-                break
-            end
-            l_set = jm_keySet_0(l_whereKeyValuePairs)
-            if (jexc != 0) then
-                break
-            end
-            l_keyArray2 = jm_toArray_0(l_set)
-            if (jexc != 0) then
-                break
-            end
-            l_size2 = jr_alen(l_keyArray2)
-            l_i = 0
-            jfirst_N75220 = 1
-            while true do
-                if (not (jfirst_N75220 != 0)) then
-                    l_i = ji((l_i + 1))
-                end
-                jfirst_N75220 = 0
-                if (not (l_i < l_size2)) then
-                    break
-                end
-                l_key = jr_aget(l_keyArray2, l_i)
-                if (jexc != 0) then
-                    break
-                end
-                l_value = jm_get_1__hS(l_whereKeyValuePairs, l_key)
-                if (jexc != 0) then
-                    break
-                end
-                
-                    jm_append_1__hS(l_stringBuffer, l_key)
-                    if (jexc != 0) then
-                        break
+                    if (l_columnValue == 0) then
+                        l_columnValue = jgetf_EMPTY_STRING(AbSqlRow__uget_stringUtil(this))
+                    else
+                        l_columnValue = jm_all_1__hS(Replace__new_2(jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)), AbSqlRow__uget_ESCAPE_QUOTES(this)), l_columnValue)
+                        if (jexc != 0) then
+                            break
+                        end
                     end
-                    jm_append_1__hS(l_stringBuffer, jgetf_EQUAL_QUOTE(AbSqlRow__uget_sqlStrings(this)))
-                    if (jexc != 0) then
-                        break
-                    end
-                    jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value)))
+                    jm_append_1__hO(l_stringBuffer, jm_getValue_1__hS(this, l_columnValue))
                     if (jexc != 0) then
                         break
                     end
@@ -421,187 +209,17 @@ def AbSqlRow__m_updateWhere_2__pOO(this, p_whereKeyValuePairs, p_updatedKeyValue
                     if (jexc != 0) then
                         break
                     end
-                    if (l_i < ji((l_size2 - 1))) then
-                        jm_append_1__hS(l_stringBuffer, jgetf_AND(AbSqlRow__uget_sqlStrings(this)))
+                    if (l_i < ji((l_size - 1))) then
+                        jm_append_1__hS(l_stringBuffer, jgetf_COMMA(AbSqlRow__uget_commonSeps(this)))
                         if (jexc != 0) then
                             break
                         end
                     end
-            end
-            if (jexc != 0) then
-                break
-            end
-            l_sqlStatement = jm_toString_0(l_stringBuffer)
-            if (jexc != 0) then
-                break
-            end
-            jm_executeSQLStatement_1__hS(this, l_sqlStatement)
-            if (jexc != 0) then
-                break
-            end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this))
+                end
                 if (jexc != 0) then
                     break
                 end
-            end
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this), l_e)
-                if (jexc != 0) then
-                    return 0
-                end
-            end
-            jthrow(l_e)
-            if (jexc != 0) then
-                return 0
-            end
-        end
-        if (jexc != 0) then
-            return 0
-        end
-    return 0
-    return 0
-end
-def AbSqlRow__m_deleteWhere_2__pSS(this, p_key, p_value)
-    l_key = 0
-    l_value = 0
-    l_stringBuffer = 0
-    l_sqlStatement = 0
-    l_e = 0
-    l_key = p_key
-    l_value = p_value
-        l_stringBuffer = StringMaker__new_0()
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hS(l_stringBuffer, jgetf_DELETE(AbSqlRow__uget_sqlStrings(this)))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hS(l_stringBuffer, jgetf_FROM(AbSqlRow__uget_sqlStrings(this)))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlRow__uget_sqlStrings(this)))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hS(l_stringBuffer, l_key)
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hS(l_stringBuffer, jgetf_EQUAL_QUOTE(AbSqlRow__uget_sqlStrings(this)))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hS(l_stringBuffer, l_value)
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
-        if (jexc != 0) then
-            return 0
-        end
-        while true do
-            l_sqlStatement = jm_toString_0(l_stringBuffer)
-            if (jexc != 0) then
-                break
-            end
-            jm_executeSQLStatement_1__hS(this, l_sqlStatement)
-            if (jexc != 0) then
-                break
-            end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_DELETE_WHERE(this))
-                if (jexc != 0) then
-                    break
-                end
-            end
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_put_4__hSOSU(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_FAILED_SQL_STATEMENT(this)), jm_toString_0(l_stringBuffer)), this, AbSqlRow__uget_METHOD_DELETE_WHERE(this), l_e)
-                if (jexc != 0) then
-                    return 0
-                end
-            end
-        end
-        if (jexc != 0) then
-            return 0
-        end
-    return 0
-    return 0
-end
-def AbSqlRow__m_deleteWhere_1__pO(this, p_keysAndValues)
-    l_keysAndValues = 0
-    l_stringBuffer = 0
-    l_set = 0
-    l_keyArray = 0
-    l_size = 0
-    l_i = 0
-    jfirst_N77340 = 0
-    l_key = 0
-    l_value = 0
-    l_sqlStatement = 0
-    l_e = 0
-    l_keysAndValues = p_keysAndValues
-        l_stringBuffer = StringMaker__new_0()
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hS(l_stringBuffer, jgetf_DELETE(AbSqlRow__uget_sqlStrings(this)))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hS(l_stringBuffer, jgetf_FROM(AbSqlRow__uget_sqlStrings(this)))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
-        if (jexc != 0) then
-            return 0
-        end
-        jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlRow__uget_sqlStrings(this)))
-        if (jexc != 0) then
-            return 0
-        end
-        while true do
-            l_set = jm_keySet_0(l_keysAndValues)
-            if (jexc != 0) then
-                break
-            end
-            l_keyArray = jm_toArray_0(l_set)
-            if (jexc != 0) then
-                break
-            end
-            l_size = jr_alen(l_keyArray)
-            l_i = 0
-            jfirst_N77340 = 1
-            while true do
-                if (not (jfirst_N77340 != 0)) then
-                    l_i = ji((l_i + 1))
-                end
-                jfirst_N77340 = 0
-                if (not (l_i < l_size)) then
-                    break
-                end
-                l_key = jr_aget(l_keyArray, l_i)
-                if (jexc != 0) then
-                    break
-                end
-                l_value = jr_newString1(jm_get_1__hS(l_keysAndValues, l_key))
+                jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlRow__uget_sqlStrings(this)))
                 if (jexc != 0) then
                     break
                 end
@@ -613,7 +231,7 @@ def AbSqlRow__m_deleteWhere_1__pO(this, p_keysAndValues)
                 if (jexc != 0) then
                     break
                 end
-                jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value)))
+                jm_append_1__hO(l_stringBuffer, jm_getValue_1__hS(this, l_value))
                 if (jexc != 0) then
                     break
                 end
@@ -621,53 +239,440 @@ def AbSqlRow__m_deleteWhere_1__pO(this, p_keysAndValues)
                 if (jexc != 0) then
                     break
                 end
-                if (l_i < ji((l_size - 1))) then
-                    jm_append_1__hS(l_stringBuffer, jgetf_AND(AbSqlRow__uget_sqlStrings(this)))
+                l_sqlStatement = jm_toString_0(l_stringBuffer)
+                if (jexc != 0) then
+                    break
+                end
+                jm_executeSQLStatement_1__hS(this, l_sqlStatement)
+                if (jexc != 0) then
+                    break
+                end
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this))
                     if (jexc != 0) then
                         break
                     end
                 end
-            end
-            if (jexc != 0) then
                 break
             end
-            l_sqlStatement = jm_toString_0(l_stringBuffer)
-            if (jexc != 0) then
-                break
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    jm_put_4__hSOSU(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), jr_strOf(l_stringBuffer)), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this), l_e)
+                    if (jexc != 0) then
+                        return 0
+                    end
+                end
             end
-            jm_executeSQLStatement_1__hS(this, l_sqlStatement)
             if (jexc != 0) then
-                break
+                return 0
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_DELETE_WHERE(this))
+    return 0
+    return 0
+end
+def AbSqlRow__m_updateWhere_2__pOO__xHashMap_HashMap(this, p_whereKeyValuePairs, p_updatedKeyValuePairs)
+    l_whereKeyValuePairs = 0
+    l_updatedKeyValuePairs = 0
+    l_stringBuffer = 0
+    l_keyArray = 0
+    l_size = 0
+    l_i = 0
+    jfirst_N76978 = 0
+    l_columnName = 0
+    l_columnValue = 0
+    l_set = 0
+    l_keyArray2 = 0
+    l_size2 = 0
+    jfirst_N77927 = 0
+    l_key = 0
+    l_value = 0
+    l_sqlStatement = 0
+    l_e = 0
+    l_whereKeyValuePairs = p_whereKeyValuePairs
+    l_updatedKeyValuePairs = p_updatedKeyValuePairs
+        
+            l_stringBuffer = StringMaker__new_0()
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hS(l_stringBuffer, jgetf_UPDATE(AbSqlRow__uget_sqlStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hU__xString(l_stringBuffer, jm_getTableName_0(this))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hS(l_stringBuffer, jgetf_SET(AbSqlRow__uget_sqlStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
+            while true do
+                l_keyArray = jm_toArray_0(jm_keySet_0(l_updatedKeyValuePairs))
                 if (jexc != 0) then
                     break
                 end
+                l_size = jr_alen(l_keyArray)
+                l_i = 0
+                jfirst_N76978 = 1
+                while true do
+                    if (not (jfirst_N76978 != 0)) then
+                        l_i = ji((l_i + 1))
+                    end
+                    jfirst_N76978 = 0
+                    if (not (l_i < l_size)) then
+                        break
+                    end
+                    l_columnName = jm_toString_0(jr_aget(l_keyArray, l_i))
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(AbSqlRow__uget_commonSeps(this)))
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hS(l_stringBuffer, l_columnName)
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hS(l_stringBuffer, AbSqlRow__uget_EQUAL_QUOTE(this))
+                    if (jexc != 0) then
+                        break
+                    end
+                    if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                        jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_COLUMN_NAME_LABEL(this), l_columnName), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this))
+                        if (jexc != 0) then
+                            break
+                        end
+                    end
+                    l_columnValue = jm_get_1__hS(l_updatedKeyValuePairs, l_columnName)
+                    if (jexc != 0) then
+                        break
+                    end
+                    if (l_columnValue == 0) then
+                        l_columnValue = jgetf_EMPTY_STRING(AbSqlRow__uget_stringUtil(this))
+                    else
+                        l_columnValue = jm_all_1__hS(Replace__new_2(jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)), AbSqlRow__uget_ESCAPE_QUOTES(this)), l_columnValue)
+                        if (jexc != 0) then
+                            break
+                        end
+                    end
+                    jm_append_1__hO(l_stringBuffer, jm_getValue_1__hS(this, l_columnValue))
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+                    if (jexc != 0) then
+                        break
+                    end
+                    if (l_i < ji((l_size - 1))) then
+                        jm_append_1__hS(l_stringBuffer, jgetf_COMMA(AbSqlRow__uget_commonSeps(this)))
+                        if (jexc != 0) then
+                            break
+                        end
+                    end
+                end
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlRow__uget_sqlStrings(this)))
+                if (jexc != 0) then
+                    break
+                end
+                l_set = jm_keySet_0(l_whereKeyValuePairs)
+                if (jexc != 0) then
+                    break
+                end
+                l_keyArray2 = jm_toArray_0(l_set)
+                if (jexc != 0) then
+                    break
+                end
+                l_size2 = jr_alen(l_keyArray2)
+                l_i = 0
+                jfirst_N77927 = 1
+                while true do
+                    if (not (jfirst_N77927 != 0)) then
+                        l_i = ji((l_i + 1))
+                    end
+                    jfirst_N77927 = 0
+                    if (not (l_i < l_size2)) then
+                        break
+                    end
+                    l_key = jr_aget(l_keyArray2, l_i)
+                    if (jexc != 0) then
+                        break
+                    end
+                    l_value = jm_get_1__hS(l_whereKeyValuePairs, l_key)
+                    if (jexc != 0) then
+                        break
+                    end
+                    
+                        jm_append_1__hS(l_stringBuffer, l_key)
+                        if (jexc != 0) then
+                            break
+                        end
+                        jm_append_1__hS(l_stringBuffer, jgetf_EQUAL_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+                        if (jexc != 0) then
+                            break
+                        end
+                        jm_append_1__hO(l_stringBuffer, jm_getValue_1__hS(this, l_value))
+                        if (jexc != 0) then
+                            break
+                        end
+                        jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+                        if (jexc != 0) then
+                            break
+                        end
+                        if (l_i < ji((l_size2 - 1))) then
+                            jm_append_1__hS(l_stringBuffer, jgetf_AND(AbSqlRow__uget_sqlStrings(this)))
+                            if (jexc != 0) then
+                                break
+                            end
+                        end
+                end
+                if (jexc != 0) then
+                    break
+                end
+                l_sqlStatement = jm_toString_0(l_stringBuffer)
+                if (jexc != 0) then
+                    break
+                end
+                jm_executeSQLStatement_1__hS(this, l_sqlStatement)
+                if (jexc != 0) then
+                    break
+                end
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+                break
             end
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_put_4__hSOSU(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_FAILED_SQL_STATEMENT(this)), jm_toString_0(l_stringBuffer)), this, AbSqlRow__uget_METHOD_DELETE_WHERE(this), l_e)
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    jm_put_4__hSOSU(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), jr_strOf(l_stringBuffer)), this, AbSqlRow__uget_METHOD_UPDATE_WHERE(this), l_e)
+                    if (jexc != 0) then
+                        return 0
+                    end
+                end
+                jthrow(l_e)
                 if (jexc != 0) then
                     return 0
                 end
             end
-        end
-        if (jexc != 0) then
-            return 0
-        end
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
-def AbSqlRow__m_insert_1__pO(this, p_values)
+def AbSqlRow__m_deleteWhere_2__pSS(this, p_key, p_value)
+    l_key = 0
+    l_value = 0
+    l_stringBuffer = 0
+    l_sqlStatement = 0
+    l_e = 0
+    l_key = p_key
+    l_value = p_value
+        
+            l_stringBuffer = StringMaker__new_0()
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hS(l_stringBuffer, jgetf_DELETE(AbSqlRow__uget_sqlStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hS(l_stringBuffer, jgetf_FROM(AbSqlRow__uget_sqlStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hU__xString(l_stringBuffer, jm_getTableName_0(this))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlRow__uget_sqlStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hS(l_stringBuffer, l_key)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hS(l_stringBuffer, jgetf_EQUAL_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hS(l_stringBuffer, l_value)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
+            while true do
+                l_sqlStatement = jm_toString_0(l_stringBuffer)
+                if (jexc != 0) then
+                    break
+                end
+                jm_executeSQLStatement_1__hS(this, l_sqlStatement)
+                if (jexc != 0) then
+                    break
+                end
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlRow__uget_METHOD_DELETE_WHERE(this))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+                break
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    jm_put_4__hSOSU(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), jm_toString_0(l_stringBuffer)), this, AbSqlRow__uget_METHOD_DELETE_WHERE(this), l_e)
+                    if (jexc != 0) then
+                        return 0
+                    end
+                end
+            end
+            if (jexc != 0) then
+                return 0
+            end
+    return 0
+    return 0
+end
+def AbSqlRow__m_deleteWhere_1__pO__xHashMap(this, p_keysAndValues)
+    l_keysAndValues = 0
+    l_stringBuffer = 0
+    l_set = 0
+    l_keyArray = 0
+    l_size = 0
+    l_i = 0
+    jfirst_N80083 = 0
+    l_key = 0
+    l_value = 0
+    l_sqlStatement = 0
+    l_e = 0
+    l_keysAndValues = p_keysAndValues
+        
+            l_stringBuffer = StringMaker__new_0()
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hS(l_stringBuffer, jgetf_DELETE(AbSqlRow__uget_sqlStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hS(l_stringBuffer, jgetf_FROM(AbSqlRow__uget_sqlStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hU__xString(l_stringBuffer, jm_getTableName_0(this))
+            if (jexc != 0) then
+                return 0
+            end
+            jm_append_1__hS(l_stringBuffer, jgetf_WHERE(AbSqlRow__uget_sqlStrings(this)))
+            if (jexc != 0) then
+                return 0
+            end
+            while true do
+                l_set = jm_keySet_0(l_keysAndValues)
+                if (jexc != 0) then
+                    break
+                end
+                l_keyArray = jm_toArray_0(l_set)
+                if (jexc != 0) then
+                    break
+                end
+                l_size = jr_alen(l_keyArray)
+                l_i = 0
+                jfirst_N80083 = 1
+                while true do
+                    if (not (jfirst_N80083 != 0)) then
+                        l_i = ji((l_i + 1))
+                    end
+                    jfirst_N80083 = 0
+                    if (not (l_i < l_size)) then
+                        break
+                    end
+                    l_key = jr_aget(l_keyArray, l_i)
+                    if (jexc != 0) then
+                        break
+                    end
+                    l_value = jr_newString1(jm_get_1__hS(l_keysAndValues, l_key))
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hS(l_stringBuffer, l_key)
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hS(l_stringBuffer, jgetf_EQUAL_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hO(l_stringBuffer, jm_getValue_1__hS(this, l_value))
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hS(l_stringBuffer, jgetf_CLOSE_QUOTE(AbSqlRow__uget_sqlStrings(this)))
+                    if (jexc != 0) then
+                        break
+                    end
+                    if (l_i < ji((l_size - 1))) then
+                        jm_append_1__hS(l_stringBuffer, jgetf_AND(AbSqlRow__uget_sqlStrings(this)))
+                        if (jexc != 0) then
+                            break
+                        end
+                    end
+                end
+                if (jexc != 0) then
+                    break
+                end
+                l_sqlStatement = jm_toString_0(l_stringBuffer)
+                if (jexc != 0) then
+                    break
+                end
+                jm_executeSQLStatement_1__hS(this, l_sqlStatement)
+                if (jexc != 0) then
+                    break
+                end
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlRow__uget_METHOD_DELETE_WHERE(this))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+                break
+            end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    jm_put_4__hSOSU(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), jm_toString_0(l_stringBuffer)), this, AbSqlRow__uget_METHOD_DELETE_WHERE(this), l_e)
+                    if (jexc != 0) then
+                        return 0
+                    end
+                end
+            end
+            if (jexc != 0) then
+                return 0
+            end
+    return 0
+    return 0
+end
+def AbSqlRow__m_insert_1__pO__xBasicArrayList(this, p_values)
     l_values = 0
     l_stringBuffer = 0
     l_i = 0
-    jfirst_N78403 = 0
+    jfirst_N81156 = 0
     l_value = 0
     l_sqlStatement = 0
     l_e = 0
@@ -680,7 +685,7 @@ def AbSqlRow__m_insert_1__pO(this, p_values)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+        jm_append_1__hU__xString(l_stringBuffer, jm_getTableName_0(this))
         if (jexc != 0) then
             return 0
         end
@@ -690,12 +695,12 @@ def AbSqlRow__m_insert_1__pO(this, p_values)
         end
         while true do
             l_i = 0
-            jfirst_N78403 = 1
+            jfirst_N81156 = 1
             while true do
-                if (not (jfirst_N78403 != 0)) then
+                if (not (jfirst_N81156 != 0)) then
                     l_i = ji((l_i + 1))
                 end
-                jfirst_N78403 = 0
+                jfirst_N81156 = 0
                 if (not (l_i < ji((jm_size_0(l_values) - 1)))) then
                     break
                 end
@@ -743,8 +748,8 @@ def AbSqlRow__m_insert_1__pO(this, p_values)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_putF_3__hSOU(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlRow__uget_INSERT(this))
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_putF_3__hSOU(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_SUCCESS_SQL_STATEMENT(this), l_sqlStatement), this, AbSqlRow__uget_INSERT(this))
                 if (jexc != 0) then
                     break
                 end
@@ -754,8 +759,8 @@ def AbSqlRow__m_insert_1__pO(this, p_values)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_put_4__hSOUU(AbSqlRow__uget_logUtil(this), jr_concat(jr_strOf(AbSqlRow__uget_FAILED_SQL_STATEMENT(this)), jm_toString_0(l_stringBuffer)), this, AbSqlRow__uget_INSERT(this), l_e)
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOUU(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), jm_toString_0(l_stringBuffer)), this, AbSqlRow__uget_INSERT(this), l_e)
                 if (jexc != 0) then
                     return 0
                 end
@@ -767,7 +772,7 @@ def AbSqlRow__m_insert_1__pO(this, p_values)
     return 0
     return 0
 end
-def AbSqlRow__m_getRow_1__pO(this, p_keysAndValues)
+def AbSqlRow__m_getRow_1__pO__xHashMap(this, p_keysAndValues)
     l_keysAndValues = 0
     l_stringBuffer = 0
     l_result = 0
@@ -775,14 +780,14 @@ def AbSqlRow__m_getRow_1__pO(this, p_keysAndValues)
     l_keyArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N79760 = 0
+    jfirst_N82513 = 0
     l_key = 0
     l_value = 0
     l_sqlStatement = 0
     l_rset = 0
     l_resultSetMetaData = 0
     l_columnCount = 0
-    jfirst_N80608 = 0
+    jfirst_N83361 = 0
     l_columnName = 0
     l_field = 0
     l_e = 0
@@ -795,7 +800,7 @@ def AbSqlRow__m_getRow_1__pO(this, p_keysAndValues)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+        jm_append_1__hU__xString(l_stringBuffer, jm_getTableName_0(this))
         if (jexc != 0) then
             return 0
         end
@@ -815,12 +820,12 @@ def AbSqlRow__m_getRow_1__pO(this, p_keysAndValues)
             end
             l_size = jr_alen(l_keyArray)
             l_index = 0
-            jfirst_N79760 = 1
+            jfirst_N82513 = 1
             while true do
-                if (not (jfirst_N79760 != 0)) then
+                if (not (jfirst_N82513 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N79760 = 0
+                jfirst_N82513 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -840,7 +845,7 @@ def AbSqlRow__m_getRow_1__pO(this, p_keysAndValues)
                 if (jexc != 0) then
                     break
                 end
-                jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value)))
+                jm_append_1__hO(l_stringBuffer, jm_getValue_1__hS(this, l_value))
                 if (jexc != 0) then
                     break
                 end
@@ -862,7 +867,7 @@ def AbSqlRow__m_getRow_1__pO(this, p_keysAndValues)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(jgetf_SQL_STATEMENT_LABEL(AbSqlRow__uget_sqlStrings(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_GET_ROW(this))
                 if (jexc != 0) then
                     break
@@ -886,12 +891,12 @@ def AbSqlRow__m_getRow_1__pO(this, p_keysAndValues)
                     break
                 end
                 l_index = 1
-                jfirst_N80608 = 1
+                jfirst_N83361 = 1
                 while true do
-                    if (not (jfirst_N80608 != 0)) then
+                    if (not (jfirst_N83361 != 0)) then
                         l_index = ji((l_index + 1))
                     end
-                    jfirst_N80608 = 0
+                    jfirst_N83361 = 0
                     if (not (l_index <= l_columnCount)) then
                         break
                     end
@@ -911,31 +916,35 @@ def AbSqlRow__m_getRow_1__pO(this, p_keysAndValues)
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_ROW_VALUE_LABEL(this), jm_toString_0(l_result)), this, AbSqlRow__uget_METHOD_GET_ROW(this))
                     if (jexc != 0) then
                         break
                     end
                 end
-                return l_result
+                jreturn_N83716 = l_result
+                if jexc != 0 then break end
+                return jreturn_N83716
             end
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), AbSqlRow__uget_NO_RESULTS_IN_RESULT_SET(this), this, AbSqlRow__uget_METHOD_GET_ROW(this))
                 if (jexc != 0) then
                     break
                 end
             end
-            return 0
+            jreturn_N83860 = 0
+            if jexc != 0 then break end
+            return jreturn_N83860
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ROW(this), l_e)
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), jr_strOf(l_stringBuffer)), this, AbSqlRow__uget_METHOD_GET_ROW(this), l_e)
                 if (jexc != 0) then
                     return 0
                 end
@@ -948,14 +957,14 @@ def AbSqlRow__m_getRow_1__pO(this, p_keysAndValues)
     return 0
     return 0
 end
-def AbSqlRow__m_getRows_1__pO(this, p_keysAndValues)
+def AbSqlRow__m_getRows_1__pO__xHashMap(this, p_keysAndValues)
     l_keysAndValues = 0
     l_keysAndValues = p_keysAndValues
         return jm_getRows_2__hOS__xHashMap_String(this, l_keysAndValues, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))
     return 0
     return 0
 end
-def AbSqlRow__m_getRows_2__pOS(this, p_keysAndValues, p_more)
+def AbSqlRow__m_getRows_2__pOS__xHashMap_String(this, p_keysAndValues, p_more)
     l_keysAndValues = 0
     l_more = 0
     l_stringBuffer = 0
@@ -964,7 +973,7 @@ def AbSqlRow__m_getRows_2__pOS(this, p_keysAndValues, p_more)
     l_keyArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N81822 = 0
+    jfirst_N84575 = 0
     l_key = 0
     l_value = 0
     l_sqlStatement = 0
@@ -972,7 +981,7 @@ def AbSqlRow__m_getRows_2__pOS(this, p_keysAndValues, p_more)
     l_resultSetMetaData = 0
     l_result = 0
     l_columnCount = 0
-    jfirst_N82725 = 0
+    jfirst_N85478 = 0
     l_columnName = 0
     l_field = 0
     l_resultAsString = 0
@@ -987,7 +996,7 @@ def AbSqlRow__m_getRows_2__pOS(this, p_keysAndValues, p_more)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+        jm_append_1__hU__xString(l_stringBuffer, jm_getTableName_0(this))
         if (jexc != 0) then
             return 0
         end
@@ -1010,12 +1019,12 @@ def AbSqlRow__m_getRows_2__pOS(this, p_keysAndValues, p_more)
             end
             l_size = jr_alen(l_keyArray)
             l_index = 0
-            jfirst_N81822 = 1
+            jfirst_N84575 = 1
             while true do
-                if (not (jfirst_N81822 != 0)) then
+                if (not (jfirst_N84575 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N81822 = 0
+                jfirst_N84575 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -1035,7 +1044,7 @@ def AbSqlRow__m_getRows_2__pOS(this, p_keysAndValues, p_more)
                 if (jexc != 0) then
                     break
                 end
-                jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value)))
+                jm_append_1__hO(l_stringBuffer, jm_getValue_1__hS(this, l_value))
                 if (jexc != 0) then
                     break
                 end
@@ -1053,7 +1062,7 @@ def AbSqlRow__m_getRows_2__pOS(this, p_keysAndValues, p_more)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(jgetf_SQL_STATEMENT_LABEL(AbSqlRow__uget_sqlStrings(this)), jr_strOf(l_stringBuffer)), this, AbSqlRow__uget_METHOD_GET_ROWS(this))
                 if (jexc != 0) then
                     break
@@ -1085,12 +1094,12 @@ def AbSqlRow__m_getRows_2__pOS(this, p_keysAndValues, p_more)
                     break
                 end
                 l_index = 1
-                jfirst_N82725 = 1
+                jfirst_N85478 = 1
                 while true do
-                    if (not (jfirst_N82725 != 0)) then
+                    if (not (jfirst_N85478 != 0)) then
                         l_index = ji((l_index + 1))
                     end
-                    jfirst_N82725 = 0
+                    jfirst_N85478 = 0
                     if (not (l_index <= l_columnCount)) then
                         break
                     end
@@ -1114,7 +1123,7 @@ def AbSqlRow__m_getRows_2__pOS(this, p_keysAndValues, p_more)
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_GET_ROW(this), l_resultAsString), this, AbSqlRow__uget_METHOD_GET_ROWS(this))
                     if (jexc != 0) then
                         break
@@ -1128,14 +1137,16 @@ def AbSqlRow__m_getRows_2__pOS(this, p_keysAndValues, p_more)
             if (jexc != 0) then
                 break
             end
-            return l_rows
+            jreturn_N85943 = l_rows
+            if jexc != 0 then break end
+            return jreturn_N85943
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ROWS(this), l_e)
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), jr_strOf(l_stringBuffer)), this, AbSqlRow__uget_METHOD_GET_ROWS(this), l_e)
                 if (jexc != 0) then
                     return 0
                 end
@@ -1157,7 +1168,7 @@ def AbSqlRow__m_getAllRows_0(this)
     l_result = 0
     l_columnCount = 0
     l_index = 0
-    jfirst_N84028 = 0
+    jfirst_N86781 = 0
     l_columnName = 0
     l_field = 0
     l_e = 0
@@ -1169,12 +1180,12 @@ def AbSqlRow__m_getAllRows_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+        jm_append_1__hU__xString(l_stringBuffer, jm_getTableName_0(this))
         if (jexc != 0) then
             return 0
         end
         while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(jgetf_SQL_STATEMENT_LABEL(AbSqlRow__uget_sqlStrings(this)), jr_strOf(l_stringBuffer)), this, AbSqlRow__uget_METHOD_GET_ALL_ROWS(this))
                 if (jexc != 0) then
                     break
@@ -1206,12 +1217,12 @@ def AbSqlRow__m_getAllRows_0(this)
                     break
                 end
                 l_index = 1
-                jfirst_N84028 = 1
+                jfirst_N86781 = 1
                 while true do
-                    if (not (jfirst_N84028 != 0)) then
+                    if (not (jfirst_N86781 != 0)) then
                         l_index = ji((l_index + 1))
                     end
-                    jfirst_N84028 = 0
+                    jfirst_N86781 = 0
                     if (not (l_index <= l_columnCount)) then
                         break
                     end
@@ -1231,7 +1242,7 @@ def AbSqlRow__m_getAllRows_0(this)
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_ROW_VALUES_LABEL(this), jm_toString_0(l_result)), this, AbSqlRow__uget_METHOD_GET_ALL_ROWS(this))
                     if (jexc != 0) then
                         break
@@ -1245,14 +1256,16 @@ def AbSqlRow__m_getAllRows_0(this)
             if (jexc != 0) then
                 break
             end
-            return l_rows
+            jreturn_N87200 = l_rows
+            if jexc != 0 then break end
+            return jreturn_N87200
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ALL_ROWS(this), l_e)
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), jr_strOf(l_stringBuffer)), this, AbSqlRow__uget_METHOD_GET_ALL_ROWS(this), l_e)
                 if (jexc != 0) then
                     return 0
                 end
@@ -1265,7 +1278,7 @@ def AbSqlRow__m_getAllRows_0(this)
     return 0
     return 0
 end
-def AbSqlRow__m_getRowsWhereBetween_4__pOSSS(this, p_whereKeyValuePairs, p_betweenColumn, p_smallest, p_largest)
+def AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String(this, p_whereKeyValuePairs, p_betweenColumn, p_smallest, p_largest)
     l_whereKeyValuePairs = 0
     l_betweenColumn = 0
     l_smallest = 0
@@ -1278,7 +1291,7 @@ def AbSqlRow__m_getRowsWhereBetween_4__pOSSS(this, p_whereKeyValuePairs, p_betwe
     l_keyArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N85087 = 0
+    jfirst_N87840 = 0
     l_sqlStatement = 0
     l_rset = 0
     l_resultSetMetaData = 0
@@ -1287,7 +1300,7 @@ def AbSqlRow__m_getRowsWhereBetween_4__pOSSS(this, p_whereKeyValuePairs, p_betwe
     l_columnCount = 0
     l_columnName = 0
     l_field = 0
-    jfirst_N86329 = 0
+    jfirst_N89082 = 0
     l_e = 0
     l_whereKeyValuePairs = p_whereKeyValuePairs
     l_betweenColumn = p_betweenColumn
@@ -1301,7 +1314,7 @@ def AbSqlRow__m_getRowsWhereBetween_4__pOSSS(this, p_whereKeyValuePairs, p_betwe
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+        jm_append_1__hU__xString(l_stringBuffer, jm_getTableName_0(this))
         if (jexc != 0) then
             return 0
         end
@@ -1326,12 +1339,12 @@ def AbSqlRow__m_getRowsWhereBetween_4__pOSSS(this, p_whereKeyValuePairs, p_betwe
             end
             l_size = jr_alen(l_keyArray)
             l_index = 0
-            jfirst_N85087 = 1
+            jfirst_N87840 = 1
             while true do
-                if (not (jfirst_N85087 != 0)) then
+                if (not (jfirst_N87840 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N85087 = 0
+                jfirst_N87840 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -1351,7 +1364,7 @@ def AbSqlRow__m_getRowsWhereBetween_4__pOSSS(this, p_whereKeyValuePairs, p_betwe
                 if (jexc != 0) then
                     break
                 end
-                jm_append_1(l_stringBuffer, jr_strOf(jm_getValue_1__hS(this, l_value)))
+                jm_append_1__hO(l_stringBuffer, jm_getValue_1__hS(this, l_value))
                 if (jexc != 0) then
                     break
                 end
@@ -1407,7 +1420,7 @@ def AbSqlRow__m_getRowsWhereBetween_4__pOSSS(this, p_whereKeyValuePairs, p_betwe
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(jgetf_SQL_STATEMENT_LABEL(AbSqlRow__uget_sqlStrings(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this))
                 if (jexc != 0) then
                     break
@@ -1440,12 +1453,12 @@ def AbSqlRow__m_getRowsWhereBetween_4__pOSSS(this, p_whereKeyValuePairs, p_betwe
                     break
                 end
                 l_index = 1
-                jfirst_N86329 = 1
+                jfirst_N89082 = 1
                 while true do
-                    if (not (jfirst_N86329 != 0)) then
+                    if (not (jfirst_N89082 != 0)) then
                         l_index = ji((l_index + 1))
                     end
-                    jfirst_N86329 = 0
+                    jfirst_N89082 = 0
                     if (not (l_index <= l_columnCount)) then
                         break
                     end
@@ -1465,7 +1478,7 @@ def AbSqlRow__m_getRowsWhereBetween_4__pOSSS(this, p_whereKeyValuePairs, p_betwe
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_ROW_VALUE_LABEL(this), jm_toString_0(l_result)), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this))
                     if (jexc != 0) then
                         break
@@ -1479,14 +1492,16 @@ def AbSqlRow__m_getRowsWhereBetween_4__pOSSS(this, p_whereKeyValuePairs, p_betwe
             if (jexc != 0) then
                 break
             end
-            return l_rows
+            jreturn_N89467 = l_rows
+            if jexc != 0 then break end
+            return jreturn_N89467
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this), l_e)
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), jr_strOf(l_stringBuffer)), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this), l_e)
                 if (jexc != 0) then
                     return 0
                 end
@@ -1514,7 +1529,7 @@ def AbSqlRow__m_getRowsWhereBetween_3__pSSS(this, p_betweenColumn, p_smallest, p
     l_columnNames = 0
     l_columnCount = 0
     l_index = 0
-    jfirst_N88110 = 0
+    jfirst_N90863 = 0
     l_e = 0
     l_betweenColumn = p_betweenColumn
     l_smallest = p_smallest
@@ -1527,7 +1542,7 @@ def AbSqlRow__m_getRowsWhereBetween_3__pSSS(this, p_betweenColumn, p_smallest, p
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hU(l_stringBuffer, jm_getTableName_0(this))
+        jm_append_1__hU__xString(l_stringBuffer, jm_getTableName_0(this))
         if (jexc != 0) then
             return 0
         end
@@ -1580,7 +1595,7 @@ def AbSqlRow__m_getRowsWhereBetween_3__pSSS(this, p_betweenColumn, p_smallest, p
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(jgetf_SQL_STATEMENT_LABEL(AbSqlRow__uget_sqlStrings(this)), l_sqlStatement), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this))
                 if (jexc != 0) then
                     break
@@ -1613,12 +1628,12 @@ def AbSqlRow__m_getRowsWhereBetween_3__pSSS(this, p_betweenColumn, p_smallest, p
                     break
                 end
                 l_index = 1
-                jfirst_N88110 = 1
+                jfirst_N90863 = 1
                 while true do
-                    if (not (jfirst_N88110 != 0)) then
+                    if (not (jfirst_N90863 != 0)) then
                         l_index = ji((l_index + 1))
                     end
-                    jfirst_N88110 = 0
+                    jfirst_N90863 = 0
                     if (not (l_index <= l_columnCount)) then
                         break
                     end
@@ -1638,7 +1653,7 @@ def AbSqlRow__m_getRowsWhereBetween_3__pSSS(this, p_betweenColumn, p_smallest, p
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_ROW_VALUE_LABEL(this), jm_toString_0(l_result)), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this))
                     if (jexc != 0) then
                         break
@@ -1652,14 +1667,16 @@ def AbSqlRow__m_getRowsWhereBetween_3__pSSS(this, p_betweenColumn, p_smallest, p
             if (jexc != 0) then
                 break
             end
-            return l_rows
+            jreturn_N91248 = l_rows
+            if jexc != 0 then break end
+            return jreturn_N91248
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_put_4__hUOSU(AbSqlRow__uget_logUtil(this), jladd(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), l_stringBuffer), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this), l_e)
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_put_4__hSOSU(AbSqlRow__uget_logUtil(this), jr_concat(AbSqlRow__uget_FAILED_SQL_STATEMENT(this), jr_strOf(l_stringBuffer)), this, AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN(this), l_e)
                 if (jexc != 0) then
                     return 0
                 end

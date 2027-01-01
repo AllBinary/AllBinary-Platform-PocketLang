@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.io.file
 # jclass FileUtil extends Object
-# jfield FileUtil logUtil directory logConfigTypeFactory commonStrings streamUtil WRITE_LABEL DATA_LABEL WRITE_METHOD
+# jfield FileUtil lockObject logUtil directory logConfigTypeFactory commonStrings streamUtil WRITE_LABEL DATA_LABEL WRITE_METHOD
 FileUtil__sinit = 0
 FileUtil__sv_instance = 0
 def FileUtil__sget_instance()
@@ -40,6 +40,10 @@ def FileUtil__clinit()
     return 0
 end
 def FileUtil__initFields(this)
+    FileUtil__uset_lockObject(this, Object__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     FileUtil__uset_logUtil(this, LogUtil__s_getInstance_0())
     if (jexc != 0) then
         return 0
@@ -121,7 +125,7 @@ end
 def FileUtil__m_write_2__pOO__xInputStream_AbDataOutputStream(this, p_inputStream, p_dataOutputStream)
     l_inputStream = 0
     l_dataOutputStream = 0
-    jsave_N73292 = 0
+    jsave_N74049 = 0
     l_inputStream = p_inputStream
     l_dataOutputStream = p_dataOutputStream
         while true do
@@ -135,14 +139,14 @@ def FileUtil__m_write_2__pOO__xInputStream_AbDataOutputStream(this, p_inputStrea
             end
             break
         end
-        jsave_N73292 = jexc
+        jsave_N74049 = jexc
         jexc = 0
             jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream)
             if (jexc != 0) then
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N73292
+            jexc = jsave_N74049
         end
         if (jexc != 0) then
             return 0
@@ -150,16 +154,16 @@ def FileUtil__m_write_2__pOO__xInputStream_AbDataOutputStream(this, p_inputStrea
     return 0
     return 0
 end
-def FileUtil__m_write_3__pOOA(this, p_inputStream, p_dataOutputStream, p_buffer)
+def FileUtil__m_write_3__pOOA__xInputStream_AbDataOutputStream_byteA(this, p_inputStream, p_dataOutputStream, p_buffer)
     l_inputStream = 0
     l_dataOutputStream = 0
     l_buffer = 0
-    jsave_N73533 = 0
+    jsave_N74290 = 0
     l_inputStream = p_inputStream
     l_dataOutputStream = p_dataOutputStream
     l_buffer = p_buffer
         while true do
-            l_dataOutputStream = jm_get_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, l_buffer)
+            l_dataOutputStream = jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, l_buffer)
             if (jexc != 0) then
                 break
             end
@@ -169,14 +173,14 @@ def FileUtil__m_write_3__pOOA(this, p_inputStream, p_dataOutputStream, p_buffer)
             end
             break
         end
-        jsave_N73533 = jexc
+        jsave_N74290 = jexc
         jexc = 0
             jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream)
             if (jexc != 0) then
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N73533
+            jexc = jsave_N74290
         end
         if (jexc != 0) then
             return 0
@@ -187,7 +191,7 @@ end
 def FileUtil__m_copy_2__pOO__xAbFileInputStream_AbDataOutputStream(this, p_dataInputStream, p_dataOutputStream)
     l_dataInputStream = 0
     l_dataOutputStream = 0
-    jsave_N73781 = 0
+    jsave_N74538 = 0
     l_dataInputStream = p_dataInputStream
     l_dataOutputStream = p_dataOutputStream
         while true do
@@ -201,7 +205,7 @@ def FileUtil__m_copy_2__pOO__xAbFileInputStream_AbDataOutputStream(this, p_dataI
             end
             break
         end
-        jsave_N73781 = jexc
+        jsave_N74538 = jexc
         jexc = 0
             jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream)
             if (jexc != 0) then
@@ -212,7 +216,7 @@ def FileUtil__m_copy_2__pOO__xAbFileInputStream_AbDataOutputStream(this, p_dataI
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N73781
+            jexc = jsave_N74538
         end
         if (jexc != 0) then
             return 0
@@ -220,7 +224,7 @@ def FileUtil__m_copy_2__pOO__xAbFileInputStream_AbDataOutputStream(this, p_dataI
     return 0
     return 0
 end
-def FileUtil__m_fixPath_4__pOOOS(this, p_file, p_path, p_realPath, p_cloud)
+def FileUtil__m_fixPath_4__pOOOS__xAbFile_AbPath_AbPath_String(this, p_file, p_path, p_realPath, p_cloud)
     l_file = 0
     l_path = 0
     l_realPath = 0
@@ -259,7 +263,7 @@ def FileUtil__m_fixPath_4__pOOOS(this, p_file, p_path, p_realPath, p_cloud)
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
             jm_putF_3__hSOS(FileUtil__uget_logUtil(this), l_string, this, jr_str(jr_lit("jls_c8a563161bf26a53")))
             if (jexc != 0) then
                 return 0
@@ -273,7 +277,7 @@ def FileUtil__m_fixPath_4__pOOOS(this, p_file, p_path, p_realPath, p_cloud)
     return 0
     return 0
 end
-def FileUtil__m_copyToCloud_4__pOOOS(this, p_file, p_path, p_realPath, p_cloud)
+def FileUtil__m_copyToCloud_4__pOOOS__xAbFile_AbPath_AbPath_String(this, p_file, p_path, p_realPath, p_cloud)
     l_file = 0
     l_path = 0
     l_realPath = 0
@@ -289,7 +293,7 @@ def FileUtil__m_copyToCloud_4__pOOOS(this, p_file, p_path, p_realPath, p_cloud)
     return 0
     return 0
 end
-def FileUtil__m_copyToCloud_6__pOOOSZZ(this, p_file, p_path, p_realPath, p_cloud, p_overwriteNewer, p_overwriteAll)
+def FileUtil__m_copyToCloud_6__pOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean(this, p_file, p_path, p_realPath, p_cloud, p_overwriteNewer, p_overwriteAll)
     l_file = 0
     l_path = 0
     l_realPath = 0
@@ -320,7 +324,7 @@ def FileUtil__m_copyToCloud_6__pOOOSZZ(this, p_file, p_path, p_realPath, p_cloud
             if (not (jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this, l_file, l_outFile, l_overwriteNewer, l_overwriteAll) != 0)) then
                 return 0
             else
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
                     l_stringBuffer = StringMaker__new_0()
                     if (jexc != 0) then
                         break
@@ -368,7 +372,7 @@ def FileUtil__m_copyToCloud_6__pOOOSZZ(this, p_file, p_path, p_realPath, p_cloud
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
                 l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
                     return 0
@@ -385,7 +389,7 @@ def FileUtil__m_copyToCloud_6__pOOOSZZ(this, p_file, p_path, p_realPath, p_cloud
                 if (jexc != 0) then
                     return 0
                 end
-                jm_put_4__hSOSU(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit("jls_b4c5ce942460d27d")), l_e)
+                jm_put_4__hSOSU__xString_FileUtil_String_Exception(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit("jls_b4c5ce942460d27d")), l_e)
                 if (jexc != 0) then
                     return 0
                 end
@@ -401,7 +405,7 @@ def FileUtil__m_copyToCloud_6__pOOOSZZ(this, p_file, p_path, p_realPath, p_cloud
     return 0
     return 0
 end
-def FileUtil__m_copyToCloud_2__pOO(this, p_file, p_outFile)
+def FileUtil__m_copyToCloud_2__pOO__xAbFile_AbFile(this, p_file, p_outFile)
     l_file = 0
     l_outFile = 0
     l_file = p_file
@@ -413,7 +417,7 @@ def FileUtil__m_copyToCloud_2__pOO(this, p_file, p_outFile)
     return 0
     return 0
 end
-def FileUtil__m_copyToCloud_4__pOOZZ(this, p_file, p_outFile, p_overwriteNewer, p_overwriteAll)
+def FileUtil__m_copyToCloud_4__pOOZZ__xAbFile_AbFile_boolean_boolean(this, p_file, p_outFile, p_overwriteNewer, p_overwriteAll)
     l_file = 0
     l_outFile = 0
     l_overwriteNewer = 0
@@ -434,7 +438,7 @@ def FileUtil__m_copyToCloud_4__pOOZZ(this, p_file, p_outFile, p_overwriteNewer, 
             if (not (jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean(this, l_file, l_outFile, l_overwriteNewer, l_overwriteAll) != 0)) then
                 return 0
             else
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
                     jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
                     if (jexc != 0) then
                         break
@@ -482,7 +486,7 @@ def FileUtil__m_copyToCloud_4__pOOZZ(this, p_file, p_outFile, p_overwriteNewer, 
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
                 l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
                     return 0
@@ -499,7 +503,7 @@ def FileUtil__m_copyToCloud_4__pOOZZ(this, p_file, p_outFile, p_overwriteNewer, 
                 if (jexc != 0) then
                     return 0
                 end
-                jm_put_4__hSOSU(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit("jls_b4c5ce942460d27d")), l_e)
+                jm_put_4__hSOSU__xString_FileUtil_String_Exception(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit("jls_b4c5ce942460d27d")), l_e)
                 if (jexc != 0) then
                     return 0
                 end
@@ -515,7 +519,7 @@ def FileUtil__m_copyToCloud_4__pOOZZ(this, p_file, p_outFile, p_overwriteNewer, 
     return 0
     return 0
 end
-def FileUtil__m_copyPrepare_4__pOOZZ(this, p_fromFile, p_toFile, p_overwriteNewer, p_overwriteAll)
+def FileUtil__m_copyPrepare_4__pOOZZ__xAbFile_AbFile_boolean_boolean(this, p_fromFile, p_toFile, p_overwriteNewer, p_overwriteAll)
     l_fromFile = 0
     l_toFile = 0
     l_overwriteNewer = 0
@@ -531,7 +535,7 @@ def FileUtil__m_copyPrepare_4__pOOZZ(this, p_fromFile, p_toFile, p_overwriteNewe
                 return 0
             end
             if (l_overwriteAll != 0) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
                     jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
                     if (jexc != 0) then
                         return 0
@@ -558,7 +562,7 @@ def FileUtil__m_copyPrepare_4__pOOZZ(this, p_fromFile, p_toFile, p_overwriteNewe
                     return 0
                 end
             elif ((jm_lastModified_0(l_toFile) < jm_lastModified_0(l_fromFile)) and (l_overwriteNewer != 0)) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
                     jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
                     if (jexc != 0) then
                         return 0
@@ -597,7 +601,7 @@ def FileUtil__m_copyPrepare_4__pOOZZ(this, p_fromFile, p_toFile, p_overwriteNewe
                     return 0
                 end
             else
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
                     jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer))
                     if (jexc != 0) then
                         return 0
@@ -642,7 +646,7 @@ def FileUtil__m_copyPrepare_4__pOOZZ(this, p_fromFile, p_toFile, p_overwriteNewe
     return 0
     return 0
 end
-def FileUtil__m_copyFile_2__pOO(this, p_fromFile, p_toFile)
+def FileUtil__m_copyFile_2__pOO__xAbFile_AbFile(this, p_fromFile, p_toFile)
     l_fromFile = 0
     l_toFile = 0
     l_fromFile = p_fromFile
@@ -654,7 +658,7 @@ def FileUtil__m_copyFile_2__pOO(this, p_fromFile, p_toFile)
     return 0
     return 0
 end
-def FileUtil__m_copyFile_4__pOOZZ(this, p_fromFile, p_toFile, p_overwriteNewer, p_overwriteAll)
+def FileUtil__m_copyFile_4__pOOZZ__xAbFile_AbFile_boolean_boolean(this, p_fromFile, p_toFile, p_overwriteNewer, p_overwriteAll)
     l_fromFile = 0
     l_toFile = 0
     l_overwriteNewer = 0
@@ -668,7 +672,7 @@ def FileUtil__m_copyFile_4__pOOZZ(this, p_fromFile, p_toFile, p_overwriteNewer, 
     l_overwriteNewer = p_overwriteNewer
     l_overwriteAll = p_overwriteAll
         while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
                 l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
                     break
@@ -677,7 +681,7 @@ def FileUtil__m_copyFile_4__pOOZZ(this, p_fromFile, p_toFile, p_overwriteNewer, 
                 if (jexc != 0) then
                     break
                 end
-                jm_appendlong_1__hI(l_stringBuffer, jm_length_0(l_fromFile))
+                jm_appendlong_1__hL(l_stringBuffer, jm_length_0(l_fromFile))
                 if (jexc != 0) then
                     break
                 end
@@ -722,7 +726,7 @@ def FileUtil__m_copyFile_4__pOOZZ(this, p_fromFile, p_toFile, p_overwriteNewer, 
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
                 l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
                     return 0
@@ -743,7 +747,7 @@ def FileUtil__m_copyFile_4__pOOZZ(this, p_fromFile, p_toFile, p_overwriteNewer, 
                 if (jexc != 0) then
                     return 0
                 end
-                jm_put_4__hSOSU(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit("jls_c332f9167eff1627")), l_e)
+                jm_put_4__hSOSU__xString_FileUtil_String_Exception(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit("jls_c332f9167eff1627")), l_e)
                 if (jexc != 0) then
                     return 0
                 end
@@ -798,7 +802,7 @@ def FileUtil__s_getNewDirectory_1__pO(p_fromFile)
     return 0
     return 0
 end
-def FileUtil__m_copyDirectoryPortion_6__pOOZZII(this, p_fromDirectoryAbPath, p_toDirectoryAbPath, p_overwriteNewer, p_overwriteAll, p_current, p_total)
+def FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_int(this, p_fromDirectoryAbPath, p_toDirectoryAbPath, p_overwriteNewer, p_overwriteAll, p_current, p_total)
     l_fromDirectoryAbPath = 0
     l_toDirectoryAbPath = 0
     l_overwriteNewer = 0
@@ -814,7 +818,7 @@ def FileUtil__m_copyDirectoryPortion_6__pOOZZII(this, p_fromDirectoryAbPath, p_t
     l_end = 0
     l_nextFile = 0
     l_index = 0
-    jfirst_N80906 = 0
+    jfirst_N81663 = 0
     l_path = 0
     l_beginIndex = 0
     l_newPath = 0
@@ -885,7 +889,7 @@ def FileUtil__m_copyDirectoryPortion_6__pOOZZII(this, p_fromDirectoryAbPath, p_t
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
             jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit("jls_76b78b5acbbe08d2")))
             if (jexc != 0) then
                 return 0
@@ -893,12 +897,12 @@ def FileUtil__m_copyDirectoryPortion_6__pOOZZII(this, p_fromDirectoryAbPath, p_t
         end
         l_nextFile = 0
         l_index = l_start
-        jfirst_N80906 = 1
+        jfirst_N81663 = 1
         while true do
-            if (not (jfirst_N80906 != 0)) then
+            if (not (jfirst_N81663 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N80906 = 0
+            jfirst_N81663 = 0
             if (not (l_index < l_end)) then
                 break
             end
@@ -942,7 +946,7 @@ def FileUtil__m_copyDirectoryPortion_6__pOOZZII(this, p_fromDirectoryAbPath, p_t
     return 0
     return 0
 end
-def FileUtil__m_copyDirectory_2__pOO(this, p_fromFile, p_to)
+def FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile(this, p_fromFile, p_to)
     l_fromFile = 0
     l_to = 0
     l_stringBuffer = 0
@@ -952,12 +956,12 @@ def FileUtil__m_copyDirectory_2__pOO(this, p_fromFile, p_to)
     l_size = 0
     l_file = 0
     l_index = 0
-    jfirst_N82824 = 0
+    jfirst_N83581 = 0
     l_e = 0
     l_fromFile = p_fromFile
     l_to = p_to
         while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
                 l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
                     break
@@ -997,12 +1001,12 @@ def FileUtil__m_copyDirectory_2__pOO(this, p_fromFile, p_to)
                     break
                 end
             end
-            l_fileArray = FileWrapperUtil__s_wrapFiles_1__hU(jm_listFiles_0(l_fromFile))
+            l_fileArray = FileWrapperUtil__s_wrapFiles_1__hU__xAnyA(jm_listFiles_0(l_fromFile))
             if (jexc != 0) then
                 break
             end
             l_size = jr_alen(l_fileArray)
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
                 l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
                     break
@@ -1038,12 +1042,12 @@ def FileUtil__m_copyDirectory_2__pOO(this, p_fromFile, p_to)
             end
             l_file = 0
             l_index = 0
-            jfirst_N82824 = 1
+            jfirst_N83581 = 1
             while true do
-                if (not (jfirst_N82824 != 0)) then
+                if (not (jfirst_N83581 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N82824 = 0
+                jfirst_N83581 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -1052,12 +1056,12 @@ def FileUtil__m_copyDirectory_2__pOO(this, p_fromFile, p_to)
                     break
                 end
                 if (jm_isFile_0(l_file) != 0) then
-                    jm_copyFile_2__hOU(this, l_file, AbFile__s_createAbFilePathAndName_2__hSS(jm_toString_0(l_newDirectoryAbPath), jm_getName_0(l_file)))
+                    jm_copyFile_2__hOU__xAbFile_AbFile(this, l_file, AbFile__s_createAbFilePathAndName_2__hSS(jm_toString_0(l_newDirectoryAbPath), jm_getName_0(l_file)))
                     if (jexc != 0) then
                         break
                     end
                 elif (jm_isDirectory_0(l_file) != 0) then
-                    jm_copyDirectory_2__hOU(this, l_file, AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_newDirectoryAbPath))
+                    jm_copyDirectory_2__hOU__xAbFile_AbFile(this, l_file, AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_newDirectoryAbPath))
                     if (jexc != 0) then
                         break
                     end
@@ -1076,7 +1080,7 @@ def FileUtil__m_copyDirectory_2__pOO(this, p_fromFile, p_to)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
                 l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
                     return 0
@@ -1097,7 +1101,7 @@ def FileUtil__m_copyDirectory_2__pOO(this, p_fromFile, p_to)
                 if (jexc != 0) then
                     return 0
                 end
-                jm_put_4__hSOSU(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit("jls_7204a4a0a245d2a4")), l_e)
+                jm_put_4__hSOSU__xString_FileUtil_String_Exception(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_str(jr_lit("jls_7204a4a0a245d2a4")), l_e)
                 if (jexc != 0) then
                     return 0
                 end
@@ -1123,275 +1127,278 @@ def FileUtil__m_copy_2__pOO__xAbPath_AbPath(this, p_fromAbPath, p_to)
     l_file = 0
     l_fileArray = 0
     l_index = 0
-    jfirst_N84714 = 0
+    jfirst_N85479 = 0
     l_aFile = 0
     l_e = 0
     l_fromAbPath = p_fromAbPath
     l_to = p_to
-        l_COPY = jr_str(jr_lit("jls_7f8615ad1d00bf74"))
-        while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
-                l_stringBuffer = StringMaker__new_0()
+        
+            l_COPY = jr_str(jr_lit("jls_7f8615ad1d00bf74"))
+            while true do
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+                    l_stringBuffer = StringMaker__new_0()
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_a17c1cc7f1ab554d")))
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hS(l_stringBuffer, jm_toString_0(l_fromAbPath))
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1103767f1c8dad6f")))
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_append_1__hS(l_stringBuffer, jm_toString_0(l_to))
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY)
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+                if (l_fromAbPath == 0) then
+                    jthrow(Exception__new_1(jr_str(jr_lit("jls_335d8c6c747d8d64"))))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+                if (l_to == 0) then
+                    jthrow(Exception__new_1(jr_str(jr_lit("jls_ee57af0ca69cb743"))))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+                l_fromLocationFile = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_fromAbPath)
                 if (jexc != 0) then
                     break
                 end
-                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_a17c1cc7f1ab554d")))
+                l_toLocationFile = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_to)
                 if (jexc != 0) then
                     break
                 end
-                jm_append_1__hS(l_stringBuffer, jm_toString_0(l_fromAbPath))
-                if (jexc != 0) then
-                    break
+                if (jm_isFile_0(l_fromLocationFile) != 0) then
+                    if (jm_isDirectory_0(l_toLocationFile) != 0) then
+                        l_file = AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_toLocationFile, jm_getName_0(l_fromLocationFile))
+                        if (jexc != 0) then
+                            break
+                        end
+                        jm_copyFile_2__hOO__xAbFile_AbFile(this, l_fromLocationFile, l_file)
+                        if (jexc != 0) then
+                            break
+                        end
+                        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+                            l_stringBuffer = StringMaker__new_0()
+                            if (jexc != 0) then
+                                break
+                            end
+                            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_94ca99bf997ff1a1")))
+                            if (jexc != 0) then
+                                break
+                            end
+                            jm_append_1__hS(l_stringBuffer, jm_getName_0(l_fromLocationFile))
+                            if (jexc != 0) then
+                                break
+                            end
+                            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_28143d9655da1b13")))
+                            if (jexc != 0) then
+                                break
+                            end
+                            jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_fromLocationFile))
+                            if (jexc != 0) then
+                                break
+                            end
+                            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1103767f1c8dad6f")))
+                            if (jexc != 0) then
+                                break
+                            end
+                            jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_toLocationFile))
+                            if (jexc != 0) then
+                                break
+                            end
+                            jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY)
+                            if (jexc != 0) then
+                                break
+                            end
+                        end
+                    else
+                        jm_copyFile_2__hOO__xAbFile_AbFile(this, l_fromLocationFile, l_toLocationFile)
+                        if (jexc != 0) then
+                            break
+                        end
+                        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+                            l_stringBuffer = StringMaker__new_0()
+                            if (jexc != 0) then
+                                break
+                            end
+                            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_4cfb177eb73b5e7e")))
+                            if (jexc != 0) then
+                                break
+                            end
+                            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_28143d9655da1b13")))
+                            if (jexc != 0) then
+                                break
+                            end
+                            jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_fromLocationFile))
+                            if (jexc != 0) then
+                                break
+                            end
+                            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1103767f1c8dad6f")))
+                            if (jexc != 0) then
+                                break
+                            end
+                            jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_toLocationFile))
+                            if (jexc != 0) then
+                                break
+                            end
+                            jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY)
+                            if (jexc != 0) then
+                                break
+                            end
+                        end
+                    end
+                elif ((jm_isDirectory_0(l_fromLocationFile) != 0) and (jm_isDirectory_0(l_toLocationFile) != 0)) then
+                    if (jm_charAt_1__hI(jm_toFileSystemString_0(l_fromAbPath), ji((jm_length_0(jm_toFileSystemString_0(l_fromAbPath)) - 1))) == File__sget_separatorChar()) then
+                        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+                            jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jr_str(jr_lit("jls_ec0e88a9db4f6a95")), FileUtil__s_getInstance_0(), l_COPY)
+                            if (jexc != 0) then
+                                break
+                            end
+                        end
+                        l_fileArray = FileWrapperUtil__s_wrapFiles_1__hU__xAnyA(jm_listFiles_0(l_fromLocationFile))
+                        if (jexc != 0) then
+                            break
+                        end
+                        l_index = 0
+                        jfirst_N85479 = 1
+                        while true do
+                            if (not (jfirst_N85479 != 0)) then
+                                l_index = ji((l_index + 1))
+                            end
+                            jfirst_N85479 = 0
+                            if (not (l_index < jr_alen(l_fileArray))) then
+                                break
+                            end
+                            l_file = jr_aget(l_fileArray, l_index)
+                            if (jexc != 0) then
+                                break
+                            end
+                            if (jm_isFile_0(l_file) != 0) then
+                                l_aFile = AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_toLocationFile, jm_getName_0(l_file))
+                                if (jexc != 0) then
+                                    break
+                                end
+                                jm_copyFile_2__hOO__xAbFile_AbFile(this, l_file, l_aFile)
+                                if (jexc != 0) then
+                                    break
+                                end
+                            elif (jm_isDirectory_0(l_file) != 0) then
+                                jm_copyDirectory_2__hOO__xAbFile_AbFile(this, l_file, l_toLocationFile)
+                                if (jexc != 0) then
+                                    break
+                                end
+                            else
+                                jthrow(Exception__new_1(jr_str(jr_lit("jls_5b625af082b015fa"))))
+                                if (jexc != 0) then
+                                    break
+                                end
+                            end
+                        end
+                        if (jexc != 0) then
+                            break
+                        end
+                        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+                            jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jr_str(jr_lit("jls_2d0707e6a6845327")), FileUtil__s_getInstance_0(), l_COPY)
+                            if (jexc != 0) then
+                                break
+                            end
+                        end
+                    else
+                        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+                            jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jr_str(jr_lit("jls_e77e0c348e88053c")), FileUtil__s_getInstance_0(), l_COPY)
+                            if (jexc != 0) then
+                                break
+                            end
+                        end
+                        jm_copyDirectory_2__hOO__xAbFile_AbFile(this, l_fromLocationFile, l_toLocationFile)
+                        if (jexc != 0) then
+                            break
+                        end
+                        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+                            jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jr_str(jr_lit("jls_3e7a8ab991995c6d")), FileUtil__s_getInstance_0(), l_COPY)
+                            if (jexc != 0) then
+                                break
+                            end
+                        end
+                    end
                 end
-                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1103767f1c8dad6f")))
-                if (jexc != 0) then
-                    break
-                end
-                jm_append_1__hS(l_stringBuffer, jm_toString_0(l_to))
-                if (jexc != 0) then
-                    break
-                end
-                jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY)
-                if (jexc != 0) then
-                    break
-                end
-            end
-            if (l_fromAbPath == 0) then
-                jthrow(Exception__new_1(jr_str(jr_lit("jls_335d8c6c747d8d64"))))
-                if (jexc != 0) then
-                    break
-                end
-            end
-            if (l_to == 0) then
-                jthrow(Exception__new_1(jr_str(jr_lit("jls_ee57af0ca69cb743"))))
-                if (jexc != 0) then
-                    break
-                end
-            end
-            l_fromLocationFile = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_fromAbPath)
-            if (jexc != 0) then
+                jreturn_N86804 = 1
+                if jexc != 0 then break end
+                return jreturn_N86804
                 break
             end
-            l_toLocationFile = AbFile__s_createAbFileFromAbPath_1__hO__xAbPath(l_to)
-            if (jexc != 0) then
-                break
-            end
-            if (jm_isFile_0(l_fromLocationFile) != 0) then
-                if (jm_isDirectory_0(l_toLocationFile) != 0) then
-                    l_file = AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_toLocationFile, jm_getName_0(l_fromLocationFile))
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
+                    l_stringBuffer = StringMaker__new_0()
                     if (jexc != 0) then
-                        break
+                        return 0
                     end
-                    jm_copyFile_2__hOO__xAbFile_AbFile(this, l_fromLocationFile, l_file)
+                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_4d2c8fb25e7bc701")))
                     if (jexc != 0) then
-                        break
+                        return 0
                     end
-                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
-                        l_stringBuffer = StringMaker__new_0()
-                        if (jexc != 0) then
-                            break
-                        end
-                        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_94ca99bf997ff1a1")))
-                        if (jexc != 0) then
-                            break
-                        end
-                        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_fromLocationFile))
-                        if (jexc != 0) then
-                            break
-                        end
-                        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_28143d9655da1b13")))
-                        if (jexc != 0) then
-                            break
-                        end
-                        jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_fromLocationFile))
-                        if (jexc != 0) then
-                            break
-                        end
-                        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1103767f1c8dad6f")))
-                        if (jexc != 0) then
-                            break
-                        end
-                        jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_toLocationFile))
-                        if (jexc != 0) then
-                            break
-                        end
-                        jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY)
-                        if (jexc != 0) then
-                            break
-                        end
-                    end
-                else
-                    jm_copyFile_2__hOO__xAbFile_AbFile(this, l_fromLocationFile, l_toLocationFile)
+                    jm_append_1__hS(l_stringBuffer, jm_toString_0(l_fromAbPath))
                     if (jexc != 0) then
-                        break
+                        return 0
                     end
-                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
-                        l_stringBuffer = StringMaker__new_0()
-                        if (jexc != 0) then
-                            break
-                        end
-                        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_4cfb177eb73b5e7e")))
-                        if (jexc != 0) then
-                            break
-                        end
-                        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_28143d9655da1b13")))
-                        if (jexc != 0) then
-                            break
-                        end
-                        jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_fromLocationFile))
-                        if (jexc != 0) then
-                            break
-                        end
-                        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1103767f1c8dad6f")))
-                        if (jexc != 0) then
-                            break
-                        end
-                        jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_toLocationFile))
-                        if (jexc != 0) then
-                            break
-                        end
-                        jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY)
-                        if (jexc != 0) then
-                            break
-                        end
-                    end
-                end
-            elif ((jm_isDirectory_0(l_fromLocationFile) != 0) and (jm_isDirectory_0(l_toLocationFile) != 0)) then
-                if (jm_charAt_1__hI(jm_toFileSystemString_0(l_fromAbPath), ji((jm_length_0(jm_toFileSystemString_0(l_fromAbPath)) - 1))) == File__sget_separatorChar()) then
-                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
-                        jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jr_str(jr_lit("jls_ec0e88a9db4f6a95")), FileUtil__s_getInstance_0(), l_COPY)
-                        if (jexc != 0) then
-                            break
-                        end
-                    end
-                    l_fileArray = FileWrapperUtil__s_wrapFiles_1__hU(jm_listFiles_0(l_fromLocationFile))
+                    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1103767f1c8dad6f")))
                     if (jexc != 0) then
-                        break
+                        return 0
                     end
-                    l_index = 0
-                    jfirst_N84714 = 1
-                    while true do
-                        if (not (jfirst_N84714 != 0)) then
-                            l_index = ji((l_index + 1))
-                        end
-                        jfirst_N84714 = 0
-                        if (not (l_index < jr_alen(l_fileArray))) then
-                            break
-                        end
-                        l_file = jr_aget(l_fileArray, l_index)
-                        if (jexc != 0) then
-                            break
-                        end
-                        if (jm_isFile_0(l_file) != 0) then
-                            l_aFile = AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_toLocationFile, jm_getName_0(l_file))
-                            if (jexc != 0) then
-                                break
-                            end
-                            jm_copyFile_2__hOO__xAbFile_AbFile(this, l_file, l_aFile)
-                            if (jexc != 0) then
-                                break
-                            end
-                        elif (jm_isDirectory_0(l_file) != 0) then
-                            jm_copyDirectory_2__hOO__xAbFile_AbFile(this, l_file, l_toLocationFile)
-                            if (jexc != 0) then
-                                break
-                            end
-                        else
-                            jthrow(Exception__new_1(jr_str(jr_lit("jls_5b625af082b015fa"))))
-                            if (jexc != 0) then
-                                break
-                            end
-                        end
-                    end
+                    jm_append_1__hS(l_stringBuffer, jm_toString_0(l_to))
                     if (jexc != 0) then
-                        break
+                        return 0
                     end
-                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
-                        jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jr_str(jr_lit("jls_2d0707e6a6845327")), FileUtil__s_getInstance_0(), l_COPY)
-                        if (jexc != 0) then
-                            break
-                        end
-                    end
-                else
-                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
-                        jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jr_str(jr_lit("jls_e77e0c348e88053c")), FileUtil__s_getInstance_0(), l_COPY)
-                        if (jexc != 0) then
-                            break
-                        end
-                    end
-                    jm_copyDirectory_2__hOO__xAbFile_AbFile(this, l_fromLocationFile, l_toLocationFile)
+                    jm_put_4__hSOSU__xString_FileUtil_String_Exception(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY, l_e)
                     if (jexc != 0) then
-                        break
-                    end
-                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
-                        jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jr_str(jr_lit("jls_3e7a8ab991995c6d")), FileUtil__s_getInstance_0(), l_COPY)
-                        if (jexc != 0) then
-                            break
-                        end
+                        return 0
                     end
                 end
-            end
-            return 1
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this))) != 0) then
-                l_stringBuffer = StringMaker__new_0()
-                if (jexc != 0) then
-                    return 0
-                end
-                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_4d2c8fb25e7bc701")))
-                if (jexc != 0) then
-                    return 0
-                end
-                jm_append_1__hS(l_stringBuffer, jm_toString_0(l_fromAbPath))
-                if (jexc != 0) then
-                    return 0
-                end
-                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1103767f1c8dad6f")))
-                if (jexc != 0) then
-                    return 0
-                end
-                jm_append_1__hS(l_stringBuffer, jm_toString_0(l_to))
-                if (jexc != 0) then
-                    return 0
-                end
-                jm_put_4__hSOSU(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY, l_e)
+                jthrow(l_e)
                 if (jexc != 0) then
                     return 0
                 end
             end
-            jthrow(l_e)
             if (jexc != 0) then
                 return 0
             end
-        end
-        if (jexc != 0) then
-            return 0
-        end
     return 0
     return 0
 end
-def FileUtil__m_shouldSkip_2__pOA(this, p_file, p_skipFiles)
+def FileUtil__m_shouldSkip_2__pOA__xAbFile_StringA(this, p_file, p_skipFiles)
     l_file = 0
     l_skipFiles = 0
     l_size = 0
     l_skipFile = 0
     l_index = 0
-    jfirst_N86563 = 0
+    jfirst_N87338 = 0
     l_file = p_file
     l_skipFiles = p_skipFiles
         l_size = jr_alen(l_skipFiles)
         l_skipFile = 0
         l_index = 0
-        jfirst_N86563 = 1
+        jfirst_N87338 = 1
         while true do
-            if (not (jfirst_N86563 != 0)) then
+            if (not (jfirst_N87338 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N86563 = 0
+            jfirst_N87338 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -1416,7 +1423,7 @@ def FileUtil__m_write_2__pSS(this, p_filePath, p_string)
     l_dataOutputStream = 0
     l_fileInputStreamFactory = 0
     l_fileOutputStream = 0
-    jsave_N86975 = 0
+    jsave_N87750 = 0
     l_filePath = p_filePath
     l_string = p_string
         l_dataOutputStream = 0
@@ -1437,7 +1444,7 @@ def FileUtil__m_write_2__pSS(this, p_filePath, p_string)
             if (jexc != 0) then
                 break
             end
-            jm_write_3__hUII(l_dataOutputStream, jm_getBytes_0(l_string), 0, jm_length_0(l_string))
+            jm_write_3__hUII__xbyteA_int_int(l_dataOutputStream, jm_getBytes_0(l_string), 0, jm_length_0(l_string))
             if (jexc != 0) then
                 break
             end
@@ -1447,14 +1454,14 @@ def FileUtil__m_write_2__pSS(this, p_filePath, p_string)
             end
             break
         end
-        jsave_N86975 = jexc
+        jsave_N87750 = jexc
         jexc = 0
             jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_dataOutputStream)
             if (jexc != 0) then
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N86975
+            jexc = jsave_N87750
         end
         if (jexc != 0) then
             return 0
@@ -1462,14 +1469,14 @@ def FileUtil__m_write_2__pSS(this, p_filePath, p_string)
     return 0
     return 0
 end
-def FileUtil__m_loadFileAsList_3__pOIA(this, p_file, p_max, p_byteArray1)
+def FileUtil__m_loadFileAsList_3__pOIA__xAbFile_int_byteA(this, p_file, p_max, p_byteArray1)
     l_file = 0
     l_max = 0
     l_byteArray1 = 0
     l_file = p_file
     l_max = p_max
     l_byteArray1 = p_byteArray1
-        return jm_loadFileAsList_3__hOIA(FileUtil2__s_getInstance_0(), l_file, l_max, l_byteArray1)
+        return jm_loadFileAsList_3__hOIA__xAbFile_int_byteA(FileUtil2__s_getInstance_0(), l_file, l_max, l_byteArray1)
     return 0
     return 0
 end

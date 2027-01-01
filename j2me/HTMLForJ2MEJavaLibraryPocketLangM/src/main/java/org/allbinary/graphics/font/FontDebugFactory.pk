@@ -67,7 +67,7 @@ def FontDebugFactory__s_getInstance_0()
     return 0
     return 0
 end
-def FontDebugFactory__m_setFont_2__pOO(this, p_font, p_graphics)
+def FontDebugFactory__m_setFont_2__pOO__xFont_Graphics(this, p_font, p_graphics)
     l_font = 0
     l_graphics = 0
     l_font = p_font

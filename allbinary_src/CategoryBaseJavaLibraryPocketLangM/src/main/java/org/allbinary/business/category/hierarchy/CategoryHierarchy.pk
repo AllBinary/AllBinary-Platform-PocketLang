@@ -158,14 +158,14 @@ def CategoryHierarchy__m_setLevel_1__pI(this, p_level)
     return 0
     return 0
 end
-def CategoryHierarchy__m_setParent_1__pO(this, p_categoryInterface)
+def CategoryHierarchy__m_setParent_1__pO__xCategoryInterface(this, p_categoryInterface)
     l_categoryInterface = 0
     l_categoryInterface = p_categoryInterface
         CategoryHierarchy__uset_parentCategoryInterface(this, l_categoryInterface)
     return 0
     return 0
 end
-def CategoryHierarchy__m_setRoot_1__pO(this, p_categoryInterface)
+def CategoryHierarchy__m_setRoot_1__pO__xCategoryInterface(this, p_categoryInterface)
     l_categoryInterface = 0
     l_categoryInterface = p_categoryInterface
         CategoryHierarchy__uset_rootCategoryInterface(this, l_categoryInterface)

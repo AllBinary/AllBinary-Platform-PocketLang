@@ -65,14 +65,14 @@ def AdvertisementAreaConstraints__new_1(p_document)
     return this
     return 0
 end
-def AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO(this, p_displayInBrowserContraintsInterface)
+def AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO__xDisplayInBrowserContraintsInterface(this, p_displayInBrowserContraintsInterface)
     l_displayInBrowserContraintsInterface = 0
     l_displayInBrowserContraintsInterface = p_displayInBrowserContraintsInterface
         AdvertisementAreaConstraints__uset_displayInBrowserContraintsInterface(this, l_displayInBrowserContraintsInterface)
     return 0
     return 0
 end
-def AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO(this, p_twoDimensionConstraintsInterface)
+def AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO__xTwoDimensionalConstraintInterface(this, p_twoDimensionConstraintsInterface)
     l_twoDimensionConstraintsInterface = 0
     l_twoDimensionConstraintsInterface = p_twoDimensionConstraintsInterface
         AdvertisementAreaConstraints__uset_twoDimensionConstraintsInterface(this, l_twoDimensionConstraintsInterface)

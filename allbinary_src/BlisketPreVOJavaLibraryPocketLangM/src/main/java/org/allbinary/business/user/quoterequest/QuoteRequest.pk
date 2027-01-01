@@ -81,7 +81,7 @@ def QuoteRequest__init_2(this, p_userName, p_request)
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(QuoteRequest__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_9fa6ef7ef5091ee0")), jr_strOf(jm_toHashMap_0(this))), this, jgetf_CONSTRUCTOR(QuoteRequest__uget_commonStrings(this)))
             if (jexc != 0) then
                 return 0
@@ -142,7 +142,7 @@ def QuoteRequest__init_1(this, p_hashMap)
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(QuoteRequest__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_9fa6ef7ef5091ee0")), jr_strOf(jm_toHashMap_0(this))), this, jgetf_CONSTRUCTOR(QuoteRequest__uget_commonStrings(this)))
             if (jexc != 0) then
                 return 0
@@ -185,13 +185,15 @@ def QuoteRequest__m_isValid_0(this)
             if (((QuoteRequest__uget_comments(this) == 0) or (jm_length_0(QuoteRequest__uget_comments(this)) < 0)) or (jm_length_0(QuoteRequest__uget_comments(this)) > AbSqlData__sget_MAXBLOB())) then
                 l_valid = 0
             end
-            return l_valid
+            jreturn_N75576 = l_valid
+            if jexc != 0 then break end
+            return jreturn_N75576
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(QuoteRequest__uget_logUtil(this), jr_str(jr_lit("jls_c123a8d84bcd477d")), this, jgetf_IS_VALID(QuoteRequest__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -249,13 +251,15 @@ def QuoteRequest__m_validationInfo_0(this)
                     break
                 end
             end
-            return jm_toString_0(l_stringBuffer)
+            jreturn_N76789 = jm_toString_0(l_stringBuffer)
+            if jexc != 0 then break end
+            return jreturn_N76789
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(QuoteRequest__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
                 if (jexc != 0) then
                     return 0

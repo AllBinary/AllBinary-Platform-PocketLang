@@ -120,7 +120,7 @@ def InventoryItemView__m_getFormData_0(this)
     l_pathData = 0
     l_pathUtil = 0
     l_stringBuffer = 0
-        jm_setRequestHashMap_1__hU(this, jm_toHashMap_0(MultipartRequestParams__new_1(InventoryItemView__uget_request(this))))
+        jm_setRequestHashMap_1__hU__xHashMap(this, jm_toHashMap_0(MultipartRequestParams__new_1(InventoryItemView__uget_request(this))))
         if (jexc != 0) then
             return 0
         end
@@ -151,7 +151,7 @@ def InventoryItemView__m_getFormData_0(this)
                 if (jexc != 0) then
                     return 0
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     l_stringBuffer = StringMaker__new_0()
                     if (jexc != 0) then
                         return 0
@@ -191,7 +191,7 @@ def InventoryItemView__m_addDomNodeInterfaces_0(this)
     l_downloadableItem = 0
     l_size = 0
     l_index = 0
-    jfirst_N76517 = 0
+    jfirst_N77681 = 0
         l_vector = BasicArrayListD__new_0()
         if (jexc != 0) then
             return 0
@@ -202,12 +202,12 @@ def InventoryItemView__m_addDomNodeInterfaces_0(this)
             return 0
         end
         l_index = 0
-        jfirst_N76517 = 1
+        jfirst_N77681 = 1
         while true do
-            if (not (jfirst_N76517 != 0)) then
+            if (not (jfirst_N77681 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N76517 = 0
+            jfirst_N77681 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -242,13 +242,15 @@ def InventoryItemView__m_view_0(this)
             if (jexc != 0) then
                 break
             end
-            return HttpStoreComponentView__m_view_0(this)
+            jreturn_N78005 = HttpStoreComponentView__m_view_0(this)
+            if jexc != 0 then break end
+            return jreturn_N78005
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(InventoryItemView__uget_logUtil(this), jgetf_EXCEPTION(InventoryItemView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -270,7 +272,7 @@ def InventoryItemView__m_processImageFiles_0(this)
     l_fieldNameArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N77216 = 0
+    jfirst_N78380 = 0
     l_fieldName = 0
     l_storeFrontInterface = 0
     l_inventoryUploadMediaUtil = 0
@@ -285,12 +287,12 @@ def InventoryItemView__m_processImageFiles_0(this)
         end
         l_size = jr_alen(l_fieldNameArray)
         l_index = 0
-        jfirst_N77216 = 1
+        jfirst_N78380 = 1
         while true do
-            if (not (jfirst_N77216 != 0)) then
+            if (not (jfirst_N78380 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N77216 = 0
+            jfirst_N78380 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -323,7 +325,7 @@ def InventoryItemView__m_processImageFiles_0(this)
     return 0
     return 0
 end
-def InventoryItemView__m_setRequestHashMap_1__pO(this, p_requestHashMap)
+def InventoryItemView__m_setRequestHashMap_1__pO__xHashMap(this, p_requestHashMap)
     l_requestHashMap = 0
     l_requestHashMap = p_requestHashMap
         InventoryItemView__uset_requestHashMap(this, l_requestHashMap)

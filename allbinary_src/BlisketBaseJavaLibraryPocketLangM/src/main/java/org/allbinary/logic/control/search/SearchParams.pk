@@ -215,7 +215,7 @@ def SearchParams__m_getEndPageInt_0(this)
     return 0
     return 0
 end
-def SearchParams__m_getParamsNode_1__pO(this, p_document)
+def SearchParams__m_getParamsNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_paramsNode = 0
     l_document = p_document
@@ -243,14 +243,14 @@ def SearchParams__m_getParamsNode_1__pO(this, p_document)
     return 0
     return 0
 end
-def SearchParams__m_getFieldsNode_1__pO(this, p_document)
+def SearchParams__m_getFieldsNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_fieldsNode = 0
     l_set = 0
     l_searchValueArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N70871 = 0
+    jfirst_N73223 = 0
     l_key = 0
     l_searchValue = 0
     l_document = p_document
@@ -268,12 +268,12 @@ def SearchParams__m_getFieldsNode_1__pO(this, p_document)
         end
         l_size = jr_alen(l_searchValueArray)
         l_index = 0
-        jfirst_N70871 = 1
+        jfirst_N73223 = 1
         while true do
-            if (not (jfirst_N70871 != 0)) then
+            if (not (jfirst_N73223 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70871 = 0
+            jfirst_N73223 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -285,7 +285,7 @@ def SearchParams__m_getFieldsNode_1__pO(this, p_document)
             if (jexc != 0) then
                 break
             end
-            jm_appendChild_1__hU(l_fieldsNode, ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, SearchData__sget_FIELD(), l_key, ToDomHelper__s_convertNull_1__hS(l_searchValue)))
+            jm_appendChild_1__hU__xNode(l_fieldsNode, ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String(l_document, SearchData__sget_FIELD(), l_key, ToDomHelper__s_convertNull_1__hS(l_searchValue)))
             if (jexc != 0) then
                 break
             end
@@ -297,21 +297,21 @@ def SearchParams__m_getFieldsNode_1__pO(this, p_document)
     return 0
     return 0
 end
-def SearchParams__m_getOrderNode_1__pO(this, p_document)
+def SearchParams__m_getOrderNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_ORDER(), ToDomHelper__s_convertNull_1__hO(jm_getOrder_0(this)))
     return 0
     return 0
 end
-def SearchParams__m_getSortByNode_1__pO(this, p_document)
+def SearchParams__m_getSortByNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_SORTBY(), ToDomHelper__s_convertNull_1__hO(jm_getSortBy_0(this)))
     return 0
     return 0
 end
-def SearchParams__m_getLengthNode_1__pO(this, p_document)
+def SearchParams__m_getLengthNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, SearchData__sget_LENGTH(), ToDomHelper__s_convertNull_1__hO(jm_getLength_0(this)))

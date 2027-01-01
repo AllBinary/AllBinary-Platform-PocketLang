@@ -102,24 +102,24 @@ def AbFileOutputStream__m_getChannel_0(this)
     return 0
     return 0
 end
-def AbFileOutputStream__m_write_1__pA(this, p_buffer)
+def AbFileOutputStream__m_write_1__pA__xbyteA(this, p_buffer)
     l_buffer = 0
     l_buffer = p_buffer
-        jm_write_1__hA(AbFileOutputStream__uget_fileOutputStream(this), l_buffer)
+        jm_write_1__hA__xbyteA(AbFileOutputStream__uget_fileOutputStream(this), l_buffer)
         if (jexc != 0) then
             return 0
         end
     return 0
     return 0
 end
-def AbFileOutputStream__m_write_3__pAII(this, p_buffer, p_offset, p_count)
+def AbFileOutputStream__m_write_3__pAII__xbyteA_int_int(this, p_buffer, p_offset, p_count)
     l_buffer = 0
     l_offset = 0
     l_count = 0
     l_buffer = p_buffer
     l_offset = p_offset
     l_count = p_count
-        jm_write_3__hAII(AbFileOutputStream__uget_fileOutputStream(this), l_buffer, l_offset, l_count)
+        jm_write_3__hAII__xbyteA_int_int(AbFileOutputStream__uget_fileOutputStream(this), l_buffer, l_offset, l_count)
         if (jexc != 0) then
             return 0
         end

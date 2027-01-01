@@ -77,7 +77,7 @@ def RTSLayerHudPaintable__new_0()
     return this
     return 0
 end
-def RTSLayerHudPaintable__m_updateMeasurement_1__pO(this, p_graphics)
+def RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
@@ -120,11 +120,11 @@ def RTSLayerHudPaintable__m_updateSelectionInfo_0(this)
     return 0
     return 0
 end
-def RTSLayerHudPaintable__m_paint_1__pO(this, p_graphics)
+def RTSLayerHudPaintable__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_size = 0
     l_index = 0
-    jfirst_N77858 = 0
+    jfirst_N77969 = 0
     l_graphics = p_graphics
         SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics)
         if (jexc != 0) then
@@ -132,16 +132,16 @@ def RTSLayerHudPaintable__m_paint_1__pO(this, p_graphics)
         end
         l_size = jr_alen(RTSLayerHudPaintable__uget_weaponProperties(this))
         l_index = 0
-        jfirst_N77858 = 1
+        jfirst_N77969 = 1
         while true do
-            if (not (jfirst_N77858 != 0)) then
+            if (not (jfirst_N77969 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N77858 = 0
+            jfirst_N77969 = 0
             if (not (l_index < l_size)) then
                 break
             end
-            jm_drawString_4__hSUUI(l_graphics, jr_aget(RTSLayerHudPaintable__uget_weaponProperties(this), l_index), RTSLayerHudPaintable__uget_textX(this), ji((RTSLayerHudPaintable__uget_y(this) + (ji(jr_imul((ji((l_index + 1))), RTSLayerHudPaintable__uget_fontHeight(this)))))), 0)
+            jm_drawString_4__hSUPI__xString_int_int_int(l_graphics, jr_aget(RTSLayerHudPaintable__uget_weaponProperties(this), l_index), RTSLayerHudPaintable__uget_textX(this), ji((RTSLayerHudPaintable__uget_y(this) + (ji(jr_imul((ji((l_index + 1))), RTSLayerHudPaintable__uget_fontHeight(this)))))), 0)
             if (jexc != 0) then
                 break
             end
@@ -152,7 +152,7 @@ def RTSLayerHudPaintable__m_paint_1__pO(this, p_graphics)
     return 0
     return 0
 end
-def RTSLayerHudPaintable__m_setRtsLayer_1__pO(this, p_rtsLayer)
+def RTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer(this, p_rtsLayer)
     l_rtsLayer = 0
     l_rtsLayer = p_rtsLayer
         RTSLayerHudPaintable__uset_rtsLayer(this, l_rtsLayer)

@@ -80,7 +80,7 @@ def JListSwingWorker__m_getJList_0(this)
     return 0
     return 0
 end
-def JListSwingWorker__m_setJList_1__pO(this, p_jList)
+def JListSwingWorker__m_setJList_1__pO__xJList(this, p_jList)
     l_jList = 0
     l_jList = p_jList
         JListSwingWorker__uset_jList(this, l_jList)
@@ -92,7 +92,7 @@ def JListSwingWorker__m_getListModel_0(this)
     return 0
     return 0
 end
-def JListSwingWorker__m_setListModel_1__pO(this, p_listModel)
+def JListSwingWorker__m_setListModel_1__pO__xListModel(this, p_listModel)
     l_listModel = 0
     l_listModel = p_listModel
         JListSwingWorker__uset_listModel(this, l_listModel)

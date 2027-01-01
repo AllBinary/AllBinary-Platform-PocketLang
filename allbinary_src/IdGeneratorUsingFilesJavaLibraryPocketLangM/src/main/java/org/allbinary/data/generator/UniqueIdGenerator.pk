@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.data.generator
 # jclass UniqueIdGenerator extends Object implements IdGeneratorInterface
-# jfield UniqueIdGenerator logUtil newFile id
+# jfield UniqueIdGenerator lockObject logUtil newFile id
 UniqueIdGenerator__sinit = 0
 UniqueIdGenerator__sv_EXT = 0
 def UniqueIdGenerator__sget_EXT()
@@ -40,6 +40,10 @@ def UniqueIdGenerator__clinit()
     return 0
 end
 def UniqueIdGenerator__initFields(this)
+    UniqueIdGenerator__uset_lockObject(this, Object__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     UniqueIdGenerator__uset_logUtil(this, LogUtil__s_getInstance_0())
     if (jexc != 0) then
         return 0
@@ -95,7 +99,7 @@ def UniqueIdGenerator__m_initialize_1__pI(this, p_value)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_commonStrings = CommonStrings__s_getInstance_0()
                 if (jexc != 0) then
                     return 0
@@ -117,10 +121,11 @@ def UniqueIdGenerator__m_setFile_2__pSS(this, p_filePathName, p_name)
     l_name = 0
     l_filePathName = p_filePathName
     l_name = p_name
-        UniqueIdGenerator__uset_newFile(this, AbFile__s_createAbFile_1__hS(l_filePathName))
-        if (jexc != 0) then
-            return 0
-        end
+        
+            UniqueIdGenerator__uset_newFile(this, AbFile__s_createAbFile_1__hS(l_filePathName))
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
@@ -132,72 +137,104 @@ def UniqueIdGenerator__m_getNext_0(this)
     l_idLong = 0
     l_e = 0
     l_commonStrings = 0
-    jsave_N73346 = 0
-        l_idData = 0
-        l_idOutData = 0
-        while true do
-            l_idFile = AbFileInputStream__s_createFromAbFile_1__hO(UniqueIdGenerator__uget_newFile(this))
-            if (jexc != 0) then
+    jsave_N73997 = 0
+        
+            l_idData = 0
+            l_idOutData = 0
+            while true do
+                l_idFile = AbFileInputStream__s_createFromAbFile_1__hO(UniqueIdGenerator__uget_newFile(this))
+                if (jexc != 0) then
+                    break
+                end
+                l_idData = AbDataInputStream__new_1(l_idFile)
+                if (jexc != 0) then
+                    break
+                end
+                UniqueIdGenerator__uset_id(this, jm_readLong_0(l_idData))
+                if (jexc != 0) then
+                    break
+                end
+                l_idOutFile = AbFileOutputStream__s_createFromAbFile_1__hO(UniqueIdGenerator__uget_newFile(this))
+                if (jexc != 0) then
+                    break
+                end
+                l_idOutData = AbDataOutputStream__new_1(l_idOutFile)
+                if (jexc != 0) then
+                    break
+                end
+                jm_writeLong_1__hL(l_idOutData, jladd(UniqueIdGenerator__uget_id(this), 1))
+                if (jexc != 0) then
+                    break
+                end
+                l_idLong = Long__new_1(UniqueIdGenerator__uget_id(this))
+                if (jexc != 0) then
+                    break
+                end
+                jreturn_N74437 = jm_toString_0(l_idLong)
+                if jexc != 0 then break end
+                while true do
+                jm_close_1__hO__xAbDataInputStream(StreamUtil__s_getInstance_0(), l_idData)
+                if (jexc != 0) then
+                    return 0
+                end
+                jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_idOutData)
+                if (jexc != 0) then
+                    return 0
+                end
                 break
             end
-            l_idData = AbDataInputStream__new_1(l_idFile)
-            if (jexc != 0) then
+            if jexc != 0 then return 0 end
+                return jreturn_N74437
                 break
             end
-            UniqueIdGenerator__uset_id(this, jm_readLong_0(l_idData))
-            if (jexc != 0) then
+            while true do
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    l_commonStrings = CommonStrings__s_getInstance_0()
+                    if (jexc != 0) then
+                        break
+                    end
+                    jm_put_4__hSOSU(UniqueIdGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_ea16df8e8d94d016")), l_e)
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+                jreturn_N74638 = jr_str(jr_lit("jls_af57223e36cdc7bf"))
+                if jexc != 0 then break end
+                while true do
+                jm_close_1__hO__xAbDataInputStream(StreamUtil__s_getInstance_0(), l_idData)
+                if (jexc != 0) then
+                    return 0
+                end
+                jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_idOutData)
+                if (jexc != 0) then
+                    return 0
+                end
                 break
             end
-            l_idOutFile = AbFileOutputStream__s_createFromAbFile_1__hO(UniqueIdGenerator__uget_newFile(this))
-            if (jexc != 0) then
+            if jexc != 0 then return 0 end
+                return jreturn_N74638
+            end
                 break
             end
-            l_idOutData = AbDataOutputStream__new_1(l_idOutFile)
-            if (jexc != 0) then
-                break
-            end
-            jm_writeLong_1__hL(l_idOutData, jladd(UniqueIdGenerator__uget_id(this), 1))
-            if (jexc != 0) then
-                break
-            end
-            l_idLong = Long__new_1(UniqueIdGenerator__uget_id(this))
-            if (jexc != 0) then
-                break
-            end
-            return jm_toString_0(l_idLong)
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
+            jsave_N73997 = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                l_commonStrings = CommonStrings__s_getInstance_0()
+                jm_close_1__hO__xAbDataInputStream(StreamUtil__s_getInstance_0(), l_idData)
                 if (jexc != 0) then
                     return 0
                 end
-                jm_put_4__hSOSU(UniqueIdGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit("jls_ea16df8e8d94d016")), l_e)
+                jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_idOutData)
                 if (jexc != 0) then
                     return 0
                 end
+            if (jexc == 0) then
+                jexc = jsave_N73997
             end
-            return jr_str(jr_lit("jls_af57223e36cdc7bf"))
-        end
-        jsave_N73346 = jexc
-        jexc = 0
-            jm_close_1__hO__xAbDataInputStream(StreamUtil__s_getInstance_0(), l_idData)
             if (jexc != 0) then
                 return 0
             end
-            jm_close_1__hO__xAbDataOutputStream(StreamUtil__s_getInstance_0(), l_idOutData)
-            if (jexc != 0) then
-                return 0
-            end
-        if (jexc == 0) then
-            jexc = jsave_N73346
-        end
-        if (jexc != 0) then
-            return 0
-        end
     return 0
     return 0
 end

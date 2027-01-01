@@ -65,7 +65,7 @@ def PaymentProcessTag__m_process_0(this)
             if (jexc != 0) then
                 break
             end
-            l_helperClass = jr_classNameOf(l_anyType)
+            l_helperClass = Object__m_getClass_0(l_anyType)
             if (jexc != 0) then
                 break
             end
@@ -77,13 +77,15 @@ def PaymentProcessTag__m_process_0(this)
             if (jexc != 0) then
                 break
             end
-            return l_result
+            jreturn_N70917 = l_result
+            if jexc != 0 then break end
+            return jreturn_N70917
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(PaymentProcessTag__uget_logUtil(this), jr_str(jr_lit("jls_292b7498138dc006")), this, jgetf_PROCESS(PaymentProcessTag__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -96,7 +98,7 @@ def PaymentProcessTag__m_process_0(this)
         elif ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(PaymentProcessTag__uget_logUtil(this), jgetf_EXCEPTION(PaymentProcessTag__uget_commonStrings(this)), this, jgetf_PROCESS(PaymentProcessTag__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -122,9 +124,13 @@ def PaymentProcessTag__m_doStartTag_0(this)
                     break
                 end
                 if (jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR()) == 0) then
-                    return PaymentProcessTag__uget_SKIP_BODY(this)
+                    jreturn_N71643 = PaymentProcessTag__uget_SKIP_BODY(this)
+                if jexc != 0 then break end
+                return jreturn_N71643
                 else
-                    return PaymentProcessTag__uget_EVAL_BODY_INCLUDE(this)
+                    jreturn_N71628 = PaymentProcessTag__uget_EVAL_BODY_INCLUDE(this)
+                if jexc != 0 then break end
+                return jreturn_N71628
                 end
             else
                 jthrow(Exception__new_1(jr_str(jr_lit("jls_9c0c2dd514132f95"))))

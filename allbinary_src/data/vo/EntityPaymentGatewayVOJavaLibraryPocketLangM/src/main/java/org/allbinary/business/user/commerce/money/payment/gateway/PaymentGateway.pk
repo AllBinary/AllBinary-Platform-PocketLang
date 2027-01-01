@@ -56,7 +56,7 @@ def PaymentGateway__new_1(p_hashMap)
     return this
     return 0
 end
-def PaymentGateway__m_getFormData_1__pO(this, p_hashMap)
+def PaymentGateway__m_getFormData_1__pO__xHashMap(this, p_hashMap)
     l_hashMap = 0
     l_stringUtil = 0
     l_empty = 0
@@ -762,11 +762,11 @@ def PaymentGateway__m_toHashMap_1__pZ(this, p_isEncrypted)
             if (jexc != 0) then
                 return 0
             end
-            jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(UserData__sget_USERNAME()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_userName(this)))
+            jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(UserData__sget_USERNAME()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_userName(this)))
             if (jexc != 0) then
                 return 0
             end
-            jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(UserData__sget_PASSWORD()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_password(this)))
+            jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(UserData__sget_PASSWORD()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_password(this)))
             if (jexc != 0) then
                 return 0
             end
@@ -817,35 +817,35 @@ def PaymentGateway__m_toHashMap_1__pZ(this, p_isEncrypted)
             if (jexc != 0) then
                 return 0
             end
-            jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL1()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special1(this)))
+            jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL1()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special1(this)))
             if (jexc != 0) then
                 return 0
             end
-            jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL2()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special2(this)))
+            jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL2()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special2(this)))
             if (jexc != 0) then
                 return 0
             end
-            jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL3()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special3(this)))
+            jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL3()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special3(this)))
             if (jexc != 0) then
                 return 0
             end
-            jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL4()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special4(this)))
+            jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL4()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special4(this)))
             if (jexc != 0) then
                 return 0
             end
-            jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL5()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special5(this)))
+            jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL5()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special5(this)))
             if (jexc != 0) then
                 return 0
             end
-            jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL6()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special6(this)))
+            jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL6()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special6(this)))
             if (jexc != 0) then
                 return 0
             end
-            jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL7()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special7(this)))
+            jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL7()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special7(this)))
             if (jexc != 0) then
                 return 0
             end
-            jm_put_2__hSU(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL8()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special8(this)))
+            jm_put_2__hSU__xString_String(l_paymentGatewayHashMap, jm_toString_0(PaymentGatewayData__sget_SPECIAL8()), jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special8(this)))
             if (jexc != 0) then
                 return 0
             end
@@ -966,11 +966,11 @@ def PaymentGateway__m_toVector_1__pZ(this, p_isEncrypted)
             if (jexc != 0) then
                 return 0
             end
-            jm_add_1__hU(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_userName(this)))
+            jm_add_1__hU__xString(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_userName(this)))
             if (jexc != 0) then
                 return 0
             end
-            jm_add_1__hU(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_password(this)))
+            jm_add_1__hU__xString(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_password(this)))
             if (jexc != 0) then
                 return 0
             end
@@ -1021,39 +1021,39 @@ def PaymentGateway__m_toVector_1__pZ(this, p_isEncrypted)
             if (jexc != 0) then
                 return 0
             end
-            jm_add_1__hU(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special1(this)))
+            jm_add_1__hU__xString(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special1(this)))
             if (jexc != 0) then
                 return 0
             end
-            jm_add_1__hU(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special2(this)))
+            jm_add_1__hU__xString(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special2(this)))
             if (jexc != 0) then
                 return 0
             end
-            jm_add_1__hU(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special3(this)))
+            jm_add_1__hU__xString(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special3(this)))
             if (jexc != 0) then
                 return 0
             end
-            jm_add_1__hU(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special4(this)))
+            jm_add_1__hU__xString(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special4(this)))
             if (jexc != 0) then
                 return 0
             end
-            jm_add_1__hU(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special5(this)))
+            jm_add_1__hU__xString(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special5(this)))
             if (jexc != 0) then
                 return 0
             end
-            jm_add_1__hU(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special6(this)))
+            jm_add_1__hU__xString(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special6(this)))
             if (jexc != 0) then
                 return 0
             end
-            jm_add_1__hU(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special7(this)))
+            jm_add_1__hU__xString(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special7(this)))
             if (jexc != 0) then
                 return 0
             end
-            jm_add_1__hU(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special8(this)))
+            jm_add_1__hU__xString(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special8(this)))
             if (jexc != 0) then
                 return 0
             end
-            jm_add_1__hU(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special9(this)))
+            jm_add_1__hU__xString(l_updateVector, jm_encrypt_1__hS(l_superCrypt, PaymentGateway__uget_special9(this)))
             if (jexc != 0) then
                 return 0
             end

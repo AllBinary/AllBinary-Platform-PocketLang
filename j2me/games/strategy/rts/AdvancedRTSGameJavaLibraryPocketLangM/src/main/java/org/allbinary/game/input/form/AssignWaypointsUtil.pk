@@ -76,13 +76,13 @@ def AssignWaypointsUtil__s_getInstance_0()
     return 0
     return 0
 end
-def AssignWaypointsUtil__m_set_2__pOO(this, p_unitLayer, p_ownerAdvancedRTSGameLayer)
+def AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer(this, p_unitLayer, p_ownerAdvancedRTSGameLayer)
     l_unitLayer = 0
     l_ownerAdvancedRTSGameLayer = 0
     l_list = 0
     l_unitWaypointBehavior = 0
     l_index = 0
-    jfirst_N79143 = 0
+    jfirst_N79176 = 0
     l_ownedWaypointLayer = 0
     l_waypointLayer = 0
     l_e = 0
@@ -99,12 +99,12 @@ def AssignWaypointsUtil__m_set_2__pOO(this, p_unitLayer, p_ownerAdvancedRTSGameL
                 break
             end
             l_index = ji((jm_size_0(l_list) - 1))
-            jfirst_N79143 = 1
+            jfirst_N79176 = 1
             while true do
-                if (not (jfirst_N79143 != 0)) then
+                if (not (jfirst_N79176 != 0)) then
                     l_index = ji((l_index - 1))
                 end
-                jfirst_N79143 = 0
+                jfirst_N79176 = 0
                 if (not (l_index >= 0)) then
                     break
                 end

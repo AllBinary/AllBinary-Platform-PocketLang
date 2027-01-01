@@ -99,7 +99,7 @@ def RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellPos
     l_geographicMapCellPosition = 0
     l_raceTrackGeographicMapCellType = 0
     l_index = 0
-    jfirst_N75470 = 0
+    jfirst_N76248 = 0
     l_column = p_column
     l_row = p_row
         l_nonRoadGeographicMapCellPosition = SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION()
@@ -131,9 +131,9 @@ def RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellPos
         l_geographicMapCellPosition = 0
         l_raceTrackGeographicMapCellType = 0
         l_index = jr_alen(RaceTrackAdjacentDropCellPositionGenerator__uget_surroundingCellPositions(this))
-        jfirst_N75470 = 1
+        jfirst_N76248 = 1
         while true do
-            jfirst_N75470 = 0
+            jfirst_N76248 = 0
             l_index = ji(l_index - 1)
             if (not (l_index >= 0)) then
                 break
@@ -158,12 +158,12 @@ def RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellPos
     return 0
     return 0
 end
-def RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO(this, p_allBinaryGameLayerManager, p_geographicMapInterface)
+def RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap(this, p_allBinaryGameLayerManager, p_geographicMapInterface)
     l_allBinaryGameLayerManager = 0
     l_geographicMapInterface = 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
     l_geographicMapInterface = p_geographicMapInterface
-        jm_put_2__hUO(RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this), AllBinaryGameLayerManager__sget_ID(), l_allBinaryGameLayerManager)
+        jm_put_2__hUO__xInteger_AllBinaryGameLayerManager(RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this), AllBinaryGameLayerManager__sget_ID(), l_allBinaryGameLayerManager)
         if (jexc != 0) then
             return 0
         end
@@ -174,7 +174,7 @@ def RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO(this, p_allBinar
     return 0
     return 0
 end
-def RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI(this, p_allBinaryLayerManager, p_index)
+def RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int(this, p_allBinaryLayerManager, p_index)
     l_allBinaryLayerManager = 0
     l_index = 0
     l_geographicMapCellPosition = 0
@@ -191,7 +191,7 @@ def RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI(this, p_allBinaryL
     l_list = 0
     l_geographicMapCellType = 0
     l_index2 = 0
-    jfirst_N77226 = 0
+    jfirst_N78004 = 0
     l_allBinaryLayerManager = p_allBinaryLayerManager
     l_index = p_index
         l_geographicMapCellPosition = jm_get_1__hI(RaceTrackAdjacentDropCellPositionGenerator__uget_list(this), l_index)
@@ -214,13 +214,13 @@ def RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI(this, p_allBinaryL
             if (jexc != 0) then
                 return 0
             end
-            l_objectCanBeNull = jm_get_1__hU(RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this), jgetf_ID(RaceTrackAdjacentDropCellPositionGenerator__uget_groupCommonFactory(this)))
+            l_objectCanBeNull = jm_get_1__hU__xInteger(RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this), jgetf_ID(RaceTrackAdjacentDropCellPositionGenerator__uget_groupCommonFactory(this)))
             if (jexc != 0) then
                 return 0
             end
             if (l_objectCanBeNull != 0) then
             else
-                jm_put_2__hUU(RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this), jgetf_ID(RaceTrackAdjacentDropCellPositionGenerator__uget_groupCommonFactory(this)), jgetf_NONE_ARRAY(BasicGroupFactory__s_getInstance_0()))
+                jm_put_2__hUU__xInteger_GroupA(RaceTrackAdjacentDropCellPositionGenerator__uget_hashtable(this), jgetf_ID(RaceTrackAdjacentDropCellPositionGenerator__uget_groupCommonFactory(this)), jgetf_NONE_ARRAY(BasicGroupFactory__s_getInstance_0()))
                 if (jexc != 0) then
                     return 0
                 end
@@ -259,9 +259,9 @@ def RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI(this, p_allBinaryL
             end
             l_geographicMapCellType = 0
             l_index2 = jm_size_0(l_list)
-            jfirst_N77226 = 1
+            jfirst_N78004 = 1
             while true do
-                jfirst_N77226 = 0
+                jfirst_N78004 = 0
                 l_index2 = ji(l_index2 - 1)
                 if (not (l_index2 >= 0)) then
                     break
@@ -281,7 +281,7 @@ def RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI(this, p_allBinaryL
             if (jexc != 0) then
                 return 0
             end
-            jm_append_1(l_allBinaryLayerManager, jr_strOf(l_layerInterface))
+            jm_append_1__hO__xAllBinaryLayer(l_allBinaryLayerManager, l_layerInterface)
             if (jexc != 0) then
                 return 0
             end

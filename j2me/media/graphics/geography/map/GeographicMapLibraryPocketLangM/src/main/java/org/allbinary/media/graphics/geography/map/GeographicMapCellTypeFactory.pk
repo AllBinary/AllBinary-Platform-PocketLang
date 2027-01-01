@@ -76,6 +76,49 @@ def GeographicMapCellTypeFactory__s_getInstance_0()
     return 0
     return 0
 end
+def GeographicMapCellTypeFactory__s_getOrCreate_1__pI(p_type)
+    l_type = 0
+    l_registry = 0
+    GeographicMapCellTypeFactory__clinit()
+    l_type = p_type
+        l_registry = GeographicMapCellTypeFactory__s_getInstance_0()
+        if (jexc != 0) then
+            return 0
+        end
+        return jm_resolveType_1__hI(l_registry, l_type)
+    return 0
+    return 0
+end
+def GeographicMapCellTypeFactory__m_resolveType_1__pI(this, p_type)
+    l_type = 0
+    l_previous = 0
+    l_expanded = 0
+    l_type = p_type
+        if (l_type < 0) then
+            jthrow(IllegalArgumentException__new_1(jr_str(jr_lit("jls_115d6be4e584b3d0"))))
+            if (jexc != 0) then
+                return 0
+            end
+        end
+        l_previous = GeographicMapCellTypeFactory__uget_geographicMapCellTypeArray(this)
+        if (l_type >= jr_alen(l_previous)) then
+            l_expanded = jr_newArray(jr_lmax(ji((l_type + 1)), ji(jr_imul(jr_alen(l_previous), 2))))
+            if (jexc != 0) then
+                return 0
+            end
+            jr_arraycopy(l_previous, 0, l_expanded, 0, jr_alen(l_previous))
+            if (jexc != 0) then
+                return 0
+            end
+            GeographicMapCellTypeFactory__uset_geographicMapCellTypeArray(this, l_expanded)
+        end
+        if (jr_aget(GeographicMapCellTypeFactory__uget_geographicMapCellTypeArray(this), l_type) == 0) then
+            return GeographicMapCellType__new_2(l_type, 0)
+        end
+        return jr_aget(GeographicMapCellTypeFactory__uget_geographicMapCellTypeArray(this), l_type)
+    return 0
+    return 0
+end
 def GeographicMapCellTypeFactory__m_get_1__pI(this, p_type)
     l_type = 0
     l_type = p_type
@@ -112,7 +155,7 @@ def GeographicMapCellTypeFactory__m_getEmptyType_0(this)
     return 0
     return 0
 end
-def GeographicMapCellTypeFactory__m_isPath_1__pO(this, p_cellType)
+def GeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType(this, p_cellType)
     l_cellType = 0
     l_cellType = p_cellType
         jthrow(RuntimeException__new_0())
@@ -122,4 +165,6 @@ def GeographicMapCellTypeFactory__m_isPath_1__pO(this, p_cellType)
     return 0
     return 0
 end
+# The String literals (UTF-16 code units) of this file
+jlsc["jls_115d6be4e584b3d0"] = [78, 101, 103, 97, 116, 105, 118, 101, 32, 103, 101, 111, 103, 114, 97, 112, 104, 105, 99, 32, 99, 101, 108, 108, 32, 116, 121, 112, 101]
 

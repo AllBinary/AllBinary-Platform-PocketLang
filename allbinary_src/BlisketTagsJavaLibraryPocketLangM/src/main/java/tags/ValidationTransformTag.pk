@@ -79,7 +79,7 @@ def ValidationTransformTag__m_isValid_0(this)
     l_result = 0
     l_e = 0
         while true do
-            l_helperClass = jr_classNameOf(jm_getHelper_0(this))
+            l_helperClass = Object__m_getClass_0(jm_getHelper_0(this))
             if (jexc != 0) then
                 break
             end
@@ -91,13 +91,15 @@ def ValidationTransformTag__m_isValid_0(this)
             if (jexc != 0) then
                 break
             end
-            return jm_booleanValue_0(l_result)
+            jreturn_N70800 = jm_booleanValue_0(l_result)
+            if jexc != 0 then break end
+            return jreturn_N70800
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(ValidationTransformTag__uget_logUtil(this), jgetf_EXCEPTION(ValidationTransformTag__uget_commonStrings(this)), this, jgetf_IS_VALID(ValidationTransformTag__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -120,7 +122,7 @@ def ValidationTransformTag__m_validationInfo_0(this)
     l_result = 0
     l_e = 0
         while true do
-            l_addressHelperClass = jr_classNameOf(jm_getHelper_0(this))
+            l_addressHelperClass = Object__m_getClass_0(jm_getHelper_0(this))
             if (jexc != 0) then
                 break
             end
@@ -132,13 +134,15 @@ def ValidationTransformTag__m_validationInfo_0(this)
             if (jexc != 0) then
                 break
             end
-            return l_result
+            jreturn_N71219 = l_result
+            if jexc != 0 then break end
+            return jreturn_N71219
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(ValidationTransformTag__uget_logUtil(this), jgetf_EXCEPTION(ValidationTransformTag__uget_commonStrings(this)), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -160,7 +164,7 @@ def ValidationTransformTag__m_doStartTag_0(this)
     l_request = 0
     l_e = 0
         while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
                     break
@@ -181,7 +185,7 @@ def ValidationTransformTag__m_doStartTag_0(this)
                 if (jexc != 0) then
                     break
                 end
-                jm_append_1__hU(l_stringBuffer, jm_getObjectFile_0(this))
+                jm_append_1__hU__xString(l_stringBuffer, jm_getObjectFile_0(this))
                 if (jexc != 0) then
                     break
                 end
@@ -207,7 +211,7 @@ def ValidationTransformTag__m_doStartTag_0(this)
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     l_stringBuffer = StringMaker__new_0()
                     if (jexc != 0) then
                         break
@@ -216,7 +220,7 @@ def ValidationTransformTag__m_doStartTag_0(this)
                     if (jexc != 0) then
                         break
                     end
-                    jm_append_1__hU(l_stringBuffer, jm_getObjectFile_0(this))
+                    jm_append_1__hU__xString(l_stringBuffer, jm_getObjectFile_0(this))
                     if (jexc != 0) then
                         break
                     end
@@ -234,16 +238,20 @@ def ValidationTransformTag__m_doStartTag_0(this)
                     end
                 end
                 if (ValidationTransformTag__uget_logic(this) != 0) then
-                    return ValidationTransformTag__uget_EVAL_BODY_INCLUDE(this)
+                    jreturn_N72644 = ValidationTransformTag__uget_EVAL_BODY_INCLUDE(this)
+                    if jexc != 0 then break end
+                    return jreturn_N72644
                 else
-                    return ValidationTransformTag__uget_SKIP_BODY(this)
+                    jreturn_N72625 = ValidationTransformTag__uget_SKIP_BODY(this)
+                    if jexc != 0 then break end
+                    return jreturn_N72625
                 end
             else
-                jm_print_1(jm_getOut_0(ValidationTransformTag__uget_pageContext(this)), jr_strOf(jm_validationInfo_0(this)))
+                jm_print_1__hO(jm_getOut_0(ValidationTransformTag__uget_pageContext(this)), jm_validationInfo_0(this))
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     l_stringBuffer = StringMaker__new_0()
                     if (jexc != 0) then
                         break
@@ -252,7 +260,7 @@ def ValidationTransformTag__m_doStartTag_0(this)
                     if (jexc != 0) then
                         break
                     end
-                    jm_append_1__hU(l_stringBuffer, jm_getObjectFile_0(this))
+                    jm_append_1__hU__xString(l_stringBuffer, jm_getObjectFile_0(this))
                     if (jexc != 0) then
                         break
                     end
@@ -274,9 +282,13 @@ def ValidationTransformTag__m_doStartTag_0(this)
                     end
                 end
                 if (ValidationTransformTag__uget_logic(this) != 0) then
-                    return ValidationTransformTag__uget_SKIP_BODY(this)
+                    jreturn_N72285 = ValidationTransformTag__uget_SKIP_BODY(this)
+                    if jexc != 0 then break end
+                    return jreturn_N72285
                 else
-                    return ValidationTransformTag__uget_EVAL_BODY_INCLUDE(this)
+                    jreturn_N72266 = ValidationTransformTag__uget_EVAL_BODY_INCLUDE(this)
+                    if jexc != 0 then break end
+                    return jreturn_N72266
                 end
             end
             break
@@ -305,7 +317,7 @@ def ValidationTransformTag__m_doStartTag_0(this)
     return 0
 end
 def ValidationTransformTag__m_doEndTag_0(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(ValidationTransformTag__uget_logUtil(this), jr_str(jr_lit("jls_61e541a89152665c")), this, jr_str(jr_lit("jls_e1cd7938c942b134")))
             if (jexc != 0) then
                 return 0

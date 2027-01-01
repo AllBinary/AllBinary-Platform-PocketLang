@@ -63,7 +63,7 @@ def MultipartRequestParamForwardTag__m_setCommand_1__pS(this, p_command)
     return 0
     return 0
 end
-def MultipartRequestParamForwardTag__m_setParamVector_1__pO(this, p_paramVector)
+def MultipartRequestParamForwardTag__m_setParamVector_1__pO__xBasicArrayList(this, p_paramVector)
     l_paramVector = 0
     l_paramVector = p_paramVector
         MultipartRequestParamForwardTag__uset_paramVector(this, l_paramVector)
@@ -100,7 +100,9 @@ def MultipartRequestParamForwardTag__m_doStartTag_0(this)
             if (jexc != 0) then
                 break
             end
-            return Tag__sget_SKIP_BODY()
+            jreturn_N70187 = Tag__sget_SKIP_BODY()
+            if jexc != 0 then break end
+            return jreturn_N70187
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then

@@ -70,40 +70,44 @@ def ImageComparisonWorker__new_1(p_imageComparatorConstraintsInterface)
     return 0
 end
 def ImageComparisonWorker__m_isRunning_0(this)
-        return ImageComparisonWorker__uget_running(this)
+        
+            return ImageComparisonWorker__uget_running(this)
     return 0
     return 0
 end
 def ImageComparisonWorker__m_setRunning_1__pZ(this, p_running)
     l_running = 0
     l_running = p_running
-        ImageComparisonWorker__uset_running(this, l_running)
+        
+            ImageComparisonWorker__uset_running(this, l_running)
     return 0
     return 0
 end
-def ImageComparisonWorker__m_onCaptureEvent_1__pO(this, p_capturedImageWorkerResultsEvent)
+def ImageComparisonWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent(this, p_capturedImageWorkerResultsEvent)
     l_capturedImageWorkerResultsEvent = 0
     l_capturedImageWorkerResultsEvent = p_capturedImageWorkerResultsEvent
-        jm_add_1__hO__xCapturedImageWorkerResultsEvent(ImageComparisonWorker__uget_bufferedImageVector(this), l_capturedImageWorkerResultsEvent)
-        if (jexc != 0) then
-            return 0
-        end
-        if (jm_size_0(ImageComparisonWorker__uget_bufferedImageVector(this)) > 1) then
-            jm_run_0(this)
+        
+            jm_add_1__hO__xCapturedImageWorkerResultsEvent(ImageComparisonWorker__uget_bufferedImageVector(this), l_capturedImageWorkerResultsEvent)
             if (jexc != 0) then
                 return 0
             end
-        end
+            if (jm_size_0(ImageComparisonWorker__uget_bufferedImageVector(this)) > 1) then
+                jm_run_0(this)
+                if (jexc != 0) then
+                    return 0
+                end
+            end
     return 0
     return 0
 end
-def ImageComparisonWorker__m_onEvent_1__pO(this, p_allBinaryEventObject)
+def ImageComparisonWorker__m_onEvent_1__pO__xAllBinaryEventObject(this, p_allBinaryEventObject)
     l_allBinaryEventObject = 0
     l_allBinaryEventObject = p_allBinaryEventObject
-        jm_onCaptureEvent_1__hO__xCapturedImageWorkerResultsEvent(this, l_allBinaryEventObject)
-        if (jexc != 0) then
-            return 0
-        end
+        
+            jm_onCaptureEvent_1__hO__xCapturedImageWorkerResultsEvent(this, l_allBinaryEventObject)
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
@@ -145,8 +149,8 @@ def ImageComparisonWorker__m_run_0(this)
                 if (jexc != 0) then
                     break
                 end
-                if ((jm_isImageValid_1__hU(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0))) != 0) and (jm_isImageValid_1__hU(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1))) != 0)) then
-                    l_imageComparisonResult = jm_compare_5__hUUUUI(ImageComparisonWorker__uget_imageComparator(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), 0)
+                if ((jm_isImageValid_1__hU__xBufferedImage(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0))) != 0) and (jm_isImageValid_1__hU__xBufferedImage(ImageComparisonWorker__uget_imageComparatorConstraintsInterface(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1))) != 0)) then
+                    l_imageComparisonResult = jm_compare_5__hUUUUI__xBufferedImage_BufferedImage_Long_Long_int(ImageComparisonWorker__uget_imageComparator(this), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getBufferedImage_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 0)), jm_getFrame_0(jr_aget(l_capturedImageWorkerResultsEvent, 1)), 0)
                     if (jexc != 0) then
                         break
                     end
@@ -177,7 +181,7 @@ def ImageComparisonWorker__m_run_0(this)
                     end
                 end
             end
-            jm_removeAt_1(ImageComparisonWorker__uget_bufferedImageVector(this), 0)
+            jm_remove_1__hI(ImageComparisonWorker__uget_bufferedImageVector(this), 0)
             if (jexc != 0) then
                 break
             end

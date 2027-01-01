@@ -75,7 +75,7 @@ def ConstrainedMotionRectangles__new_2(p_motionRectangleConstraintsInterface, p_
     return this
     return 0
 end
-def ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO(this, p_motionRectangles)
+def ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO__xMotionRectangles(this, p_motionRectangles)
     l_motionRectangles = 0
     l_bufferedImageArray = 0
     l_bufferedImage = 0
@@ -83,7 +83,7 @@ def ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO(this, p
     l_vector2 = 0
     l_size = 0
     l_index = 0
-    jfirst_N69578 = 0
+    jfirst_N71558 = 0
     l_motionRectangle = 0
     l_rectangle = 0
     l_isTooSmall = 0
@@ -116,12 +116,12 @@ def ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO(this, p
             return 0
         end
         l_index = 0
-        jfirst_N69578 = 1
+        jfirst_N71558 = 1
         while true do
-            if (not (jfirst_N69578 != 0)) then
+            if (not (jfirst_N71558 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69578 = 0
+            jfirst_N71558 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -154,7 +154,7 @@ def ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO(this, p
             if (l_isTooBig != 0) then
                 continue
             end
-            l_isValid = jm_isValid_3__hUOU(jm_getMotionRectangleConstraintsInterface_0(this), jm_getFrameTwo_0(jm_getImageComparisonResult_0(this)), l_bufferedImage, jm_getRectangle_0(l_motionRectangle))
+            l_isValid = jm_isValid_3__hUOU__xLong_BufferedImage_Rectangle(jm_getMotionRectangleConstraintsInterface_0(this), jm_getFrameTwo_0(jm_getImageComparisonResult_0(this)), l_bufferedImage, jm_getRectangle_0(l_motionRectangle))
             if (jexc != 0) then
                 break
             end
@@ -183,7 +183,7 @@ def ConstrainedMotionRectangles__m_getMotionRectangleConstraintsInterface_0(this
     return 0
     return 0
 end
-def ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO(this, p_motionRectangleConstraintsInterface)
+def ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO__xMotionRectangleConstraintsInterface(this, p_motionRectangleConstraintsInterface)
     l_motionRectangleConstraintsInterface = 0
     l_motionRectangleConstraintsInterface = p_motionRectangleConstraintsInterface
         ConstrainedMotionRectangles__uset_motionRectangleConstraintsInterface(this, l_motionRectangleConstraintsInterface)

@@ -91,17 +91,17 @@ def PathFindingNodeCost__m_getPathFindingNodeCostInfo_0(this)
     return 0
     return 0
 end
-def PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO(this, p_pathFindingNodeCostInfo)
+def PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo(this, p_pathFindingNodeCostInfo)
     l_pathFindingNodeCostInfo = 0
     l_pathFindingNodeCostInfo = p_pathFindingNodeCostInfo
         PathFindingNodeCost__uset_pathFindingNodeCostInfoP(this, l_pathFindingNodeCostInfo)
     return 0
     return 0
 end
-def PathFindingNodeCost__m_compareTo_1__pO(this, p_pathFindingNodeCost)
+def PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost(this, p_pathFindingNodeCost)
     l_pathFindingNodeCost = 0
     l_pathFindingNodeCost = p_pathFindingNodeCost
-        return jm_compareTo_1__hU(PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this), jgetf_pathFindingNodeCostInfoP(l_pathFindingNodeCost))
+        return jm_compareTo_1__hU__xPathFindingNodeCostInfo(PathFindingNodeCost__uget_pathFindingNodeCostInfoP(this), jgetf_pathFindingNodeCostInfoP(l_pathFindingNodeCost))
     return 0
     return 0
 end
@@ -112,7 +112,7 @@ def PathFindingNodeCost__m_toString_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hS(l_stringBuffer, jr_classNameOf(this))
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(this)))
         if (jexc != 0) then
             return 0
         end

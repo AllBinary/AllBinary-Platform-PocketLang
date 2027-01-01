@@ -72,7 +72,7 @@ def MediaPlayerUtil__s_getInstance_0()
     return 0
     return 0
 end
-def MediaPlayerUtil__m_waitForMediaPlayer_1__pO(this, p_mediaPlayer)
+def MediaPlayerUtil__m_waitForMediaPlayer_1__pO__xMediaPlayer(this, p_mediaPlayer)
     l_mediaPlayer = 0
     l_MESSAGE = 0
     l_METHOD_NAME = 0

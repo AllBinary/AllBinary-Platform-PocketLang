@@ -80,7 +80,7 @@ def AuthenticationRequestHelper__init_b_2(this, p_hashMap, p_httpServletRequest)
         return 0
     end
     AuthenticationRequestHelper__initFields(this)
-        AuthenticationRequestHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_httpServletRequest))
+        AuthenticationRequestHelper__uset_weblisketSession(this, WeblisketSession__new_b_2(l_hashMap, l_httpServletRequest))
         if (jexc != 0) then
             return 0
         end
@@ -140,7 +140,7 @@ def AuthenticationRequestHelper__m_newPassword_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(AuthenticationRequestHelper__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_07a02cefbb46799f")), l_userName), this, jr_str(jr_lit("jls_4fcb36a6b49e3a51")))
                 if (jexc != 0) then
                     break
@@ -156,13 +156,15 @@ def AuthenticationRequestHelper__m_newPassword_0(this)
             end
             if (jm_compareTo_1__hS(jm_getMainEmail_0(l_userInterface), l_email) != 0) then
                 if ((jm_getSecondaryEmail_0(l_userInterface) != 0) and (jm_compareTo_1__hS(jm_getSecondaryEmail_0(l_userInterface), l_email) != 0)) then
-                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                         jm_putF_3__hSOS(AuthenticationRequestHelper__uget_logUtil(this), jr_str(jr_lit("jls_94afdc665b91e637")), this, jr_str(jr_lit("jls_4fcb36a6b49e3a51")))
                         if (jexc != 0) then
                             break
                         end
                     end
-                    return 0
+                    jreturn_N74549 = 0
+                    if jexc != 0 then break end
+                    return jreturn_N74549
                 end
             end
             l_newPassword = jm_generateNewPassword_0(this)
@@ -185,19 +187,21 @@ def AuthenticationRequestHelper__m_newPassword_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(AuthenticationRequestHelper__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_13f5bd848638caa6")), l_userName), this, jr_str(jr_lit("jls_4fcb36a6b49e3a51")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return 1
+            jreturn_N74908 = 1
+            if jexc != 0 then break end
+            return jreturn_N74908
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(AuthenticationRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_4fcb36a6b49e3a51")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -240,7 +244,7 @@ def AuthenticationRequestHelper__m_changePassword_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(AuthenticationRequestHelper__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_7f20498a185cc80a")), l_userName), this, jr_str(jr_lit("jls_08a3640265ae5109")))
                 if (jexc != 0) then
                     break
@@ -251,22 +255,26 @@ def AuthenticationRequestHelper__m_changePassword_0(this)
                 break
             end
             if (not (jm_booleanValue_0(jm_isValid_0(l_password)) != 0)) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(AuthenticationRequestHelper__uget_logUtil(this), jr_str(jr_lit("jls_be486d19d11abdd3")), this, jr_str(jr_lit("jls_08a3640265ae5109")))
                     if (jexc != 0) then
                         break
                     end
                 end
-                return 0
+                jreturn_N75704 = 0
+                if jexc != 0 then break end
+                return jreturn_N75704
             end
             if (jm_compareTo_1__hS(l_newPassword, l_newReenteredPassword) != 0) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(AuthenticationRequestHelper__uget_logUtil(this), jr_str(jr_lit("jls_24c7a59309a51af7")), this, jr_str(jr_lit("jls_08a3640265ae5109")))
                     if (jexc != 0) then
                         break
                     end
                 end
-                return 0
+                jreturn_N75870 = 0
+                if jexc != 0 then break end
+                return jreturn_N75870
             end
             l_sessionPassword = jm_getPassword_0(AuthenticationRequestHelper__uget_weblisketSession(this))
             if (jexc != 0) then
@@ -285,7 +293,7 @@ def AuthenticationRequestHelper__m_changePassword_0(this)
                 break
             end
             if (jm_compareTo_1__hS(l_login, GLOBALS2__sget_LOGINSUCCESS()) == 0) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(AuthenticationRequestHelper__uget_logUtil(this), jr_str(jr_lit("jls_85ee1ca15fa9d06b")), this, jr_str(jr_lit("jls_08a3640265ae5109")))
                     if (jexc != 0) then
                         break
@@ -303,21 +311,25 @@ def AuthenticationRequestHelper__m_changePassword_0(this)
                 if (jexc != 0) then
                     break
                 end
-                return 1
+                jreturn_N76403 = 1
+                if jexc != 0 then break end
+                return jreturn_N76403
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(AuthenticationRequestHelper__uget_logUtil(this), jr_str(jr_lit("jls_a407e6961d725076")), this, jr_str(jr_lit("jls_08a3640265ae5109")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return 0
+            jreturn_N76525 = 0
+            if jexc != 0 then break end
+            return jreturn_N76525
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(AuthenticationRequestHelper__uget_logUtil(this), jr_str(jr_lit("jls_a407e6961d725076")), this, jr_str(jr_lit("jls_08a3640265ae5109")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -331,7 +343,7 @@ def AuthenticationRequestHelper__m_changePassword_0(this)
     return 0
     return 0
 end
-def AuthenticationRequestHelper__m_isRoleValid_3__pSSO(this, p_userName, p_password, p_roles)
+def AuthenticationRequestHelper__m_isRoleValid_3__pSSO__xString_String_BasicArrayList(this, p_userName, p_password, p_roles)
     l_userName = 0
     l_password = 0
     l_roles = 0
@@ -340,7 +352,7 @@ def AuthenticationRequestHelper__m_isRoleValid_3__pSSO(this, p_userName, p_passw
     l_basicUserRoleArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N76388 = 0
+    jfirst_N77147 = 0
     l_nextRole = 0
     l_stringBuffer = 0
     l_e = 0
@@ -357,13 +369,15 @@ def AuthenticationRequestHelper__m_isRoleValid_3__pSSO(this, p_userName, p_passw
                 break
             end
             if (jm_getRole_0(l_userInterface) == 0) then
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(AuthenticationRequestHelper__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit("jls_fbf94c0db4625cc3")), jr_strOf(jm_getRole_0(l_userInterface))), jr_str(jr_lit("jls_f0a5bbdc47bf3fea"))), jm_toString_0(l_roles)), this, jr_str(jr_lit("jls_81a3a6273b89a641")))
                     if (jexc != 0) then
                         break
                     end
                 end
-                return 0
+                jreturn_N77023 = 0
+                if jexc != 0 then break end
+                return jreturn_N77023
             end
             l_basicUserRoleArray = jm_toArray_0(l_roles)
             if (jexc != 0) then
@@ -371,12 +385,12 @@ def AuthenticationRequestHelper__m_isRoleValid_3__pSSO(this, p_userName, p_passw
             end
             l_size = jr_alen(l_basicUserRoleArray)
             l_index = 0
-            jfirst_N76388 = 1
+            jfirst_N77147 = 1
             while true do
-                if (not (jfirst_N76388 != 0)) then
+                if (not (jfirst_N77147 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N76388 = 0
+                jfirst_N77147 = 0
                 if (not (l_index < l_size)) then
                     break
                 end
@@ -397,13 +411,15 @@ def AuthenticationRequestHelper__m_isRoleValid_3__pSSO(this, p_userName, p_passw
                     if (jexc != 0) then
                         break
                     end
-                    return 1
+                    jreturn_N77399 = 1
+                    if jexc != 0 then break end
+                    return jreturn_N77399
                 end
             end
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPER(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
                     break
@@ -429,13 +445,15 @@ def AuthenticationRequestHelper__m_isRoleValid_3__pSSO(this, p_userName, p_passw
                     break
                 end
             end
-            return 0
+            jreturn_N77778 = 0
+            if jexc != 0 then break end
+            return jreturn_N77778
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(AuthenticationRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(AuthenticationRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_81a3a6273b89a641")), l_e)
                 if (jexc != 0) then
                     return 0

@@ -53,7 +53,7 @@ def StoreFrontAdvertisementsStatisticsView__new_1(p_storeFrontAdvertisementsStat
     return this
     return 0
 end
-def StoreFrontAdvertisementsStatisticsView__m_toXmlNode_1__pO(this, p_document)
+def StoreFrontAdvertisementsStatisticsView__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_hashMap = 0
     l_node = 0

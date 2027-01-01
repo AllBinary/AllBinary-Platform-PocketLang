@@ -154,7 +154,7 @@ def HtmlTable__new_4(p_before, p_cellpadding, p_cellspacing, p_after)
     return this
     return 0
 end
-def HtmlTable__m_addRow_1__pO(this, p_htmlRow)
+def HtmlTable__m_addRow_1__pO__xHtmlRow(this, p_htmlRow)
     l_htmlRow = 0
     l_htmlRow = p_htmlRow
         if (HtmlTable__uget_numberOfColumns(this) < jm_getNumberOfColumns_0(l_htmlRow)) then
@@ -175,11 +175,11 @@ def HtmlTable__m_toString_0(this)
     l_result = 0
     l_attributeKeys = 0
     l_i = 0
-    jfirst_N69551 = 0
+    jfirst_N70220 = 0
     l_key = 0
     l_value = 0
     l_size = 0
-    jfirst_N70003 = 0
+    jfirst_N70672 = 0
         l_stringUtil = StringUtil__s_getInstance_0()
         if (jexc != 0) then
             return 0
@@ -193,12 +193,12 @@ def HtmlTable__m_toString_0(this)
         l_result = jr_concat(l_result, HtmlTable__uget_START(this))
         l_result = jr_concat(l_result, jr_str(jr_lit("jls_9286618fe0b2c104")))
         l_i = 0
-        jfirst_N69551 = 1
+        jfirst_N70220 = 1
         while true do
-            if (not (jfirst_N69551 != 0)) then
+            if (not (jfirst_N70220 != 0)) then
                 l_i = ji((l_i + 1))
             end
-            jfirst_N69551 = 0
+            jfirst_N70220 = 0
             if (not (l_i < jr_alen(l_attributeKeys))) then
                 break
             end
@@ -226,12 +226,12 @@ def HtmlTable__m_toString_0(this)
             return 0
         end
         l_i = 0
-        jfirst_N70003 = 1
+        jfirst_N70672 = 1
         while true do
-            if (not (jfirst_N70003 != 0)) then
+            if (not (jfirst_N70672 != 0)) then
                 l_i = ji((l_i + 1))
             end
-            jfirst_N70003 = 0
+            jfirst_N70672 = 0
             if (not (l_i < l_size)) then
                 break
             end

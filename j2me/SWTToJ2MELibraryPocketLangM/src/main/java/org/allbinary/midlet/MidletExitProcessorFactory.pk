@@ -67,7 +67,7 @@ def MidletExitProcessorFactory__s_getInstance_0()
     return 0
     return 0
 end
-def MidletExitProcessorFactory__m_getExitInstance_1__pO(this, p_midlet)
+def MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet(this, p_midlet)
     l_midlet = 0
     l_midlet = p_midlet
         if ((AppletUtil__s_isAppletLoader_1__hO__xMIDlet(l_midlet) != 0) or (J2MEUtil__s_isJ2ME_0() != 0)) then

@@ -95,7 +95,7 @@ def TechnologyRTSInterfaceImageItem__new_6(p_label, p_img, p_layout, p_altText, 
     return this
     return 0
 end
-def TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO(this, p_graphics)
+def TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_font = 0
     l_fontHeight = 0
@@ -156,7 +156,7 @@ def TechnologyRTSInterfaceImageItem__m_update_0(this)
     return 0
     return 0
 end
-def TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII(this, p_graphics, p_x, p_y)
+def TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII__xGraphics_int_int(this, p_graphics, p_x, p_y)
     l_graphics = 0
     l_x = 0
     l_y = 0

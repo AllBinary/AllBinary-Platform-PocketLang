@@ -76,7 +76,7 @@ def CachingGeographicMapCellPositionFactory__m_createInstance_4__pIIII(this, p_i
             return 0
         end
         if (l_cellPositionCanBeNull == 0) then
-            l_cellPositionCanBeNull = jm_getInstance_7__hUIIIIII(CachingGeographicMapCellPositionFactory__uget_geographicMapCellPositionFactoryInterface(this), CachingGeographicMapCellPositionFactory__uget_geographicMapInterface(this), l_i_column, l_i_row, jm_getColumns_0(this), jm_getRows_0(this), l_width, l_height)
+            l_cellPositionCanBeNull = jm_getInstance_7__hUIIIIII__xBasicGeographicMap_int_int_int_int_int_int(CachingGeographicMapCellPositionFactory__uget_geographicMapCellPositionFactoryInterface(this), CachingGeographicMapCellPositionFactory__uget_geographicMapInterface(this), l_i_column, l_i_row, jm_getColumns_0(this), jm_getRows_0(this), l_width, l_height)
             if (jexc != 0) then
                 return 0
             end

@@ -67,7 +67,7 @@ def InventoryTag__m_search_0(this)
             if (jexc != 0) then
                 break
             end
-            l_addressHelperClass = jr_classNameOf(l_anyType)
+            l_addressHelperClass = Object__m_getClass_0(l_anyType)
             if (jexc != 0) then
                 break
             end
@@ -96,7 +96,7 @@ def InventoryTag__m_search_0(this)
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_076ab197a027a3c4"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(InventoryTag__uget_logUtil(this), jgetf_EXCEPTION(InventoryTag__uget_commonStrings(this)), this, jr_str(jr_lit("jls_994a50fb26ddef42")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -116,7 +116,7 @@ def InventoryTag__m_search_0(this)
             if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
                 l_e2 = jexc
                 jexc = 0
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_put_4__hSOSU(InventoryTag__uget_logUtil(this), jr_str(jr_lit("jls_52ad7df9ea3b9a51")), this, jr_str(jr_lit("jls_994a50fb26ddef42")), l_e)
                     if (jexc != 0) then
                         return 0
@@ -146,7 +146,7 @@ def InventoryTag__m_viewSummary_0(this)
             if (jexc != 0) then
                 break
             end
-            l_helperClass = jr_classNameOf(l_anyType)
+            l_helperClass = Object__m_getClass_0(l_anyType)
             if (jexc != 0) then
                 break
             end
@@ -175,7 +175,7 @@ def InventoryTag__m_viewSummary_0(this)
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_66ac2beeb44dd319"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(InventoryTag__uget_logUtil(this), jgetf_EXCEPTION(InventoryTag__uget_commonStrings(this)), this, jr_str(jr_lit("jls_062ac7531a3611a3")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -195,7 +195,7 @@ def InventoryTag__m_viewSummary_0(this)
             if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
                 l_e2 = jexc
                 jexc = 0
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_LICENSINGERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_put_4__hSOSU(InventoryTag__uget_logUtil(this), jr_str(jr_lit("jls_52ad7df9ea3b9a51")), this, jr_str(jr_lit("jls_5ab7783936295719")), l_e)
                     if (jexc != 0) then
                         return 0
@@ -229,7 +229,9 @@ def InventoryTag__m_doStartTag_0(this)
                     if (jexc != 0) then
                         break
                     end
-                    return InventoryTag__uget_EVAL_BODY_INCLUDE(this)
+                    jreturn_N73004 = InventoryTag__uget_EVAL_BODY_INCLUDE(this)
+                    if jexc != 0 then break end
+                    return jreturn_N73004
                 elif (jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEWSUMMARY()) == 0) then
                     jm_setName_1__hS(this, jr_str(jr_lit("jls_790f48ddd8e56a46")))
                     if (jexc != 0) then
@@ -243,8 +245,10 @@ def InventoryTag__m_doStartTag_0(this)
                     if (jexc != 0) then
                         break
                     end
-                    return InventoryTag__uget_EVAL_BODY_INCLUDE(this)
-                elif (jm_compareTo_1__hU(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0) then
+                    jreturn_N72925 = InventoryTag__uget_EVAL_BODY_INCLUDE(this)
+                    if jexc != 0 then break end
+                    return jreturn_N72925
+                elif (jm_compareTo_1__hU__xString(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0) then
                     jm_setName_1__hS(this, jr_str(jr_lit("jls_790f48ddd8e56a46")))
                     if (jexc != 0) then
                         break
@@ -253,9 +257,11 @@ def InventoryTag__m_doStartTag_0(this)
                     if (jexc != 0) then
                         break
                     end
-                    return StoreValidationTransformTag__m_doStartTag_0(this)
+                    jreturn_N72843 = StoreValidationTransformTag__m_doStartTag_0(this)
+                    if jexc != 0 then break end
+                    return jreturn_N72843
                 else
-                    jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_2a429857243b2311")), jr_strOf(jm_getCommand_0(this)))))
+                    jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_2a429857243b2311")), jm_getCommand_0(this))))
                     if (jexc != 0) then
                         break
                     end

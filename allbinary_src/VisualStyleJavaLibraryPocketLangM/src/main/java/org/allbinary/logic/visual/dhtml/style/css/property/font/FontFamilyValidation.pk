@@ -81,25 +81,27 @@ def FontFamilyValidation__m_isValid_0(this)
     l_e = 0
         while true do
             l_valid = 1
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(FontFamilyValidation__uget_logUtil(this), jr_str(jr_lit("jls_961587d985956884")), this, jgetf_IS_VALID(FontFamilyValidation__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
                 end
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(FontFamilyValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_6005882c62076a31")), jr_strOf(l_valid)), this, jgetf_IS_VALID(FontFamilyValidation__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_valid
+            jreturn_N70662 = l_valid
+            if jexc != 0 then break end
+            return jreturn_N70662
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(FontFamilyValidation__uget_logUtil(this), jr_str(jr_lit("jls_4c332151e1c4e178")), this, jgetf_IS_VALID(FontFamilyValidation__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -125,13 +127,15 @@ def FontFamilyValidation__m_validationInfo_0(this)
             if (jexc != 0) then
                 break
             end
-            return jm_toString_0(l_stringBuffer)
+            jreturn_N70969 = jm_toString_0(l_stringBuffer)
+            if jexc != 0 then break end
+            return jreturn_N70969
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(FontFamilyValidation__uget_logUtil(this), jr_str(jr_lit("jls_199b05cf1afe0de7")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -150,7 +154,7 @@ def FontFamilyValidation__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def FontFamilyValidation__m_toValidationInfoNode_1__pO(this, p_document)
+def FontFamilyValidation__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0

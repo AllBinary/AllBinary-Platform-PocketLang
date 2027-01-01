@@ -53,7 +53,7 @@ def ImageComparator__new_1(p_imageComparatorConstraintsInterface)
     return this
     return 0
 end
-def ImageComparator__m_process_2__pOO(this, p_imageComparisonInfo, p_point)
+def ImageComparator__m_process_2__pOO__xImageComparisonResult_GPoint(this, p_imageComparisonInfo, p_point)
     l_imageComparisonInfo = 0
     l_point = 0
     l_isCollsionWithAvoidRectangles = 0
@@ -113,7 +113,7 @@ def ImageComparator__m_process_2__pOO(this, p_imageComparisonInfo, p_point)
                 if (jr_iabs(ji((l_rgb1 - l_rgb2))) <= jm_getTolerance_0(l_imageComparisonInfo)) then
                     jsetf_pixelsThatMatch(l_imageComparisonInfo, ji((jgetf_pixelsThatMatch(l_imageComparisonInfo) + 1)))
                 else
-                    jm_add_1__hU(l_imageComparisonInfo, PixelDeltaFactory__s_getInstance_4__hIIII(jm_getX_0(l_point), jm_getY_0(l_point), l_rgb1, l_rgb2))
+                    jm_add_1__hU__xPixelDelta(l_imageComparisonInfo, PixelDeltaFactory__s_getInstance_4__hIIII(jm_getX_0(l_point), jm_getY_0(l_point), l_rgb1, l_rgb2))
                     if (jexc != 0) then
                         return 0
                     end
@@ -125,7 +125,7 @@ def ImageComparator__m_process_2__pOO(this, p_imageComparisonInfo, p_point)
     return 0
     return 0
 end
-def ImageComparator__m_compare_5__pOOOOI(this, p_bufferedImage1, p_bufferedImage2, p_frameOne, p_frameTwo, p_tolerance)
+def ImageComparator__m_compare_5__pOOOOI__xBufferedImage_BufferedImage_Long_Long_int(this, p_bufferedImage1, p_bufferedImage2, p_frameOne, p_frameTwo, p_tolerance)
     l_bufferedImage1 = 0
     l_bufferedImage2 = 0
     l_frameOne = 0
@@ -140,7 +140,7 @@ def ImageComparator__m_compare_5__pOOOOI(this, p_bufferedImage1, p_bufferedImage
     return 0
     return 0
 end
-def ImageComparator__m_compare_6__pOOOOIS(this, p_bufferedImage1, p_bufferedImage2, p_frameOne, p_frameTwo, p_tolerance, p_name)
+def ImageComparator__m_compare_6__pOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String(this, p_bufferedImage1, p_bufferedImage2, p_frameOne, p_frameTwo, p_tolerance, p_name)
     l_bufferedImage1 = 0
     l_bufferedImage2 = 0
     l_frameOne = 0
@@ -149,9 +149,9 @@ def ImageComparator__m_compare_6__pOOOOIS(this, p_bufferedImage1, p_bufferedImag
     l_name = 0
     l_imageComparisonInfo = 0
     l_indexY = 0
-    jfirst_N70214 = 0
+    jfirst_N71164 = 0
     l_indexX = 0
-    jfirst_N70222 = 0
+    jfirst_N71172 = 0
     l_bufferedImage1 = p_bufferedImage1
     l_bufferedImage2 = p_bufferedImage2
     l_frameOne = p_frameOne
@@ -169,26 +169,26 @@ def ImageComparator__m_compare_6__pOOOOIS(this, p_bufferedImage1, p_bufferedImag
             return 0
         end
         l_indexY = 0
-        jfirst_N70214 = 1
+        jfirst_N71164 = 1
         while true do
-            if (not (jfirst_N70214 != 0)) then
+            if (not (jfirst_N71164 != 0)) then
                 l_indexY = ji((l_indexY + 1))
             end
-            jfirst_N70214 = 0
+            jfirst_N71164 = 0
             if (not (l_indexY < jgetf_imageHeight(l_imageComparisonInfo))) then
                 break
             end
             l_indexX = 0
-            jfirst_N70222 = 1
+            jfirst_N71172 = 1
             while true do
-                if (not (jfirst_N70222 != 0)) then
+                if (not (jfirst_N71172 != 0)) then
                     l_indexX = ji((l_indexX + 1))
                 end
-                jfirst_N70222 = 0
+                jfirst_N71172 = 0
                 if (not (l_indexX < jgetf_imageWidth(l_imageComparisonInfo))) then
                     break
                 end
-                jm_process_2__hOU(this, l_imageComparisonInfo, jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_indexX, l_indexY))
+                jm_process_2__hOU__xImageComparisonResult_GPoint(this, l_imageComparisonInfo, jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_indexX, l_indexY))
                 if (jexc != 0) then
                     break
                 end

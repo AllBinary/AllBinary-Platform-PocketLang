@@ -151,13 +151,15 @@ def RuntimeEnvironmentVariables__m_get_0(this)
             if (jexc != 0) then
                 break
             end
-            return l_environmentVariables
+            jreturn_N73558 = l_environmentVariables
+            if jexc != 0 then break end
+            return jreturn_N73558
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(this)), this, jr_str(jr_lit("jls_2ed604f302e577dd")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -174,13 +176,15 @@ end
 def RuntimeEnvironmentVariables__m_getTempDir_0(this)
     l_e = 0
         while true do
-            return System__s_getProperty_1__hS(jr_str(jr_lit("jls_fd9cb4aee1540859")))
+            jreturn_N73780 = System__s_getProperty_1__hS(jr_str(jr_lit("jls_fd9cb4aee1540859")))
+            if jexc != 0 then break end
+            return jreturn_N73780
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6fd75be10dcfd503")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -197,13 +201,15 @@ end
 def RuntimeEnvironmentVariables__m_getLibraryPath_0(this)
     l_e = 0
         while true do
-            return System__s_getProperty_1__hS(jr_str(jr_lit("jls_3649a23ff2118dec")))
+            jreturn_N74017 = System__s_getProperty_1__hS(jr_str(jr_lit("jls_3649a23ff2118dec")))
+            if jexc != 0 then break end
+            return jreturn_N74017
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(this)), this, jr_str(jr_lit("jls_d69b93262d62ce22")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -220,13 +226,15 @@ end
 def RuntimeEnvironmentVariables__m_getClassPath_0(this)
     l_e = 0
         while true do
-            return System__s_getProperty_1__hS(jr_str(jr_lit("jls_f71604d53cf336af")))
+            jreturn_N74254 = System__s_getProperty_1__hS(jr_str(jr_lit("jls_f71604d53cf336af")))
+            if jexc != 0 then break end
+            return jreturn_N74254
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6bece7ba847fb282")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -259,7 +267,7 @@ def RuntimeEnvironmentVariables__m_updateLibraryPath_1__pS(this, p_libPath)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(this)), this, jr_str(jr_lit("jls_f9b58c70fbc8ee24")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -275,13 +283,15 @@ end
 def RuntimeEnvironmentVariables__m_getUserHome_0(this)
     l_e = 0
         while true do
-            return System__s_getProperty_1__hS(jr_str(jr_lit("jls_923f9a8f5ca31c75")))
+            jreturn_N74809 = System__s_getProperty_1__hS(jr_str(jr_lit("jls_923f9a8f5ca31c75")))
+            if jexc != 0 then break end
+            return jreturn_N74809
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(this)), this, jr_str(jr_lit("jls_56ff3da586e65823")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -298,13 +308,15 @@ end
 def RuntimeEnvironmentVariables__m_getUserDir_0(this)
     l_e = 0
         while true do
-            return System__s_getProperty_1__hS(jr_str(jr_lit("jls_ddcc83a3418ef207")))
+            jreturn_N75046 = System__s_getProperty_1__hS(jr_str(jr_lit("jls_ddcc83a3418ef207")))
+            if jexc != 0 then break end
+            return jreturn_N75046
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(this)), this, jr_str(jr_lit("jls_f70f0b177a4d2e2f")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -326,7 +338,7 @@ def RuntimeEnvironmentVariables__m_set_0(this)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(this)), this, jr_str(jr_lit("jls_2ed604f302e577dd")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -391,7 +403,7 @@ def RuntimeEnvironmentVariables__m_setVariable_2__pSS(this, p_var, p_val)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(this)), this, jr_str(jr_lit("jls_9f38b7f0a1c50140")), l_e)
                 if (jexc != 0) then
                     return 0

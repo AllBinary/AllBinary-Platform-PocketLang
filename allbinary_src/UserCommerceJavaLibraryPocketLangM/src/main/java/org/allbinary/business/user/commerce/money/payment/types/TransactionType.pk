@@ -53,7 +53,7 @@ def TransactionType__new_1(p_name)
     return this
     return 0
 end
-def TransactionType__m_isEqual_1__pO(this, p_transactionType)
+def TransactionType__m_isEqual_1__pO__xTransactionType(this, p_transactionType)
     l_transactionType = 0
     l_transactionType = p_transactionType
         if (jm_compareTo_1__hS(jm_toString_0(this), jm_toString_0(l_transactionType)) == 0) then

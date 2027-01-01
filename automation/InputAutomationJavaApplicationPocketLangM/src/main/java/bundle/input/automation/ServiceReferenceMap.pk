@@ -63,28 +63,28 @@ def ServiceReferenceMap__m_isEmpty_0(this)
     return 0
     return 0
 end
-def ServiceReferenceMap__m_containsKey_1__pO(this, p_key)
+def ServiceReferenceMap__m_containsKey_1__pO__xAny(this, p_key)
     l_key = 0
     l_key = p_key
         return 0
     return 0
     return 0
 end
-def ServiceReferenceMap__m_containsValue_1__pO(this, p_value)
+def ServiceReferenceMap__m_containsValue_1__pO__xAny(this, p_value)
     l_value = 0
     l_value = p_value
         return 0
     return 0
     return 0
 end
-def ServiceReferenceMap__m_get_1__pO(this, p_key)
+def ServiceReferenceMap__m_get_1__pO__xAny(this, p_key)
     l_key = 0
     l_key = p_key
         return jm_getProperty_1__hO__xString(ServiceReferenceMap__uget_serviceReference(this), l_key)
     return 0
     return 0
 end
-def ServiceReferenceMap__m_put_2__pOO(this, p_key, p_value)
+def ServiceReferenceMap__m_put_2__pOO__xAny_Any(this, p_key, p_value)
     l_key = 0
     l_value = 0
     l_key = p_key
@@ -93,14 +93,14 @@ def ServiceReferenceMap__m_put_2__pOO(this, p_key, p_value)
     return 0
     return 0
 end
-def ServiceReferenceMap__m_remove_1__pO(this, p_key)
+def ServiceReferenceMap__m_remove_1__pO__xAny(this, p_key)
     l_key = 0
     l_key = p_key
         return 0
     return 0
     return 0
 end
-def ServiceReferenceMap__m_putAll_1__pO(this, p_m)
+def ServiceReferenceMap__m_putAll_1__pO__xMap(this, p_m)
     l_m = 0
     l_m = p_m
     return 0

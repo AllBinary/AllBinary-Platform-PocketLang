@@ -86,7 +86,7 @@ def TransactionEntity__m_remove_2__pSS(this, p_userName, p_orderNumber)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(TransactionEntity__uget_logUtil(this), jgetf_SUCCESS(TransactionEntity__uget_commonStrings(this)), this, jr_str(jr_lit("jls_4c644a517cef73f9")))
                 if (jexc != 0) then
                     break
@@ -97,7 +97,7 @@ def TransactionEntity__m_remove_2__pSS(this, p_userName, p_orderNumber)
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(TransactionEntity__uget_logUtil(this), jgetf_FAILURE(TransactionEntity__uget_commonStrings(this)), this, jr_str(jr_lit("jls_4c644a517cef73f9")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -110,7 +110,7 @@ def TransactionEntity__m_remove_2__pSS(this, p_userName, p_orderNumber)
     return 0
     return 0
 end
-def TransactionEntity__m_add_3__pSSO(this, p_userName, p_orderNumber, p_paymentTransactionInterface)
+def TransactionEntity__m_add_3__pSSO__xString_String_PaymentTransactionInterface(this, p_userName, p_orderNumber, p_paymentTransactionInterface)
     l_userName = 0
     l_orderNumber = 0
     l_paymentTransactionInterface = 0
@@ -158,7 +158,7 @@ def TransactionEntity__m_add_3__pSSO(this, p_userName, p_orderNumber, p_paymentT
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(TransactionEntity__uget_logUtil(this), jgetf_SUCCESS(TransactionEntity__uget_commonStrings(this)), this, jr_str(jr_lit("jls_ca677246a9cde1b0")))
                 if (jexc != 0) then
                     break
@@ -169,7 +169,7 @@ def TransactionEntity__m_add_3__pSSO(this, p_userName, p_orderNumber, p_paymentT
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(TransactionEntity__uget_logUtil(this), jgetf_FAILURE(TransactionEntity__uget_commonStrings(this)), this, jr_str(jr_lit("jls_ca677246a9cde1b0")), l_e)
                 if (jexc != 0) then
                     return 0

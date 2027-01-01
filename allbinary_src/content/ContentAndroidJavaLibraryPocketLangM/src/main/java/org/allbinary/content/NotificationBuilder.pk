@@ -61,7 +61,7 @@ def NotificationBuilder__new_0()
     return this
     return 0
 end
-def NotificationBuilder__m_build_5__pOOSOO(this, p_context, p_command, p_message, p_integer, p_pendingIntent)
+def NotificationBuilder__m_build_5__pOOSOO__xContext_Command_String_Integer_PendingIntent(this, p_context, p_command, p_message, p_integer, p_pendingIntent)
     l_context = 0
     l_command = 0
     l_message = 0

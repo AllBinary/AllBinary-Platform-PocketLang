@@ -74,7 +74,7 @@ def DirectoryDataModel__m_getTransformInfoInterface_0(this)
     return 0
     return 0
 end
-def DirectoryDataModel__m_setTransformDocumentInterface_1__pO(this, p_transformDocumentInterface)
+def DirectoryDataModel__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface(this, p_transformDocumentInterface)
     l_transformDocumentInterface = 0
     l_transformDocumentInterface = p_transformDocumentInterface
         DirectoryDataModel__uset_transformDocumentInterface(this, l_transformDocumentInterface)
@@ -86,14 +86,14 @@ def DirectoryDataModel__m_getTransformDocumentInterface_0(this)
     return 0
     return 0
 end
-def DirectoryDataModel__m_toXmlNode_1__pO(this, p_document)
+def DirectoryDataModel__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_dirNode = 0
     l_size = 0
     l_nextFile = 0
     l_fileNode = 0
     l_index = 0
-    jfirst_N69687 = 0
+    jfirst_N70995 = 0
     l_document = p_document
         l_dirNode = jm_createElement_1__hS(l_document, jr_str(jr_lit("jls_e0a8bf5a3e5721e5")))
         if (jexc != 0) then
@@ -106,12 +106,12 @@ def DirectoryDataModel__m_toXmlNode_1__pO(this, p_document)
         l_nextFile = 0
         l_fileNode = 0
         l_index = 0
-        jfirst_N69687 = 1
+        jfirst_N70995 = 1
         while true do
-            if (not (jfirst_N69687 != 0)) then
+            if (not (jfirst_N70995 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69687 = 0
+            jfirst_N70995 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -142,7 +142,7 @@ def DirectoryDataModel__m_toXmlDoc_0(this)
 end
 def DirectoryDataModel__m_view_0(this)
     l_node = 0
-        l_node = jm_toXmlNode_1__hU(this, jm_getDoc_0(jm_getTransformDocumentInterface_0(this)))
+        l_node = jm_toXmlNode_1__hU__xDocument(this, jm_getDoc_0(jm_getTransformDocumentInterface_0(this)))
         if (jexc != 0) then
             return 0
         end
@@ -150,7 +150,7 @@ def DirectoryDataModel__m_view_0(this)
         if (jexc != 0) then
             return 0
         end
-        return XmlDocumentHelper__s_toString_1__hU(jm_getDoc_0(jm_getTransformDocumentInterface_0(this)))
+        return XmlDocumentHelper__s_toString_1__hU__xDocument(jm_getDoc_0(jm_getTransformDocumentInterface_0(this)))
     return 0
     return 0
 end

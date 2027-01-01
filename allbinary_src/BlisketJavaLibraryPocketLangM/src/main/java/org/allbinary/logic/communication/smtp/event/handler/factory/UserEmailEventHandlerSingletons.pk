@@ -67,7 +67,7 @@ def UserEmailEventHandlerSingletons__init_0(this)
         return 0
     end
     UserEmailEventHandlerSingletons__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(UserEmailEventHandlerSingletons__uget_logUtil(this), jgetf_START(UserEmailEventHandlerSingletons__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(UserEmailEventHandlerSingletons__uget_commonStrings(this)))
             if (jexc != 0) then
                 return 0
@@ -87,7 +87,7 @@ def UserEmailEventHandlerSingletons__new_0()
     return this
     return 0
 end
-def UserEmailEventHandlerSingletons__m_getInstance_3__pOOO(this, p_abeClientInformation, p_userEmailEventNameData, p_userInterface)
+def UserEmailEventHandlerSingletons__m_getInstance_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface(this, p_abeClientInformation, p_userEmailEventNameData, p_userInterface)
     l_abeClientInformation = 0
     l_userEmailEventNameData = 0
     l_userInterface = 0
@@ -97,7 +97,7 @@ def UserEmailEventHandlerSingletons__m_getInstance_3__pOOO(this, p_abeClientInfo
     l_abeClientInformation = p_abeClientInformation
     l_userEmailEventNameData = p_userEmailEventNameData
     l_userInterface = p_userInterface
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(UserEmailEventHandlerSingletons__uget_logUtil(this), jgetf_START(UserEmailEventHandlerSingletons__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(UserEmailEventHandlerSingletons__uget_commonStrings(this)))
             if (jexc != 0) then
                 return 0
@@ -108,7 +108,7 @@ def UserEmailEventHandlerSingletons__m_getInstance_3__pOOO(this, p_abeClientInfo
             return 0
         end
         if (l_userEmailEventHandler == 0) then
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(UserEmailEventHandlerSingletons__uget_logUtil(this), jr_str(jr_lit("jls_2c03f6839445555b")), this, jgetf_GET_INSTANCE(UserEmailEventHandlerSingletons__uget_commonStrings(this)))
                 if (jexc != 0) then
                     return 0
@@ -136,7 +136,7 @@ def UserEmailEventHandlerSingletons__m_getInstance_3__pOOO(this, p_abeClientInfo
             end
             return l_newUserEmailEventHandler
         else
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(UserEmailEventHandlerSingletons__uget_logUtil(this), jr_str(jr_lit("jls_fa89a453aade56d1")), this, jgetf_GET_INSTANCE(UserEmailEventHandlerSingletons__uget_commonStrings(this)))
                 if (jexc != 0) then
                     return 0

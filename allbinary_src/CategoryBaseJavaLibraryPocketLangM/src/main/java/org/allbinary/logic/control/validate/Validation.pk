@@ -61,7 +61,7 @@ def Validation__m_isValid_0(this)
     return 0
     return 0
 end
-def Validation__m_toValidationInfoNode_1__pO(this, p_document)
+def Validation__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         jthrow(RuntimeException__new_0())

@@ -52,7 +52,7 @@ def ConsolidateMotionRectangles__init_1(this, p_motionRectangles)
     l_vector = 0
     l_size = 0
     l_index = 0
-    jfirst_N69119 = 0
+    jfirst_N70287 = 0
     l_motionRectangle = 0
     l_motionRectangles = p_motionRectangles
         MotionRectangles__init_2(this, ConsolidateMotionRectangles__uget_NAME(this), jm_getImageComparisonResult_0(l_motionRectangles))
@@ -69,12 +69,12 @@ def ConsolidateMotionRectangles__init_1(this, p_motionRectangles)
             return 0
         end
         l_index = 0
-        jfirst_N69119 = 1
+        jfirst_N70287 = 1
         while true do
-            if (not (jfirst_N69119 != 0)) then
+            if (not (jfirst_N70287 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69119 = 0
+            jfirst_N70287 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -82,7 +82,7 @@ def ConsolidateMotionRectangles__init_1(this, p_motionRectangles)
             if (jexc != 0) then
                 break
             end
-            jm_add_1__hU(l_vector, jm_clone_0(l_motionRectangle))
+            jm_add_1__hU__xAny(l_vector, jm_clone_0(l_motionRectangle))
             if (jexc != 0) then
                 break
             end
@@ -113,10 +113,10 @@ def ConsolidateMotionRectangles__m_consolidateMotionRectangles_0(this)
     l_removeVector = 0
     l_size = 0
     l_index = 0
-    jfirst_N69561 = 0
+    jfirst_N70729 = 0
     l_motionRectangle = 0
     l_i = 0
-    jfirst_N69635 = 0
+    jfirst_N70803 = 0
     l_motionRectangle2 = 0
     l_rectangle = 0
     l_rectangle2 = 0
@@ -141,12 +141,12 @@ def ConsolidateMotionRectangles__m_consolidateMotionRectangles_0(this)
             return 0
         end
         l_index = 0
-        jfirst_N69561 = 1
+        jfirst_N70729 = 1
         while true do
-            if (not (jfirst_N69561 != 0)) then
+            if (not (jfirst_N70729 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69561 = 0
+            jfirst_N70729 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -155,12 +155,12 @@ def ConsolidateMotionRectangles__m_consolidateMotionRectangles_0(this)
                 break
             end
             l_i = ji((l_index + 1))
-            jfirst_N69635 = 1
+            jfirst_N70803 = 1
             while true do
-                if (not (jfirst_N69635 != 0)) then
+                if (not (jfirst_N70803 != 0)) then
                     l_i = ji((l_i + 1))
                 end
-                jfirst_N69635 = 0
+                jfirst_N70803 = 0
                 if (not (l_i < jm_size_0(l_vector))) then
                     break
                 end
@@ -201,12 +201,12 @@ def ConsolidateMotionRectangles__m_consolidateMotionRectangles_0(this)
     return 0
     return 0
 end
-def ConsolidateMotionRectangles__m_remove_1__pO(this, p_removeVector)
+def ConsolidateMotionRectangles__m_remove_1__pO__xBasicArrayList(this, p_removeVector)
     l_removeVector = 0
     l_vector = 0
     l_size = 0
     l_index = 0
-    jfirst_N70515 = 0
+    jfirst_N71683 = 0
     l_removeVector = p_removeVector
         l_vector = jm_getVector_0(this)
         if (jexc != 0) then
@@ -217,16 +217,16 @@ def ConsolidateMotionRectangles__m_remove_1__pO(this, p_removeVector)
             return 0
         end
         l_index = 0
-        jfirst_N70515 = 1
+        jfirst_N71683 = 1
         while true do
-            if (not (jfirst_N70515 != 0)) then
+            if (not (jfirst_N71683 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70515 = 0
+            jfirst_N71683 = 0
             if (not (l_index < l_size)) then
                 break
             end
-            jm_remove_1__hU(l_vector, jm_get_1__hI(l_removeVector, l_index))
+            jm_remove_1__hU__xAny(l_vector, jm_get_1__hI(l_removeVector, l_index))
             if (jexc != 0) then
                 break
             end

@@ -73,7 +73,7 @@ def HttpFileUploadUtil__new_0()
     return this
     return 0
 end
-def HttpFileUploadUtil__m_isValid_1__pO(this, p_anyType)
+def HttpFileUploadUtil__m_isValid_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_anyType = p_anyType
         if ((l_anyType != 0) and (not ((jisa(jclass(l_anyType), jcid_String)) != 0))) then
@@ -161,7 +161,7 @@ def HttpFileUploadUtil__s_log_1__pO__xFileItemStream(p_fileItem)
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTP(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_HTTP(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(l_logUtil, jm_toString_0(l_stringBuffer), HttpFileUploadUtil__s_getInstance_0(), jr_str(jr_lit("jls_475e6636f03757e3")))
             if (jexc != 0) then
                 return 0
@@ -241,7 +241,7 @@ def HttpFileUploadUtil__s_log_1__pO__xFileItem(p_fileItem)
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(l_logUtil, jm_toString_0(l_stringBuffer), HttpFileUploadUtil__s_getInstance_0(), jr_str(jr_lit("jls_475e6636f03757e3")))
             if (jexc != 0) then
                 return 0

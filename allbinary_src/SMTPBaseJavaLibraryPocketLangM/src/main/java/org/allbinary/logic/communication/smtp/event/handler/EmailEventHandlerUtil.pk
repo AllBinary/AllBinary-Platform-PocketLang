@@ -73,7 +73,7 @@ def EmailEventHandlerUtil__new_0()
     return this
     return 0
 end
-def EmailEventHandlerUtil__m_getEventHandler_3__pOOO(this, p_abeClientInformation, p_userEmailEventNameData, p_userVector)
+def EmailEventHandlerUtil__m_getEventHandler_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList(this, p_abeClientInformation, p_userEmailEventNameData, p_userVector)
     l_abeClientInformation = 0
     l_userEmailEventNameData = 0
     l_userVector = 0
@@ -81,13 +81,13 @@ def EmailEventHandlerUtil__m_getEventHandler_3__pOOO(this, p_abeClientInformatio
     l_userEmailEventHandler = 0
     l_size = 0
     l_index = 0
-    jfirst_N71244 = 0
+    jfirst_N72051 = 0
     l_userInterface = 0
     l_vector = 0
     l_abeClientInformation = p_abeClientInformation
     l_userEmailEventNameData = p_userEmailEventNameData
     l_userVector = p_userVector
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_stringBuffer = StringMaker__new_0()
             if (jexc != 0) then
                 return 0
@@ -122,12 +122,12 @@ def EmailEventHandlerUtil__m_getEventHandler_3__pOOO(this, p_abeClientInformatio
             return 0
         end
         l_index = 0
-        jfirst_N71244 = 1
+        jfirst_N72051 = 1
         while true do
-            if (not (jfirst_N71244 != 0)) then
+            if (not (jfirst_N72051 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71244 = 0
+            jfirst_N72051 = 0
             if (not (l_index < l_size)) then
                 break
             end

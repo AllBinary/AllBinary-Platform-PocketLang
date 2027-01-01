@@ -67,7 +67,7 @@ def BufferedImageCacheable__m_getBufferedImage_0(this)
     return 0
     return 0
 end
-def BufferedImageCacheable__m_setBufferedImage_1__pO(this, p_bufferedImage)
+def BufferedImageCacheable__m_setBufferedImage_1__pO__xBufferedImage(this, p_bufferedImage)
     l_bufferedImage = 0
     l_bufferedImage = p_bufferedImage
         BufferedImageCacheable__uset_bufferedImage(this, l_bufferedImage)
@@ -80,7 +80,7 @@ def BufferedImageCacheable__m_toString_0(this)
         if (jexc != 0) then
             return 0
         end
-        jm_append_1__hS(l_stringBuffer, jr_classNameOf(this))
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(Object__m_getClass_0(this)))
         if (jexc != 0) then
             return 0
         end

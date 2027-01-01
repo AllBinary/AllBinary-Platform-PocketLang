@@ -16,6 +16,18 @@
 # jpackage org.allbinary.media.audio
 # jclass AllBinaryMediaManager extends Object
 AllBinaryMediaManager__sinit = 0
+AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT = 0
+def AllBinaryMediaManager__sget_CLASS_LOCK_OBJECT()
+    AllBinaryMediaManager__clinit()
+    return AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT
+    return 0
+end
+def AllBinaryMediaManager__sset_CLASS_LOCK_OBJECT(v)
+    AllBinaryMediaManager__clinit()
+    AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT = v
+    return v
+    return 0
+end
 AllBinaryMediaManager__sv_THIS = 0
 def AllBinaryMediaManager__sget_THIS()
     AllBinaryMediaManager__clinit()
@@ -34,6 +46,7 @@ def AllBinaryMediaManager__clinit()
     end
     AllBinaryMediaManager__sinit = 1
     Object__clinit()
+    AllBinaryMediaManager__sv_CLASS_LOCK_OBJECT = SynchObject__new_0()
     AllBinaryMediaManager__sv_THIS = jr_str(jr_lit("jls_d335177f3a73dfee"))
     return 0
     return 0
@@ -134,7 +147,7 @@ def AllBinaryMediaManager__s_createPlayer_1__pS(p_resource)
     l_inputStream = 0
     AllBinaryMediaManager__clinit()
     l_resource = p_resource
-        if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0())) != 0) then
+        if (jm_isFeature_1__hU__xGameFeature(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0())) != 0) then
             if (jm_compareTo_2__hSS(TsUtil__s_getInstance_0(), l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) == 0) then
                 return Manager__s_createPlayer_1__hS(l_resource)
             else
@@ -158,12 +171,13 @@ def AllBinaryMediaManager__s_playTone_3__pIII(p_frequency, p_time, p_volume)
     l_frequency = p_frequency
     l_time = p_time
     l_volume = p_volume
-        if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0())) != 0) then
-            Manager__s_playTone_3__hIII(l_frequency, l_time, l_volume)
-            if (jexc != 0) then
-                return 0
+        
+            if (jm_isFeature_1__hU__xGameFeature(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0())) != 0) then
+                Manager__s_playTone_3__hIII(l_frequency, l_time, l_volume)
+                if (jexc != 0) then
+                    return 0
+                end
             end
-        end
     return 0
     return 0
 end

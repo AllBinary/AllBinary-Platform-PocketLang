@@ -90,7 +90,7 @@ def VelocityWidget__new_4(p_powerOfTenVelocity, p_location, p_direction, p_basic
     return this
     return 0
 end
-def VelocityWidget__m_updateMeasurement_1__pO(this, p_graphics)
+def VelocityWidget__m_updateMeasurement_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_font = 0
     l_graphics = p_graphics
@@ -172,7 +172,7 @@ def VelocityWidget__m_reduce_1__pI(this, p_value)
     return 0
     return 0
 end
-def VelocityWidget__m_paint_1__pO(this, p_graphics)
+def VelocityWidget__m_paint_1__pO__xGraphics(this, p_graphics)
     l_graphics = 0
     l_graphics = p_graphics
         BasicHud__m_paintDXY_9__hOAIIAIIII(this, l_graphics, VelocityWidget__uget_string(this), 0, VelocityWidget__uget_totalDigits(this), VelocityWidget__uget_KILOMETERS_PER_HOUR_STR(this), 0, VelocityWidget__uget_totalChars(this), VelocityWidget__uget_offset2(this), VelocityWidget__uget_offset(this))

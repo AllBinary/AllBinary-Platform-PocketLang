@@ -56,7 +56,7 @@ def XmlRpcRemoteLogClient__new_1(p_clientInfo)
     return this
     return 0
 end
-def XmlRpcRemoteLogClient__m_get_1__pO(this, p_anyType)
+def XmlRpcRemoteLogClient__m_get_1__pO__xAny(this, p_anyType)
     l_anyType = 0
     l_param = 0
     l_serverUrl = 0
@@ -100,7 +100,7 @@ def XmlRpcRemoteLogClient__m_get_1__pO(this, p_anyType)
             if (jexc != 0) then
                 break
             end
-            l_result = jm_executeWithCrypt_3__hUOO(l_xmlRpcClient, jm_getRemoteMethod_0(this), l_param, XmlRpcRemoteLogClient__uget_noCrypt(this))
+            l_result = jm_executeWithCrypt_3__hUOO__xString_BasicArrayList_NoCrypt(l_xmlRpcClient, jm_getRemoteMethod_0(this), l_param, XmlRpcRemoteLogClient__uget_noCrypt(this))
             if (jexc != 0) then
                 break
             end
@@ -108,7 +108,9 @@ def XmlRpcRemoteLogClient__m_get_1__pO(this, p_anyType)
             if (jexc != 0) then
                 break
             end
-            return l_result
+            jreturn_N71467 = l_result
+            if jexc != 0 then break end
+            return jreturn_N71467
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_IOException)) != 0)) then
@@ -118,7 +120,7 @@ def XmlRpcRemoteLogClient__m_get_1__pO(this, p_anyType)
             if (jexc != 0) then
                 return 0
             end
-            if (not (jm_startsWith_1__hU(jm_getMessage_0(l_e), XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED(this)) != 0)) then
+            if (not (jm_startsWith_1__hU__xString(jm_getMessage_0(l_e), XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED(this)) != 0)) then
                 return jm_tryAnother_1__hO__xAny(this, l_anyType)
             else
                 jthrow(Exception__new_1(XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED_MSG(this)))

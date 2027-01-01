@@ -73,7 +73,7 @@ def TransformsGeneratorUtil__new_0()
     return this
     return 0
 end
-def TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS(this, p_abeClientInformation, p_transformInfoInterface, p_group)
+def TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS__xAbeClientInformationInterface_TransformInfoInterface_String(this, p_abeClientInformation, p_transformInfoInterface, p_group)
     l_abeClientInformation = 0
     l_transformInfoInterface = 0
     l_group = 0
@@ -82,7 +82,7 @@ def TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS(this, 
     l_abeClientInformation = p_abeClientInformation
     l_transformInfoInterface = p_transformInfoInterface
     l_group = p_group
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(TransformsGeneratorUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_7bc4797763fc477f")), l_group), this, jr_str(jr_lit("jls_63490a0f98068c92")))
             if (jexc != 0) then
                 return 0
@@ -96,7 +96,7 @@ def TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS(this, 
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(TransformsGeneratorUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_40273e07bc5456f8")), l_group), this, jr_str(jr_lit("jls_63490a0f98068c92")))
             if (jexc != 0) then
                 return 0
@@ -106,7 +106,7 @@ def TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_3__pOOS(this, 
     return 0
     return 0
 end
-def TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS(this, p_abeClientInformation, p_transformInfoObjectConfigInterface, p_transformInfoInterface, p_group)
+def TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS__xAbeClientInformationInterface_TransformInfoObjectConfigInterface_TransformInfoInterface_String(this, p_abeClientInformation, p_transformInfoObjectConfigInterface, p_transformInfoInterface, p_group)
     l_abeClientInformation = 0
     l_transformInfoObjectConfigInterface = 0
     l_transformInfoInterface = 0
@@ -115,13 +115,13 @@ def TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS(this,
     l_stringBuffer = 0
     l_size = 0
     l_index = 0
-    jfirst_N70642 = 0
+    jfirst_N70757 = 0
     l_transformInfoObjectConfigComponent = 0
     l_abeClientInformation = p_abeClientInformation
     l_transformInfoObjectConfigInterface = p_transformInfoObjectConfigInterface
     l_transformInfoInterface = p_transformInfoInterface
     l_group = p_group
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(TransformsGeneratorUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_7bc4797763fc477f")), l_group), this, jr_str(jr_lit("jls_2eb23a6fcb007e5d")))
             if (jexc != 0) then
                 return 0
@@ -131,7 +131,7 @@ def TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS(this,
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             l_stringBuffer = StringMaker__new_0()
             if (jexc != 0) then
                 return 0
@@ -168,12 +168,12 @@ def TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS(this,
             return 0
         end
         l_index = 0
-        jfirst_N70642 = 1
+        jfirst_N70757 = 1
         while true do
-            if (not (jfirst_N70642 != 0)) then
+            if (not (jfirst_N70757 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70642 = 0
+            jfirst_N70757 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -189,7 +189,7 @@ def TransformsGeneratorUtil__m_generateComponentsFromObjectConfig_4__pOOOS(this,
         if (jexc != 0) then
             return 0
         end
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(TransformsGeneratorUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_86d0c5126c67db14")), l_group), this, jr_str(jr_lit("jls_2eb23a6fcb007e5d")))
             if (jexc != 0) then
                 return 0

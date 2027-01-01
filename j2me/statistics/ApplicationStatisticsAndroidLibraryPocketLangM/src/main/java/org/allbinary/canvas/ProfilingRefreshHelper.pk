@@ -73,7 +73,7 @@ def ProfilingRefreshHelper__new_0()
     return this
     return 0
 end
-def ProfilingRefreshHelper__m_initView_1__pO(this, p_view)
+def ProfilingRefreshHelper__m_initView_1__pO__xView(this, p_view)
     l_view = 0
     l_view = p_view
         AndroidGameStatistics__m_initView_1__hO__xView(this, l_view)

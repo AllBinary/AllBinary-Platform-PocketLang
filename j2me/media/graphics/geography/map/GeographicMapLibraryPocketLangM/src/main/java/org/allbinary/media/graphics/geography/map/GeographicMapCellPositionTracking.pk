@@ -66,7 +66,7 @@ def GeographicMapCellPositionTracking__new_0()
     return this
     return 0
 end
-def GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO(this, p_geographicMap)
+def GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO__xBasicGeographicMap(this, p_geographicMap)
     l_geographicMap = 0
     l_geographicMapCellPosition = 0
     l_geographicMap = p_geographicMap
@@ -81,7 +81,7 @@ def GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO(this, p_ge
     return 0
     return 0
 end
-def GeographicMapCellPositionTracking__m_updateStart_2__pOO(this, p_gameCanvasInterface, p_layer)
+def GeographicMapCellPositionTracking__m_updateStart_2__pOO__xAllBinaryGameCanvasInterface_AllBinaryLayer(this, p_gameCanvasInterface, p_layer)
     l_gameCanvasInterface = 0
     l_layer = 0
     l_geographicMapCompositeInterface = 0

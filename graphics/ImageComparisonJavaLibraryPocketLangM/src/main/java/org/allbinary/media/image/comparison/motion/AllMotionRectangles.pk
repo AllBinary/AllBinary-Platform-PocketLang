@@ -68,12 +68,12 @@ def AllMotionRectangles__new_1(p_imageComparisonResult)
     return this
     return 0
 end
-def AllMotionRectangles__m_createMotionRectangles_1__pO(this, p_imageComparisonInfo)
+def AllMotionRectangles__m_createMotionRectangles_1__pO__xImageComparisonResult(this, p_imageComparisonInfo)
     l_imageComparisonInfo = 0
     l_vector = 0
     l_size = 0
     l_index = 0
-    jfirst_N67928 = 0
+    jfirst_N68443 = 0
     l_pixelDelta = 0
     l_imageComparisonInfo = p_imageComparisonInfo
         l_vector = jm_getNonMatchingPixelVector_0(l_imageComparisonInfo)
@@ -85,12 +85,12 @@ def AllMotionRectangles__m_createMotionRectangles_1__pO(this, p_imageComparisonI
             return 0
         end
         l_index = 0
-        jfirst_N67928 = 1
+        jfirst_N68443 = 1
         while true do
-            if (not (jfirst_N67928 != 0)) then
+            if (not (jfirst_N68443 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N67928 = 0
+            jfirst_N68443 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -109,12 +109,12 @@ def AllMotionRectangles__m_createMotionRectangles_1__pO(this, p_imageComparisonI
     return 0
     return 0
 end
-def AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO(this, p_pixelDelta)
+def AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO__xPixelDelta(this, p_pixelDelta)
     l_pixelDelta = 0
     l_vector = 0
     l_size = 0
     l_index = 0
-    jfirst_N68245 = 0
+    jfirst_N68760 = 0
     l_motionRectangle = 0
     l_newWidth = 0
     l_newHeight = 0
@@ -128,12 +128,12 @@ def AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO(this, p_
             return 0
         end
         l_index = 0
-        jfirst_N68245 = 1
+        jfirst_N68760 = 1
         while true do
-            if (not (jfirst_N68245 != 0)) then
+            if (not (jfirst_N68760 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N68245 = 0
+            jfirst_N68760 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -176,7 +176,7 @@ def AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO(this, p_
     return 0
     return 0
 end
-def AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO(this, p_pixelDelta)
+def AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO__xPixelDelta(this, p_pixelDelta)
     l_pixelDelta = 0
     l_newRectangle = 0
     l_motionRectangle = 0
@@ -202,7 +202,7 @@ def AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO(this, p_pixelDe
     return 0
     return 0
 end
-def AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO(this, p_motionRectangle, p_pixelDelta)
+def AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta(this, p_motionRectangle, p_pixelDelta)
     l_motionRectangle = 0
     l_pixelDelta = 0
     l_isPixelLeftOfTheRectangle = 0
@@ -225,7 +225,7 @@ def AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO(this, p_
     return 0
     return 0
 end
-def AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO(this, p_motionRectangle, p_pixelDelta)
+def AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta(this, p_motionRectangle, p_pixelDelta)
     l_motionRectangle = 0
     l_pixelDelta = 0
     l_maxX = 0

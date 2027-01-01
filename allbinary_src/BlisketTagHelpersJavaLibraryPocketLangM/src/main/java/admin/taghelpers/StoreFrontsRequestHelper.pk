@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage admin.taghelpers
 # jclass StoreFrontsRequestHelper extends ModifyTable
-# jfield StoreFrontsRequestHelper logUtil abeClientInformation pageContext request weblisketSession storeName modifyingStoreFrontInterface portion
+# jfield StoreFrontsRequestHelper lockObject logUtil abeClientInformation pageContext request weblisketSession storeName modifyingStoreFrontInterface portion
 StoreFrontsRequestHelper__sinit = 0
 def StoreFrontsRequestHelper__clinit()
     if (StoreFrontsRequestHelper__sinit != 0) then
@@ -27,6 +27,10 @@ def StoreFrontsRequestHelper__clinit()
     return 0
 end
 def StoreFrontsRequestHelper__initFields(this)
+    StoreFrontsRequestHelper__uset_lockObject(this, SynchObject__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     StoreFrontsRequestHelper__uset_logUtil(this, LogUtil__s_getInstance_0())
     if (jexc != 0) then
         return 0
@@ -106,20 +110,22 @@ def StoreFrontsRequestHelper__m_update_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_8d46c0eba03b9e90")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_success
+            jreturn_N74944 = l_success
+            if jexc != 0 then break end
+            return jreturn_N74944
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_77497296a390cdd3"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hUOSU(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_8d46c0eba03b9e90")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -228,19 +234,19 @@ def StoreFrontsRequestHelper__m_sendStoreCreatedEmails_0(this)
         if (jexc != 0) then
             return 0
         end
-        l_adminUserEmailEventHandler = jm_getInstance_2__hOU(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), StoreFrontsRequestHelper__uget_abeClientInformation(this), UserEmailEventNameData__sget_STORECREATED())
+        l_adminUserEmailEventHandler = jm_getInstance_2__hOU__xAbeClientInformationInterface_UserEmailEventNameData(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), StoreFrontsRequestHelper__uget_abeClientInformation(this), UserEmailEventNameData__sget_STORECREATED())
         if (jexc != 0) then
             return 0
         end
-        l_storeAdminUserEmailEventHandler = jm_getInstance_3__hUOO(StoreAdminUserEmailEventHandlerSingletons__s_getInstance_0(), UserEmailEventNameData__sget_STORECREATED(), StoreFrontsRequestHelper__uget_abeClientInformation(this), StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this))
+        l_storeAdminUserEmailEventHandler = jm_getInstance_3__hUOO__xUserEmailEventNameData_AbeClientInformationInterface_StoreFrontInterface(StoreAdminUserEmailEventHandlerSingletons__s_getInstance_0(), UserEmailEventNameData__sget_STORECREATED(), StoreFrontsRequestHelper__uget_abeClientInformation(this), StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this))
         if (jexc != 0) then
             return 0
         end
-        jm_receiveEmailInfo_2__hUO(l_storeAdminUserEmailEventHandler, UserEmailEventNameData__sget_STORECREATED(), l_storeAdminEmailInfo)
+        jm_receiveEmailInfo_2__hUO__xUserEmailEventNameData_EmailInfo(l_storeAdminUserEmailEventHandler, UserEmailEventNameData__sget_STORECREATED(), l_storeAdminEmailInfo)
         if (jexc != 0) then
             return 0
         end
-        jm_receiveEmailInfo_2__hUO(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_STORECREATED(), l_adminEmailInfo)
+        jm_receiveEmailInfo_2__hUO__xUserEmailEventNameData_EmailInfo(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_STORECREATED(), l_adminEmailInfo)
         if (jexc != 0) then
             return 0
         end
@@ -252,59 +258,62 @@ def StoreFrontsRequestHelper__m_install_0(this)
     l_success = 0
     l_e = 0
     l_error = 0
-        while true do
-            l_stringBuffer = StringMaker__new_0()
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1b20fdd0e4832e7f")))
-            if (jexc != 0) then
-                break
-            end
-            jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getCurrent_0(StoreFrontsRequestHelper__uget_portion(this))))
-            if (jexc != 0) then
-                break
-            end
-            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_cf0e8d46cddd3c60")))
-            if (jexc != 0) then
-                break
-            end
-            jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getTotal_0(StoreFrontsRequestHelper__uget_portion(this))))
-            if (jexc != 0) then
-                break
-            end
-            l_success = jm_toString_0(l_stringBuffer)
-            if (jexc != 0) then
-                break
-            end
-            jm_install_2__hII(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this), jm_intValue_0(jm_getCurrent_0(StoreFrontsRequestHelper__uget_portion(this))), jm_intValue_0(jm_getTotal_0(StoreFrontsRequestHelper__uget_portion(this))))
-            if (jexc != 0) then
-                break
-            end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_putF_3__hSOS(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_1855d41a84d6044c")))
+        
+            while true do
+                l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
                     break
                 end
-            end
-            return l_success
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            l_error = jr_str(jr_lit("jls_9db833013e878663"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_put_4__hUOSU(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_1855d41a84d6044c")), l_e)
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_1b20fdd0e4832e7f")))
                 if (jexc != 0) then
-                    return 0
+                    break
                 end
+                jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getCurrent_0(StoreFrontsRequestHelper__uget_portion(this))))
+                if (jexc != 0) then
+                    break
+                end
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_cf0e8d46cddd3c60")))
+                if (jexc != 0) then
+                    break
+                end
+                jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getTotal_0(StoreFrontsRequestHelper__uget_portion(this))))
+                if (jexc != 0) then
+                    break
+                end
+                l_success = jm_toString_0(l_stringBuffer)
+                if (jexc != 0) then
+                    break
+                end
+                jm_install_2__hII(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this), jm_intValue_0(jm_getCurrent_0(StoreFrontsRequestHelper__uget_portion(this))), jm_intValue_0(jm_getTotal_0(StoreFrontsRequestHelper__uget_portion(this))))
+                if (jexc != 0) then
+                    break
+                end
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    jm_putF_3__hSOS(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_1855d41a84d6044c")))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+                jreturn_N76796 = l_success
+                if jexc != 0 then break end
+                return jreturn_N76796
+                break
             end
-            return l_error
-        end
-        if (jexc != 0) then
-            return 0
-        end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                l_error = jr_str(jr_lit("jls_9db833013e878663"))
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    jm_put_4__hUOSU(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_1855d41a84d6044c")), l_e)
+                    if (jexc != 0) then
+                        return 0
+                    end
+                end
+                return l_error
+            end
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
@@ -313,40 +322,43 @@ def StoreFrontsRequestHelper__m_insert_0(this)
     l_values = 0
     l_e = 0
     l_error = 0
-        while true do
-            l_success = jr_str(jr_lit("jls_21f65574ca4164a6"))
-            l_values = jm_toVector_0(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this))
-            if (jexc != 0) then
-                break
-            end
-            jm_insert_1__hO__xBasicArrayList(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()), l_values)
-            if (jexc != 0) then
-                break
-            end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_putF_3__hSOS(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_90f51d2511b08461")))
+        
+            while true do
+                l_success = jr_str(jr_lit("jls_21f65574ca4164a6"))
+                l_values = jm_toVector_0(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this))
                 if (jexc != 0) then
                     break
                 end
-            end
-            return l_success
-            break
-        end
-        if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
-            l_e = jexc
-            jexc = 0
-            l_error = jr_str(jr_lit("jls_1d610d00f0557a80"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_put_4__hUOSU(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_90f51d2511b08461")), l_e)
+                jm_insert_1__hO__xBasicArrayList(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()), l_values)
                 if (jexc != 0) then
-                    return 0
+                    break
                 end
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    jm_putF_3__hSOS(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_90f51d2511b08461")))
+                    if (jexc != 0) then
+                        break
+                    end
+                end
+                jreturn_N77294 = l_success
+                if jexc != 0 then break end
+                return jreturn_N77294
+                break
             end
-            return l_error
-        end
-        if (jexc != 0) then
-            return 0
-        end
+            if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+                l_e = jexc
+                jexc = 0
+                l_error = jr_str(jr_lit("jls_1d610d00f0557a80"))
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    jm_put_4__hUOSU(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_90f51d2511b08461")), l_e)
+                    if (jexc != 0) then
+                        return 0
+                    end
+                end
+                return l_error
+            end
+            if (jexc != 0) then
+                return 0
+            end
     return 0
     return 0
 end
@@ -360,20 +372,22 @@ def StoreFrontsRequestHelper__m_delete_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_ca18c6b7ff7e0bf2")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_success
+            jreturn_N77741 = l_success
+            if jexc != 0 then break end
+            return jreturn_N77741
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_fe3b8aada2f38ce0"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hUOSU(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_ca18c6b7ff7e0bf2")), l_e)
                 if (jexc != 0) then
                     return 0

@@ -185,8 +185,8 @@ def AllBinaryAndroidImageRotationAnimationFactory__m_getCanvasImage_0(this)
         if (jexc != 0) then
             return 0
         end
-        if ((AllBinaryAndroidImageRotationAnimationFactory__uget_resizeCanvasForRotation(this) != 0) and (not (jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0))) then
-            return jm_createImageScale_3__hUDZ(ImageCopyUtil__s_getInstance_0(), jm_getImage_0(this), 1.44, 0)
+        if ((AllBinaryAndroidImageRotationAnimationFactory__uget_resizeCanvasForRotation(this) != 0) and (not (jm_isDefault_1__hU__xOpenGLFeature(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())) != 0))) then
+            return jm_createImageScale_3__hUDZ__xImage_float_boolean(ImageCopyUtil__s_getInstance_0(), jm_getImage_0(this), 1.44, 0)
         else
             return jm_getImage_0(this)
         end

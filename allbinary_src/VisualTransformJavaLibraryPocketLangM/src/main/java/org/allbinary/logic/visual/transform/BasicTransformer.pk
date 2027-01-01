@@ -67,7 +67,7 @@ def BasicTransformer__new_2(p_abeClientInformation, p_transformInfoInterface)
     return this
     return 0
 end
-def BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO(this, p_file)
+def BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO__xAbFile(this, p_file)
     l_file = 0
     l_outputStream = 0
     l_inputStream = 0
@@ -75,7 +75,7 @@ def BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO(this, p_file
     l_decrypted = 0
     l_e = 0
     l_stringBuffer = 0
-    jsave_N73428 = 0
+    jsave_N73901 = 0
     l_file = p_file
         l_outputStream = 0
         l_inputStream = 0
@@ -96,12 +96,12 @@ def BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO(this, p_file
             if (jexc != 0) then
                 break
             end
-            l_decrypted = jm_decrypt_1__hU(l_abCrypt, jm_toByteArray_0(l_outputStream))
+            l_decrypted = jm_decrypt_1__hU__xbyteA(l_abCrypt, jm_toByteArray_0(l_outputStream))
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
-                jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_1bbea8acce18f6c0")), jr_strOf(jr_newString1(l_decrypted))), this, jr_str(jr_lit("jls_afcd60c88d48e798")))
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_1bbea8acce18f6c0")), jr_newString1(l_decrypted)), this, jr_str(jr_lit("jls_afcd60c88d48e798")))
                 if (jexc != 0) then
                     break
                 end
@@ -116,41 +116,44 @@ def BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO(this, p_file
             end
             break
         end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 l_stringBuffer = StringMaker__new_0()
                 if (jexc != 0) then
-                    return 0
+                    break
                 end
                 jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_e23ba008fcd59543")))
                 if (jexc != 0) then
-                    return 0
+                    break
                 end
                 jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_file))
                 if (jexc != 0) then
-                    return 0
+                    break
                 end
                 jm_append_1__hS(l_stringBuffer, jr_str(jr_lit("jls_93938e04ae792b99")))
                 if (jexc != 0) then
-                    return 0
+                    break
                 end
                 jm_append_1__hS(l_stringBuffer, jm_getName_0(l_file))
                 if (jexc != 0) then
-                    return 0
+                    break
                 end
                 jm_put_4__hSOSU(BasicTransformer__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit("jls_3834e01ae76122e2")), l_e)
                 if (jexc != 0) then
-                    return 0
+                    break
                 end
             end
             jthrow(l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N73428 = jexc
+            break
+        end
+        jsave_N73901 = jexc
         jexc = 0
             jm_close_1__hO__xByteArrayOutputStream(BasicTransformer__uget_streamUtil(this), l_outputStream)
             if (jexc != 0) then
@@ -161,7 +164,7 @@ def BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO(this, p_file
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N73428
+            jexc = jsave_N73901
         end
         if (jexc != 0) then
             return 0
@@ -175,7 +178,7 @@ def BasicTransformer__m_setEncryptedTemplateAsInputStream_0(this)
     l_abCrypt = 0
     l_decrypted = 0
     l_e = 0
-    jsave_N74571 = 0
+    jsave_N75044 = 0
         l_outputStream = 0
         l_inputStream = 0
         while true do
@@ -195,11 +198,11 @@ def BasicTransformer__m_setEncryptedTemplateAsInputStream_0(this)
             if (jexc != 0) then
                 break
             end
-            l_decrypted = jm_decrypt_1__hU(l_abCrypt, jm_toByteArray_0(l_outputStream))
+            l_decrypted = jm_decrypt_1__hU__xbyteA(l_abCrypt, jm_toByteArray_0(l_outputStream))
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_1bbea8acce18f6c0")), jm_toString_0(l_decrypted)), this, jr_str(jr_lit("jls_6125d77464ccc7d8")))
                 if (jexc != 0) then
                     break
@@ -215,21 +218,24 @@ def BasicTransformer__m_setEncryptedTemplateAsInputStream_0(this)
             end
             break
         end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(BasicTransformer__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_ed37eee98ee6a1bb")), jr_strOf(jm_getTemplateFilePath_0(jm_getTransformInfoInterface_0(this)))), this, jr_str(jr_lit("jls_3834e01ae76122e2")), l_e)
                 if (jexc != 0) then
-                    return 0
+                    break
                 end
             end
             jthrow(l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N74571 = jexc
+            break
+        end
+        jsave_N75044 = jexc
         jexc = 0
             jm_close_1__hO__xByteArrayOutputStream(BasicTransformer__uget_streamUtil(this), l_outputStream)
             if (jexc != 0) then
@@ -240,7 +246,7 @@ def BasicTransformer__m_setEncryptedTemplateAsInputStream_0(this)
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N74571
+            jexc = jsave_N75044
         end
         if (jexc != 0) then
             return 0
@@ -259,11 +265,11 @@ def BasicTransformer__m_setTemplateAsInputStream_0(this)
     l_encFile = 0
     l_file = 0
     l_e = 0
-    jsave_N75535 = 0
+    jsave_N76008 = 0
         l_inputStream = 0
         l_outputStream = 0
         while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jm_log_0(jm_getTransformInfoInterface_0(this)), this, jr_str(jr_lit("jls_da2d1810c9324258")))
                 if (jexc != 0) then
                     break
@@ -278,15 +284,15 @@ def BasicTransformer__m_setTemplateAsInputStream_0(this)
                 break
             end
             if (jm_getTemplateFilePath_0(jm_getTransformInfoInterface_0(this)) != 0) then
-                l_extension = jm_getExtensionWithAbPath_1__hU(l_pathUtil, jm_getTemplateFilePath_0(jm_getTransformInfoInterface_0(this)))
+                l_extension = jm_getExtensionWithAbPath_1__hU__xAbPath(l_pathUtil, jm_getTemplateFilePath_0(jm_getTransformInfoInterface_0(this)))
                 if (jexc != 0) then
                     break
                 end
-                l_filePath = jm_getWithoutExtensionWithAbPath_1__hU(l_pathUtil, jm_getTemplateFilePath_0(jm_getTransformInfoInterface_0(this)))
+                l_filePath = jm_getWithoutExtensionWithAbPath_1__hU__xAbPath(l_pathUtil, jm_getTemplateFilePath_0(jm_getTransformInfoInterface_0(this)))
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jm_log_0(jm_getTransformInfoInterface_0(this)), this, jr_str(jr_lit("jls_da2d1810c9324258")))
                     if (jexc != 0) then
                         break
@@ -313,13 +319,13 @@ def BasicTransformer__m_setTemplateAsInputStream_0(this)
                     if (jexc != 0) then
                         break
                     end
-                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                         jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jm_log_0(jm_getTransformInfoInterface_0(this)), this, jr_str(jr_lit("jls_da2d1810c9324258")))
                         if (jexc != 0) then
                             break
                         end
                     end
-                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                         l_stringBuffer = StringMaker__new_0()
                         if (jexc != 0) then
                             break
@@ -350,19 +356,31 @@ def BasicTransformer__m_setTemplateAsInputStream_0(this)
                         if (jexc != 0) then
                             break
                         end
+                        while true do
+            jm_close_1__hO__xByteArrayOutputStream(BasicTransformer__uget_streamUtil(this), l_outputStream)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_close_1__hO__xAbFileInputStream(BasicTransformer__uget_streamUtil(this), l_inputStream)
+            if (jexc != 0) then
+                return 0
+            end
+            break
+        end
+        if jexc != 0 then return 0 end
                         return 0
                     else
-                        l_file = AbFile__s_createAbFileFromAbPath_1__hU(jm_getTemplateFilePath_0(jm_getTransformInfoInterface_0(this)))
+                        l_file = AbFile__s_createAbFileFromAbPath_1__hU__xAbPath(jm_getTemplateFilePath_0(jm_getTransformInfoInterface_0(this)))
                         if (jexc != 0) then
                             break
                         end
-                        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                             jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jm_log_0(jm_getTransformInfoInterface_0(this)), this, jr_str(jr_lit("jls_da2d1810c9324258")))
                             if (jexc != 0) then
                                 break
                             end
                         end
-                        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                             jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_9b975e8148b1f3cd")), jr_strOfBool(jm_isFile_0(l_file))), this, jr_str(jr_lit("jls_da2d1810c9324258")))
                             if (jexc != 0) then
                                 break
@@ -381,7 +399,7 @@ def BasicTransformer__m_setTemplateAsInputStream_0(this)
                             if (jexc != 0) then
                                 break
                             end
-                            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                                 jm_putF_3__hSOS(BasicTransformer__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_7574fd998cc28f6f")), jm_toString_0(l_outputStream)), this, jr_str(jr_lit("jls_b5fedc6b08efed93")))
                                 if (jexc != 0) then
                                     break
@@ -395,6 +413,18 @@ def BasicTransformer__m_setTemplateAsInputStream_0(this)
                             if (jexc != 0) then
                                 break
                             end
+                            while true do
+            jm_close_1__hO__xByteArrayOutputStream(BasicTransformer__uget_streamUtil(this), l_outputStream)
+            if (jexc != 0) then
+                return 0
+            end
+            jm_close_1__hO__xAbFileInputStream(BasicTransformer__uget_streamUtil(this), l_inputStream)
+            if (jexc != 0) then
+                return 0
+            end
+            break
+        end
+        if jexc != 0 then return 0 end
                             return 0
                         end
                     end
@@ -439,21 +469,24 @@ def BasicTransformer__m_setTemplateAsInputStream_0(this)
             end
             break
         end
+        while true do
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(BasicTransformer__uget_logUtil(this), jr_str(jr_lit("jls_b2ae8abc1381b00f")), this, jr_str(jr_lit("jls_da2d1810c9324258")), l_e)
                 if (jexc != 0) then
-                    return 0
+                    break
                 end
             end
             jthrow(l_e)
             if (jexc != 0) then
-                return 0
+                break
             end
         end
-        jsave_N75535 = jexc
+            break
+        end
+        jsave_N76008 = jexc
         jexc = 0
             jm_close_1__hO__xByteArrayOutputStream(BasicTransformer__uget_streamUtil(this), l_outputStream)
             if (jexc != 0) then
@@ -464,7 +497,7 @@ def BasicTransformer__m_setTemplateAsInputStream_0(this)
                 return 0
             end
         if (jexc == 0) then
-            jexc = jsave_N75535
+            jexc = jsave_N76008
         end
         if (jexc != 0) then
             return 0

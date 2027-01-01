@@ -76,7 +76,7 @@ def InventoryColumnUtil__s_getInstance_0()
     return 0
     return 0
 end
-def InventoryColumnUtil__m_getColumnWhereLike_3__pOSS(this, p_inventoryEntity, p_category, p_column)
+def InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_String(this, p_inventoryEntity, p_category, p_column)
     l_inventoryEntity = 0
     l_category = 0
     l_column = 0
@@ -84,7 +84,7 @@ def InventoryColumnUtil__m_getColumnWhereLike_3__pOSS(this, p_inventoryEntity, p
     l_vectorOfHashMaps = 0
     l_size = 0
     l_index = 0
-    jfirst_N71716 = 0
+    jfirst_N72399 = 0
     l_hashMap = 0
     l_categoryName = 0
     l_inventoryEntity = p_inventoryEntity
@@ -107,12 +107,12 @@ def InventoryColumnUtil__m_getColumnWhereLike_3__pOSS(this, p_inventoryEntity, p
             return 0
         end
         l_index = 0
-        jfirst_N71716 = 1
+        jfirst_N72399 = 1
         while true do
-            if (not (jfirst_N71716 != 0)) then
+            if (not (jfirst_N72399 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N71716 = 0
+            jfirst_N72399 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -125,7 +125,7 @@ def InventoryColumnUtil__m_getColumnWhereLike_3__pOSS(this, p_inventoryEntity, p
                 break
             end
             if ((not (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_categoryName) != 0)) and (jm_startsWith_1__hS(l_categoryName, l_category) != 0)) then
-                jm_add_1__hU(l_keywords, jm_get_1__hS(l_hashMap, l_column))
+                jm_add_1__hU__xObject(l_keywords, jm_get_1__hS(l_hashMap, l_column))
                 if (jexc != 0) then
                     break
                 end

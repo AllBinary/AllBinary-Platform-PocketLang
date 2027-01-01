@@ -73,7 +73,7 @@ def MouseInputAutomationProcessor__s_process_1__pO(p_mouseActionScriptInputInter
             return 0
         end
         if ((jgetf_x(jm_getPoint_0(l_mouseActionScriptInputInterface)) != ((-1))) and (jgetf_y(jm_getPoint_0(l_mouseActionScriptInputInterface)) != ((-1)))) then
-            jm_mouseMove_1__hU(l_inputRobotInterface, jm_getPoint_0(l_mouseActionScriptInputInterface))
+            jm_mouseMove_1__hU__xPoint(l_inputRobotInterface, jm_getPoint_0(l_mouseActionScriptInputInterface))
             if (jexc != 0) then
                 return 0
             end

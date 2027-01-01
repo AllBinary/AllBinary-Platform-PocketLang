@@ -56,7 +56,7 @@ def ItemView__new_2(p_itemInterface, p_vector)
     return this
     return 0
 end
-def ItemView__m_toXmlNode_1__pO(this, p_document)
+def ItemView__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_hashMap = 0
     l_keySet = 0
@@ -66,7 +66,7 @@ def ItemView__m_toXmlNode_1__pO(this, p_document)
     l_nameArray = 0
     l_size = 0
     l_index = 0
-    jfirst_N69586 = 0
+    jfirst_N71746 = 0
     l_name = 0
     l_value = 0
     l_shippingAddressNode = 0
@@ -87,7 +87,7 @@ def ItemView__m_toXmlNode_1__pO(this, p_document)
         if (jexc != 0) then
             return 0
         end
-        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO__xDocument(l_basicItemView, l_document))
+        jm_appendChild_1__hU__xNode(l_node, jm_toXmlNode_1__hO__xDocument(l_basicItemView, l_document))
         if (jexc != 0) then
             return 0
         end
@@ -101,12 +101,12 @@ def ItemView__m_toXmlNode_1__pO(this, p_document)
         end
         l_size = jr_alen(l_nameArray)
         l_index = 0
-        jfirst_N69586 = 1
+        jfirst_N71746 = 1
         while true do
-            if (not (jfirst_N69586 != 0)) then
+            if (not (jfirst_N71746 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N69586 = 0
+            jfirst_N71746 = 0
             if (not (l_index < l_size)) then
                 break
             end
@@ -122,7 +122,7 @@ def ItemView__m_toXmlNode_1__pO(this, p_document)
             if (jexc != 0) then
                 break
             end
-            jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
+            jm_appendChild_1__hU__xNode(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, l_name, l_value))
             if (jexc != 0) then
                 break
             end
@@ -134,7 +134,7 @@ def ItemView__m_toXmlNode_1__pO(this, p_document)
         if (jexc != 0) then
             return 0
         end
-        jm_appendChild_1__hU(l_shippingAddressNode, jm_toXmlNode_1__hO__xDocument(jm_getShippingAddress_0(ItemView__uget_itemInterface(this)), l_document))
+        jm_appendChild_1__hU__xNode(l_shippingAddressNode, jm_toXmlNode_1__hO__xDocument(jm_getShippingAddress_0(ItemView__uget_itemInterface(this)), l_document))
         if (jexc != 0) then
             return 0
         end

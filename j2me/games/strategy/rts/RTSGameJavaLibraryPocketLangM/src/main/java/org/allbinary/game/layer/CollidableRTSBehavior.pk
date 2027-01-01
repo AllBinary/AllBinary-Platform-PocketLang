@@ -51,7 +51,7 @@ def CollidableRTSBehavior__new_1(p_collidable)
     return this
     return 0
 end
-def CollidableRTSBehavior__m_isCollision_2__pOO(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
+def CollidableRTSBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
     l_ownerLayer = 0
     l_collidableInterfaceCompositeInterface = 0
     l_collisionTypeFactory = 0
@@ -80,7 +80,7 @@ def CollidableRTSBehavior__m_isCollision_2__pOO(this, p_ownerLayer, p_collidable
     return 0
     return 0
 end
-def CollidableRTSBehavior__m_collide_2__pOO(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
+def CollidableRTSBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_collidableInterfaceCompositeInterface)
     l_ownerLayer = 0
     l_collidableInterfaceCompositeInterface = 0
     l_collisionTypeFactory = 0
@@ -110,7 +110,7 @@ def CollidableRTSBehavior__m_collide_2__pOO(this, p_ownerLayer, p_collidableInte
     return 0
     return 0
 end
-def CollidableRTSBehavior__m_collideNone_2__pOO(this, p_ownerLayer, p_collidableInterface)
+def CollidableRTSBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, p_ownerLayer, p_collidableInterface)
     l_ownerLayer = 0
     l_collidableInterface = 0
     l_ownerLayer = p_ownerLayer

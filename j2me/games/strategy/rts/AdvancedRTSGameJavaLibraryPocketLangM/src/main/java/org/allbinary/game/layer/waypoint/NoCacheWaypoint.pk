@@ -55,7 +55,7 @@ def NoCacheWaypoint__new_2(p_ownerLayer, p_sound)
     return this
     return 0
 end
-def NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO(this, p_allBinaryGameLayerManager)
+def NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager(this, p_allBinaryGameLayerManager)
     l_allBinaryGameLayerManager = 0
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager
         WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager)
@@ -69,26 +69,26 @@ def NoCacheWaypoint__m_releaseCachedPaths_0(this)
     return 0
     return 0
 end
-def NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO(this, p_geographicMapCellPosition)
+def NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition)
     l_geographicMapCellPosition = 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
         return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0())
     return 0
     return 0
 end
-def NoCacheWaypoint__m_getPathsListRunnable_1__pO(this, p_geographicMapCellPosition)
+def NoCacheWaypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition(this, p_geographicMapCellPosition)
     l_geographicMapCellPosition = 0
     l_geographicMapCellPosition = p_geographicMapCellPosition
         return jm_createPaths_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)
     return 0
     return 0
 end
-def NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(this, p_startGeographicMapCellPosition)
+def NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition(this, p_startGeographicMapCellPosition)
     l_startGeographicMapCellPosition = 0
     l_endList = 0
     l_endGeographicMapCellPosition = 0
     l_index = 0
-    jfirst_N79718 = 0
+    jfirst_N79763 = 0
     l_startGeographicMapCellPosition = p_startGeographicMapCellPosition
         l_endList = jm_getEndGeographicMapCellPositionList_0(NoCacheWaypoint__uget_ownerLayer(this))
         if (jexc != 0) then
@@ -100,12 +100,12 @@ def NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(this, p_startGeogra
         end
         if (l_startGeographicMapCellPosition == l_endGeographicMapCellPosition) then
             l_index = ji((jm_size_0(l_endList) - 1))
-            jfirst_N79718 = 1
+            jfirst_N79763 = 1
             while true do
-                if (not (jfirst_N79718 != 0)) then
+                if (not (jfirst_N79763 != 0)) then
                     l_index = ji((l_index - 1))
                 end
-                jfirst_N79718 = 0
+                jfirst_N79763 = 0
                 if (not (l_index >= 0)) then
                     break
                 end
@@ -125,7 +125,7 @@ def NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO(this, p_startGeogra
     return 0
     return 0
 end
-def NoCacheWaypoint__m_createPaths_1__pO(this, p_startGeographicMapCellPosition)
+def NoCacheWaypoint__m_createPaths_1__pO__xGeographicMapCellPosition(this, p_startGeographicMapCellPosition)
     l_startGeographicMapCellPosition = 0
     l_endGeographicMapCellPosition = 0
     l_geographicMapCompositeInterface = 0
@@ -184,7 +184,7 @@ def NoCacheWaypoint__m_createPaths_1__pO(this, p_startGeographicMapCellPosition)
         if (jexc != 0) then
             return 0
         end
-        l_pathFindingInfo = jm_getInstancePathFindingInfo_2__hOA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray)
+        l_pathFindingInfo = jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA(PathFindingInfoFactory__s_getInstance_0(), l_raceTrackGeographicMap, l_customMapArray)
         if (jexc != 0) then
             return 0
         end
@@ -202,7 +202,7 @@ def NoCacheWaypoint__m_createPaths_1__pO(this, p_startGeographicMapCellPosition)
     return 0
     return 0
 end
-def NoCacheWaypoint__m_onEvent_1__pO(this, p_eventObject)
+def NoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject(this, p_eventObject)
     l_eventObject = 0
     l_eventObject = p_eventObject
         ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this)
@@ -212,7 +212,7 @@ def NoCacheWaypoint__m_onEvent_1__pO(this, p_eventObject)
     return 0
     return 0
 end
-def NoCacheWaypoint__m_onBuildingEvent_1__pO(this, p_event)
+def NoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent(this, p_event)
     l_event = 0
     l_event = p_event
     return 0
@@ -226,7 +226,7 @@ def NoCacheWaypoint__m_reset_0(this)
     return 0
     return 0
 end
-def NoCacheWaypoint__m_visit_1__pO(this, p_unitLayer)
+def NoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface(this, p_unitLayer)
     l_unitLayer = 0
     l_size = 0
     l_unitWaypointBehavior = 0

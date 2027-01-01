@@ -67,7 +67,7 @@ def J2SEUtil__s_getInstance_0()
     return 0
     return 0
 end
-def J2SEUtil__m_getHashMapAsArray_1__pO(this, p_hashMap)
+def J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap(this, p_hashMap)
     l_hashMap = 0
     l_objectArray = 0
     l_hashMap = p_hashMap
@@ -79,7 +79,7 @@ def J2SEUtil__m_getHashMapAsArray_1__pO(this, p_hashMap)
     return 0
     return 0
 end
-def J2SEUtil__m_getMapAsArray_1__pO(this, p_map)
+def J2SEUtil__m_getMapAsArray_1__pO__xMap(this, p_map)
     l_map = 0
     l_objectArray = 0
     l_map = p_map
@@ -91,7 +91,7 @@ def J2SEUtil__m_getMapAsArray_1__pO(this, p_map)
     return 0
     return 0
 end
-def J2SEUtil__m_getSetAsArray_1__pO(this, p_set)
+def J2SEUtil__m_getSetAsArray_1__pO__xSet(this, p_set)
     l_set = 0
     l_objectArray = 0
     l_set = p_set

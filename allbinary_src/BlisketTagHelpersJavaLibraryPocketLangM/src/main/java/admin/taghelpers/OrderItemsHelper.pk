@@ -71,20 +71,22 @@ def OrderItemsHelper__m_drop_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(OrderItemsHelper__uget_logUtil(this), l_success, this, jgetf_DROP(OrderItemsHelper__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_success
+            jreturn_N70894 = l_success
+            if jexc != 0 then break end
+            return jreturn_N70894
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_cfadf014c3229913"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(OrderItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(OrderItemsHelper__uget_commonStrings(this)), this, jgetf_DROP(OrderItemsHelper__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -107,20 +109,22 @@ def OrderItemsHelper__m_create_0(this)
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(OrderItemsHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_6e00c92b5a2a8939")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_success
+            jreturn_N71312 = l_success
+            if jexc != 0 then break end
+            return jreturn_N71312
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_b1bd586c6e7cec9d"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(OrderItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(OrderItemsHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6e00c92b5a2a8939")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -141,24 +145,26 @@ def OrderItemsHelper__m_restore_0(this)
     l_error = 0
         while true do
             l_success = jr_str(jr_lit("jls_ed952f0208971c4d"))
-            l_result = jm_restoreTable_2__hUO(AbSqlTableUtil__s_getInstance_0(), OrderItemsEntityFactory__s_getInstance_0(), OrderItemsHelper__uget_portion(this))
+            l_result = jm_restoreTable_2__hUO__xOrderItemsEntity_Portion(AbSqlTableUtil__s_getInstance_0(), OrderItemsEntityFactory__s_getInstance_0(), OrderItemsHelper__uget_portion(this))
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(OrderItemsHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_aa32c859dda1de03")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_result
+            jreturn_N71790 = l_result
+            if jexc != 0 then break end
+            return jreturn_N71790
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_03e4ac36192734cd"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(OrderItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(OrderItemsHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_aa32c859dda1de03")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -179,24 +185,26 @@ def OrderItemsHelper__m_backup_0(this)
     l_error = 0
         while true do
             l_success = jr_str(jr_lit("jls_ed952f0208971c4d"))
-            l_result = jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), OrderItemsEntityFactory__s_getInstance_0())
+            l_result = jm_backupTable_1__hU__xOrderItemsEntity(AbSqlTableUtil__s_getInstance_0(), OrderItemsEntityFactory__s_getInstance_0())
             if (jexc != 0) then
                 break
             end
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(OrderItemsHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit("jls_7c746476ba822f24")))
                 if (jexc != 0) then
                     break
                 end
             end
-            return l_result
+            jreturn_N72257 = l_result
+            if jexc != 0 then break end
+            return jreturn_N72257
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
             l_error = jr_str(jr_lit("jls_fa89dadc7017dadf"))
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(OrderItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(OrderItemsHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_7c746476ba822f24")), l_e)
                 if (jexc != 0) then
                     return 0

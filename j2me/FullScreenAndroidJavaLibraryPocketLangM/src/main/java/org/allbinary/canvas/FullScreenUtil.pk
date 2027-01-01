@@ -67,7 +67,7 @@ def FullScreenUtil__s_getInstance_0()
     return 0
     return 0
 end
-def FullScreenUtil__m_initOnRun_2__pOO(this, p_fullScreenInterface, p_commandListener)
+def FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener(this, p_fullScreenInterface, p_commandListener)
     l_fullScreenInterface = 0
     l_commandListener = 0
     l_fullScreenInterface = p_fullScreenInterface
@@ -75,7 +75,7 @@ def FullScreenUtil__m_initOnRun_2__pOO(this, p_fullScreenInterface, p_commandLis
     return 0
     return 0
 end
-def FullScreenUtil__m_init_1__pO(this, p_fullScreenInterface)
+def FullScreenUtil__m_init_1__pO__xCanvas(this, p_fullScreenInterface)
     l_fullScreenInterface = 0
     l_fullScreenInterface = p_fullScreenInterface
     return 0
@@ -88,7 +88,7 @@ def FullScreenUtil__m_isScreenChange_1__pZ(this, p_isFullScreen)
     return 0
     return 0
 end
-def FullScreenUtil__m_isScreenChangeCanvas_1__pO(this, p_fullScreenInterface)
+def FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas(this, p_fullScreenInterface)
     l_fullScreenInterface = 0
     l_fullScreenInterface = p_fullScreenInterface
         return jm_isScreenChange_1__hZ(this, jm_isFullScreenMode_0(l_fullScreenInterface))

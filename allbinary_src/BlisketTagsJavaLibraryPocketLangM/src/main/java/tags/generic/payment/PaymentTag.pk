@@ -64,16 +64,22 @@ def PaymentTag__m_doStartTag_0(this)
                 if (((jm_compareTo_1__hS(jm_getCommand_0(this), PaymentData__sget_VIEW()) == 0) or (jm_compareTo_1__hS(jm_getCommand_0(this), PaymentData__sget_CHANGE()) == 0)) or (jm_compareTo_1__hS(jm_getCommand_0(this), PaymentData__sget_ADDNEW()) == 0)) then
                 elif (jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(PaymentTag__uget_commonStrings(this))) == 0) then
                 elif (jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(PaymentTag__uget_commonStrings(this))) == 0) then
-                    return PaymentTag__uget_EVAL_BODY_INCLUDE(this)
+                    jreturn_N67992 = PaymentTag__uget_EVAL_BODY_INCLUDE(this)
+                    if jexc != 0 then break end
+                    return jreturn_N67992
                 elif (jm_compareTo_1__hS(jm_getCommand_0(this), PaymentData__sget_SELECT()) == 0) then
-                    return PaymentTag__uget_EVAL_BODY_INCLUDE(this)
+                    jreturn_N67969 = PaymentTag__uget_EVAL_BODY_INCLUDE(this)
+                    if jexc != 0 then break end
+                    return jreturn_N67969
                 else
-                    jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_2a429857243b2311")), jr_strOf(jm_getCommand_0(this)))))
+                    jthrow(Exception__new_1(jr_concat(jr_str(jr_lit("jls_2a429857243b2311")), jm_getCommand_0(this))))
                     if (jexc != 0) then
                         break
                     end
                 end
-                return StoreValidationTransformTag__m_doStartTag_0(this)
+                jreturn_N68018 = StoreValidationTransformTag__m_doStartTag_0(this)
+                if jexc != 0 then break end
+                return jreturn_N68018
             end
             jthrow(Exception__new_1(jr_str(jr_lit("jls_f4a326b5ac1faccd"))))
             if (jexc != 0) then

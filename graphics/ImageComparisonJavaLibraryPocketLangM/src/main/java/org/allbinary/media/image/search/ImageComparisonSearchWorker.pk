@@ -65,10 +65,10 @@ def ImageComparisonSearchWorker__new_1(p_imageSearchConstraintsInterface)
     return this
     return 0
 end
-def ImageComparisonSearchWorker__m_onImageComparisonResultsEvent_1__pO(this, p_imageComparisonResultsEvent)
+def ImageComparisonSearchWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent(this, p_imageComparisonResultsEvent)
     l_imageComparisonResultsEvent = 0
     l_imageComparisonResultsEvent = p_imageComparisonResultsEvent
-        jm_add_1__hU(ImageComparisonSearchWorker__uget_imageComparisonInfoVector(this), jm_getImageComparisonResult_0(l_imageComparisonResultsEvent))
+        jm_add_1__hU__xImageComparisonResult(ImageComparisonSearchWorker__uget_imageComparisonInfoVector(this), jm_getImageComparisonResult_0(l_imageComparisonResultsEvent))
         if (jexc != 0) then
             return 0
         end
@@ -79,7 +79,7 @@ def ImageComparisonSearchWorker__m_onImageComparisonResultsEvent_1__pO(this, p_i
     return 0
     return 0
 end
-def ImageComparisonSearchWorker__m_onEvent_1__pO(this, p_allBinaryEventObject)
+def ImageComparisonSearchWorker__m_onEvent_1__pO__xAllBinaryEventObject(this, p_allBinaryEventObject)
     l_allBinaryEventObject = 0
     l_allBinaryEventObject = p_allBinaryEventObject
         jm_onImageComparisonResultsEvent_1__hO__xImageComparisonResultsEvent(this, l_allBinaryEventObject)
@@ -90,14 +90,16 @@ def ImageComparisonSearchWorker__m_onEvent_1__pO(this, p_allBinaryEventObject)
     return 0
 end
 def ImageComparisonSearchWorker__m_isRunning_0(this)
-        return ImageComparisonSearchWorker__uget_running(this)
+        
+            return ImageComparisonSearchWorker__uget_running(this)
     return 0
     return 0
 end
 def ImageComparisonSearchWorker__m_setRunning_1__pZ(this, p_running)
     l_running = 0
     l_running = p_running
-        ImageComparisonSearchWorker__uset_running(this, l_running)
+        
+            ImageComparisonSearchWorker__uset_running(this, l_running)
     return 0
     return 0
 end

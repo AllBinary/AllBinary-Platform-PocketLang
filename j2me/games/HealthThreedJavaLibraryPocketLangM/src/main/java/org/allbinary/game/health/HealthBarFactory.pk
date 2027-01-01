@@ -48,7 +48,7 @@ def HealthBarFactory__new_0()
     return this
     return 0
 end
-def HealthBarFactory__m_getInstance_4__pOOII(this, p_layerInterface, p_healthInterface, p_location, p_direction)
+def HealthBarFactory__m_getInstance_4__pOOII__xAllBinaryLayer_Health_int_int(this, p_layerInterface, p_healthInterface, p_location, p_direction)
     l_layerInterface = 0
     l_healthInterface = 0
     l_location = 0

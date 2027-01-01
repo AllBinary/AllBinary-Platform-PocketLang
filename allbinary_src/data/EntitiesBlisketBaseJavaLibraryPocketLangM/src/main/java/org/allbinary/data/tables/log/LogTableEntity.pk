@@ -94,7 +94,7 @@ def LogTableEntity__m_deleteWhere_2__pSS(this, p_key, p_value)
     return 0
     return 0
 end
-def LogTableEntity__m_insert_1__pO(this, p_values)
+def LogTableEntity__m_insert_1__pO__xBasicArrayList(this, p_values)
     l_values = 0
     l_values = p_values
         AbSqlBean__m_insert_1__hO__xBasicArrayList(this, l_values)

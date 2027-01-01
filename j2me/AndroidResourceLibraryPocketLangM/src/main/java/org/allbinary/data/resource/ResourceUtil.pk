@@ -102,14 +102,14 @@ def ResourceUtil__m_getContext_0(this)
     return 0
     return 0
 end
-def ResourceUtil__m_setContextFromActivity_1__pO(this, p_activity)
+def ResourceUtil__m_setContextFromActivity_1__pO__xActivity(this, p_activity)
     l_activity = 0
     l_activity = p_activity
         ResourceUtil__uset_context(this, l_activity)
     return 0
     return 0
 end
-def ResourceUtil__m_setContext_1__pO(this, p_aContext)
+def ResourceUtil__m_setContext_1__pO__xContext(this, p_aContext)
     l_aContext = 0
     l_aContext = p_aContext
         ResourceUtil__uset_context(this, l_aContext)
@@ -134,7 +134,7 @@ def ResourceUtil__m_getResourceId_1__pS(this, p_resource)
     return 0
     return 0
 end
-def ResourceUtil__m_addResource_2__pSO(this, p_resource, p_value)
+def ResourceUtil__m_addResource_2__pSO__xString_Integer(this, p_resource, p_value)
     l_resource = 0
     l_value = 0
     l_resource = p_resource
@@ -158,12 +158,12 @@ def ResourceUtil__m_addResource_2__pSO(this, p_resource, p_value)
     return 0
     return 0
 end
-def ResourceUtil__m_containsDuplicate_2__pSO(this, p_resource, p_value)
+def ResourceUtil__m_containsDuplicate_2__pSO__xString_Integer(this, p_resource, p_value)
     l_resource = 0
     l_value = 0
     l_objectArray = 0
     l_index = 0
-    jfirst_N72382 = 0
+    jfirst_N74668 = 0
     l_integer = 0
     l_resource = p_resource
     l_value = p_value
@@ -172,9 +172,9 @@ def ResourceUtil__m_containsDuplicate_2__pSO(this, p_resource, p_value)
             return 0
         end
         l_index = jr_alen(l_objectArray)
-        jfirst_N72382 = 1
+        jfirst_N74668 = 1
         while true do
-            jfirst_N72382 = 0
+            jfirst_N74668 = 0
             l_index = ji(l_index - 1)
             if (not (l_index >= 0)) then
                 break
@@ -198,10 +198,10 @@ def ResourceUtil__m_containsDuplicate_2__pSO(this, p_resource, p_value)
     return 0
     return 0
 end
-def ResourceUtil__m_setResources_1__pO(this, p_resources)
+def ResourceUtil__m_setResources_1__pO__xResources(this, p_resources)
     l_resources = 0
     l_resources = p_resources
-        jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_02a9d31d4de8db95"))), jr_classNameOf(l_resources))), this, jr_str(jr_lit("jls_e4af7d3d0efb00a1")))
+        jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit("jls_02a9d31d4de8db95"))), jm_getName_0(Object__m_getClass_0(l_resources)))), this, jr_str(jr_lit("jls_e4af7d3d0efb00a1")))
         if (jexc != 0) then
             return 0
         end

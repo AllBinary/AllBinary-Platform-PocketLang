@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.input.automation.module
 # jclass AbstractInputAutomationWorker extends Object implements RunnableInterface
-# jfield AbstractInputAutomationWorker logUtil commonStrings index running inputAutomationActionInterface captureWorkerInterface imageComparisonWorker motionRectanglesWorker captureThread
+# jfield AbstractInputAutomationWorker lockObject logUtil commonStrings index running inputAutomationActionInterface captureWorkerInterface imageComparisonWorker motionRectanglesWorker captureThread
 AbstractInputAutomationWorker__sinit = 0
 def AbstractInputAutomationWorker__clinit()
     if (AbstractInputAutomationWorker__sinit != 0) then
@@ -27,6 +27,10 @@ def AbstractInputAutomationWorker__clinit()
     return 0
 end
 def AbstractInputAutomationWorker__initFields(this)
+    AbstractInputAutomationWorker__uset_lockObject(this, SynchObject__new_0())
+    if (jexc != 0) then
+        return 0
+    end
     AbstractInputAutomationWorker__uset_logUtil(this, LogUtil__s_getInstance_0())
     if (jexc != 0) then
         return 0
@@ -60,64 +64,69 @@ def AbstractInputAutomationWorker__new_1(p_inputAutomationActionInterface)
     return this
     return 0
 end
-def AbstractInputAutomationWorker__m_setThread_1__pO(this, p_thread)
+def AbstractInputAutomationWorker__m_setThread_1__pO__xThread(this, p_thread)
     l_thread = 0
     l_thread = p_thread
     return 0
     return 0
 end
 def AbstractInputAutomationWorker__m_isRunning_0(this)
-        return AbstractInputAutomationWorker__uget_running(this)
+        
+            return AbstractInputAutomationWorker__uget_running(this)
     return 0
     return 0
 end
 def AbstractInputAutomationWorker__m_setRunning_1__pZ(this, p_running)
     l_running = 0
     l_running = p_running
-        AbstractInputAutomationWorker__uset_running(this, l_running)
+        
+            AbstractInputAutomationWorker__uset_running(this, l_running)
     return 0
     return 0
 end
 def AbstractInputAutomationWorker__m_isAnyDataWorkerRunning_0(this)
-        if ((AbstractInputAutomationWorker__uget_captureThread(this) != 0) and (((((jm_isAlive_0(AbstractInputAutomationWorker__uget_captureThread(this)) != 0) or (jm_isRunning_0(jm_getCaptureWorker_0(this)) != 0)) or (jm_isRunning_0(jm_getMotionRectanglesWorker_0(this)) != 0)) or (jm_isRunning_0(jm_getImageComparisonWorker_0(this)) != 0)))) then
-            return 1
-        end
-        return 0
+        
+            if ((AbstractInputAutomationWorker__uget_captureThread(this) != 0) and (((((jm_isAlive_0(AbstractInputAutomationWorker__uget_captureThread(this)) != 0) or (jm_isRunning_0(jm_getCaptureWorker_0(this)) != 0)) or (jm_isRunning_0(jm_getMotionRectanglesWorker_0(this)) != 0)) or (jm_isRunning_0(jm_getImageComparisonWorker_0(this)) != 0)))) then
+                return 1
+            end
+            return 0
     return 0
     return 0
 end
 def AbstractInputAutomationWorker__m_startDataWorkers_0(this)
-        if (not (AbstractInputAutomationWorker__u_isAnyDataWorkerRunning_0(this) != 0)) then
-            AbstractInputAutomationWorker__uset_captureThread(this, Thread__new_1(jm_getCaptureWorker_0(this)))
-            if (jexc != 0) then
-                return 0
+        
+            if (not (AbstractInputAutomationWorker__u_isAnyDataWorkerRunning_0(this) != 0)) then
+                AbstractInputAutomationWorker__uset_captureThread(this, Thread__new_1(jm_getCaptureWorker_0(this)))
+                if (jexc != 0) then
+                    return 0
+                end
+                jm_putF_3__hSOS(AbstractInputAutomationWorker__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_177a9bddd8cb1980")), jm_toString_0(jm_getState_0(AbstractInputAutomationWorker__uget_captureThread(this)))), this, jr_str(jr_lit("jls_00902c407ee2580f")))
+                if (jexc != 0) then
+                    return 0
+                end
+                jm_start_0(AbstractInputAutomationWorker__uget_captureThread(this))
+                if (jexc != 0) then
+                    return 0
+                end
             end
-            jm_putF_3__hSOS(AbstractInputAutomationWorker__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_177a9bddd8cb1980")), jm_toString_0(jm_getState_0(AbstractInputAutomationWorker__uget_captureThread(this)))), this, jr_str(jr_lit("jls_00902c407ee2580f")))
-            if (jexc != 0) then
-                return 0
-            end
-            jm_start_0(AbstractInputAutomationWorker__uget_captureThread(this))
-            if (jexc != 0) then
-                return 0
-            end
-        end
     return 0
     return 0
 end
 def AbstractInputAutomationWorker__m_waitForDataWorkers_0(this)
-        while (AbstractInputAutomationWorker__u_isAnyDataWorkerRunning_0(this) != 0) do
-            jm_putF_3__hSOS(AbstractInputAutomationWorker__uget_logUtil(this), jr_str(jr_lit("jls_dc8d0944b401f619")), this, jgetf_RUN(AbstractInputAutomationWorker__uget_commonStrings(this)))
-            if (jexc != 0) then
-                break
+        
+            while (AbstractInputAutomationWorker__u_isAnyDataWorkerRunning_0(this) != 0) do
+                jm_putF_3__hSOS(AbstractInputAutomationWorker__uget_logUtil(this), jr_str(jr_lit("jls_dc8d0944b401f619")), this, jgetf_RUN(AbstractInputAutomationWorker__uget_commonStrings(this)))
+                if (jexc != 0) then
+                    break
+                end
+                Thread__s_sleep_1__hI(250)
+                if (jexc != 0) then
+                    break
+                end
             end
-            Thread__s_sleep_1__hI(250)
             if (jexc != 0) then
-                break
+                return 0
             end
-        end
-        if (jexc != 0) then
-            return 0
-        end
     return 0
     return 0
 end
@@ -204,7 +213,7 @@ def AbstractInputAutomationWorker__m_getInputAutomationActionInterface_0(this)
     return 0
     return 0
 end
-def AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO(this, p_inputAutomationActionInterface)
+def AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO__xInputAutomationActionInterface(this, p_inputAutomationActionInterface)
     l_inputAutomationActionInterface = 0
     l_inputAutomationActionInterface = p_inputAutomationActionInterface
         AbstractInputAutomationWorker__uset_inputAutomationActionInterface(this, l_inputAutomationActionInterface)
@@ -216,7 +225,7 @@ def AbstractInputAutomationWorker__m_getCaptureWorker_0(this)
     return 0
     return 0
 end
-def AbstractInputAutomationWorker__m_setCaptureWorker_1__pO(this, p_captureWorkerInterface)
+def AbstractInputAutomationWorker__m_setCaptureWorker_1__pO__xCaptureWorkerInterface(this, p_captureWorkerInterface)
     l_captureWorkerInterface = 0
     l_captureWorkerInterface = p_captureWorkerInterface
         AbstractInputAutomationWorker__uset_captureWorkerInterface(this, l_captureWorkerInterface)
@@ -228,7 +237,7 @@ def AbstractInputAutomationWorker__m_getImageComparisonWorker_0(this)
     return 0
     return 0
 end
-def AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO(this, p_imageComparisonWorker)
+def AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO__xImageComparisonWorker(this, p_imageComparisonWorker)
     l_imageComparisonWorker = 0
     l_imageComparisonWorker = p_imageComparisonWorker
         AbstractInputAutomationWorker__uset_imageComparisonWorker(this, l_imageComparisonWorker)
@@ -240,7 +249,7 @@ def AbstractInputAutomationWorker__m_getMotionRectanglesWorker_0(this)
     return 0
     return 0
 end
-def AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO(this, p_motionRectanglesWorker)
+def AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO__xMotionRectanglesWorker(this, p_motionRectanglesWorker)
     l_motionRectanglesWorker = 0
     l_motionRectanglesWorker = p_motionRectanglesWorker
         AbstractInputAutomationWorker__uset_motionRectanglesWorker(this, l_motionRectanglesWorker)

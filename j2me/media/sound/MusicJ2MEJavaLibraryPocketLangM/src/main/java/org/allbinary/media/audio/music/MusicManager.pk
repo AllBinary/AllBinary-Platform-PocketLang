@@ -132,7 +132,7 @@ def MusicManager__m_startNewSong_0(this)
     return 0
     return 0
 end
-def MusicManager__m_nextSong_3__pOII(this, p_nextSongSound, p_leftVolume, p_rightVolume)
+def MusicManager__m_nextSong_3__pOII__xSound_int_int(this, p_nextSongSound, p_leftVolume, p_rightVolume)
     l_nextSongSound = 0
     l_leftVolume = 0
     l_rightVolume = 0
@@ -195,6 +195,10 @@ def MusicManager__m_process_0(this)
                     break
                 end
                 jsetf_delay(MusicManager__uget_timeDelayHelper(this), ji(l_duration))
+                jm_setStartTime_1__hL(MusicManager__uget_timeDelayHelper(this), jgetf_startTime(MusicManager__uget_gameTickTimeDelayHelper(this)))
+                if (jexc != 0) then
+                    break
+                end
                 if (l_duration <= 0) then
                     l_NO_DURATION_FOR = jr_str(jr_lit("jls_b37a46deaca4bd44"))
                     PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_NO_DURATION_FOR), jm_getResource_0(MusicManager__uget_currentSongSound(this)))), this, jgetf_PROCESS(MusicManager__uget_commonStrings(this)))
@@ -297,7 +301,7 @@ def MusicManager__m_process_0(this)
     return 0
     return 0
 end
-def MusicManager__m_waitForStateChange_2__pOO(this, p_endingCurrentSongSound, p_startingCurrentSongSound)
+def MusicManager__m_waitForStateChange_2__pOO__xSound_Sound(this, p_endingCurrentSongSound, p_startingCurrentSongSound)
     l_endingCurrentSongSound = 0
     l_startingCurrentSongSound = 0
     l_endingCurrentSongSound = p_endingCurrentSongSound
@@ -418,7 +422,7 @@ def MusicManagerPlayerListener__new_2(p_jouter, p_musicManager)
     return this
     return 0
 end
-def MusicManagerPlayerListener__m_playerUpdate_3__pOSO(this, p_player, p_event, p_eventData)
+def MusicManagerPlayerListener__m_playerUpdate_3__pOSO__xPlayer_String_Any(this, p_player, p_event, p_eventData)
     l_player = 0
     l_event = 0
     l_eventData = 0

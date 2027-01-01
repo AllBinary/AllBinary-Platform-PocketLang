@@ -137,7 +137,7 @@ def GenericProfileDataWorkerType__m_setName_1__pS(this, p_name)
     return 0
     return 0
 end
-def GenericProfileDataWorkerType__m_toXmlNode_1__pO(this, p_document)
+def GenericProfileDataWorkerType__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_document = p_document

@@ -57,7 +57,7 @@ def UserEmailEventListenerModule__new_1(p_userInterface)
     return this
     return 0
 end
-def UserEmailEventListenerModule__m_onEmailSendFailure_1__pO(this, p_emailEvent)
+def UserEmailEventListenerModule__m_onEmailSendFailure_1__pO__xEmailEvent(this, p_emailEvent)
     l_emailEvent = 0
     l_to = 0
     l_email = 0
@@ -77,12 +77,12 @@ def UserEmailEventListenerModule__m_onEmailSendFailure_1__pO(this, p_emailEvent)
     return 0
     return 0
 end
-def UserEmailEventListenerModule__m_onEmailSendRequest_1__pO(this, p_emailEvent)
+def UserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent(this, p_emailEvent)
     l_emailEvent = 0
     l_to = 0
     l_email = 0
     l_emailEvent = p_emailEvent
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(UserEmailEventListenerModule__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_75feff422e1fd2eb")), jm_toString_0(l_emailEvent)), this, jr_str(jr_lit("jls_129d9d02e78c3248")))
             if (jexc != 0) then
                 return 0

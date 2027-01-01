@@ -48,7 +48,7 @@ def GeologicalGeographicMapCellPositionFactoryInitVisitor__new_0()
     return this
     return 0
 end
-def GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO(this, p_tiledLayer, p_cellPosition)
+def GeologicalGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition(this, p_tiledLayer, p_cellPosition)
     l_tiledLayer = 0
     l_cellPosition = 0
     l_geologicalGeographicMapCellPosition = 0

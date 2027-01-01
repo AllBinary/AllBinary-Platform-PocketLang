@@ -104,7 +104,7 @@ def SpriteSplitterUtil__s_getInstance_0()
     return 0
     return 0
 end
-def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_totalFrames, p_totalAnimations, p_widthReduction, p_heightReduction, p_increaseWidth, p_increaseHeight, p_spriteType, p_visitor)
+def SpriteSplitterUtil__m_process_9__pOIIIIIISO__xImageProcessorInput_int_int_int_int_int_int_String_ImageProcessedVisitor(this, p_imageProcessorInput, p_totalFrames, p_totalAnimations, p_widthReduction, p_heightReduction, p_increaseWidth, p_increaseHeight, p_spriteType, p_visitor)
     l_imageProcessorInput = 0
     l_totalFrames = 0
     l_totalAnimations = 0
@@ -118,7 +118,7 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
     l_generatedBufferedImageArray = 0
     l_bufferedImageArray = 0
     l_index = 0
-    jfirst_N70170 = 0
+    jfirst_N70944 = 0
     l_cellHeight = 0
     l_cellWidth = 0
     l_columns = 0
@@ -128,20 +128,20 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
     l_x = 0
     l_y = 0
     l_index2 = 0
-    jfirst_N73134 = 0
+    jfirst_N73908 = 0
     l_index3 = 0
-    jfirst_N73180 = 0
+    jfirst_N73954 = 0
     l_imageUnifierProperties = 0
     l_imageUnifierCell = 0
-    jfirst_N74276 = 0
+    jfirst_N75050 = 0
     l_tempBufferedImageArray = 0
-    jfirst_N74388 = 0
+    jfirst_N75162 = 0
     l_generatedBufferedImage = 0
     l_totalFrames2 = 0
-    jfirst_N70774 = 0
-    jfirst_N70820 = 0
-    jfirst_N71973 = 0
-    jfirst_N72085 = 0
+    jfirst_N71548 = 0
+    jfirst_N71594 = 0
+    jfirst_N72747 = 0
+    jfirst_N72859 = 0
     l_imageProcessorInput = p_imageProcessorInput
     l_totalFrames = p_totalFrames
     l_totalAnimations = p_totalAnimations
@@ -158,12 +158,12 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
             return 0
         end
         l_index = 0
-        jfirst_N70170 = 1
+        jfirst_N70944 = 1
         while true do
-            if (not (jfirst_N70170 != 0)) then
+            if (not (jfirst_N70944 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N70170 = 0
+            jfirst_N70944 = 0
             if (not (l_index < jr_alen(l_bufferedImageArray))) then
                 break
             end
@@ -206,23 +206,23 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
                 l_x = 0
                 l_y = 0
                 l_index2 = 0
-                jfirst_N73134 = 1
+                jfirst_N73908 = 1
                 while true do
-                    if (not (jfirst_N73134 != 0)) then
+                    if (not (jfirst_N73908 != 0)) then
                         l_index2 = ji((l_index2 + 1))
                     end
-                    jfirst_N73134 = 0
+                    jfirst_N73908 = 0
                     if (not (l_index2 < l_rows)) then
                         break
                     end
                     l_y = ji(jr_imul(l_cellHeight, l_index2))
                     l_index3 = 0
-                    jfirst_N73180 = 1
+                    jfirst_N73954 = 1
                     while true do
-                        if (not (jfirst_N73180 != 0)) then
+                        if (not (jfirst_N73954 != 0)) then
                             l_index3 = ji((l_index3 + 1))
                         end
-                        jfirst_N73180 = 0
+                        jfirst_N73954 = 0
                         if (not (l_index3 < l_columns)) then
                             break
                         end
@@ -232,7 +232,7 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
                             break
                         end
                         if ((l_increaseWidth != 0) or (l_increaseHeight != 0)) then
-                            jr_aset(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3, jm_createBufferedImageAllowTranslate_5__hUIIZZ(l_imageUtil, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), ji((l_cellWidth + l_increaseWidth)), ji((l_cellHeight + l_increaseHeight)), 0, 1))
+                            jr_aset(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3, jm_createBufferedImageAllowTranslate_5__hUIIZZ__xBufferedImage_int_int_boolean_boolean(l_imageUtil, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), ji((l_cellWidth + l_increaseWidth)), ji((l_cellHeight + l_increaseHeight)), 0, 1))
                             if (jexc != 0) then
                                 break
                             end
@@ -241,7 +241,7 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
                         if (jexc != 0) then
                             break
                         end
-                        jm_visit_3__hUSI(l_visitor, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), l_nameEnding, l_index)
+                        jm_visit_3__hUSI__xBufferedImage_String_int(l_visitor, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), l_nameEnding, l_index)
                         if (jexc != 0) then
                             break
                         end
@@ -261,11 +261,11 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
                 if (jexc != 0) then
                     break
                 end
-                jm_setRows_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(1))
+                jm_setRows_1__hU__xInteger(l_imageUnifierProperties, Integer__s_valueOf_1__hI(1))
                 if (jexc != 0) then
                     break
                 end
-                jm_setColumns_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(l_columns))
+                jm_setColumns_1__hU__xInteger(l_imageUnifierProperties, Integer__s_valueOf_1__hI(l_columns))
                 if (jexc != 0) then
                     break
                 end
@@ -278,12 +278,12 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
                     break
                 end
                 l_index2 = 0
-                jfirst_N74276 = 1
+                jfirst_N75050 = 1
                 while true do
-                    if (not (jfirst_N74276 != 0)) then
+                    if (not (jfirst_N75050 != 0)) then
                         l_index2 = ji((l_index2 + 1))
                     end
-                    jfirst_N74276 = 0
+                    jfirst_N75050 = 0
                     if (not (l_index2 < l_rows)) then
                         break
                     end
@@ -293,12 +293,12 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
                         break
                     end
                     l_index3 = 0
-                    jfirst_N74388 = 1
+                    jfirst_N75162 = 1
                     while true do
-                        if (not (jfirst_N74388 != 0)) then
+                        if (not (jfirst_N75162 != 0)) then
                             l_index3 = ji((l_index3 + 1))
                         end
-                        jfirst_N74388 = 0
+                        jfirst_N75162 = 0
                         if (not (l_index3 < l_columns)) then
                             break
                         end
@@ -314,7 +314,7 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
                     if (jexc != 0) then
                         break
                     end
-                    l_generatedBufferedImage = jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties)
+                    l_generatedBufferedImage = jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties)
                     if (jexc != 0) then
                         break
                     end
@@ -351,23 +351,23 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
                 l_x = 0
                 l_y = 0
                 l_index2 = 0
-                jfirst_N70774 = 1
+                jfirst_N71548 = 1
                 while true do
-                    if (not (jfirst_N70774 != 0)) then
+                    if (not (jfirst_N71548 != 0)) then
                         l_index2 = ji((l_index2 + 1))
                     end
-                    jfirst_N70774 = 0
+                    jfirst_N71548 = 0
                     if (not (l_index2 < l_rows)) then
                         break
                     end
                     l_y = ji(jr_imul(l_cellHeight, l_index2))
                     l_index3 = 0
-                    jfirst_N70820 = 1
+                    jfirst_N71594 = 1
                     while true do
-                        if (not (jfirst_N70820 != 0)) then
+                        if (not (jfirst_N71594 != 0)) then
                             l_index3 = ji((l_index3 + 1))
                         end
-                        jfirst_N70820 = 0
+                        jfirst_N71594 = 0
                         if (not (l_index3 < l_columns)) then
                             break
                         end
@@ -377,16 +377,16 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
                             break
                         end
                         if ((l_increaseWidth != 0) or (l_increaseHeight != 0)) then
-                            jr_aset(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3, jm_createBufferedImageAllowTranslate_5__hUIIZZ(ImageUtil__s_getInstance_0(), jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), ji((l_cellWidth + l_increaseWidth)), ji((l_cellHeight + l_increaseHeight)), 0, 1))
+                            jr_aset(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3, jm_createBufferedImageAllowTranslate_5__hUIIZZ__xBufferedImage_int_int_boolean_boolean(ImageUtil__s_getInstance_0(), jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), ji((l_cellWidth + l_increaseWidth)), ji((l_cellHeight + l_increaseHeight)), 0, 1))
                             if (jexc != 0) then
                                 break
                             end
                         end
-                        l_nameEnding = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU(StringMaker__new_0(), jr_aget(jgetf_DIRECTION_NAME(SpriteSplitterUtil__uget_commonStrings(this)), l_index2)), jgetf_UNDERSCORE(SpriteSplitterUtil__uget_commonSeps(this))), l_index3))
+                        l_nameEnding = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU__xString(StringMaker__new_0(), jr_aget(jgetf_DIRECTION_NAME(SpriteSplitterUtil__uget_commonStrings(this)), l_index2)), jgetf_UNDERSCORE(SpriteSplitterUtil__uget_commonSeps(this))), l_index3))
                         if (jexc != 0) then
                             break
                         end
-                        jm_visit_3__hUSI(l_visitor, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), l_nameEnding, l_index)
+                        jm_visit_3__hUSI__xBufferedImage_String_int(l_visitor, jr_aget(jr_aget(l_generatedBufferedImageArray, l_index2), l_index3), l_nameEnding, l_index)
                         if (jexc != 0) then
                             break
                         end
@@ -402,11 +402,11 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
                 if (jexc != 0) then
                     break
                 end
-                jm_setRows_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(1))
+                jm_setRows_1__hU__xInteger(l_imageUnifierProperties, Integer__s_valueOf_1__hI(1))
                 if (jexc != 0) then
                     break
                 end
-                jm_setColumns_1__hU(l_imageUnifierProperties, Integer__s_valueOf_1__hI(l_columns))
+                jm_setColumns_1__hU__xInteger(l_imageUnifierProperties, Integer__s_valueOf_1__hI(l_columns))
                 if (jexc != 0) then
                     break
                 end
@@ -423,12 +423,12 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
                     break
                 end
                 l_index2 = 0
-                jfirst_N71973 = 1
+                jfirst_N72747 = 1
                 while true do
-                    if (not (jfirst_N71973 != 0)) then
+                    if (not (jfirst_N72747 != 0)) then
                         l_index2 = ji((l_index2 + 1))
                     end
-                    jfirst_N71973 = 0
+                    jfirst_N72747 = 0
                     if (not (l_index2 < l_rows)) then
                         break
                     end
@@ -438,12 +438,12 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
                         break
                     end
                     l_index3 = 0
-                    jfirst_N72085 = 1
+                    jfirst_N72859 = 1
                     while true do
-                        if (not (jfirst_N72085 != 0)) then
+                        if (not (jfirst_N72859 != 0)) then
                             l_index3 = ji((l_index3 + 1))
                         end
-                        jfirst_N72085 = 0
+                        jfirst_N72859 = 0
                         if (not (l_index3 < l_columns)) then
                             break
                         end
@@ -451,7 +451,7 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
                         if (jexc != 0) then
                             break
                         end
-                        l_nameEnding = jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU(StringMaker__new_0(), jr_aget(jgetf_DIRECTION_NAME(SpriteSplitterUtil__uget_commonStrings(this)), l_index2)), jgetf_UNDERSCORE(SpriteSplitterUtil__uget_commonSeps(this))), 1), SpriteSplitterUtil__uget__ROW(this)))
+                        l_nameEnding = jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hU__xString(StringMaker__new_0(), jr_aget(jgetf_DIRECTION_NAME(SpriteSplitterUtil__uget_commonStrings(this)), l_index2)), jgetf_UNDERSCORE(SpriteSplitterUtil__uget_commonSeps(this))), 1), SpriteSplitterUtil__uget__ROW(this)))
                         if (jexc != 0) then
                             break
                         end
@@ -459,7 +459,7 @@ def SpriteSplitterUtil__m_process_9__pOIIIIIISO(this, p_imageProcessorInput, p_t
                     if (jexc != 0) then
                         break
                     end
-                    l_generatedBufferedImage = jm_getImage_2__hAO(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties)
+                    l_generatedBufferedImage = jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties(ImageUnifierUtil__s_getInstance_0(), l_tempBufferedImageArray, l_imageUnifierProperties)
                     if (jexc != 0) then
                         break
                     end

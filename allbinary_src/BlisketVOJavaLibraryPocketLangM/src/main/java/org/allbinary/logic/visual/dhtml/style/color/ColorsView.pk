@@ -66,7 +66,7 @@ def ColorsView__new_0()
     return this
     return 0
 end
-def ColorsView__m_getColorNode_4__pOIII(this, p_document, p_redIndex, p_greenIndex, p_blueIndex)
+def ColorsView__m_getColorNode_4__pOIII__xDocument_int_int_int(this, p_document, p_redIndex, p_greenIndex, p_blueIndex)
     l_document = 0
     l_redIndex = 0
     l_greenIndex = 0
@@ -119,30 +119,30 @@ def ColorsView__m_getColorNode_4__pOIII(this, p_document, p_redIndex, p_greenInd
     return 0
     return 0
 end
-def ColorsView__m_toXmlNode_1__pO(this, p_document)
+def ColorsView__m_toXmlNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_node = 0
     l_blackNode = 0
     l_index = 0
-    jfirst_N68323 = 0
+    jfirst_N69448 = 0
     l_hexColorStringBuffer = 0
     l_colorNode = 0
     l_whiteNode = 0
     l_blueIndex = 0
-    jfirst_N69097 = 0
+    jfirst_N70222 = 0
     l_greenIndex = 0
-    jfirst_N69105 = 0
+    jfirst_N70230 = 0
     l_redIndex = 0
-    jfirst_N69113 = 0
-    jfirst_N69468 = 0
-    jfirst_N69476 = 0
-    jfirst_N69484 = 0
-    jfirst_N69839 = 0
-    jfirst_N69847 = 0
-    jfirst_N69855 = 0
-    jfirst_N70210 = 0
-    jfirst_N70218 = 0
-    jfirst_N70226 = 0
+    jfirst_N70238 = 0
+    jfirst_N70593 = 0
+    jfirst_N70601 = 0
+    jfirst_N70609 = 0
+    jfirst_N70964 = 0
+    jfirst_N70972 = 0
+    jfirst_N70980 = 0
+    jfirst_N71335 = 0
+    jfirst_N71343 = 0
+    jfirst_N71351 = 0
     l_document = p_document
         l_node = ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String(l_document, jgetf_NAME(ColorsData__s_getInstance_0()), jr_str(jr_lit("jls_ff1ad55a792e2979")))
         if (jexc != 0) then
@@ -157,12 +157,12 @@ def ColorsView__m_toXmlNode_1__pO(this, p_document)
             return 0
         end
         l_index = 0
-        jfirst_N68323 = 1
+        jfirst_N69448 = 1
         while true do
-            if (not (jfirst_N68323 != 0)) then
+            if (not (jfirst_N69448 != 0)) then
                 l_index = ji((l_index + ColorsView__uget_delta(this)))
             end
-            jfirst_N68323 = 0
+            jfirst_N69448 = 0
             if (not (l_index < ColorsView__uget_MAX(this))) then
                 break
             end
@@ -221,32 +221,32 @@ def ColorsView__m_toXmlNode_1__pO(this, p_document)
             return 0
         end
         l_blueIndex = jidiv(ColorsView__uget_MAX(this), 2)
-        jfirst_N69097 = 1
+        jfirst_N70222 = 1
         while true do
-            if (not (jfirst_N69097 != 0)) then
+            if (not (jfirst_N70222 != 0)) then
                 l_blueIndex = ji((l_blueIndex + ColorsView__uget_delta(this)))
             end
-            jfirst_N69097 = 0
+            jfirst_N70222 = 0
             if (not (l_blueIndex < ColorsView__uget_MAX(this))) then
                 break
             end
             l_greenIndex = 0
-            jfirst_N69105 = 1
+            jfirst_N70230 = 1
             while true do
-                if (not (jfirst_N69105 != 0)) then
+                if (not (jfirst_N70230 != 0)) then
                     l_greenIndex = ji((l_greenIndex + ColorsView__uget_delta(this)))
                 end
-                jfirst_N69105 = 0
+                jfirst_N70230 = 0
                 if (not (l_greenIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
                     break
                 end
                 l_redIndex = 0
-                jfirst_N69113 = 1
+                jfirst_N70238 = 1
                 while true do
-                    if (not (jfirst_N69113 != 0)) then
+                    if (not (jfirst_N70238 != 0)) then
                         l_redIndex = ji((l_redIndex + ColorsView__uget_delta(this)))
                     end
-                    jfirst_N69113 = 0
+                    jfirst_N70238 = 0
                     if (not (l_redIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
                         break
                     end
@@ -267,32 +267,32 @@ def ColorsView__m_toXmlNode_1__pO(this, p_document)
             return 0
         end
         l_redIndex = jidiv(ColorsView__uget_MAX(this), 2)
-        jfirst_N69468 = 1
+        jfirst_N70593 = 1
         while true do
-            if (not (jfirst_N69468 != 0)) then
+            if (not (jfirst_N70593 != 0)) then
                 l_redIndex = ji((l_redIndex + ColorsView__uget_delta(this)))
             end
-            jfirst_N69468 = 0
+            jfirst_N70593 = 0
             if (not (l_redIndex < ColorsView__uget_MAX(this))) then
                 break
             end
             l_greenIndex = 0
-            jfirst_N69476 = 1
+            jfirst_N70601 = 1
             while true do
-                if (not (jfirst_N69476 != 0)) then
+                if (not (jfirst_N70601 != 0)) then
                     l_greenIndex = ji((l_greenIndex + ColorsView__uget_delta(this)))
                 end
-                jfirst_N69476 = 0
+                jfirst_N70601 = 0
                 if (not (l_greenIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
                     break
                 end
                 l_blueIndex = 0
-                jfirst_N69484 = 1
+                jfirst_N70609 = 1
                 while true do
-                    if (not (jfirst_N69484 != 0)) then
+                    if (not (jfirst_N70609 != 0)) then
                         l_blueIndex = ji((l_blueIndex + ColorsView__uget_delta(this)))
                     end
-                    jfirst_N69484 = 0
+                    jfirst_N70609 = 0
                     if (not (l_blueIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
                         break
                     end
@@ -313,32 +313,32 @@ def ColorsView__m_toXmlNode_1__pO(this, p_document)
             return 0
         end
         l_greenIndex = jidiv(ColorsView__uget_MAX(this), 2)
-        jfirst_N69839 = 1
+        jfirst_N70964 = 1
         while true do
-            if (not (jfirst_N69839 != 0)) then
+            if (not (jfirst_N70964 != 0)) then
                 l_greenIndex = ji((l_greenIndex + ColorsView__uget_delta(this)))
             end
-            jfirst_N69839 = 0
+            jfirst_N70964 = 0
             if (not (l_greenIndex < ColorsView__uget_MAX(this))) then
                 break
             end
             l_redIndex = 0
-            jfirst_N69847 = 1
+            jfirst_N70972 = 1
             while true do
-                if (not (jfirst_N69847 != 0)) then
+                if (not (jfirst_N70972 != 0)) then
                     l_redIndex = ji((l_redIndex + ColorsView__uget_delta(this)))
                 end
-                jfirst_N69847 = 0
+                jfirst_N70972 = 0
                 if (not (l_redIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
                     break
                 end
                 l_blueIndex = 0
-                jfirst_N69855 = 1
+                jfirst_N70980 = 1
                 while true do
-                    if (not (jfirst_N69855 != 0)) then
+                    if (not (jfirst_N70980 != 0)) then
                         l_blueIndex = ji((l_blueIndex + ColorsView__uget_delta(this)))
                     end
-                    jfirst_N69855 = 0
+                    jfirst_N70980 = 0
                     if (not (l_blueIndex < jidiv(ColorsView__uget_MAX(this), 2))) then
                         break
                     end
@@ -359,32 +359,32 @@ def ColorsView__m_toXmlNode_1__pO(this, p_document)
             return 0
         end
         l_greenIndex = 0
-        jfirst_N70210 = 1
+        jfirst_N71335 = 1
         while true do
-            if (not (jfirst_N70210 != 0)) then
+            if (not (jfirst_N71335 != 0)) then
                 l_greenIndex = ji((l_greenIndex + ji(jr_imul(2, ColorsView__uget_delta(this)))))
             end
-            jfirst_N70210 = 0
+            jfirst_N71335 = 0
             if (not (l_greenIndex < ColorsView__uget_MAX(this))) then
                 break
             end
             l_redIndex = 0
-            jfirst_N70218 = 1
+            jfirst_N71343 = 1
             while true do
-                if (not (jfirst_N70218 != 0)) then
+                if (not (jfirst_N71343 != 0)) then
                     l_redIndex = ji((l_redIndex + ji(jr_imul(2, ColorsView__uget_delta(this)))))
                 end
-                jfirst_N70218 = 0
+                jfirst_N71343 = 0
                 if (not (l_redIndex < ColorsView__uget_MAX(this))) then
                     break
                 end
                 l_blueIndex = 0
-                jfirst_N70226 = 1
+                jfirst_N71351 = 1
                 while true do
-                    if (not (jfirst_N70226 != 0)) then
+                    if (not (jfirst_N71351 != 0)) then
                         l_blueIndex = ji((l_blueIndex + ji(jr_imul(2, ColorsView__uget_delta(this)))))
                     end
-                    jfirst_N70226 = 0
+                    jfirst_N71351 = 0
                     if (not (l_blueIndex < ColorsView__uget_MAX(this))) then
                         break
                     end

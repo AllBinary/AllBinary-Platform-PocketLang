@@ -53,7 +53,7 @@ def CapturedImageInputOutput__new_0()
     return this
     return 0
 end
-def CapturedImageInputOutput__m_save_1__pO(this, p_frame)
+def CapturedImageInputOutput__m_save_1__pO__xLong(this, p_frame)
     l_frame = 0
     l_commonStrings = 0
     l_capturedBufferedImageCacheable = 0
@@ -70,14 +70,14 @@ def CapturedImageInputOutput__m_save_1__pO(this, p_frame)
         if (jexc != 0) then
             return 0
         end
-        jm_save_2__hUO(this, jm_getBufferedImage_0(l_capturedBufferedImageCacheable), l_frame)
+        jm_save_2__hUO__xBufferedImage_Long(this, jm_getBufferedImage_0(l_capturedBufferedImageCacheable), l_frame)
         if (jexc != 0) then
             return 0
         end
     return 0
     return 0
 end
-def CapturedImageInputOutput__m_save_2__pOO(this, p_bufferedImage, p_frame)
+def CapturedImageInputOutput__m_save_2__pOO__xBufferedImage_Long(this, p_bufferedImage, p_frame)
     l_bufferedImage = 0
     l_frame = 0
     l_commonStrings = 0

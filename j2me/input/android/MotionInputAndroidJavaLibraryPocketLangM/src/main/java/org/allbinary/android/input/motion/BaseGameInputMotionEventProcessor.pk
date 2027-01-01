@@ -62,7 +62,7 @@ def BaseGameInputMotionEventProcessor__new_0()
     return this
     return 0
 end
-def BaseGameInputMotionEventProcessor__m_process_1__pO(this, p_motionEvent)
+def BaseGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent(this, p_motionEvent)
     l_motionEvent = 0
     l_motionEvent = p_motionEvent
     return 0

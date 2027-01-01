@@ -93,7 +93,7 @@ def BasicDirectionAIHelper__m_turnAI_1__pI(this, p_frame)
     return 0
     return 0
 end
-def BasicDirectionAIHelper__m_getAIKeyPressed_1__pO(this, p_frame)
+def BasicDirectionAIHelper__m_getAIKeyPressed_1__pO__xInteger(this, p_frame)
     l_frame = 0
     l_angle = 0
     l_frame = p_frame
@@ -109,7 +109,7 @@ def BasicDirectionAIHelper__m_getAIKeyPressed_1__pO(this, p_frame)
     return 0
     return 0
 end
-def BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO(this, p_geographicMapDirectionData)
+def BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO__xDirection(this, p_geographicMapDirectionData)
     l_geographicMapDirectionData = 0
     l_keyDirection = 0
     l_angleIncrementInfo = 0
@@ -125,22 +125,22 @@ def BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO(this, p_geograp
             return 0
         end
         if (l_geographicMapDirectionData == jgetf_DOWN(l_directionFactory)) then
-            l_keyDirection = jm_getAIKeyPressed_1__hU(this, jgetf_DOWN_FRAME(l_angleIncrementInfo))
+            l_keyDirection = jm_getAIKeyPressed_1__hU__xInteger(this, jgetf_DOWN_FRAME(l_angleIncrementInfo))
             if (jexc != 0) then
                 return 0
             end
         elif (l_geographicMapDirectionData == jgetf_UP(l_directionFactory)) then
-            l_keyDirection = jm_getAIKeyPressed_1__hU(this, jgetf_UP_FRAME(l_angleIncrementInfo))
+            l_keyDirection = jm_getAIKeyPressed_1__hU__xInteger(this, jgetf_UP_FRAME(l_angleIncrementInfo))
             if (jexc != 0) then
                 return 0
             end
         elif (l_geographicMapDirectionData == jgetf_LEFT(l_directionFactory)) then
-            l_keyDirection = jm_getAIKeyPressed_1__hU(this, jgetf_LEFT_FRAME(l_angleIncrementInfo))
+            l_keyDirection = jm_getAIKeyPressed_1__hU__xInteger(this, jgetf_LEFT_FRAME(l_angleIncrementInfo))
             if (jexc != 0) then
                 return 0
             end
         elif (l_geographicMapDirectionData == jgetf_RIGHT(l_directionFactory)) then
-            l_keyDirection = jm_getAIKeyPressed_1__hU(this, jgetf_RIGHT_FRAME(l_angleIncrementInfo))
+            l_keyDirection = jm_getAIKeyPressed_1__hU__xInteger(this, jgetf_RIGHT_FRAME(l_angleIncrementInfo))
             if (jexc != 0) then
                 return 0
             end

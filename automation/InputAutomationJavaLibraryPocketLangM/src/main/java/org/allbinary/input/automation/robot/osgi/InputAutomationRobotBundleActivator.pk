@@ -70,22 +70,22 @@ def InputAutomationRobotBundleActivator__m_init_0(this)
     return 0
     return 0
 end
-def InputAutomationRobotBundleActivator__m_registerAsService_1__pO(this, p_bundleContext)
+def InputAutomationRobotBundleActivator__m_registerAsService_1__pO__xBundleContext(this, p_bundleContext)
     l_bundleContext = 0
     l_bundleContext = p_bundleContext
-        OSGIActivatorUtil__s_registerAsService_3__hOOS(l_bundleContext, InputAutomationRobotBundleActivator__u_getServiceFactory_0(this), jm_getName_0(jr_str(jr_lit("jls_0ffed60da496064d"))))
+        OSGIActivatorUtil__s_registerAsService_3__hOOS(l_bundleContext, InputAutomationRobotBundleActivator__u_getServiceFactory_0(this), jm_getName_0(jr_classObject(jcid_InputAutomationRobotServiceInterface)))
         if (jexc != 0) then
             return 0
         end
     return 0
     return 0
 end
-def InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__pO(this, p_context)
+def InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__pO__xBundleContext(this, p_context)
     l_context = 0
     l_serviceReference = 0
     l_inputAutomationRobotChangeListener = 0
     l_context = p_context
-        l_serviceReference = jm_getServiceReference_1__hS(l_context, jm_getName_0(jr_str(jr_lit("jls_9c1e1a6562b80b7c"))))
+        l_serviceReference = jm_getServiceReference_1__hS(l_context, jm_getName_0(jr_classObject(jcid_InputAutomationRobotChangeListener)))
         if (jexc != 0) then
             return 0
         end
@@ -102,7 +102,7 @@ def InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener
             end
             return l_inputAutomationRobotChangeListener
         else
-            jm_putF_3__hSOS(InputAutomationRobotBundleActivator__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_ac14788457979a8a")), jm_getName_0(jr_str(jr_lit("jls_9c1e1a6562b80b7c")))), this, jr_str(jr_lit("jls_b5acd8e7069ecff9")))
+            jm_putF_3__hSOS(InputAutomationRobotBundleActivator__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_ac14788457979a8a")), jm_getName_0(jr_classObject(jcid_InputAutomationRobotChangeListener))), this, jr_str(jr_lit("jls_b5acd8e7069ecff9")))
             if (jexc != 0) then
                 return 0
             end
@@ -111,11 +111,11 @@ def InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener
     return 0
     return 0
 end
-def InputAutomationRobotBundleActivator__m_addRobots_1__pO(this, p_context)
+def InputAutomationRobotBundleActivator__m_addRobots_1__pO__xBundleContext(this, p_context)
     l_context = 0
     l_inputAutomationRobotChangeListener = 0
     l_index = 0
-    jfirst_N69417 = 0
+    jfirst_N69429 = 0
     l_inputAutomationRobotChangeEvent = 0
     l_e = 0
     l_context = p_context
@@ -130,16 +130,16 @@ def InputAutomationRobotBundleActivator__m_addRobots_1__pO(this, p_context)
             end
             if (l_inputAutomationRobotChangeListener != 0) then
                 l_index = 0
-                jfirst_N69417 = 1
+                jfirst_N69429 = 1
                 while true do
-                    if (not (jfirst_N69417 != 0)) then
+                    if (not (jfirst_N69429 != 0)) then
                         l_index = ji((l_index + 1))
                     end
-                    jfirst_N69417 = 0
+                    jfirst_N69429 = 0
                     if (not (l_index < jr_alen(jm_getInputRobotInterface_0(this)))) then
                         break
                     end
-                    l_inputAutomationRobotChangeEvent = InputAutomationRobotUtil__s_getChangeEvent_1__hU(jr_aget(jm_getInputRobotInterface_0(this), l_index))
+                    l_inputAutomationRobotChangeEvent = InputAutomationRobotUtil__s_getChangeEvent_1__hU__xInputRobotInterface(jr_aget(jm_getInputRobotInterface_0(this), l_index))
                     if (jexc != 0) then
                         break
                     end
@@ -168,11 +168,11 @@ def InputAutomationRobotBundleActivator__m_addRobots_1__pO(this, p_context)
     return 0
     return 0
 end
-def InputAutomationRobotBundleActivator__m_removeRobots_1__pO(this, p_context)
+def InputAutomationRobotBundleActivator__m_removeRobots_1__pO__xBundleContext(this, p_context)
     l_context = 0
     l_inputAutomationRobotChangeListener = 0
     l_index = 0
-    jfirst_N69869 = 0
+    jfirst_N69881 = 0
     l_inputAutomationRobotChangeEvent = 0
     l_e = 0
     l_context = p_context
@@ -187,16 +187,16 @@ def InputAutomationRobotBundleActivator__m_removeRobots_1__pO(this, p_context)
             end
             if (l_inputAutomationRobotChangeListener != 0) then
                 l_index = 0
-                jfirst_N69869 = 1
+                jfirst_N69881 = 1
                 while true do
-                    if (not (jfirst_N69869 != 0)) then
+                    if (not (jfirst_N69881 != 0)) then
                         l_index = ji((l_index + 1))
                     end
-                    jfirst_N69869 = 0
+                    jfirst_N69881 = 0
                     if (not (l_index < jr_alen(jm_getInputRobotInterface_0(this)))) then
                         break
                     end
-                    l_inputAutomationRobotChangeEvent = InputAutomationRobotUtil__s_getChangeEvent_1__hU(jr_aget(jm_getInputRobotInterface_0(this), l_index))
+                    l_inputAutomationRobotChangeEvent = InputAutomationRobotUtil__s_getChangeEvent_1__hU__xInputRobotInterface(jr_aget(jm_getInputRobotInterface_0(this), l_index))
                     if (jexc != 0) then
                         break
                     end
@@ -225,7 +225,7 @@ def InputAutomationRobotBundleActivator__m_removeRobots_1__pO(this, p_context)
     return 0
     return 0
 end
-def InputAutomationRobotBundleActivator__m_start_1__pO(this, p_context)
+def InputAutomationRobotBundleActivator__m_start_1__pO__xBundleContext(this, p_context)
     l_context = 0
     l_context = p_context
         jm_putF_3__hSOS(InputAutomationRobotBundleActivator__uget_logUtil(this), jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this)), this, jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this)))
@@ -243,7 +243,7 @@ def InputAutomationRobotBundleActivator__m_start_1__pO(this, p_context)
     return 0
     return 0
 end
-def InputAutomationRobotBundleActivator__m_stop_1__pO(this, p_context)
+def InputAutomationRobotBundleActivator__m_stop_1__pO__xBundleContext(this, p_context)
     l_context = 0
     l_context = p_context
         jm_putF_3__hSOS(InputAutomationRobotBundleActivator__uget_logUtil(this), jr_str(jr_lit("jls_c08517d2de686fb9")), this, jgetf_START(InputAutomationRobotBundleActivator__uget_commonStrings(this)))
@@ -262,7 +262,7 @@ def InputAutomationRobotBundleActivator__m_getServiceFactory_0(this)
     return 0
     return 0
 end
-def InputAutomationRobotBundleActivator__m_setServiceFactory_1__pO(this, p_serviceObject)
+def InputAutomationRobotBundleActivator__m_setServiceFactory_1__pO__xServiceFactory(this, p_serviceObject)
     l_serviceObject = 0
     l_serviceObject = p_serviceObject
         InputAutomationRobotBundleActivator__uset_serviceFactory(this, l_serviceObject)
@@ -274,7 +274,7 @@ def InputAutomationRobotBundleActivator__m_getInputRobotInterface_0(this)
     return 0
     return 0
 end
-def InputAutomationRobotBundleActivator__m_setInputRobotInterface_1__pA(this, p_inputRobotInterface)
+def InputAutomationRobotBundleActivator__m_setInputRobotInterface_1__pA__xInputRobotInterfaceA(this, p_inputRobotInterface)
     l_inputRobotInterface = 0
     l_inputRobotInterface = p_inputRobotInterface
         InputAutomationRobotBundleActivator__uset_inputRobotInterface(this, l_inputRobotInterface)
@@ -282,8 +282,6 @@ def InputAutomationRobotBundleActivator__m_setInputRobotInterface_1__pA(this, p_
     return 0
 end
 # The String literals (UTF-16 code units) of this file
-jlsc["jls_0ffed60da496064d"] = [73, 110, 112, 117, 116, 65, 117, 116, 111, 109, 97, 116, 105, 111, 110, 82, 111, 98, 111, 116, 83, 101, 114, 118, 105, 99, 101, 73, 110, 116, 101, 114, 102, 97, 99, 101]
-jlsc["jls_9c1e1a6562b80b7c"] = [73, 110, 112, 117, 116, 65, 117, 116, 111, 109, 97, 116, 105, 111, 110, 82, 111, 98, 111, 116, 67, 104, 97, 110, 103, 101, 76, 105, 115, 116, 101, 110, 101, 114]
 jlsc["jls_34634decd1a9b62e"] = [78, 111, 32, 83, 101, 114, 118, 105, 99, 101, 32, 70, 111, 114, 32, 83, 101, 114, 118, 105, 99, 101, 82, 101, 102, 101, 114, 101, 110, 99, 101]
 jlsc["jls_ac14788457979a8a"] = [78, 111, 32, 83, 101, 114, 118, 105, 99, 101, 82, 101, 102, 101, 114, 101, 110, 99, 101, 58, 32]
 jlsc["jls_b5acd8e7069ecff9"] = [103, 101, 116, 73, 110, 112, 117, 116, 65, 117, 116, 111, 109, 97, 116, 105, 111, 110, 82, 111, 98, 111, 116, 67, 104, 97, 110, 103, 101, 76, 105, 115, 116, 101, 110, 101, 114]

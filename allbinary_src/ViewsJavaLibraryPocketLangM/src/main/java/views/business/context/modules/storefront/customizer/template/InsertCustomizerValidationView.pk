@@ -43,13 +43,13 @@ def InsertCustomizerValidationView__init_1(this, p_transformInfoInterface)
             return 0
         end
         InsertCustomizerValidationView__initFields(this)
-        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+        if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
             jm_putF_3__hSOS(InsertCustomizerValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_e4f46b16719eda3a")), jm_getName_0(l_transformInfoInterface)), this, jgetf_CONSTRUCTOR(InsertCustomizerValidationView__uget_commonStrings(this)))
             if (jexc != 0) then
                 return 0
             end
         end
-        l_requestHashMap = jm_toHashMap_0(RequestParams__new_1(jm_getPageContext_0(this)))
+        l_requestHashMap = jm_toHashMap_0(RequestParams__new_b_1(jm_getPageContext_0(this)))
         if (jexc != 0) then
             return 0
         end
@@ -78,7 +78,7 @@ def InsertCustomizerValidationView__m_isValid_0(this)
     l_size = 0
     l_stringBuffer = 0
     l_index = 0
-    jfirst_N73667 = 0
+    jfirst_N75449 = 0
     l_transformInfo = 0
     l_transformInfoName = 0
     l_componentInterface = 0
@@ -94,7 +94,7 @@ def InsertCustomizerValidationView__m_isValid_0(this)
     l_updatedTransformInfoHashMap = 0
     l_e = 0
         while true do
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_putF_3__hSOS(InsertCustomizerValidationView__uget_logUtil(this), jr_str(jr_lit("jls_62414c80922aa012")), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this)))
                 if (jexc != 0) then
                     break
@@ -116,7 +116,7 @@ def InsertCustomizerValidationView__m_isValid_0(this)
                 if (jexc != 0) then
                     break
                 end
-                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                     l_stringBuffer = StringMaker__new_0()
                     if (jexc != 0) then
                         break
@@ -139,12 +139,12 @@ def InsertCustomizerValidationView__m_isValid_0(this)
                     end
                 end
                 l_index = 0
-                jfirst_N73667 = 1
+                jfirst_N75449 = 1
                 while true do
-                    if (not (jfirst_N73667 != 0)) then
+                    if (not (jfirst_N75449 != 0)) then
                         l_index = ji((l_index + 1))
                     end
-                    jfirst_N73667 = 0
+                    jfirst_N75449 = 0
                     if (not (l_index < l_size)) then
                         break
                     end
@@ -156,13 +156,13 @@ def InsertCustomizerValidationView__m_isValid_0(this)
                     if (jexc != 0) then
                         break
                     end
-                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                         jm_putF_3__hSOS(InsertCustomizerValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit("jls_c37df41ac327f4cc")), l_transformInfoName), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this)))
                         if (jexc != 0) then
                             break
                         end
                     end
-                    l_componentInterface = jm_getInstance_3__hUSO(TransformFactory__s_getInstance_0(), InsertCustomizerValidationView__uget_abeClientInformation(this), l_transformInfoName, jm_getTransformInfoInterface_0(this))
+                    l_componentInterface = jm_getInstance_3__hUSO__xAbeClientInformationInterface_String_TransformInfoInterface(TransformFactory__s_getInstance_0(), InsertCustomizerValidationView__uget_abeClientInformation(this), l_transformInfoName, jm_getTransformInfoInterface_0(this))
                     if (jexc != 0) then
                         break
                     end
@@ -243,7 +243,7 @@ def InsertCustomizerValidationView__m_isValid_0(this)
                     if (jexc != 0) then
                         break
                     end
-                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                         l_stringBuffer = StringMaker__new_0()
                         if (jexc != 0) then
                             break
@@ -273,7 +273,7 @@ def InsertCustomizerValidationView__m_isValid_0(this)
                     if (jexc != 0) then
                         break
                     end
-                    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+                    if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                         l_stringBuffer = StringMaker__new_0()
                         if (jexc != 0) then
                             break
@@ -316,13 +316,15 @@ def InsertCustomizerValidationView__m_isValid_0(this)
                     break
                 end
             end
-            return l_isValid
+            jreturn_N77642 = l_isValid
+            if jexc != 0 then break end
+            return jreturn_N77642
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(InsertCustomizerValidationView__uget_logUtil(this), jr_str(jr_lit("jls_3d7dc30b9b4abc2a")), this, jgetf_IS_VALID(InsertCustomizerValidationView__uget_commonStrings(this)), l_e)
                 if (jexc != 0) then
                     return 0
@@ -348,13 +350,15 @@ def InsertCustomizerValidationView__m_validationInfo_0(this)
             if (jexc != 0) then
                 break
             end
-            return jm_toString_0(l_stringBuffer)
+            jreturn_N77934 = jm_toString_0(l_stringBuffer)
+            if jexc != 0 then break end
+            return jreturn_N77934
             break
         end
         if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
             l_e = jexc
             jexc = 0
-            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            if (jm_contains_1__hU__xLogConfigType(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
                 jm_put_4__hSOSU(InsertCustomizerValidationView__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
                 if (jexc != 0) then
                     return 0
@@ -373,7 +377,7 @@ def InsertCustomizerValidationView__m_toValidationInfoDoc_0(this)
     return 0
     return 0
 end
-def InsertCustomizerValidationView__m_toValidationInfoNode_1__pO(this, p_document)
+def InsertCustomizerValidationView__m_toValidationInfoNode_1__pO__xDocument(this, p_document)
     l_document = 0
     l_document = p_document
         return 0

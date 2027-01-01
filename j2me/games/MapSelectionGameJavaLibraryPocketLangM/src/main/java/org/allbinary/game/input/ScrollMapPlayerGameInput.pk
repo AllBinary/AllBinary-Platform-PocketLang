@@ -35,7 +35,7 @@ def ScrollMapPlayerGameInput__initFields(this)
     if (jexc != 0) then
         return 0
     end
-    ScrollMapPlayerGameInput__uset_isSingleKeyProcessing(this, (((jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SINGLE_KEY_REPEAT_PRESS(InputFeatureFactory__s_getInstance_0())) != 0) or (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SINGLE_KEY_PRESS(InputFeatureFactory__s_getInstance_0())) != 0)) + 0))
+    ScrollMapPlayerGameInput__uset_isSingleKeyProcessing(this, (((jm_isFeature_1__hU__xInputFeature(Features__s_getInstance_0(), jgetf_SINGLE_KEY_REPEAT_PRESS(InputFeatureFactory__s_getInstance_0())) != 0) or (jm_isFeature_1__hU__xInputFeature(Features__s_getInstance_0(), jgetf_SINGLE_KEY_PRESS(InputFeatureFactory__s_getInstance_0())) != 0)) + 0))
     if (jexc != 0) then
         return 0
     end
@@ -298,19 +298,19 @@ end
 def ScrollMapPlayerGameInput__m_processInputKey_1__pI(this, p_key)
     l_key = 0
     l_key = p_key
-        jm_processEvent_2__hUU(jr_aget(ScrollMapPlayerGameInput__uget_inputProcessorArray(this), l_key), AllBinaryGameLayerManager__s_getNullInstance_0(), GameKeyEvent__sget_NONE())
+        jm_processEvent_2__hUU__xAllBinaryGameLayerManager_GameKeyEvent(jr_aget(ScrollMapPlayerGameInput__uget_inputProcessorArray(this), l_key), AllBinaryGameLayerManager__s_getNullInstance_0(), GameKeyEvent__sget_NONE())
         if (jexc != 0) then
             return 0
         end
     return 0
     return 0
 end
-def ScrollMapPlayerGameInput__m_processInput_1__pO(this, p_layerManager)
+def ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager(this, p_layerManager)
     l_layerManager = 0
     l_size = 0
     l_key = 0
     l_index = 0
-    jfirst_N81940 = 0
+    jfirst_N82055 = 0
     l_gameKeyEvent = 0
     l_e = 0
     l_layerManager = p_layerManager
@@ -321,12 +321,12 @@ def ScrollMapPlayerGameInput__m_processInput_1__pO(this, p_layerManager)
             end
             l_key = 0
             l_index = 0
-            jfirst_N81940 = 1
+            jfirst_N82055 = 1
             while true do
-                if (not (jfirst_N81940 != 0)) then
+                if (not (jfirst_N82055 != 0)) then
                     l_index = ji((l_index + 1))
                 end
-                jfirst_N81940 = 0
+                jfirst_N82055 = 0
                 if (not (l_index < l_size)) then
                     break
                 end

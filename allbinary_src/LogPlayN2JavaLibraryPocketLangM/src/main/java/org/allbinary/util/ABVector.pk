@@ -73,21 +73,21 @@ def ABVector__m_isEmpty_0(this)
     return 0
     return 0
 end
-def ABVector__m_contains_1__pO(this, p_obj)
+def ABVector__m_contains_1__pO__xAny(this, p_obj)
     l_obj = 0
     l_obj = p_obj
         return Vector__m_contains_1__hO__xAny(this, l_obj)
     return 0
     return 0
 end
-def ABVector__m_indexOf_1__pO(this, p_obj)
+def ABVector__m_indexOf_1__pO__xAny(this, p_obj)
     l_obj = 0
     l_obj = p_obj
         return Vector__m_indexOf_1__hO__xAny(this, l_obj)
     return 0
     return 0
 end
-def ABVector__m_lastIndexOf_1__pO(this, p_obj)
+def ABVector__m_lastIndexOf_1__pO__xAny(this, p_obj)
     l_obj = 0
     l_obj = p_obj
         return Vector__m_lastIndexOf_1__hO__xAny(this, l_obj)
@@ -111,7 +111,7 @@ def ABVector__m_lastElement_0(this)
     return 0
     return 0
 end
-def ABVector__m_setElementAt_2__pOI(this, p_obj, p_index)
+def ABVector__m_setElementAt_2__pOI__xE_int(this, p_obj, p_index)
     l_obj = 0
     l_index = 0
     l_obj = p_obj
@@ -133,7 +133,7 @@ def ABVector__m_removeElementAt_1__pI(this, p_index)
     return 0
     return 0
 end
-def ABVector__m_addElement_1__pO(this, p_obj)
+def ABVector__m_addElement_1__pO__xE(this, p_obj)
     l_obj = 0
     l_obj = p_obj
         Vector__m_addElement_1__hO__xE(this, l_obj)
@@ -143,7 +143,7 @@ def ABVector__m_addElement_1__pO(this, p_obj)
     return 0
     return 0
 end
-def ABVector__m_insertElementAt_2__pOI(this, p_obj, p_index)
+def ABVector__m_insertElementAt_2__pOI__xE_int(this, p_obj, p_index)
     l_obj = 0
     l_index = 0
     l_obj = p_obj
@@ -155,7 +155,7 @@ def ABVector__m_insertElementAt_2__pOI(this, p_obj, p_index)
     return 0
     return 0
 end
-def ABVector__m_removeElement_1__pO(this, p_obj)
+def ABVector__m_removeElement_1__pO__xAny(this, p_obj)
     l_obj = 0
     l_obj = p_obj
         return Vector__m_removeElement_1__hO__xAny(this, l_obj)
@@ -180,7 +180,7 @@ def ABVector__m_toArray_0(this)
     return 0
     return 0
 end
-def ABVector__m_set_2__pIO(this, p_index, p_element)
+def ABVector__m_set_2__pIO__xint_E(this, p_index, p_element)
     l_index = 0
     l_element = 0
     l_index = p_index
@@ -189,21 +189,21 @@ def ABVector__m_set_2__pIO(this, p_index, p_element)
     return 0
     return 0
 end
-def ABVector__m_add_1__pO(this, p_element)
+def ABVector__m_add_1__pO__xE(this, p_element)
     l_element = 0
     l_element = p_element
         return Vector__m_add_1__hO__xE(this, l_element)
     return 0
     return 0
 end
-def ABVector__m_remove_1__pO(this, p_obj)
+def ABVector__m_remove_1__pO__xAny(this, p_obj)
     l_obj = 0
     l_obj = p_obj
         return Vector__m_remove_1__hO__xAny(this, l_obj)
     return 0
     return 0
 end
-def ABVector__m_add_2__pIO(this, p_index, p_element)
+def ABVector__m_add_2__pIO__xint_E(this, p_index, p_element)
     l_index = 0
     l_element = 0
     l_index = p_index
@@ -230,7 +230,7 @@ def ABVector__m_clear_0(this)
     return 0
     return 0
 end
-def ABVector__m_equals_1__pO(this, p_obj)
+def ABVector__m_equals_1__pO__xAny(this, p_obj)
     l_obj = 0
     l_obj = p_obj
         return Vector__m_equals_1__hO__xAny(this, l_obj)

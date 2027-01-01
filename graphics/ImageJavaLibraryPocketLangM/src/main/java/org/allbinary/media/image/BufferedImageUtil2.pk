@@ -58,7 +58,7 @@ def BufferedImageUtil2__s_getInstance_0()
     return 0
     return 0
 end
-def BufferedImageUtil2__m_createSpriteImage_1__pA(this, p_bufferedImageArray)
+def BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA(this, p_bufferedImageArray)
     l_bufferedImageArray = 0
     l_columns = 0
     l_max = 0
@@ -68,7 +68,7 @@ def BufferedImageUtil2__m_createSpriteImage_1__pA(this, p_bufferedImageArray)
     l_columnIndex = 0
     l_rowIndex = 0
     l_index = 0
-    jfirst_N68820 = 0
+    jfirst_N69202 = 0
     l_bufferedImageArray = p_bufferedImageArray
         l_columns = jr_alen(l_bufferedImageArray)
         l_max = l_columns
@@ -80,7 +80,7 @@ def BufferedImageUtil2__m_createSpriteImage_1__pA(this, p_bufferedImageArray)
         if (jirem(jr_alen(l_bufferedImageArray), l_columns) != 0) then
             l_rows = ji((l_rows + 1))
         end
-        l_bufferedImage = jm_create_2__hUU(BufferedImageUtil2__uget_imageUtil(this), ji(jr_imul(jm_getWidth_1__hN(jr_aget(l_bufferedImageArray, 0), 0), l_columns)), ji(jr_imul(jm_getHeight_1__hN(jr_aget(l_bufferedImageArray, 0), 0), l_rows)))
+        l_bufferedImage = jm_create_2__hII(BufferedImageUtil2__uget_imageUtil(this), ji(jr_imul(jm_getWidth_1__hN(jr_aget(l_bufferedImageArray, 0), 0), l_columns)), ji(jr_imul(jm_getHeight_1__hN(jr_aget(l_bufferedImageArray, 0), 0), l_rows)))
         if (jexc != 0) then
             return 0
         end
@@ -91,12 +91,12 @@ def BufferedImageUtil2__m_createSpriteImage_1__pA(this, p_bufferedImageArray)
         l_columnIndex = 0
         l_rowIndex = 0
         l_index = 0
-        jfirst_N68820 = 1
+        jfirst_N69202 = 1
         while true do
-            if (not (jfirst_N68820 != 0)) then
+            if (not (jfirst_N69202 != 0)) then
                 l_index = ji((l_index + 1))
             end
-            jfirst_N68820 = 0
+            jfirst_N69202 = 0
             if (not (l_index < jr_alen(l_bufferedImageArray))) then
                 break
             end
@@ -104,7 +104,7 @@ def BufferedImageUtil2__m_createSpriteImage_1__pA(this, p_bufferedImageArray)
                 l_rowIndex = ji((l_rowIndex + 1))
                 l_columnIndex = 0
             end
-            jm_drawImage_6__hOUUUUN(l_g, jr_aget(l_bufferedImageArray, l_index), ji(jr_imul(jm_getWidth_1__hN(jr_aget(l_bufferedImageArray, l_index), 0), l_columnIndex)), ji(jr_imul(jm_getHeight_1__hN(jr_aget(l_bufferedImageArray, l_index), 0), l_rowIndex)), jm_getWidth_1__hN(jr_aget(l_bufferedImageArray, l_index), 0), jm_getHeight_1__hN(jr_aget(l_bufferedImageArray, l_index), 0), 0)
+            jm_drawImage_6__hOIIIIN(l_g, jr_aget(l_bufferedImageArray, l_index), ji(jr_imul(jm_getWidth_1__hN(jr_aget(l_bufferedImageArray, l_index), 0), l_columnIndex)), ji(jr_imul(jm_getHeight_1__hN(jr_aget(l_bufferedImageArray, l_index), 0), l_rowIndex)), jm_getWidth_1__hN(jr_aget(l_bufferedImageArray, l_index), 0), jm_getHeight_1__hN(jr_aget(l_bufferedImageArray, l_index), 0), 0)
             if (jexc != 0) then
                 break
             end

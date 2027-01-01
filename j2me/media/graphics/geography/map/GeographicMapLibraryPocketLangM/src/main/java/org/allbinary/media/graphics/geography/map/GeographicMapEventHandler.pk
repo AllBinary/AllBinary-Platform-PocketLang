@@ -73,7 +73,7 @@ def GeographicMapEventHandler__new_0()
     return this
     return 0
 end
-def GeographicMapEventHandler__m_addListener_1__pO(this, p_gameLayer)
+def GeographicMapEventHandler__m_addListener_1__pO__xAllBinaryGameLayer(this, p_gameLayer)
     l_gameLayer = 0
     l_gameLayer = p_gameLayer
         if (not (jm_contains_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer) != 0)) then
@@ -97,7 +97,7 @@ def GeographicMapEventHandler__m_removeAllListeners_0(this)
     return 0
     return 0
 end
-def GeographicMapEventHandler__m_removeListener_1__pO(this, p_eventListenerInterface)
+def GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface(this, p_eventListenerInterface)
     l_eventListenerInterface = 0
     l_eventListenerInterface = p_eventListenerInterface
         jm_remove_1__hO__xEventListenerInterface(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface)
@@ -113,13 +113,13 @@ def GeographicMapEventHandler__m_removeListener_1__pO(this, p_eventListenerInter
 end
 def GeographicMapEventHandler__m_fireEvent_0(this)
     l_index = 0
-    jfirst_N69961 = 0
+    jfirst_N69992 = 0
     l_gameLayer = 0
     l_e = 0
         l_index = jm_size_0(GeographicMapEventHandler__uget_list(this))
-        jfirst_N69961 = 1
+        jfirst_N69992 = 1
         while true do
-            jfirst_N69961 = 0
+            jfirst_N69992 = 0
             l_index = ji(l_index - 1)
             if (not (l_index >= 0)) then
                 break

@@ -51,7 +51,7 @@ def PathFindingNodeCostInfoFactory__new_1(p_max)
     return this
     return 0
 end
-def PathFindingNodeCostInfoFactory__m_create_5__pOOOLL(this, p_geographicMapInterface, p_goingToGeographicMapCellPosition, p_geographicMapCellPosition, p_costFromStart, p_costToEnd)
+def PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long(this, p_geographicMapInterface, p_goingToGeographicMapCellPosition, p_geographicMapCellPosition, p_costFromStart, p_costToEnd)
     l_geographicMapInterface = 0
     l_goingToGeographicMapCellPosition = 0
     l_geographicMapCellPosition = 0
@@ -65,7 +65,7 @@ def PathFindingNodeCostInfoFactory__m_create_5__pOOOLL(this, p_geographicMapInte
     return 0
     return 0
 end
-def PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO(this, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition)
+def PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition(this, p_geographicMapInterface, p_comingFromGeographicMapCellPosition, p_geographicMapCellPosition)
     l_geographicMapInterface = 0
     l_comingFromGeographicMapCellPosition = 0
     l_geographicMapCellPosition = 0
